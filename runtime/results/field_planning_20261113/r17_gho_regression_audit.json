@@ -1,0 +1,8 @@
+{
+  "controls": 999,
+  "identical_step_sets": true,
+  "first_differences": [],
+  "changed_steps": 0,
+  "tolerance": 1e-05,
+  "interpretation": "Actual newly rerun controls match r16 in this case; r17 runtime identity remains distinct. No outcome reused as a new native run."
+}

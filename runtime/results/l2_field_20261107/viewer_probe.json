@@ -1,0 +1,207 @@
+{
+  "samples": [
+    {
+      "step": 288,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 292,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 296,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 300,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 304,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 308,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 308,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 312,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 316,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 320,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 324,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 328,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 328,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 332,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 336,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 340,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 344,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 348,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 348,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 352,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 356,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 360,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 364,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 368,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 372,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 372,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 376,
+      "level": 0,
+      "live": true,
+      "field_built": false,
+      "heat_bytes": 0
+    },
+    {
+      "step": 380,
+      "level": 2,
+      "live": true,
+      "field_built": true,
+      "heat_bytes": 26074
+    }
+  ],
+  "page_ok": true,
+  "l2": {
+    "step": 380,
+    "width": 81,
+    "height": 97,
+    "t": 1.0
+  }
+}

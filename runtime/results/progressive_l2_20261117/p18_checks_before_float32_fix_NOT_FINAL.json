@@ -1,0 +1,5 @@
+{
+  "status": "INVALIDATED_BEFORE_FREEZE",
+  "reason": "Source audit actual-control float32 binding fix pending. This log cannot authorize P18 launch.",
+  "log": "results/progressive_l2_20261117/p18_checks_before_float32_fix_NOT_FINAL.log"
+}

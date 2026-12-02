@@ -1,0 +1,681 @@
+{
+  "selection": "Every available matched M0 for tested GHO Q03/Q05/Q09/Q12, C0/C1; fixed before reading validation outcomes",
+  "scope": "Historical CoDriving + shared NAV_PP_V1 with TrustRisk disabled; not untouched native CoDriving; GHO family only",
+  "fresh_runs_added": 0,
+  "planned": 8,
+  "paired": 8,
+  "missing": [],
+  "m0_safe_complete": 7,
+  "candidate_safe_complete": 8,
+  "common_safe_complete": 7,
+  "common_game_s": {
+    "m0": 149.20000222325325,
+    "candidate": 316.60000471770763
+  },
+  "pairs": [
+    {
+      "case": "GHO_Q03",
+      "condition": "C0",
+      "matched": true,
+      "m0": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q03_M0_C0",
+        "checks": {
+          "runtime": true,
+          "trustrisk_disabled": true,
+          "formal_endpoint": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+        "route_sha256": "dd55d10d554b92eb52c248fca882a3b886d5bfd19fefc72c851cf61a9b3a8a36",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 19.60000029206276,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 0.5959981959406317,
+        "safe_complete": true
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression/GHO_Q03_C0",
+        "checks": {
+          "evaluator_exit": true,
+          "method_inputs_and_controls": true,
+          "native_route_record": true,
+          "measured_rsu_timing": true,
+          "applied_control_matches_navigation": true,
+          "active_agent_files": true,
+          "actual_agent_script": true,
+          "decision_steps": true,
+          "speed_and_level_match": true,
+          "navigation_longitudinal": true,
+          "dual_source_inputs": true,
+          "safety_branch_protected": true,
+          "exact_single_head": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+        "route_sha256": "dd55d10d554b92eb52c248fca882a3b886d5bfd19fefc72c851cf61a9b3a8a36",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 57.350000854581594,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 3.8682020653801983,
+        "safe_complete": true
+      },
+      "common_safe_complete": true,
+      "saved_game_s": -37.750000562518835
+    },
+    {
+      "case": "GHO_Q03",
+      "condition": "C1",
+      "matched": true,
+      "m0": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q03_M0_C1",
+        "checks": {
+          "runtime": true,
+          "trustrisk_disabled": true,
+          "formal_endpoint": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+        "route_sha256": "dd55d10d554b92eb52c248fca882a3b886d5bfd19fefc72c851cf61a9b3a8a36",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 20.000000298023224,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 0.22939989267743316,
+        "safe_complete": true
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression/GHO_Q03_C1",
+        "checks": {
+          "evaluator_exit": true,
+          "method_inputs_and_controls": true,
+          "native_route_record": true,
+          "measured_rsu_timing": true,
+          "applied_control_matches_navigation": true,
+          "active_agent_files": true,
+          "actual_agent_script": true,
+          "decision_steps": true,
+          "speed_and_level_match": true,
+          "navigation_longitudinal": true,
+          "dual_source_inputs": true,
+          "safety_branch_protected": true,
+          "exact_single_head": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+        "route_sha256": "dd55d10d554b92eb52c248fca882a3b886d5bfd19fefc72c851cf61a9b3a8a36",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 43.60000064969063,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 2.160995387082774,
+        "safe_complete": true
+      },
+      "common_safe_complete": true,
+      "saved_game_s": -23.600000351667404
+    },
+    {
+      "case": "GHO_Q05",
+      "condition": "C0",
+      "matched": true,
+      "m0": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q05_M0_C0",
+        "checks": {
+          "runtime": true,
+          "trustrisk_disabled": true,
+          "formal_endpoint": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+        "route_sha256": "95c7cb23cb1c3e5d4f873b26f94f2d53610d224fe103ef143fece5cb4228a234",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 19.60000029206276,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 0.014688257158958558,
+        "safe_complete": true
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression/GHO_Q05_C0",
+        "checks": {
+          "evaluator_exit": true,
+          "method_inputs_and_controls": true,
+          "native_route_record": true,
+          "measured_rsu_timing": true,
+          "applied_control_matches_navigation": true,
+          "active_agent_files": true,
+          "actual_agent_script": true,
+          "decision_steps": true,
+          "speed_and_level_match": true,
+          "navigation_longitudinal": true,
+          "dual_source_inputs": true,
+          "safety_branch_protected": true,
+          "exact_single_head": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+        "route_sha256": "95c7cb23cb1c3e5d4f873b26f94f2d53610d224fe103ef143fece5cb4228a234",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 53.450000796467066,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 4.811532714092441,
+        "safe_complete": true
+      },
+      "common_safe_complete": true,
+      "saved_game_s": -33.850000504404306
+    },
+    {
+      "case": "GHO_Q05",
+      "condition": "C1",
+      "matched": true,
+      "m0": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q05_M0_C1",
+        "checks": {
+          "runtime": true,
+          "trustrisk_disabled": true,
+          "formal_endpoint": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+        "route_sha256": "95c7cb23cb1c3e5d4f873b26f94f2d53610d224fe103ef143fece5cb4228a234",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Failed",
+        "route_pct": 69.23034511700187,
+        "game_s": 16.50000024586916,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 1,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 8,
+        "collisions": 1,
+        "min_active_body_gap_m": 0.0,
+        "safe_complete": false
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression/GHO_Q05_C1",
+        "checks": {
+          "evaluator_exit": true,
+          "method_inputs_and_controls": true,
+          "native_route_record": true,
+          "measured_rsu_timing": true,
+          "applied_control_matches_navigation": true,
+          "active_agent_files": true,
+          "actual_agent_script": true,
+          "decision_steps": true,
+          "speed_and_level_match": true,
+          "navigation_longitudinal": true,
+          "dual_source_inputs": true,
+          "safety_branch_protected": true,
+          "exact_single_head": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+        "route_sha256": "95c7cb23cb1c3e5d4f873b26f94f2d53610d224fe103ef143fece5cb4228a234",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 43.10000064224005,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 5.863790741180139,
+        "safe_complete": true
+      },
+      "common_safe_complete": false,
+      "saved_game_s": null
+    },
+    {
+      "case": "GHO_Q09",
+      "condition": "C0",
+      "matched": true,
+      "m0": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M0_C0",
+        "checks": {
+          "runtime": true,
+          "trustrisk_disabled": true,
+          "formal_endpoint": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "route_sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 21.850000325590372,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 0.8076917743342166,
+        "safe_complete": true
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/GHO_Q09_C0",
+        "checks": {
+          "evaluator_exit": true,
+          "method_inputs_and_controls": true,
+          "native_route_record": true,
+          "measured_rsu_timing": true,
+          "applied_control_matches_navigation": true,
+          "active_agent_files": true,
+          "actual_agent_script": true,
+          "decision_steps": true,
+          "speed_and_level_match": true,
+          "navigation_longitudinal": true,
+          "dual_source_inputs": true,
+          "safety_branch_protected": true,
+          "exact_single_head": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "route_sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 36.35000054165721,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 7.004508753824641,
+        "safe_complete": true
+      },
+      "common_safe_complete": true,
+      "saved_game_s": -14.500000216066837
+    },
+    {
+      "case": "GHO_Q09",
+      "condition": "C1",
+      "matched": true,
+      "m0": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M0_C1",
+        "checks": {
+          "runtime": true,
+          "trustrisk_disabled": true,
+          "formal_endpoint": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "route_sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 23.100000344216824,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 2.3579299081926166,
+        "safe_complete": true
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/GHO_Q09_C1",
+        "checks": {
+          "evaluator_exit": true,
+          "method_inputs_and_controls": true,
+          "native_route_record": true,
+          "measured_rsu_timing": true,
+          "applied_control_matches_navigation": true,
+          "active_agent_files": true,
+          "actual_agent_script": true,
+          "decision_steps": true,
+          "speed_and_level_match": true,
+          "navigation_longitudinal": true,
+          "dual_source_inputs": true,
+          "safety_branch_protected": true,
+          "exact_single_head": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "route_sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 43.55000064894557,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 7.921716503324743,
+        "safe_complete": true
+      },
+      "common_safe_complete": true,
+      "saved_game_s": -20.450000304728746
+    },
+    {
+      "case": "GHO_Q12",
+      "condition": "C0",
+      "matched": true,
+      "m0": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M0_C0",
+        "checks": {
+          "runtime": true,
+          "trustrisk_disabled": true,
+          "formal_endpoint": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+        "route_sha256": "fc145ddea1b95f1b80228c9ac50f259e14301a7babe446429476a407510433f1",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 22.70000033825636,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 4.016840765571314,
+        "safe_complete": true
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/GHO_Q12_C0",
+        "checks": {
+          "evaluator_exit": true,
+          "method_inputs_and_controls": true,
+          "native_route_record": true,
+          "measured_rsu_timing": true,
+          "applied_control_matches_navigation": true,
+          "active_agent_files": true,
+          "actual_agent_script": true,
+          "decision_steps": true,
+          "speed_and_level_match": true,
+          "navigation_longitudinal": true,
+          "dual_source_inputs": true,
+          "safety_branch_protected": true,
+          "exact_single_head": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+        "route_sha256": "fc145ddea1b95f1b80228c9ac50f259e14301a7babe446429476a407510433f1",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 37.65000056102872,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 7.920508993607045,
+        "safe_complete": true
+      },
+      "common_safe_complete": true,
+      "saved_game_s": -14.95000022277236
+    },
+    {
+      "case": "GHO_Q12",
+      "condition": "C1",
+      "matched": true,
+      "m0": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M0_C1",
+        "checks": {
+          "runtime": true,
+          "trustrisk_disabled": true,
+          "formal_endpoint": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+        "route_sha256": "fc145ddea1b95f1b80228c9ac50f259e14301a7babe446429476a407510433f1",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 22.350000333040953,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 3.5828696959305915,
+        "safe_complete": true
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/GHO_Q12_C1",
+        "checks": {
+          "evaluator_exit": true,
+          "method_inputs_and_controls": true,
+          "native_route_record": true,
+          "measured_rsu_timing": true,
+          "applied_control_matches_navigation": true,
+          "active_agent_files": true,
+          "actual_agent_script": true,
+          "decision_steps": true,
+          "speed_and_level_match": true,
+          "navigation_longitudinal": true,
+          "dual_source_inputs": true,
+          "safety_branch_protected": true,
+          "exact_single_head": true
+        },
+        "evidence_ok": true,
+        "site_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+        "route_sha256": "fc145ddea1b95f1b80228c9ac50f259e14301a7babe446429476a407510433f1",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ],
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 44.65000066533685,
+        "infractions": {
+          "collisions_layout": 0,
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "outside_route_lanes": 0,
+          "red_light": 0,
+          "route_dev": 0,
+          "route_timeout": 0,
+          "stop_infraction": 0,
+          "vehicle_blocked": 0
+        },
+        "overlap_frames": 0,
+        "collisions": 0,
+        "min_active_body_gap_m": 7.921686033072592,
+        "safe_complete": true
+      },
+      "common_safe_complete": true,
+      "saved_game_s": -22.300000332295895
+    }
+  ]
+}

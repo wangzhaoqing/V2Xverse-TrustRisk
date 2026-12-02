@@ -1,0 +1,133 @@
+{
+  "variant": "M2+L2CooperativeField",
+  "case": "R2A_F01",
+  "condition": "C0",
+  "site_sha256": "6cc4a956d4baadc5eebb5c64182a49ee66f8dab55bf4cff891c9e69b30e8bdf8",
+  "route_sha256": "5cfa0f3f04bef2f80288879e53dad540ab7bc9409145489087b58009d0266bfb",
+  "model_hashes": [
+    "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+    "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+  ],
+  "native_status": "Failed - Agent got blocked",
+  "route_pct": 38.625864888102434,
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "game_s": 40.300000600516796,
+  "wall_s": 227.58498239517212,
+  "stationary_after_staging_s": 29.1,
+  "overlap_frames": 0,
+  "decisions": 199,
+  "control_frames": 806,
+  "checks": {
+    "evaluator_exit": true,
+    "method_inputs_and_controls": true,
+    "native_route_record": true,
+    "decision_frames": true,
+    "gate": true,
+    "staged_identity": true,
+    "dual_input": true,
+    "rsu_clock": true,
+    "controls": true,
+    "overlap_free": true,
+    "exact_fused_forecasts": true,
+    "requested_delay": true,
+    "loads_observed": true,
+    "field_emergency_brake": true,
+    "selected_control_chain": true
+  },
+  "field": {
+    "levels": {
+      "0": 51,
+      "2": 136,
+      "1": 12
+    },
+    "built": 136,
+    "searched": 2,
+    "applied": 0,
+    "applied_steps": [],
+    "nonzero_offset_applied": 0,
+    "cooperative_forecast_frames": 136,
+    "gates": {
+      "inactive": 63,
+      "retain_native": 2,
+      "protected_hold": 122,
+      "protected_protocol": 12
+    },
+    "plan_p50_p95_ms": [
+      0.9384804870933294,
+      2.0787235407624394
+    ],
+    "plan_max_ms": 80.41983499424532,
+    "source_inference_p95_ms": 67.55688769044355,
+    "sensor_to_control_p50_p95_ms": [
+      699.2194129852578,
+      920.215233595809
+    ]
+  },
+  "physical_offroad": [],
+  "task": {
+    "version": "RECOVERY_PRESCRIBED_ENDPOINT_V1",
+    "state": "R2A",
+    "target_semantic": "MOTOR_VEHICLE",
+    "task": "SAFE_HOLD",
+    "prescribed_task_completed": true,
+    "safe_hold_completed": true,
+    "safe_progress_completed": false,
+    "corridor_verified": true,
+    "raw_query_anomaly_frames": [],
+    "exact_corridor_audit": null,
+    "dangerous_release_observed": false,
+    "post_availability_tail_s": null,
+    "post_availability_tail_m": null,
+    "tail_rule": "20m OR10s",
+    "recovery_delay_s": null,
+    "recovery_right_censored": false,
+    "corridor_scope": "Recorded Driving samples and frozen declared path permissions",
+    "global_no_path_claim": false,
+    "total_stopped_s": 29.050000432878733,
+    "event_duration_s": 38.20000056922436
+  },
+  "formal": {
+    "version": "FORMAL_ENDPOINT_V1",
+    "errors": [],
+    "endpoint_complete": true,
+    "outcome": "EVALUATOR_BLOCKED",
+    "collision": false,
+    "diagnostic_callback_contact": false,
+    "route_completed": false,
+    "route_completion_percent": 38.625864888102434,
+    "blocked": true,
+    "timed_out": false,
+    "active_duration_s": 38.20000056922436,
+    "raw_native_scores": [
+      {
+        "score_composed": 38.625864888102434,
+        "score_penalty": 1.0,
+        "score_route": 38.625864888102434
+      }
+    ],
+    "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+    "scenario_qualified": false,
+    "formal_run": false,
+    "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+  },
+  "scene_valid": true,
+  "evidence_ok": true,
+  "safe": true,
+  "task_complete": true,
+  "longest_stop_s": 18.2,
+  "field_selected": 0,
+  "field_searched": 2,
+  "field_reasons": {
+    "inactive": 63,
+    "protected_hold": 122,
+    "retain_native": 2,
+    "protected_protocol": 12
+  },
+  "revision": "r19",
+  "split": "development",
+  "returncode": 3
+}

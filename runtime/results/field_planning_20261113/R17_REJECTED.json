@@ -1,0 +1,7 @@
+{
+  "reason": "Task regression in R3A_F01/C0 at fixed observation window; no window extension or endpoint relaxation.",
+  "measurement": "R3A_F01/C0/r17/measurement.json",
+  "native_route_pct": 93.67105038422147,
+  "next_revision": "r18",
+  "validation_not_started": true
+}

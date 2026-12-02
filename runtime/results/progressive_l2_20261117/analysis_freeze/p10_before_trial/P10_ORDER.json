@@ -1,0 +1,35 @@
+{
+  "revision": "p10",
+  "reason": "Retest failed RTV turn first; every declared condition must then use the same new frozen source and a fresh native simulation.",
+  "cells": [
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ]
+  ],
+  "scope": "6 known instances / 7 predeclared conditions, development and regression; not independent new validation."
+}

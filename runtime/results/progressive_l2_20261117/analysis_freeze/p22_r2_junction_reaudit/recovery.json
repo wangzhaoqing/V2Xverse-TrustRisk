@@ -1,0 +1,16 @@
+{
+  "status": "RELEASE_SMOKE_PENDING",
+  "auditor_sha256": "1a16aa356c0e83533ecb71dcea29b6f45d8d694dee6039b114e868f3cae739df",
+  "original_auditor_sha256": "51d7d6519c6bb726f48a9f13ffe465c35b3200785638338fd7b4d076e3fdcdca",
+  "case": [
+    "R2A_F01",
+    "C1"
+  ],
+  "original_archive_sha256": "532f622a7e5914fa863afa14ccff49fbd962e48beec8c820355c9a21589c70ed",
+  "simulator_ticks": 0,
+  "comparison_sha256": "6c716e03cb55783315b9698a040c48d2ce47ca95c6739f55e9296734e6ec068a",
+  "report_sha256": "317149464bf21d31d905587ddd6f3ae9ddbd9496c41e821c9189089e46677bc9",
+  "efficiency_comparison_sha256": "46ed3bc000006e89b9c5f6fdd98dcfb2a9327f18b569b9d5e6a65489cdaf25f1",
+  "numeric_witness_records": 2,
+  "raw_hashes_reverified": true
+}

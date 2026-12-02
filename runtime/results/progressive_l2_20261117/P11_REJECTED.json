@@ -1,0 +1,38 @@
+{
+  "status": "REJECTED_DEVELOPMENT_PARTIAL_NOT_PROMOTED",
+  "revision": "p11",
+  "passed_conditions": [
+    [
+      "RTV_Q08",
+      "C0"
+    ]
+  ],
+  "failed_condition": [
+    "R3A_F01",
+    "C0"
+  ],
+  "checks": {
+    "execution_exit": false,
+    "evidence": true,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "candidate": {
+    "native_status": "Failed",
+    "route_pct": 21.52099144695381,
+    "game_s": 17.25000025704503,
+    "wall_s": 548.7155559062958,
+    "stationary_after_staging_s": 8.65,
+    "longest_stop_s": 2.7,
+    "field_selected": 0,
+    "task_complete": false,
+    "safe": true
+  },
+  "reason": "Known adaptive-bypass check_road closure rejected by the new junction source identity guard; 258 original native-wrapped road-feasible candidates at first-L2 were rejected by integration identity. Gracefully interrupted the verified evaluator using SIGINT rather than waiting for an inevitable timeout; this is not a completed benchmark task.",
+  "abort_evidence": "trials/p11/R3A_F01/C0/DEVELOPMENT_ABORT.json",
+  "diagnostics": "diagnostics/p11_r3_adaptive_road_identity.json",
+  "source_identity_sha256": "29aa02746fc3862b227814ccad9becc3e868a4152b4b2197ecd05733ed41be45",
+  "not_reused_as_p12": true
+}

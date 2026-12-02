@@ -1,0 +1,245 @@
+"""Stage a separate development agent and run one native CARLA evaluation."""
+import argparse
+from contextlib import contextmanager, ExitStack
+import hashlib
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import uuid
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+FREEZE = ROOT / 'results/trustrisk_main_completion_r4_20261028_021930/freeze'
+sys.path.insert(0, str(FREEZE / 'runtime'))
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def read(path):
+    return json.loads(path.read_text())
+
+
+def replace_once(text, needle, replacement):
+    if text.count(needle) != 1:
+        raise ValueError('Incompatible staging template: ' + needle)
+    return text.replace(needle, replacement)
+
+
+def scene_preflight(world, carla, case, route, case_sha256, surface_check):
+    """Use the frozen runner's route contract for recovery schedule cases."""
+    if (not route.get('accepted') or route.get('case_sha256') != case_sha256
+            or route.get('map_sha256') != case['opendrive_sha256']):
+        raise ValueError('Invalid published navigation route identity')
+    if 'recovery_schedule' in case:
+        return dict(applicable=True, accepted=True, contract='FROZEN_RECOVERY_PUBLISHED_ROUTE',
+                    case_sha256=case_sha256, map_sha256=route['map_sha256'],
+                    scope='Frozen recovery runner uses the accepted native interpolation route; '
+                          'the ordinary RTV mapped-crosswalk contract does not apply.')
+    result = surface_check(world, carla, case)
+    if result.get('applicable') and not result.get('accepted'):
+        raise ValueError('Route surface preflight failed')
+    return result
+
+
+@contextmanager
+def live_view(directory, port):
+    if port is None:
+        yield
+        return
+    viewer = subprocess.Popen([sys.executable, str(HERE/'l2_field/viewer.py'), str(directory),
+                               '--port', str(port)], stdout=subprocess.PIPE, universal_newlines=True)
+    try:
+        url = viewer.stdout.readline().strip()
+        if not url:
+            raise RuntimeError('L2 viewer failed to bind the requested loopback port')
+        print('L2 live view ' + url, flush=True)
+        yield
+    finally:
+        viewer.terminate()
+        viewer.wait()
+        viewer.stdout.close()
+
+
+def main():
+    import carla
+    from evaluator_capture import launch
+    from alignment import surface_preflight
+    p = argparse.ArgumentParser()
+    p.add_argument('--case', default='GHO_Q03')
+    p.add_argument('--condition', choices=['C0', 'C1'], default='C0')
+    p.add_argument('--port', type=int, default=41000)
+    p.add_argument('--out', required=True, type=Path)
+    variant = p.add_mutually_exclusive_group()
+    variant.add_argument('--l2-field', action='store_true', help='Cooperative forecast field and L2 space-time path search')
+    variant.add_argument('--optimize', action='store_true', help='Enable checked public-route progress')
+    p.add_argument('--policy-dir', type=Path, default=HERE,
+                   help='Immutable policy snapshot for a multi-cell campaign')
+    p.add_argument('--view-port', type=int, help='Serve the live L2 view during evaluation (0 chooses a free port)')
+    p.add_argument('--show-bev',action='store_true',help='Draw the ego-up Pygame scene on each CARLA step')
+    p.add_argument('--no-field-window', action='store_true', help='Run without the live desktop window')
+    p.add_argument('--keep-field-window', action='store_true', help='Keep the desktop field visible after evaluation')
+    p.add_argument('--adaptive-bypass',action='store_true',help='Search checked smooth low-speed legal lane candidates')
+    a = p.parse_args()
+    if a.adaptive_bypass and not a.l2_field:
+        p.error('--adaptive-bypass requires --l2-field')
+    if a.view_port is not None and (not a.l2_field or not 0 <= a.view_port <= 65535):
+        p.error('--view-port requires --l2-field and a port between 0 and 65535')
+    d = FREEZE / 'runtime'
+    manifest = read(d / 'CASE_MANIFEST.json')
+    if a.case not in manifest:
+        p.error('Unknown frozen case')
+    out = a.out.resolve()
+    site = FREEZE / 'cases' / (a.case + '.json')
+    if digest(site) != manifest[a.case]:
+        raise ValueError('Case identity mismatch')
+    c = carla.Client('127.0.0.1', a.port)
+    c.set_timeout(60)
+    if c.get_client_version() != '784d9b9f' or c.get_server_version() != c.get_client_version():
+        raise ValueError('CARLA build mismatch')
+    world = c.get_world()
+    if any(x.type_id.startswith(('vehicle.', 'walker.', 'sensor.')) for x in world.get_actors()):
+        raise RuntimeError('Test needs an empty, dedicated CARLA world')
+    case = read(site)
+    if hashlib.sha256(world.get_map().to_opendrive().encode()).hexdigest() != case['opendrive_sha256']:
+        raise ValueError('Load the case map before evaluation')
+    route = d / 'PUBLISHED_ROUTES' / (a.case + '.json')
+    screen = scene_preflight(world, carla, case, read(route), digest(site), surface_preflight)
+    for script, args in [('verify_package.py', []), ('prepare_methods.py',
+            ['--root', str(ROOT), '--out', str(out), '--site', str(site)])]:
+        subprocess.check_call([sys.executable, str(d / script)] + args)
+    (out/'scene_preflight.json').write_text(json.dumps(screen, indent=2))
+    shutil.copyfile(str(route), str(out / 'navigation_route.json'))
+    original = out / 'tr_rsu_agent.py'
+    if digest(original) != read(d / 'CHECK_PLAN.json')['staged_agent_sha256']:
+        raise ValueError('Parent M2 agent identity mismatch')
+    for filename in ('risk_field.py', 'live_policy.py', 'planning.py'):
+        shutil.copyfile(str(a.policy_dir / filename), str(out / filename))
+    if (a.policy_dir/'single_source.py').exists():
+        shutil.copyfile(str(a.policy_dir/'single_source.py'), str(out/'single_source.py'))
+    agent = out / 'risk_field_agent.py'
+    marker = '        recovery_candidate.install(self)'
+    adapter = 'live_policy'
+    if a.l2_field:
+        adapter = 'l2_field.online'
+        dest = out / 'l2_field'
+        dest.mkdir()
+        from l2_field.staging import stage
+        stage(ROOT, dest)
+        for name in ('__init__.py', 'online.py', 'field.py', 'planner.py', 'bypass.py', 'stationary_blocker.py'):
+            shutil.copyfile(str(a.policy_dir/'l2_field'/name), str(dest/name))
+    agent.write_text(replace_once(original.read_text(), marker,
+        f'        import {adapter}\n        {adapter}.install(self, ego_data, rsu_data, bridge_now, input_data["lidar_0"][0], CarlaDataProvider.get_world().get_snapshot().frame)\n' + marker))
+    if a.optimize:
+        shutil.copyfile(str(a.policy_dir/'route_progress.py'), str(out/'route_progress.py'))
+        agent.write_text(replace_once(agent.read_text(), marker,
+                         '        import route_progress\n        route_progress.install(self)\n' + marker))
+    script = out / 'eval_research.sh'
+    script.write_text(replace_once((out / 'eval_bridge.sh').read_text(), str(original), str(agent)))
+    tag = 'risk_field_' + a.case + '_' + a.condition + '_' + uuid.uuid4().hex[:10]
+    env = {k: v for k, v in os.environ.items() if not k.startswith(('TRUSTRISK_', 'JUNE_', 'MONTH3_'))}
+    env.pop('LD_LIBRARY_PATH', None)
+    env.update(TRUSTRISK_ENABLED='1', TRUSTRISK_MODE='perception', TRUSTRISK_METHOD_LABEL='M2',
+               CUDA_LAUNCH_BLOCKING='1', TRUSTRISK_RECOVERY_CANDIDATE='1',
+               TRUSTRISK_NAV_ROUTE=str(out / 'navigation_route.json'),
+               TRUSTRISK_RSU_DELAY_S='0' if a.condition == 'C0' else '0.4',
+               TRUSTRISK_RSU_TRACE=str(out / ('M2_' + a.condition + '_timing.jsonl')))
+    if a.adaptive_bypass:
+        env['TRUSTRISK_ADAPTIVE_BYPASS'] = '1'
+    if a.l2_field:
+        recording = out/'carla_recording'
+        recording.mkdir()
+        env['RECORD_PATH'] = str(recording)
+        launcher = out/'native_terminal.py'
+        # Derive the display-only spectator update in the staged evaluator.
+        # The scenario manager still owns every simulation tick and vehicle control.
+        camera_hook = """    import inspect
+    import re
+    from textwrap import dedent
+    import leaderboard.scenarios.scenario_manager as scene_module
+    source = dedent(inspect.getsource(ScenarioManager._tick_scenario))
+    old_camera = r'ego_trans\\.location \\+ carla\\.Location\\(z=50\\),\\s*carla\\.Rotation\\(pitch=-90\\)'
+    new_camera = ('ego_trans.location - ego_trans.get_forward_vector()*8 + carla.Location(z=5),'
+                  'carla.Rotation(pitch=-20, yaw=ego_trans.rotation.yaw)')
+    source, replacements = re.subn(old_camera,new_camera,source)
+    if replacements != 1:
+        raise RuntimeError('Unexpected spectator update in scenario manager')
+    namespace = dict(vars(scene_module))
+    exec(compile(source, '<live_spectator>', 'exec'),namespace)
+    ScenarioManager._tick_scenario = namespace['_tick_scenario']
+"""
+        launcher.write_text(replace_once(launcher.read_text(),
+            '    ScenarioManager._tick_scenario = make_tick(',
+            camera_hook+'    ScenarioManager._tick_scenario = make_tick('))
+        hook = """    original_load = ScenarioManager.load_scenario
+    def record_clock(manager, *args, **kwargs):
+        snap = CarlaDataProvider.get_world().get_snapshot()
+        path = Path(os.environ['RECORD_PATH'])/'clock.json'
+        path.write_text(json.dumps(dict(world_frame=snap.frame, dt=snap.timestamp.delta_seconds)))
+        return original_load(manager, *args, **kwargs)
+    ScenarioManager.load_scenario = record_clock
+"""
+        launcher.write_text(replace_once(launcher.read_text(), '    original_stdout = sys.stdout',
+                                         hook+'    original_stdout = sys.stdout'))
+    if a.show_bev:
+        shutil.copytree(HERE/'bev',out/'bev',ignore=shutil.ignore_patterns('__pycache__','test_*.py'))
+        shutil.copyfile(ROOT/'carla/PythonAPI/examples/no_rendering_mode.py',out/'bev/official_painter.py')
+        launcher = out/'native_terminal.py'
+        anchor = '    ScenarioManager._tick_scenario = make_tick('
+        hook = ('    from bev.leaderboard_view import install as install_bev\n'
+                '    from leaderboard.autoagents.agent_wrapper import AgentWrapper\n'
+                '    install_bev(ScenarioManager, AgentWrapper, CarlaDataProvider)\n')
+        launcher.write_text(replace_once(launcher.read_text(),anchor,hook+anchor))
+        probe = out/'speed_probe.py'
+        source = replace_once(probe.read_text(),'                return result',
+            "                if index==0:\n                    save_selection(agent,kwargs.get('ego_actor'),result)\n                return result")
+        source = replace_once(source,'                output=original(route_info)',
+            "                output=original(route_info)\n                if index==0:\n                    save_controller_plan(agent,plain(route_info['waypoints']))")
+        probe.write_text('from bev.leaderboard_view import save_selection, save_controller_plan\n'+source)
+    identity = {x.name: digest(x) for x in [agent, original, script, out/'site.json',
+                out/'navigation_route.json', out/'live_policy.py', out/'risk_field.py', out/'planning.py']}
+    if a.show_bev:
+        for file in list((out/'bev').glob('*.py'))+[out/'speed_probe.py',out/'native_terminal.py']:
+            identity[str(file.relative_to(out))] = digest(file)
+    if a.optimize:
+        identity['route_progress.py'] = digest(out/'route_progress.py')
+    if (out/'single_source.py').exists():
+        identity['single_source.py'] = digest(out/'single_source.py')
+    if a.l2_field:
+        identity['native_terminal.py'] = digest(out/'native_terminal.py')
+        identity.update({str(f.relative_to(out)): digest(f) for f in (out/'l2_field').glob('*.py')})
+    variant_name = 'M2+L2CooperativeField' if a.l2_field else ('M2+RiskField+Progress' if a.optimize else 'M2+RiskField')
+    (out/'development_identity.json').write_text(json.dumps(dict(variant=variant_name,
+                    runner_sha256=digest(Path(__file__)), adaptive_bypass=a.adaptive_bypass,
+                    case=a.case, condition=a.condition, sha256=identity), indent=2))
+    with ExitStack() as stack:
+        stack.enter_context(live_view(out, a.view_port))
+        if a.l2_field and not a.no_field_window and os.environ.get('DISPLAY'):
+            window = subprocess.Popen([sys.executable, str(HERE/'l2_field/desktop.py'), str(out),
+                                       '--follow-camera'],start_new_session=a.keep_field_window)
+            if not a.keep_field_window:
+                stack.callback(window.wait)
+                stack.callback(window.terminate)
+        proc, _ = launch(ROOT, out, ROOT / 'results' / ('results_driving_' + tag),
+                         ['bash', str(script), '0', str(a.port), tag, '0', 'codriving_local_8_10', ''], env)
+    if proc.returncode:
+        raise SystemExit(proc.returncode)
+    from compare import summarize
+    report = summarize(out)
+    if a.l2_field:
+        if not any(p.stat().st_size for p in recording.glob('*.log')):
+            raise RuntimeError('CARLA recording missing')
+        (out/'field_audit.json').write_text(json.dumps(report, indent=2))
+    print(json.dumps(report, indent=2))
+    if not all(report['checks'].values()):
+        raise SystemExit(2)
+    if report['native_status'] != 'Completed' or any(report['collisions'].values()):
+        raise SystemExit(3)
+
+
+if __name__ == '__main__':
+    main()

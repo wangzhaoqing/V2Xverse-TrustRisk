@@ -1,0 +1,15 @@
+{
+  "contract": "field_continuous_collision_v1",
+  "braking_source": "executed_steer_hold_v1",
+  "execution_tube_model": "empirical_whole_body_tracking_v1",
+  "staging": "l2_field/progressive_staging.py",
+  "extra_modules": [
+    "contact.py",
+    "lattice.py",
+    "backup.py",
+    "tracking.py",
+    "progressive_staging.py",
+    "execution_control.py"
+  ],
+  "execution_controller": "L2_GEOMETRIC_ACCEL_V1"
+}

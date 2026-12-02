@@ -1,0 +1,82 @@
+[
+  {
+    "candidate_id": "ULT_J01_A",
+    "family": "ULT",
+    "slot": "ULT_Q11",
+    "variant": "SEALED",
+    "file": "sealed_cases/ULT_J01_A.json",
+    "sha256": "0850389154b294dc77aa3bdd60f3ddb16b5ab426db853859149d61bf6e089f34"
+  },
+  {
+    "candidate_id": "CUT_J01_A",
+    "family": "CUT",
+    "slot": "CUT_Q11",
+    "variant": "SEALED",
+    "file": "sealed_cases/CUT_J01_A.json",
+    "sha256": "6e2e4f2631e9c848e40c665a3285eb22e0ea51d987d4f4f3b3eafd3663443996"
+  },
+  {
+    "candidate_id": "CUT_J02_A",
+    "family": "CUT",
+    "slot": "CUT_Q12",
+    "variant": "SEALED",
+    "file": "sealed_cases/CUT_J02_A.json",
+    "sha256": "9dee8a1905317a4148b5ac4bcbc3045fd4559ed7f2fb5cd917a2b1ac2bf857d6"
+  },
+  {
+    "candidate_id": "CUT_J03_A",
+    "family": "CUT",
+    "slot": "CUT_Q13",
+    "variant": "SEALED",
+    "file": "sealed_cases/CUT_J03_A.json",
+    "sha256": "91269d759ce8f1f9c904954dd7fcf138a2911f750963a05b4fdf03bca3b3e7b3"
+  },
+  {
+    "candidate_id": "IVI_K01_A",
+    "family": "IVI",
+    "slot": "IVI_Q03",
+    "variant": "SEALED",
+    "file": "sealed_cases/IVI_K01_A.json",
+    "sha256": "16ab653e79034f63ec34dbab9c5c96bc4345ed1385a048e0d6d9ef6a79966043"
+  },
+  {
+    "candidate_id": "ULT_K02_A",
+    "family": "ULT",
+    "slot": "ULT_Q12",
+    "variant": "SEALED",
+    "file": "sealed_cases/ULT_K02_A.json",
+    "sha256": "3f73c44887dd4a69b14f1de5f51a04d5e7f3b33c5b6dc131de82982a59283f0a"
+  },
+  {
+    "candidate_id": "IVI_K02_A",
+    "family": "IVI",
+    "slot": "IVI_Q04",
+    "variant": "SEALED",
+    "file": "sealed_cases/IVI_K02_A.json",
+    "sha256": "b580e8b235434ad2e7b8220b63e43d7ed0fb3c43c766d3be0dccb3f613dc1688"
+  },
+  {
+    "candidate_id": "RTV_K02_A",
+    "family": "RTV",
+    "slot": "RTV_Q12",
+    "variant": "SEALED",
+    "file": "sealed_cases/RTV_K02_A.json",
+    "sha256": "b13b4b049c76405e4ecc0dc8c858508aeb2c403acdf18e83671b09e6fb61abfd"
+  },
+  {
+    "candidate_id": "ULT_K03_A",
+    "family": "ULT",
+    "slot": "ULT_Q13",
+    "variant": "SEALED",
+    "file": "sealed_cases/ULT_K03_A.json",
+    "sha256": "68bfb24786a0ea12ddc116dffad3bb5dd9e6b2a1c9534fc1a82f5d073ce0c2de"
+  },
+  {
+    "candidate_id": "IVI_K03_A",
+    "family": "IVI",
+    "slot": "IVI_M20_C",
+    "variant": "SEALED",
+    "file": "sealed_cases/IVI_K03_A.json",
+    "sha256": "e9243c06fbd54def56f006455d8a8dfb8dfcfc3c6e80e0ed79aac3275a267509"
+  }
+]

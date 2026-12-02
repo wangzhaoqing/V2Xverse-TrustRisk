@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "bash",
+    "/home/wangzhaoqing/V2Xverse/runtime/scripts/with_legacy_paths.sh",
+    "/home/wangzhaoqing/miniconda3/envs/v2xverse/bin/python",
+    "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/run_cell.py",
+    "--l2-field",
+    "--show-bev",
+    "--no-field-window",
+    "--case",
+    "GHO_Q09",
+    "--condition",
+    "C0",
+    "--port",
+    "41000",
+    "--out",
+    "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/release/default_smoke"
+  ],
+  "environment": {
+    "FAST_EVAL": "1",
+    "CUDA_LAUNCH_BLOCKING": "0",
+    "OMP_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "1",
+    "V2X_BEV_CAPTURE_DIR": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/release/default_smoke/bev_capture"
+  }
+}

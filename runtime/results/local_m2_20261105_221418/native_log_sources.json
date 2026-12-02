@@ -1,0 +1,10 @@
+{
+  "result_root": "/home/wangzhaoqing/V2Xverse/results/results_driving_five_methods_e4423f434eee4b43bc4c1483d05322c9_M2_C0",
+  "files": [
+    {
+      "source": "/home/wangzhaoqing/V2Xverse/results/results_driving_five_methods_e4423f434eee4b43bc4c1483d05322c9_M2_C0/image/v2x_final/town05_short_collab/r0_repeat0/gho_route_11_05_22_14_38/log/log.log",
+      "file": "native_evaluator_log_0.txt",
+      "sha256": "62a7ba138ef3eb8e32ffe25bebcca2cd875d13baf4a992c88e04637cd2be9f4a"
+    }
+  ]
+}

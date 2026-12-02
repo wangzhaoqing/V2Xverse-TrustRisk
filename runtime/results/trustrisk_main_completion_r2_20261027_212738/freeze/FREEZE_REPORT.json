@@ -1,0 +1,106 @@
+{
+  "main_ready": false,
+  "recovery_ready": false,
+  "risk_counts": {
+    "GHO": {
+      "LOW": 3,
+      "HIGH": 3,
+      "BOUNDARY": 3,
+      "null": 1
+    },
+    "ULT": {
+      "LOW": 3,
+      "BOUNDARY": 6,
+      "HIGH": 1
+    },
+    "IVI": {
+      "LOW": 3,
+      "BOUNDARY": 7
+    },
+    "CUT": {
+      "LOW": 3,
+      "BOUNDARY": 4,
+      "HIGH": 3
+    },
+    "RTV": {
+      "LOW": 3,
+      "BOUNDARY": 6,
+      "HIGH": 1
+    }
+  },
+  "recovery_semantic_coverage": {
+    "PEDESTRIAN": 6,
+    "CYCLIST": 4,
+    "MOTOR_VEHICLE": 20
+  },
+  "main_instances": 50,
+  "recovery_instances": 30,
+  "consolidated_gaps": [
+    {
+      "group": "MAIN_RISK",
+      "candidate_id": "GHO_HOLDOUT_01",
+      "reason": "BASE_REFERENCE_NOT_QUALIFIED"
+    },
+    {
+      "group": "MAIN_ALLOCATION",
+      "family": "GHO",
+      "observed": {
+        "LOW": 3,
+        "HIGH": 3,
+        "BOUNDARY": 3,
+        "null": 1
+      },
+      "required": {
+        "LOW": 3,
+        "BOUNDARY": 4,
+        "HIGH": 3
+      }
+    },
+    {
+      "group": "MAIN_ALLOCATION",
+      "family": "ULT",
+      "observed": {
+        "LOW": 3,
+        "BOUNDARY": 6,
+        "HIGH": 1
+      },
+      "required": {
+        "LOW": 3,
+        "BOUNDARY": 4,
+        "HIGH": 3
+      }
+    },
+    {
+      "group": "MAIN_ALLOCATION",
+      "family": "IVI",
+      "observed": {
+        "LOW": 3,
+        "BOUNDARY": 7
+      },
+      "required": {
+        "LOW": 3,
+        "BOUNDARY": 4,
+        "HIGH": 3
+      }
+    },
+    {
+      "group": "MAIN_ALLOCATION",
+      "family": "RTV",
+      "observed": {
+        "LOW": 3,
+        "BOUNDARY": 6,
+        "HIGH": 1
+      },
+      "required": {
+        "LOW": 3,
+        "BOUNDARY": 4,
+        "HIGH": 3
+      }
+    }
+  ],
+  "forced_risk_assignment": false,
+  "automatic_reconstruction": false,
+  "formal_main_budget": 400,
+  "formal_recovery_budget": 90,
+  "recovery_archived_completed": 90
+}

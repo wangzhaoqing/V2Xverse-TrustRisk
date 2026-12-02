@@ -1,0 +1,85 @@
+{
+  "variant": "M2+L2CooperativeField",
+  "case": "CUT_Q01",
+  "condition": "C1",
+  "site_sha256": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+  "route_sha256": "aacd4de3b7b4136a0423a8fa21ac7ee6807cf7d7a386fe18c527462e9b7092f2",
+  "model_hashes": [
+    "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+    "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+  ],
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "game_s": 28.550000425428152,
+  "wall_s": 152.37416219711304,
+  "stationary_after_staging_s": 1.35,
+  "overlap_frames": 0,
+  "decisions": 140,
+  "control_frames": 571,
+  "checks": {
+    "evaluator_exit": true,
+    "method_inputs_and_controls": true,
+    "native_route_record": true,
+    "decision_frames": true,
+    "gate": true,
+    "staged_identity": true,
+    "dual_input": true,
+    "rsu_clock": true,
+    "controls": true,
+    "overlap_free": true,
+    "exact_fused_forecasts": true,
+    "requested_delay": true,
+    "loads_observed": true,
+    "field_emergency_brake": true,
+    "selected_control_chain": true
+  },
+  "field": {
+    "levels": {
+      "0": 135,
+      "1": 2,
+      "2": 3
+    },
+    "built": 3,
+    "searched": 0,
+    "applied": 0,
+    "applied_steps": [],
+    "nonzero_offset_applied": 0,
+    "cooperative_forecast_frames": 3,
+    "gates": {
+      "inactive": 137,
+      "hold_corridor_blocked": 3
+    },
+    "plan_p50_p95_ms": [
+      0.7902280194684863,
+      0.7924626872409135
+    ],
+    "plan_max_ms": 0.7927109836600721,
+    "source_inference_p95_ms": 104.55217476701363,
+    "sensor_to_control_p50_p95_ms": [
+      600.2476249996107,
+      780.1330638467331
+    ]
+  },
+  "physical_offroad": [],
+  "task": null,
+  "formal": null,
+  "scene_valid": true,
+  "evidence_ok": true,
+  "safe": true,
+  "task_complete": true,
+  "longest_stop_s": 1.35,
+  "field_selected": 0,
+  "field_searched": 0,
+  "field_reasons": {
+    "inactive": 137,
+    "hold_corridor_blocked": 3
+  },
+  "revision": "r19",
+  "split": "development",
+  "returncode": 0
+}

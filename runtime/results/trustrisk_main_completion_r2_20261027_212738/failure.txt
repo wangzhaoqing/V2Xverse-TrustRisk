@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "trustrisk_main_completion_20261023_r2/run_complete.py", line 40, in main
+    with Session(a.port) as world:
+  File "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/trustrisk_main_completion_20261023_r2/world_session.py", line 9, in __enter__
+    self.assert_empty();self.original=self.client.get_world().get_settings()
+  File "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/trustrisk_main_completion_20261023_r2/world_session.py", line 16, in assert_empty
+    if hashlib.sha256(world.get_map().to_opendrive().encode()).hexdigest()!=MAP_SHA:raise RuntimeError('Town05 identity mismatch; no reload')
+RuntimeError: Town05 identity mismatch; no reload

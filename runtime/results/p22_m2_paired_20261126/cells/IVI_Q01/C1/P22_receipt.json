@@ -1,0 +1,37 @@
+{
+  "method": "P22",
+  "case": "IVI_Q01",
+  "condition": "C1",
+  "identity": {
+    "site_sha256": "8e35af9b1f1d28d5a8e19cd0f9dc6fd3a83c0c4b1fceeaf254756682aa918c58",
+    "route_sha256": "fb5ecb038a89785115340588ce320be76d8503aedfe941d7066fd3d1a4ef6066",
+    "model_hashes": [
+      "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+      "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+    ]
+  },
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "native_full_passage": true,
+  "safe_full_passage": true,
+  "safe_hold": false,
+  "collision_events": 0,
+  "collision_by_type": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "overlap_frames": 0,
+  "offroad_frames": 0,
+  "stop_s": 1.6,
+  "stop_count": 1,
+  "game_s": 32.350000482052565,
+  "wall_s": 139.9519169330597,
+  "failed_safety_checks": [],
+  "returncode": 0,
+  "source": "cells/IVI_Q01/C1/P22_attempt_1",
+  "data_sha256": {
+    "native_execution": "55a528486d6977f0df3aa2c3a1888e3689446968234c7970108eca7169a55201",
+    "trajectory": "900a336aaf067af494c390833c701001b1d86676e911c9383385f9e2cb20f289"
+  }
+}

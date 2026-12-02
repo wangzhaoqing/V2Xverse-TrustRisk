@@ -1,0 +1,1 @@
+{"contract":"field_continuous_collision_v1","staging":"l2_field/progressive_staging.py","extra_modules":["contact.py","lattice.py","backup.py","progressive_staging.py"]}

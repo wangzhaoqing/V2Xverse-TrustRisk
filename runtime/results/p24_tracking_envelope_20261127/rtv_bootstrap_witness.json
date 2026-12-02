@@ -1,0 +1,260 @@
+{
+  "schema": "P22_RTV_FUTURE_TRACKING_CALIBRATION_V1",
+  "status": "DEVELOPMENT_WITNESS_ONLY",
+  "source_receipt": "results/p22_m2_paired_20261126/paired_tracking_tube_triage.json",
+  "source_sha256": "e67bccb5aeb5970d1150ad605a7e415eceaf8f3ed5c521ce6a35ab1ba171d992",
+  "staged_tracking_sha256": "2bc6948ef65d5435d820dd18b74720aa3c1a1e5e27b0456545f7262d30bbd64a",
+  "minimum_bound_m": 0.1346004493370856,
+  "candidate_bootstrap_bound_m": 0.15,
+  "existing_calibration_allowance_m": 0.01,
+  "native_audit_allowance_m": 0.001,
+  "calibration_rule": "Round up to centimetres after adding the existing 10 mm calibration allowance",
+  "sample_count": 7,
+  "witnessed": [
+    {
+      "case": "RTV_Q07",
+      "condition": "C0",
+      "gate": "selected",
+      "source": "cells/RTV_Q07/C0/P22_attempt_1",
+      "decision_step": 256,
+      "decision_frame": 137148,
+      "sample_frame": 137152,
+      "actual_corners_local": [
+        [
+          -1.126948407884608,
+          -1.78607418688222
+        ],
+        [
+          0.9955827348304118,
+          -1.9430001169680802
+        ],
+        [
+          1.3569943986371307,
+          2.945341225667258
+        ],
+        [
+          -0.765536744077889,
+          3.1022671557531183
+        ]
+      ],
+      "recorded_bound_m": 0.08,
+      "old_outside_m": 0.05558386266188151,
+      "minimum_containment_bound_m": 0.1346004493370856,
+      "elapsed_s": 0.2,
+      "physical_extent": [
+        2.4548846310935915,
+        1.0641667617346684
+      ]
+    },
+    {
+      "case": "RTV_Q07",
+      "condition": "C1",
+      "gate": "field_emergency",
+      "source": "cells/RTV_Q07/C1/P22_attempt_1",
+      "decision_step": 244,
+      "decision_frame": 3340934,
+      "sample_frame": 3340937,
+      "actual_corners_local": [
+        [
+          -1.1104754293259727,
+          -1.892468626590813
+        ],
+        [
+          1.0151569739484119,
+          -1.9994783713732636
+        ],
+        [
+          1.2616080855282354,
+          2.8960053965964017
+        ],
+        [
+          -0.8640243177461491,
+          3.003015141378852
+        ]
+      ],
+      "recorded_bound_m": 0.08,
+      "old_outside_m": 0.007938789841879016,
+      "minimum_containment_bound_m": 0.0879020009897431,
+      "elapsed_s": 0.15000000223517418,
+      "physical_extent": [
+        2.4548846310935915,
+        1.0641667617346684
+      ]
+    },
+    {
+      "case": "RTV_Q08",
+      "condition": "C0",
+      "gate": "selected",
+      "source": "cells/RTV_Q08/C0/P22_attempt_1",
+      "decision_step": 256,
+      "decision_frame": 8000638,
+      "sample_frame": 8000642,
+      "actual_corners_local": [
+        [
+          -1.126948407884608,
+          -1.78607418688222
+        ],
+        [
+          0.9955827348304118,
+          -1.9430001169680802
+        ],
+        [
+          1.3569943986371307,
+          2.945341225667258
+        ],
+        [
+          -0.765536744077889,
+          3.1022671557531183
+        ]
+      ],
+      "recorded_bound_m": 0.08,
+      "old_outside_m": 0.05558386266188151,
+      "minimum_containment_bound_m": 0.1346004493370856,
+      "elapsed_s": 0.2,
+      "physical_extent": [
+        2.4548846310935915,
+        1.0641667617346684
+      ]
+    },
+    {
+      "case": "RTV_Q08",
+      "condition": "C1",
+      "gate": "field_emergency",
+      "source": "cells/RTV_Q08/C1/P22_attempt_1",
+      "decision_step": 244,
+      "decision_frame": 8558485,
+      "sample_frame": 8558488,
+      "actual_corners_local": [
+        [
+          -1.1104754293259727,
+          -1.892468626590813
+        ],
+        [
+          1.0151569739484119,
+          -1.9994783713732636
+        ],
+        [
+          1.2616080855282354,
+          2.8960053965964017
+        ],
+        [
+          -0.8640243177461491,
+          3.003015141378852
+        ]
+      ],
+      "recorded_bound_m": 0.08,
+      "old_outside_m": 0.007938789841879016,
+      "minimum_containment_bound_m": 0.0879020009897431,
+      "elapsed_s": 0.15000000223517418,
+      "physical_extent": [
+        2.4548846310935915,
+        1.0641667617346684
+      ]
+    },
+    {
+      "case": "RTV_Q01",
+      "condition": "C1",
+      "gate": "handoff",
+      "source": "cells/RTV_Q01/C1/P22_attempt_1",
+      "decision_step": 424,
+      "decision_frame": 9940476,
+      "sample_frame": 9940478,
+      "actual_corners_local": [
+        [
+          -1.0808589166031035,
+          -2.012158658471614
+        ],
+        [
+          1.0470976895338848,
+          -2.051717244472512
+        ],
+        [
+          1.1382039482420754,
+          2.849119329264425
+        ],
+        [
+          -0.9897526578949131,
+          2.888677915265323
+        ]
+      ],
+      "recorded_bound_m": 0.08,
+      "old_outside_m": 0.0017941019011269528,
+      "minimum_containment_bound_m": 0.08178718393810414,
+      "elapsed_s": 0.10000000149011612,
+      "physical_extent": [
+        2.4548846310935915,
+        1.0641667617346684
+      ]
+    },
+    {
+      "case": "RTV_Q01",
+      "condition": "C1",
+      "gate": "handoff",
+      "source": "cells/RTV_Q01/C1/P22_attempt_1",
+      "decision_step": 424,
+      "decision_frame": 9940476,
+      "sample_frame": 9940479,
+      "actual_corners_local": [
+        [
+          -1.073969913289326,
+          -1.8069484226566472
+        ],
+        [
+          1.0540499106331107,
+          -1.842946038154928
+        ],
+        [
+          1.1369549990604346,
+          3.0580361306726895
+        ],
+        [
+          -0.9910648248620021,
+          3.0940337461709704
+        ]
+      ],
+      "recorded_bound_m": 0.08,
+      "old_outside_m": 0.0055872173655156145,
+      "minimum_containment_bound_m": 0.08555245645038667,
+      "elapsed_s": 0.15000000223517418,
+      "physical_extent": [
+        2.4548846310935915,
+        1.0641667617346684
+      ]
+    },
+    {
+      "case": "RTV_Q01",
+      "condition": "C1",
+      "gate": "handoff",
+      "source": "cells/RTV_Q01/C1/P22_attempt_1",
+      "decision_step": 424,
+      "decision_frame": 9940476,
+      "sample_frame": 9940480,
+      "actual_corners_local": [
+        [
+          -1.0663252270878254,
+          -1.603945423009525
+        ],
+        [
+          1.06180544396749,
+          -1.6326516286468513
+        ],
+        [
+          1.1279178929125913,
+          3.268585829072156
+        ],
+        [
+          -1.0002127781427241,
+          3.2972920347094825
+        ]
+      ],
+      "recorded_bound_m": 0.08,
+      "old_outside_m": 0.002423932256263081,
+      "minimum_containment_bound_m": 0.08240314416889305,
+      "elapsed_s": 0.2,
+      "physical_extent": [
+        2.4548846310935915,
+        1.0641667617346684
+      ]
+    }
+  ]
+}

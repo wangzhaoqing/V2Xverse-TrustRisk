@@ -1,0 +1,18 @@
+Background:
+  CRAZY_LEVEL: 3
+  CRAZY_PROPORTION: 50
+  pedestrian_amount: 100
+  turn_off_light: true
+  vehicle_amount: 70
+Scenario3:
+  DynamicObjectCrossing:
+    adversary_type: false
+    ego_vehicle_distance_driven: 40
+    num_lane_changes: 1
+    number_of_attempts: 500
+    other_actor_max_brake: 1.0
+    other_actor_target_velocity: 3
+    proportion: 1.0
+    time_to_reach: 10
+    trigger_distance: 10
+    walker_yaw: 0

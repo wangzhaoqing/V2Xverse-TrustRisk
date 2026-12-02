@@ -1,0 +1,38 @@
+{
+  "archived_run": "results/progressive_l2_20261117/trials/p22/R3A_F01/C0/run",
+  "carla_recording_sha256": "d9564a67f41355308d9eb269aefb5c3fb9d3d5a9e1d181cf218093e20726c165",
+  "replay_port": 41880,
+  "original_start_frame": 15500930,
+  "original_l2_frame": 15501010,
+  "original_terminal_frame": 15501322,
+  "last_aligned_rgb_frame": 15501321,
+  "simulator_fps": 20,
+  "original_start_level": 0,
+  "first_l2_in_video_s": 4.0,
+  "source_frames": 392,
+  "video_duration_s": 19.6,
+  "maximum_ego_xy_replay_error_m": 0.0,
+  "maximum_target_xy_replay_error_m": 0.0,
+  "frames_linked_to_actual_bev": true,
+  "verified_risk_steps": 75,
+  "native_route_completion_percent": 100.0,
+  "native_collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "clips": {
+    "camera_crop": [
+      0,
+      0,
+      1152,
+      648
+    ],
+    "bev_crop": [
+      1152,
+      0,
+      648,
+      648
+    ]
+  }
+}

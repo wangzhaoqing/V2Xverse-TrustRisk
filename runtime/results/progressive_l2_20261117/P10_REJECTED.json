@@ -1,0 +1,34 @@
+{
+  "status": "REJECTED_NOT_PROMOTED",
+  "revision": "p10",
+  "failed_condition": [
+    "RTV_Q08",
+    "C0"
+  ],
+  "checks": {
+    "execution_exit": false,
+    "evidence": false,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "native_candidate": {
+    "native_status": "Completed",
+    "route_pct": 100.0,
+    "game_s": 37.95000056549907,
+    "wall_s": 273.4527463912964,
+    "stationary_after_staging_s": 8.45,
+    "longest_stop_s": 2.4000000000000004,
+    "field_selected": 66,
+    "task_complete": false,
+    "safe": true
+  },
+  "reason": "Finite positive narrow fused detector track6 was rejected by the minimum measured width threshold; field assembly failed at steps460..492, causing nine emergency frames without complete certificates.",
+  "evidence": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p10/RTV_Q08/C0",
+  "diagnostics": [
+    "diagnostics/p10_rtv_invalid_measured_dimensions.json"
+  ],
+  "source_identity_sha256": "ddef9a5387fbd9d995f2c2bfe53db648c9519246b52dc2accc9be9efe2ca4e91",
+  "limits": "66 selected and one handoff were observed with zero prior-tube violations over 268 checked ticks; the nine uncertified emergency decisions remain excluded, not counted as passed. All other conditions not run for this rejected policy."
+}

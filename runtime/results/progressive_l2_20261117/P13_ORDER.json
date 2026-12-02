@@ -1,0 +1,40 @@
+{
+  "revision": "p13",
+  "reason": "Only raise generic L2 geometric controller max_throttle .35 to .75; preserve all planning and safety gates. Diagnose CUT/RTV longitudinal regression first.",
+  "cells": [
+    [
+      "CUT_Q01",
+      "C1"
+    ],
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ]
+  ],
+  "scope": "6 known instances / 7 predeclared conditions; development and regression, not independent new validation.",
+  "acceptance": {
+    "safety": "All seven fresh source-identical conditions pass collision, road, prior-body tube, task and evidence gates.",
+    "efficiency": "Compare all six completed routes with P12 and r19; reduce CUT/RTV regression and retain aggregate improvement. No scene-specific exceptions.",
+    "fallback": "P12 accepted archived milestone; never mix revisions."
+  }
+}

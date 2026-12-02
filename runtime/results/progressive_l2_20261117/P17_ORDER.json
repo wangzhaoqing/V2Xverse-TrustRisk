@@ -1,0 +1,40 @@
+{
+  "revision": "p17",
+  "reason": "P16 stopped safely but deadlocked because current physical body was Driving and its extra tracking dilation was not. Retain .75 throttle, full tracking collision footprint, all four old road gates and full two-second physical-body surface hard check. Normal states additionally require full effective-body road coverage; recovery is allowed only for same-frame actual-origin margin-only outside-Driving failure, with the failure point verified outside physical and inside effective rectangle. No height/unavailable/future-margin exception. Lazy grids preserve exact queries and sample density.",
+  "cells": [
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ],
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ]
+  ],
+  "scope": "6 known instances / 7 predeclared conditions; development and regression, not independent new validation.",
+  "acceptance": {
+    "safety": "All seven fresh source-identical conditions must pass actual collision/offroad/task/evidence/BEV/prior-body checks. Selected and NAV handoff motions always pass complete physical-body Driving coverage. Full effective-body Driving remains hard in normal states; explicit initial-margin recovery is permitted only for genuine current-origin tracking-ring clipping, never actual physical clipping, future-only failure, height errors or unavailable evidence. Contact retains full effective extent and all four old road gates remain hard.",
+    "efficiency": "All six paired completed-route total time must not exceed P12 205.50s; CUT should improve over P12 33.30s, and RTV should not regress from P12 34.95s. Also disclose per-case r19 differences; r19 CUT28.55/RTV32.60 are improvement goals, not fabricated success gates.",
+    "fallback": "P12 accepted archived milestone; never mix revisions."
+  }
+}

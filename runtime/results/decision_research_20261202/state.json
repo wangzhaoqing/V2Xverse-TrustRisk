@@ -1,0 +1,12 @@
+{
+  "stage": "RUNNING",
+  "case": "Scenario1_HighRiskForcedCutIn",
+  "method": "P26",
+  "port": 41000,
+  "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_research_20261202/hold_only/Scenario1_HighRiskForcedCutIn/P26/attempt_1",
+  "planned_trials": 1,
+  "measured_trials": 0,
+  "started_at": 1796185506.9598355,
+  "campaign": "ALL_TYPES_PAIRED",
+  "report_path": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_research_20261202/hold_only/report.json"
+}

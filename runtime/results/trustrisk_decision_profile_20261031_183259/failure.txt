@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "trustrisk_independent_eval_20261031/run_profile.py", line 52, in main
+    if {r['context']['step'] for r in active} != expected_steps or len(active) != len(expected_steps): raise ValueError('Decision timing coverage differs from actual nonstaging method returns')
+ValueError: Decision timing coverage differs from actual nonstaging method returns

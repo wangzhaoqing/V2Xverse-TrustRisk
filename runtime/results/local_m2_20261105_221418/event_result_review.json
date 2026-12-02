@@ -1,0 +1,20 @@
+{
+  "outcome": "ROUTE_COMPLETED",
+  "diagnostic_callback_contact": false,
+  "diagnostic_callback_events": 0,
+  "official_records": 1,
+  "official_statuses": [
+    "Completed"
+  ],
+  "raw_official_collision_counts": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "official_collision_confirmed": false,
+  "official_scores_usable": true,
+  "status": "NATIVE_OFFICIAL_RECORD_AVAILABLE",
+  "contact_source_disagreement": false,
+  "formal_primary_endpoint_qualified": false,
+  "limitation": "Positive raw official events are retained. Missing/partial official records do not imply zero official collision. Controlled pilot terminal is not a valid leaderboard score by itself."
+}

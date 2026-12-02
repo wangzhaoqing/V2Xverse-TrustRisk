@@ -1,0 +1,11 @@
+{
+  "position": {
+    "x": 214.3137556325527,
+    "y": -39.17910006708582,
+    "z": 7.0
+  },
+  "ground_lane": "Shoulder",
+  "accepted": true,
+  "native_sensor_orientation": true,
+  "pose_search": false
+}

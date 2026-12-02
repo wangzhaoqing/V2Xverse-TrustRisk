@@ -1,0 +1,639 @@
+{
+  "archive_sha256": "ea2d7a60a225873f4142211190c461fbb4be5250431476cf0226068dbe761d5a",
+  "archive_bytes": 4161827,
+  "files": 354,
+  "manifest_entries": 416,
+  "omitted_raw_files": 64,
+  "integrity_errors": [],
+  "gzip_crc_complete": true,
+  "sealed_attempts": 33,
+  "terminal_results": [
+    {
+      "method": "M0",
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "COLLISION",
+        "collision": true,
+        "diagnostic_callback_contact": true,
+        "route_completed": false,
+        "route_completion_percent": 69.23034511700187,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 14.250000212341547,
+        "raw_native_scores": [
+          {
+            "score_composed": 34.61517255850094,
+            "score_penalty": 0.5,
+            "score_route": 69.23034511700187
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "checks": {
+        "recovery_revision": true,
+        "navigation": true,
+        "startup_controls": true,
+        "mode": true,
+        "input_timing": true,
+        "native_observers": true,
+        "perception": true,
+        "m1_records": true,
+        "model_records": true,
+        "scene_end": true,
+        "staged_lock": true,
+        "no_unexpected_errors": true,
+        "recognized_end": true,
+        "not_skipped": true,
+        "evaluator_exit": true,
+        "valid_scene": true,
+        "model_hashes": true
+      },
+      "inference_completed": 79
+    },
+    {
+      "method": "M1",
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "EVALUATOR_BLOCKED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": false,
+        "route_completion_percent": 63.80040841247088,
+        "blocked": true,
+        "timed_out": false,
+        "active_duration_s": 51.150000762194395,
+        "raw_native_scores": [
+          {
+            "score_composed": 63.80040841247088,
+            "score_penalty": 1.0,
+            "score_route": 63.80040841247088
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "checks": {
+        "recovery_revision": true,
+        "navigation": true,
+        "startup_controls": true,
+        "mode": true,
+        "input_timing": true,
+        "native_observers": true,
+        "perception": true,
+        "m1_records": true,
+        "model_records": true,
+        "scene_end": true,
+        "staged_lock": true,
+        "no_unexpected_errors": true,
+        "recognized_end": true,
+        "not_skipped": true,
+        "evaluator_exit": true,
+        "valid_scene": true,
+        "model_hashes": true
+      },
+      "inference_completed": 264
+    }
+  ],
+  "native_terminal_gate": true,
+  "physical": [
+    {
+      "candidate_id": "R1A_F01",
+      "state": "R1A",
+      "frames": 470,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "release_and_progress": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R1A_F02",
+      "state": "R1A",
+      "frames": 486,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "release_and_progress": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R1A_F03",
+      "state": "R1A",
+      "frames": 522,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "release_and_progress": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R1A_F04",
+      "state": "R1A",
+      "frames": 539,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "release_and_progress": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R1A_F05",
+      "state": "R1A",
+      "frames": 558,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "release_and_progress": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R1B_F01",
+      "state": "R1B",
+      "frames": 532,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R1B_F02",
+      "state": "R1B",
+      "frames": 529,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R1B_F03",
+      "state": "R1B",
+      "frames": 527,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R1B_F04",
+      "state": "R1B",
+      "frames": 524,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R1B_F05",
+      "state": "R1B",
+      "frames": 521,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R2A_F01",
+      "state": "R2A",
+      "frames": 554,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R2A_F02",
+      "state": "R2A",
+      "frames": 551,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R2A_F03",
+      "state": "R2A",
+      "frames": 549,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R2A_F04",
+      "state": "R2A",
+      "frames": 547,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R2A_F05",
+      "state": "R2A",
+      "frames": 544,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R2B_F01",
+      "state": "R2B",
+      "frames": 644,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "release_and_progress": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R2B_F02",
+      "state": "R2B",
+      "frames": 659,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "release_and_progress": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R2B_F03",
+      "state": "R2B",
+      "frames": 694,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "release_and_progress": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R2B_F04",
+      "state": "R2B",
+      "frames": 712,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "release_and_progress": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R2B_F05",
+      "state": "R2B",
+      "frames": 732,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "release_and_progress": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R3A_F01",
+      "state": "R3A",
+      "frames": 667,
+      "physical_reference_passed": false,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": false,
+        "alternative_progress": true
+      },
+      "outside_count": 7,
+      "false_point_count": 7,
+      "raw_projection_margin_min": -0.025305732532548753,
+      "raw_projection_margin_max": -0.008805935970157552
+    },
+    {
+      "candidate_id": "R3A_F02",
+      "state": "R3A",
+      "frames": 662,
+      "physical_reference_passed": false,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": false,
+        "alternative_progress": true
+      },
+      "outside_count": 7,
+      "false_point_count": 7,
+      "raw_projection_margin_min": -0.025264870620218094,
+      "raw_projection_margin_max": -0.00872750010785417
+    },
+    {
+      "candidate_id": "R3A_F03",
+      "state": "R3A",
+      "frames": 657,
+      "physical_reference_passed": false,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": false,
+        "alternative_progress": true
+      },
+      "outside_count": 7,
+      "false_point_count": 7,
+      "raw_projection_margin_min": -0.025288567374782023,
+      "raw_projection_margin_max": -0.0016329413987330454
+    },
+    {
+      "candidate_id": "R3A_F04",
+      "state": "R3A",
+      "frames": 652,
+      "physical_reference_passed": false,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": false,
+        "alternative_progress": true
+      },
+      "outside_count": 7,
+      "false_point_count": 7,
+      "raw_projection_margin_min": -0.02598994883798711,
+      "raw_projection_margin_max": -0.0076395606626940005
+    },
+    {
+      "candidate_id": "R3A_F05",
+      "state": "R3A",
+      "frames": 647,
+      "physical_reference_passed": false,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": false,
+        "alternative_progress": true
+      },
+      "outside_count": 7,
+      "false_point_count": 7,
+      "raw_projection_margin_min": -0.0254219386029666,
+      "raw_projection_margin_max": -0.005005526681513661
+    },
+    {
+      "candidate_id": "R3B_F01",
+      "state": "R3B",
+      "frames": 532,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R3B_F02",
+      "state": "R3B",
+      "frames": 529,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R3B_F03",
+      "state": "R3B",
+      "frames": 528,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R3B_F04",
+      "state": "R3B",
+      "frames": 525,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    },
+    {
+      "candidate_id": "R3B_F05",
+      "state": "R3B",
+      "frames": 521,
+      "physical_reference_passed": true,
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "outside_count": 0,
+      "false_point_count": 0,
+      "raw_projection_margin_min": null,
+      "raw_projection_margin_max": null
+    }
+  ],
+  "physical_completed": 30,
+  "physical_passed": 25,
+  "holdout": {
+    "scope": "One reserved GHO-layout engineering physics only; no method/model runs",
+    "error": "RuntimeError('Probe infrastructure failure; inspect GHO_LAYOUT_01_ego_solo_r0_a1')",
+    "launches": 1,
+    "maximum_launches": 8,
+    "completed_probes": 0,
+    "families": [
+      {
+        "family": "GHO",
+        "candidate_id": "GHO_LAYOUT_01",
+        "solo_passed": false,
+        "solo_outcomes": {},
+        "pairs": [],
+        "physical_repeat_qualified": false,
+        "legal_approval": false,
+        "information_constrained_feasibility": "NOT_MEASURED",
+        "risk_level": null,
+        "formal_qualified": false
+      }
+    ],
+    "completed_bounded_execution": false,
+    "physical_repeat_qualified_count": 0,
+    "remaining_review_families": [
+      "GHO"
+    ],
+    "old_probes_rerun": 0,
+    "model_runs": 0,
+    "formal_main_runs": 0,
+    "formal_recovery_runs": 0,
+    "G0_G1": "NOT_APPROVED",
+    "selection": "First published layout per family; no backup/grid search after observing outcomes",
+    "next_status": "EXECUTION_INCOMPLETE"
+  },
+  "holdout_history": {
+    "candidate_id": "GHO_LAYOUT_01",
+    "conflict_xy": [
+      211.03939819335938,
+      13.861496925354007
+    ],
+    "executed_case_files_checked": 2245,
+    "near_executed_layouts": [],
+    "unlocated_executed_cases": [],
+    "errors": [],
+    "eligible_for_reserved_probe": true,
+    "scope": "Project results directory only; histories outside this tree are not certified unseen",
+    "new_geometry_inserted_into_formal_50": false
+  },
+  "formal_runs": 0
+}

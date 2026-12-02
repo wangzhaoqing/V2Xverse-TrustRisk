@@ -1,0 +1,40 @@
+{
+  "version": "DELAY_200_600_EXTENSION_20261030",
+  "design_time": "After main400 and REC ablation results, before first extension run; not preregistered before main outcomes",
+  "physical_instances": 50,
+  "families": [
+    "GHO",
+    "ULT",
+    "IVI",
+    "CUT",
+    "RTV"
+  ],
+  "methods": [
+    "M1",
+    "M2"
+  ],
+  "new_delays_ms": [
+    200,
+    600
+  ],
+  "new_runs": 200,
+  "reused_main_runs": 200,
+  "reused_delays_ms": [
+    0,
+    400
+  ],
+  "new_full_M0_or_Oracle_runs": 0,
+  "new_recovery90_runs": 0,
+  "budget": "Explicit extension of original robustness90-starting budget to200 for all50 x2 methods x2 new delays. No result-selected subset; not included in core400.",
+  "fixed": "Original scene, input/model/controller, REC_CAND_V5 on for M2 and off for M1, M1 T0 and native evaluators unchanged. Only application RSU queue delay varies.",
+  "analysis": "Per family/delay and equal-family macro; paired physical-instance bootstrap2000 seed20261020; retain unknowns as bounds. Reused old0/400ms batch limitation disclosed.",
+  "scope": "RSU processed-message queue delay only; frame-derived source AoI, not measured network latency. Ego input not delayed. No loss/occlusion robustness claim.",
+  "unresolved_policy": "Stop and retain execution/evidence failures; no automatic retry. Valid collision/blocked/timeout retained as outcomes.",
+  "remaining_G5": [
+    "observation-loss/occlusion robustness as separately specified",
+    "public1s-5s matched comparisons",
+    "compatible external baselines",
+    "reproducibility and limitations"
+  ],
+  "scope_amendment": "User clarified200-600ms before first extension run; previous200/800ms package superseded. Core0/400ms and recorded main outcomes unchanged."
+}

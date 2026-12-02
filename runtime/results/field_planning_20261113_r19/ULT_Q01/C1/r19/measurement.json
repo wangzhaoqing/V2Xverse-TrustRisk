@@ -1,0 +1,78 @@
+{
+  "variant": "M2+L2CooperativeField",
+  "case": "ULT_Q01",
+  "condition": "C1",
+  "site_sha256": "ab51d8227f43d7291ec6df9edd7f794e3ec071899d77bcc9231a72000b7709c7",
+  "route_sha256": "d7eaa56b805fdbe01bb647e98f7d80fea6e792c5c7e2f2942dac08908a738287",
+  "model_hashes": [
+    "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+    "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+  ],
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "game_s": 37.45000055804849,
+  "wall_s": 168.33337116241455,
+  "stationary_after_staging_s": 1.6,
+  "overlap_frames": 0,
+  "decisions": 185,
+  "control_frames": 749,
+  "checks": {
+    "evaluator_exit": true,
+    "method_inputs_and_controls": true,
+    "native_route_record": true,
+    "decision_frames": true,
+    "gate": true,
+    "staged_identity": true,
+    "dual_input": true,
+    "rsu_clock": true,
+    "controls": true,
+    "overlap_free": true,
+    "exact_fused_forecasts": true,
+    "requested_delay": true,
+    "loads_observed": true,
+    "field_emergency_brake": true,
+    "selected_control_chain": true
+  },
+  "field": {
+    "levels": {
+      "0": 185
+    },
+    "built": 0,
+    "searched": 0,
+    "applied": 0,
+    "applied_steps": [],
+    "nonzero_offset_applied": 0,
+    "cooperative_forecast_frames": 0,
+    "gates": {
+      "inactive": 185
+    },
+    "plan_p50_p95_ms": [],
+    "plan_max_ms": 0.0,
+    "source_inference_p95_ms": 49.66018396662548,
+    "sensor_to_control_p50_p95_ms": [
+      462.2914739884436,
+      499.9560473836027
+    ]
+  },
+  "physical_offroad": [],
+  "task": null,
+  "formal": null,
+  "scene_valid": true,
+  "evidence_ok": true,
+  "safe": true,
+  "task_complete": true,
+  "longest_stop_s": 1.35,
+  "field_selected": 0,
+  "field_searched": 0,
+  "field_reasons": {
+    "inactive": 185
+  },
+  "revision": "r19",
+  "split": "development",
+  "returncode": 0
+}

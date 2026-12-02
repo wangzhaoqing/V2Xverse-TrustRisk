@@ -1,0 +1,43 @@
+{
+  "status": "OFFLINE_WITNESS_ONLY",
+  "source": "results/p22_m2_paired_20261126/cells/IVI_Q09/C1/P22_attempt_1",
+  "route_identity": {
+    "published_route_file_sha256": "9aef3ad0803951aae75a00cbb8f50877046fedfeac950c6a17b4d5ab5724d363",
+    "route_world_array_sha256": "34cd4a2c1aee2fd70fb910fd935604c65141e8a2ee0d79cf415d5ab58a3e60d7",
+    "public_map_sha256": "7edc53b0be840e177598da7a4ed9571146d7b2595ce280d154c90f92e8a48851",
+    "terminal_support_sha256": null
+  },
+  "pose": {
+    "x": 36.8714485168457,
+    "y": -90.99679565429688,
+    "z": 0.033429984003305435,
+    "yaw": 179.99913024902344,
+    "pitch": -3.415094397496432e-05,
+    "roll": 0.0
+  },
+  "choice": {
+    "raw_query_lane": [
+      1419,
+      0,
+      2
+    ],
+    "raw_direction_dot": -0.026751597961367,
+    "junction_id": 1292,
+    "forward_published_connector": {
+      "lane": [
+        1307,
+        0,
+        -1
+      ],
+      "s_m": 7.864979152965196,
+      "height_m": 0.0,
+      "route_anchor_distance_m": 0.13502008215093486,
+      "analytic_direction_dot": 0.9999882464671218,
+      "connector_center_distance_to_route_m": 0.0004425403091503068
+    }
+  },
+  "opposite_heading_rejected": true,
+  "wrong_height_rejected": true,
+  "existing_forward_lookup_retained": true,
+  "scope": "Only lane association at one recorded failure pose. No gates or native results were modified."
+}

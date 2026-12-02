@@ -1,0 +1,12 @@
+2026-06-28 18:18:09,187 :: root :: INFO     :: Using perception checkpoint: /root/private_data/V2Xverse/opencood/logs/v2xverse_guanfang
+2026-06-28 18:18:31,351 :: root :: INFO     :: config at ./codriving/hypes_yaml/codriving/end2end_codriving.yaml loaded
+2026-06-28 18:18:31,765 :: root :: INFO     :: Rank 0 loaded checkpoint from: /root/private_data/V2Xverse/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260626-132513/models/epoch_42.ckpt
+2026-06-28 18:18:31,767 :: root :: INFO     :: Testing...
+2026-06-28 18:18:32,083 :: root :: INFO     :: Planning test sub route dir nums: 3560
+2026-06-28 19:08:11,561 :: root :: INFO     :: average ADE: 0.7066104412078857, average FDE: 1.6079262495040894
+2026-06-28 19:08:11,672 :: root :: INFO     :: Planning test sub route dir nums: 3560
+2026-06-28 19:56:29,008 :: root :: INFO     :: average ADE: 0.7094980478286743, average FDE: 1.6191997528076172
+2026-06-28 19:56:29,094 :: root :: INFO     :: Planning test sub route dir nums: 3560
+2026-06-28 20:43:08,011 :: root :: INFO     :: average ADE: 0.7206090688705444, average FDE: 1.6496078968048096
+2026-06-28 20:43:08,122 :: root :: INFO     :: Planning test sub route dir nums: 3560
+2026-06-28 21:32:42,107 :: root :: INFO     :: average ADE: 0.7186675667762756, average FDE: 1.6474077701568604

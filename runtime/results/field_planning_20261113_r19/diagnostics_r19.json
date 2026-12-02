@@ -1,0 +1,6385 @@
+[
+  {
+    "case": "CUT_Q01",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 139,
+      "1": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 9.877961728097373,
+    "active_scene_frames": 535,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      993.001936993096,
+      1117.6904399762861,
+      1216.5190249797888
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "CUT_Q01",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 139,
+      "1": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 9.877961728097373,
+    "active_scene_frames": 535,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      611.1482749693096,
+      804.8156360164285,
+      1079.667994985357
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "CUT_Q01",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 135,
+      "1": 2,
+      "2": 3
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 9.877961728097373,
+    "active_scene_frames": 530,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.6517150322906673,
+      0.6765811005607247,
+      0.6793439970351756
+    ],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.6517150322906673,
+      0.6765811005607247,
+      0.6793439970351756
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      987.3266064969357,
+      1117.430117056938,
+      1229.279470979236
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "CUT_Q01",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 135,
+      "1": 2,
+      "2": 3
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 9.877961728097373,
+    "active_scene_frames": 530,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.7902280194684863,
+      0.7924626872409135,
+      0.7927109836600721
+    ],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.7909650448709726,
+      0.7933040673378855,
+      0.793563958723098
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      600.2476249996107,
+      780.1330638467331,
+      927.5304619804956
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "CUT_Q05",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 128,
+      "1": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 9.877961728097373,
+    "active_scene_frames": 490,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      582.6841965317726,
+      1059.403355763061,
+      1346.5040019946173
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "CUT_Q05",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 128,
+      "1": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 9.877961728097373,
+    "active_scene_frames": 490,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      475.8494700072333,
+      568.0492110725027,
+      656.2202019849792
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "CUT_Q05",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 137,
+      "1": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 9.877961728097373,
+    "active_scene_frames": 525,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      512.37695699092,
+      598.9501261385158,
+      699.9313129927032
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "CUT_Q05",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 137,
+      "1": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 9.877961728097373,
+    "active_scene_frames": 525,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      492.1585980337113,
+      616.5630284813233,
+      725.6998220109381
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "CUT_Q06",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 123,
+      "1": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 9.877961728097373,
+    "active_scene_frames": 468,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      598.3603810309432,
+      715.124221413862,
+      777.9250710154884
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "CUT_Q06",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 123,
+      "1": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 9.877961728097373,
+    "active_scene_frames": 468,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      872.1272079856135,
+      996.265161386691,
+      1070.8520849584602
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "CUT_Q06",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 134,
+      "1": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 9.877961728097373,
+    "active_scene_frames": 514,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      454.144900519168,
+      568.0983697529882,
+      623.7737769843079
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "CUT_Q06",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 134,
+      "1": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 9.877961728097373,
+    "active_scene_frames": 514,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      870.4935570131056,
+      1117.3993234697264,
+      1230.8435349841602
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "GHO_Q08",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 161,
+      "2": 48,
+      "3": 223
+    },
+    "l3_time_s": 44.40000066161156,
+    "min_active_body_gap_m": 8.357601265723362,
+    "active_scene_frames": 1350,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      14.890005491906777,
+      92.80446530901827,
+      102.40683698793873
+    ],
+    "field_search_p50_p95_max_ms": [
+      15.30691800871864,
+      93.2217007066356,
+      102.40683698793873
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      14.890005491906777,
+      92.80446530901827,
+      102.40683698793873
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      989.8786719713826,
+      1168.2849160570186,
+      1359.3845900031738
+    ],
+    "candidate_gates": {
+      "accepted": 23,
+      "incumbent_cost": 87,
+      "ranked": 100,
+      "occupancy": 183,
+      "native_safety": 7
+    },
+    "actual_field_selected": 23,
+    "lateral_field_selected": 13,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 23,
+    "accepted_native_safe": false,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      376,
+      380,
+      424,
+      428,
+      432,
+      448,
+      452,
+      456,
+      464,
+      468,
+      472,
+      480,
+      484,
+      488,
+      492,
+      516,
+      556,
+      1004,
+      1008,
+      1012,
+      1040,
+      1044,
+      1068
+    ]
+  },
+  {
+    "case": "GHO_Q08",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 136,
+      "2": 56,
+      "3": 31
+    },
+    "l3_time_s": 6.200000092387199,
+    "min_active_body_gap_m": 7.604625333301604,
+    "active_scene_frames": 514,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      13.462152506690472,
+      84.23642348498106,
+      130.19898696802557
+    ],
+    "field_search_p50_p95_max_ms": [
+      67.21118104178458,
+      92.4775104038416,
+      130.19898696802557
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      92.5281549571082,
+      275.7218713173641,
+      495.96308200852945
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      559.3390030553564,
+      849.497790186433,
+      1104.2544179945253
+    ],
+    "candidate_gates": {
+      "progress_regression": 411,
+      "incumbent_cost": 200,
+      "accepted": 36,
+      "ranked": 475,
+      "occupancy": 722,
+      "kinematics": 1,
+      "native_safety": 7,
+      "geometry_road": 7
+    },
+    "actual_field_selected": 36,
+    "lateral_field_selected": 17,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 36,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 33,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      376,
+      380,
+      384,
+      388,
+      400,
+      420,
+      424,
+      508,
+      512,
+      524,
+      528,
+      532,
+      536,
+      544,
+      548,
+      556,
+      560,
+      564,
+      592,
+      596,
+      600,
+      604,
+      608,
+      636,
+      640,
+      644,
+      648,
+      652,
+      692,
+      696,
+      700,
+      724,
+      728,
+      732,
+      736,
+      740
+    ]
+  },
+  {
+    "case": "GHO_Q08",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 164,
+      "2": 65,
+      "3": 47
+    },
+    "l3_time_s": 9.400000140070915,
+    "min_active_body_gap_m": 7.923938856498303,
+    "active_scene_frames": 721,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      7.351582054980099,
+      93.57337137917057,
+      180.7408760068938
+    ],
+    "field_search_p50_p95_max_ms": [
+      13.764730014372617,
+      97.17169442446904,
+      180.7408760068938
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      7.351582054980099,
+      93.57337137917057,
+      180.7408760068938
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      508.2079695130233,
+      585.5710670002736,
+      720.615652971901
+    ],
+    "candidate_gates": {
+      "accepted": 21,
+      "incumbent_cost": 67,
+      "ranked": 57,
+      "occupancy": 284,
+      "native_safety": 11
+    },
+    "actual_field_selected": 21,
+    "lateral_field_selected": 13,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 21,
+    "accepted_native_safe": false,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      376,
+      408,
+      412,
+      424,
+      428,
+      432,
+      504,
+      784,
+      788,
+      792,
+      796,
+      808,
+      812,
+      856,
+      860,
+      944,
+      948,
+      952,
+      956,
+      968,
+      972
+    ]
+  },
+  {
+    "case": "GHO_Q08",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 132,
+      "2": 54,
+      "3": 25
+    },
+    "l3_time_s": 5.000000074505806,
+    "min_active_body_gap_m": 7.495567428115522,
+    "active_scene_frames": 470,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      14.211292029358447,
+      85.95895147009286,
+      153.23058201465756
+    ],
+    "field_search_p50_p95_max_ms": [
+      63.436333992285654,
+      104.85347642970726,
+      153.23058201465756
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      100.79538496211171,
+      202.2371342056431,
+      682.6553480350412
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      513.2847659988329,
+      752.8570740250871,
+      1164.5766779547557
+    ],
+    "candidate_gates": {
+      "progress_regression": 342,
+      "incumbent_cost": 178,
+      "accepted": 32,
+      "ranked": 883,
+      "occupancy": 776,
+      "kinematics": 3,
+      "native_safety": 20,
+      "geometry_road": 13
+    },
+    "actual_field_selected": 32,
+    "lateral_field_selected": 24,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 32,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 31,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      376,
+      380,
+      384,
+      396,
+      416,
+      496,
+      520,
+      548,
+      552,
+      560,
+      564,
+      568,
+      580,
+      584,
+      588,
+      592,
+      620,
+      624,
+      648,
+      664,
+      668,
+      672,
+      676,
+      680,
+      684,
+      688,
+      692,
+      696,
+      700,
+      708,
+      712,
+      716
+    ]
+  },
+  {
+    "case": "GHO_Q09",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 191,
+      "2": 64,
+      "3": 83
+    },
+    "l3_time_s": 16.600000247359276,
+    "min_active_body_gap_m": 7.9231923080236095,
+    "active_scene_frames": 1024,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      13.254526013042778,
+      78.33603682229278,
+      115.63595302868634
+    ],
+    "field_search_p50_p95_max_ms": [
+      16.186193970497698,
+      91.33596298925113,
+      115.63595302868634
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      13.254526013042778,
+      78.33603682229278,
+      115.63595302868634
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1074.383687984664,
+      1167.3761797661425,
+      1300.8298879722133
+    ],
+    "candidate_gates": {
+      "accepted": 28,
+      "incumbent_cost": 71,
+      "ranked": 118,
+      "occupancy": 258,
+      "native_safety": 5
+    },
+    "actual_field_selected": 28,
+    "lateral_field_selected": 13,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 28,
+    "accepted_native_safe": false,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      376,
+      380,
+      428,
+      432,
+      436,
+      444,
+      448,
+      452,
+      460,
+      464,
+      468,
+      476,
+      488,
+      500,
+      504,
+      512,
+      976,
+      980,
+      984,
+      992,
+      1040,
+      1044,
+      1048,
+      1064,
+      1200,
+      1204,
+      1208,
+      1212
+    ]
+  },
+  {
+    "case": "GHO_Q09",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 134,
+      "2": 83,
+      "3": 30
+    },
+    "l3_time_s": 6.000000089406967,
+    "min_active_body_gap_m": 7.552908868424832,
+    "active_scene_frames": 660,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      81.3754289993085,
+      243.95073837949892,
+      270.26156504871324
+    ],
+    "field_search_p50_p95_max_ms": [
+      204.88676652894355,
+      244.91651498829015,
+      270.26156504871324
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      101.21104202698916,
+      319.6450359071605,
+      392.23956101341173
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1242.2362299985252,
+      1887.6801870414051,
+      2162.9957419936545
+    ],
+    "candidate_gates": {
+      "progress_regression": 219,
+      "incumbent_cost": 155,
+      "accepted": 66,
+      "ranked": 3123,
+      "occupancy": 683,
+      "native_safety": 14
+    },
+    "actual_field_selected": 58,
+    "lateral_field_selected": 45,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 58,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 28,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 55,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      376,
+      380,
+      384,
+      396,
+      400,
+      404,
+      432,
+      464,
+      468,
+      496,
+      500,
+      504,
+      532,
+      536,
+      540,
+      544,
+      552,
+      568,
+      572,
+      576,
+      588,
+      592,
+      596,
+      600,
+      604,
+      608,
+      612,
+      616,
+      620,
+      624,
+      644,
+      648,
+      652,
+      656,
+      660,
+      664,
+      668,
+      672,
+      676,
+      680,
+      684,
+      688,
+      692,
+      712,
+      716,
+      720,
+      724,
+      752,
+      756,
+      760,
+      784,
+      788,
+      792,
+      796,
+      816,
+      820,
+      840,
+      852
+    ]
+  },
+  {
+    "case": "GHO_Q09",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 140,
+      "2": 23,
+      "3": 199
+    },
+    "l3_time_s": 39.60000059008598,
+    "min_active_body_gap_m": 9.28050431301177,
+    "active_scene_frames": 1120,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      18.296280992217362,
+      169.3301212915684,
+      193.97477799793705
+    ],
+    "field_search_p50_p95_max_ms": [
+      19.075557502219453,
+      178.59591673768594,
+      193.97477799793705
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      18.296280992217362,
+      169.3301212915684,
+      193.97477799793705
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      528.1950999924447,
+      901.8983267829753,
+      984.2383170034736
+    ],
+    "candidate_gates": {
+      "accepted": 18,
+      "incumbent_cost": 25,
+      "ranked": 101,
+      "occupancy": 53,
+      "native_safety": 3
+    },
+    "actual_field_selected": 18,
+    "lateral_field_selected": 10,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 18,
+    "accepted_native_safe": false,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      404,
+      436,
+      460,
+      464,
+      468,
+      472,
+      484,
+      488,
+      492,
+      512,
+      516,
+      520,
+      524,
+      836,
+      840,
+      844,
+      848,
+      856
+    ]
+  },
+  {
+    "case": "GHO_Q09",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 135,
+      "2": 45,
+      "3": 36
+    },
+    "l3_time_s": 7.200000107288361,
+    "min_active_body_gap_m": 7.77432926268704,
+    "active_scene_frames": 536,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      13.17701704101637,
+      114.67516360571602,
+      228.7969629978761
+    ],
+    "field_search_p50_p95_max_ms": [
+      59.42580950795673,
+      133.77407245570785,
+      228.7969629978761
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      91.82943246560171,
+      219.14128629432517,
+      609.0101320296526
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      573.620324023068,
+      915.0664994958788,
+      1296.5993320103735
+    ],
+    "candidate_gates": {
+      "progress_regression": 212,
+      "incumbent_cost": 90,
+      "ranked": 918,
+      "occupancy": 696,
+      "accepted": 30,
+      "kinematics": 3,
+      "native_safety": 21
+    },
+    "actual_field_selected": 30,
+    "lateral_field_selected": 21,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 30,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 42,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      404,
+      408,
+      412,
+      440,
+      448,
+      476,
+      480,
+      484,
+      492,
+      520,
+      524,
+      528,
+      532,
+      544,
+      552,
+      556,
+      568,
+      576,
+      580,
+      584,
+      664,
+      672,
+      688,
+      692,
+      696,
+      700,
+      704,
+      708,
+      712,
+      716
+    ]
+  },
+  {
+    "case": "GHO_Q10",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 143,
+      "2": 171,
+      "3": 79
+    },
+    "l3_time_s": 15.800000235438347,
+    "min_active_body_gap_m": 9.46108319623282,
+    "active_scene_frames": 1279,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.9043070022016764,
+      91.64641698589548,
+      175.26892898604274
+    ],
+    "field_search_p50_p95_max_ms": [
+      91.2922159768641,
+      172.1228124864865,
+      175.26892898604274
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.9043070022016764,
+      91.64641698589548,
+      175.26892898604274
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1165.7423049909994,
+      1417.9210437927395,
+      1853.4103260026313
+    ],
+    "candidate_gates": {
+      "accepted": 18,
+      "incumbent_cost": 43,
+      "ranked": 89,
+      "occupancy": 38,
+      "native_safety": 2
+    },
+    "actual_field_selected": 18,
+    "lateral_field_selected": 14,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 18,
+    "accepted_native_safe": false,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      380,
+      404,
+      408,
+      412,
+      424,
+      428,
+      432,
+      440,
+      444,
+      448,
+      484,
+      528,
+      532,
+      536,
+      540,
+      880,
+      968,
+      972
+    ]
+  },
+  {
+    "case": "GHO_Q10",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 134,
+      "2": 42,
+      "3": 20
+    },
+    "l3_time_s": 4.000000059604645,
+    "min_active_body_gap_m": 7.7335691939537075,
+    "active_scene_frames": 494,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      17.1829454775434,
+      82.32384602306409,
+      231.8838020437397
+    ],
+    "field_search_p50_p95_max_ms": [
+      48.24486002326012,
+      107.72872541565434,
+      231.8838020437397
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      87.0579834736418,
+      230.98007021471858,
+      525.0507610035129
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1173.0807645071764,
+      1586.949507749523,
+      1918.8784169964492
+    ],
+    "candidate_gates": {
+      "progress_regression": 152,
+      "incumbent_cost": 170,
+      "ranked": 827,
+      "accepted": 34,
+      "occupancy": 658,
+      "native_safety": 20,
+      "geometry_road": 7,
+      "kinematics": 3
+    },
+    "actual_field_selected": 34,
+    "lateral_field_selected": 20,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 34,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 28,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      380,
+      404,
+      408,
+      412,
+      448,
+      452,
+      460,
+      480,
+      484,
+      488,
+      496,
+      500,
+      504,
+      512,
+      516,
+      524,
+      532,
+      536,
+      540,
+      544,
+      548,
+      552,
+      572,
+      580,
+      584,
+      612,
+      616,
+      620,
+      624,
+      628,
+      648,
+      652,
+      656,
+      660
+    ]
+  },
+  {
+    "case": "GHO_Q10",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 204,
+      "2": 55,
+      "3": 89
+    },
+    "l3_time_s": 17.80000026524067,
+    "min_active_body_gap_m": 7.923928976949337,
+    "active_scene_frames": 1101,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      14.089381031226367,
+      96.31259131710976,
+      109.59623497910798
+    ],
+    "field_search_p50_p95_max_ms": [
+      15.7771660014987,
+      96.40417972113937,
+      109.59623497910798
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      14.089381031226367,
+      96.31259131710976,
+      109.59623497910798
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1165.3409269929398,
+      1420.5525218887487,
+      1991.6003679973073
+    ],
+    "candidate_gates": {
+      "accepted": 32,
+      "incumbent_cost": 104,
+      "ranked": 117,
+      "occupancy": 212,
+      "native_safety": 5
+    },
+    "actual_field_selected": 32,
+    "lateral_field_selected": 17,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 32,
+    "accepted_native_safe": false,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      400,
+      412,
+      432,
+      436,
+      440,
+      448,
+      452,
+      456,
+      460,
+      464,
+      468,
+      476,
+      480,
+      484,
+      488,
+      496,
+      500,
+      504,
+      512,
+      1076,
+      1080,
+      1084,
+      1092,
+      1096,
+      1100,
+      1104,
+      1152,
+      1228,
+      1232,
+      1248,
+      1252,
+      1256
+    ]
+  },
+  {
+    "case": "GHO_Q10",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 140,
+      "2": 85,
+      "3": 40
+    },
+    "l3_time_s": 8.00000011920929,
+    "min_active_body_gap_m": 7.704695974808033,
+    "active_scene_frames": 769,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      122.17120197601616,
+      235.05906820064408,
+      272.8134070057422
+    ],
+    "field_search_p50_p95_max_ms": [
+      204.0039530256763,
+      237.75041800690812,
+      272.8134070057422
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      115.89761701179668,
+      333.2073057128582,
+      481.8804939859547
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      993.0670770118013,
+      1388.3427555905655,
+      1679.2929570074193
+    ],
+    "candidate_gates": {
+      "progress_regression": 155,
+      "incumbent_cost": 149,
+      "ranked": 3471,
+      "occupancy": 739,
+      "accepted": 73,
+      "native_safety": 15,
+      "geometry_road": 6
+    },
+    "actual_field_selected": 60,
+    "lateral_field_selected": 44,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 60,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 26,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 55,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      400,
+      404,
+      420,
+      428,
+      432,
+      448,
+      456,
+      460,
+      488,
+      492,
+      516,
+      520,
+      536,
+      540,
+      544,
+      592,
+      596,
+      624,
+      636,
+      640,
+      644,
+      648,
+      660,
+      664,
+      668,
+      680,
+      684,
+      688,
+      692,
+      712,
+      716,
+      720,
+      724,
+      728,
+      732,
+      736,
+      740,
+      744,
+      748,
+      752,
+      756,
+      760,
+      780,
+      784,
+      788,
+      792,
+      820,
+      824,
+      828,
+      840,
+      844,
+      848,
+      852,
+      876,
+      880,
+      884,
+      888,
+      916,
+      920,
+      924
+    ]
+  },
+  {
+    "case": "GHO_Q12",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 175,
+      "2": 90,
+      "3": 63
+    },
+    "l3_time_s": 12.600000187754631,
+    "min_active_body_gap_m": 7.922422276594899,
+    "active_scene_frames": 1046,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      6.749490043148398,
+      21.65496299858205,
+      92.43473398964852
+    ],
+    "field_search_p50_p95_max_ms": [
+      13.006880995817482,
+      22.894003582769052,
+      92.43473398964852
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      6.749490043148398,
+      21.65496299858205,
+      92.43473398964852
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1058.90532801277,
+      1130.0952469086042,
+      1297.95976402238
+    ],
+    "candidate_gates": {
+      "accepted": 42,
+      "incumbent_cost": 109,
+      "ranked": 184,
+      "occupancy": 263,
+      "native_safety": 2
+    },
+    "actual_field_selected": 42,
+    "lateral_field_selected": 11,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 42,
+    "accepted_native_safe": false,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      380,
+      384,
+      396,
+      400,
+      412,
+      420,
+      424,
+      432,
+      436,
+      440,
+      452,
+      476,
+      480,
+      484,
+      492,
+      496,
+      504,
+      508,
+      512,
+      516,
+      520,
+      524,
+      528,
+      532,
+      540,
+      544,
+      548,
+      552,
+      556,
+      560,
+      828,
+      832,
+      836,
+      852,
+      856,
+      868,
+      968,
+      972,
+      1052,
+      1144,
+      1148,
+      1152
+    ]
+  },
+  {
+    "case": "GHO_Q12",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 146,
+      "2": 84,
+      "3": 74
+    },
+    "l3_time_s": 14.800000220537186,
+    "min_active_body_gap_m": 7.452079060033194,
+    "active_scene_frames": 949,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      65.2711559960153,
+      220.4301994031993,
+      232.60295699583367
+    ],
+    "field_search_p50_p95_max_ms": [
+      70.24877198273316,
+      223.44598432828207,
+      232.60295699583367
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      81.34700095979497,
+      291.10204707831144,
+      368.50594903808087
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1136.3381359842606,
+      1504.061794679728,
+      1653.5115860169753
+    ],
+    "candidate_gates": {
+      "progress_regression": 344,
+      "incumbent_cost": 288,
+      "accepted": 68,
+      "ranked": 3707,
+      "occupancy": 918,
+      "native_safety": 48,
+      "geometry_road": 50
+    },
+    "actual_field_selected": 57,
+    "lateral_field_selected": 42,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 57,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 15,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 85,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      380,
+      384,
+      388,
+      392,
+      404,
+      420,
+      432,
+      436,
+      528,
+      580,
+      588,
+      624,
+      652,
+      656,
+      680,
+      692,
+      696,
+      700,
+      704,
+      736,
+      744,
+      748,
+      752,
+      756,
+      760,
+      784,
+      788,
+      792,
+      796,
+      800,
+      828,
+      832,
+      836,
+      840,
+      844,
+      848,
+      852,
+      868,
+      876,
+      884,
+      896,
+      900,
+      912,
+      916,
+      936,
+      940,
+      944,
+      976,
+      1016,
+      1020,
+      1044,
+      1048,
+      1052,
+      1056,
+      1060,
+      1064,
+      1080
+    ]
+  },
+  {
+    "case": "GHO_Q12",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 195,
+      "2": 64,
+      "3": 67
+    },
+    "l3_time_s": 13.40000019967556,
+    "min_active_body_gap_m": 7.9237278568849225,
+    "active_scene_frames": 1040,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      7.015782000962645,
+      22.831328806933016,
+      163.52801799075678
+    ],
+    "field_search_p50_p95_max_ms": [
+      13.407556980382651,
+      24.301625217776735,
+      163.52801799075678
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      7.015782000962645,
+      22.831328806933016,
+      163.52801799075678
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1058.0498830240685,
+      1165.5973727320088,
+      1332.958443032112
+    ],
+    "candidate_gates": {
+      "accepted": 24,
+      "incumbent_cost": 83,
+      "ranked": 74,
+      "occupancy": 303,
+      "native_safety": 6
+    },
+    "actual_field_selected": 24,
+    "lateral_field_selected": 7,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 24,
+    "accepted_native_safe": false,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      380,
+      384,
+      436,
+      440,
+      448,
+      452,
+      456,
+      460,
+      464,
+      468,
+      472,
+      504,
+      548,
+      944,
+      948,
+      952,
+      984,
+      1032,
+      1036,
+      1140,
+      1152,
+      1156,
+      1168,
+      1172
+    ]
+  },
+  {
+    "case": "GHO_Q12",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 142,
+      "2": 94,
+      "3": 8
+    },
+    "l3_time_s": 1.600000023841858,
+    "min_active_body_gap_m": 7.886801999185277,
+    "active_scene_frames": 709,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      61.57036652439274,
+      215.68614990683272,
+      230.54806201253086
+    ],
+    "field_search_p50_p95_max_ms": [
+      78.62230099271983,
+      218.5036143870093,
+      230.54806201253086
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      99.9910730170086,
+      292.18429611064494,
+      373.1820060638711
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      756.3867784920149,
+      1147.4721533799311,
+      1298.649773991201
+    ],
+    "candidate_gates": {
+      "progress_regression": 435,
+      "incumbent_cost": 463,
+      "accepted": 65,
+      "ranked": 2755,
+      "native_safety": 91,
+      "occupancy": 1230,
+      "geometry_road": 2
+    },
+    "actual_field_selected": 53,
+    "lateral_field_selected": 38,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 53,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 6,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 56,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      380,
+      384,
+      388,
+      392,
+      404,
+      412,
+      420,
+      424,
+      428,
+      456,
+      464,
+      516,
+      524,
+      528,
+      540,
+      544,
+      568,
+      600,
+      604,
+      608,
+      612,
+      624,
+      632,
+      644,
+      648,
+      652,
+      656,
+      676,
+      680,
+      688,
+      696,
+      700,
+      708,
+      712,
+      716,
+      724,
+      728,
+      736,
+      764,
+      768,
+      772,
+      780,
+      788,
+      792,
+      808,
+      812,
+      816,
+      820,
+      824,
+      828,
+      832,
+      836,
+      840
+    ]
+  },
+  {
+    "case": "IVI_Q01",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 149
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 12.484853660291318,
+    "active_scene_frames": 429,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      484.7934719873592,
+      583.7738005910068,
+      833.8797859614715
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "IVI_Q01",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 149
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 12.484853660291318,
+    "active_scene_frames": 429,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      497.5115589913912,
+      639.5194504060782,
+      722.3201980232261
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "IVI_Q01",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 157
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 12.847745989713491,
+    "active_scene_frames": 460,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      478.20709901861846,
+      566.1851643817498,
+      711.2721009762026
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "IVI_Q01",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 157
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 12.847745989713491,
+    "active_scene_frames": 460,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      489.29121997207403,
+      635.8113589813,
+      682.1612360072322
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "IVI_Q08",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 164,
+      "2": 1
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 5.852604112366424,
+    "active_scene_frames": 492,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      9.078030998352915,
+      9.078030998352915,
+      9.078030998352915
+    ],
+    "field_search_p50_p95_max_ms": [
+      9.078030998352915,
+      9.078030998352915,
+      9.078030998352915
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      9.078030998352915,
+      9.078030998352915,
+      9.078030998352915
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      486.5690669976175,
+      559.3475487898104,
+      646.6561680426821
+    ],
+    "candidate_gates": {
+      "native_safety": 1,
+      "incumbent_cost": 9
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "IVI_Q08",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 162,
+      "2": 1
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 6.969147446547618,
+    "active_scene_frames": 484,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      58.284837985411286,
+      58.284837985411286,
+      58.284837985411286
+    ],
+    "field_search_p50_p95_max_ms": [
+      58.284837985411286,
+      58.284837985411286,
+      58.284837985411286
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      91.5482550044544,
+      226.06646062340585,
+      267.34723104164004
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      489.52945397468284,
+      587.1658482297789,
+      776.8492150353268
+    ],
+    "candidate_gates": {
+      "progress_regression": 50,
+      "incumbent_cost": 14,
+      "ranked": 13,
+      "accepted": 1
+    },
+    "actual_field_selected": 1,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 1,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 2,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      356
+    ]
+  },
+  {
+    "case": "IVI_Q08",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 159,
+      "2": 8
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 6.827884801044247,
+    "active_scene_frames": 501,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.8479470270685852,
+      9.04425980697851,
+      13.371061999350786
+    ],
+    "field_search_p50_p95_max_ms": [
+      13.371061999350786,
+      13.371061999350786,
+      13.371061999350786
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.8479470270685852,
+      9.04425980697851,
+      13.371061999350786
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      473.67691597901285,
+      586.4673063042572,
+      910.5793930357322
+    ],
+    "candidate_gates": {
+      "native_safety": 1,
+      "incumbent_cost": 9
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "IVI_Q08",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 159,
+      "2": 8
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 6.827884801044247,
+    "active_scene_frames": 501,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      20.48734447453171,
+      73.49177229916677,
+      73.72763799503446
+    ],
+    "field_search_p50_p95_max_ms": [
+      39.97721296036616,
+      39.97721296036616,
+      39.97721296036616
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      20.487779984250665,
+      73.49229600222316,
+      73.72809102525935
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      472.7753940387629,
+      584.5152085239532,
+      909.3835660023615
+    ],
+    "candidate_gates": {
+      "progress_regression": 50,
+      "incumbent_cost": 14
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "IVI_Q09",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 164,
+      "2": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 5.391974638052573,
+    "active_scene_frames": 498,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      10.842024988960475,
+      11.851177003700286,
+      11.963305005338043
+    ],
+    "field_search_p50_p95_max_ms": [
+      10.842024988960475,
+      11.851177003700286,
+      11.963305005338043
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      10.842024988960475,
+      11.851177003700286,
+      11.963305005338043
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      452.38439447712153,
+      521.7033259978052,
+      568.3611899730749
+    ],
+    "candidate_gates": {
+      "native_safety": 2,
+      "incumbent_cost": 18
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "IVI_Q09",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 164,
+      "2": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 5.391974638052573,
+    "active_scene_frames": 498,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      88.76297602546401,
+      111.90371751144994,
+      114.47491100989282
+    ],
+    "field_search_p50_p95_max_ms": [
+      88.76297602546401,
+      111.90371751144994,
+      114.47491100989282
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      88.76343202427961,
+      111.9042355887359,
+      114.4754359847866
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      904.1148709948175,
+      1035.948871722212,
+      1184.7646629903466
+    ],
+    "candidate_gates": {
+      "progress_regression": 64,
+      "incumbent_cost": 40,
+      "native_safety": 1,
+      "occupancy": 24,
+      "geometry_road": 31
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "IVI_Q09",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 165
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 5.601261939177736,
+    "active_scene_frames": 491,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      451.134022034239,
+      508.9792599668726,
+      552.7747389860451
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "IVI_Q09",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 165
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 5.601261939177736,
+    "active_scene_frames": 491,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      866.4278659853153,
+      994.1696440102533,
+      1143.378306995146
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R1A_F01",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 74,
+      "2": 28,
+      "1": 11
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 3.9160023755196463,
+    "active_scene_frames": 422,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.8184355101548135,
+      9.536725984071364,
+      14.164159016218036
+    ],
+    "field_search_p50_p95_max_ms": [
+      14.150436007184908,
+      14.162786715314724,
+      14.164159016218036
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.8184355101548135,
+      9.536725984071364,
+      14.164159016218036
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      466.39482001774013,
+      572.101316414773,
+      689.4214560161345
+    ],
+    "candidate_gates": {
+      "ranked": 12,
+      "accepted": 2,
+      "incumbent_cost": 4,
+      "occupancy": 2
+    },
+    "actual_field_selected": 2,
+    "lateral_field_selected": 1,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 2,
+    "accepted_native_safe": false,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      284,
+      288
+    ]
+  },
+  {
+    "case": "R1A_F01",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 79,
+      "2": 28,
+      "1": 9
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 3.8054489253344688,
+    "active_scene_frames": 432,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.9094895212911069,
+      42.33814343460826,
+      67.59896001312882
+    ],
+    "field_search_p50_p95_max_ms": [
+      66.0866014950443,
+      67.44772416132037,
+      67.59896001312882
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.9224519599229097,
+      95.6537424004636,
+      141.64820802398026
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      486.02802751702257,
+      624.0167967625894,
+      763.3009889977984
+    ],
+    "candidate_gates": {
+      "progress_regression": 32,
+      "incumbent_cost": 46,
+      "ranked": 11,
+      "occupancy": 57,
+      "accepted": 2,
+      "geometry_road": 4
+    },
+    "actual_field_selected": 2,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 2,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 1,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      284,
+      288
+    ]
+  },
+  {
+    "case": "R1A_F01",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 71,
+      "2": 25,
+      "3": 4,
+      "1": 13
+    },
+    "l3_time_s": 0.800000011920929,
+    "min_active_body_gap_m": 3.2517673144510173,
+    "active_scene_frames": 421,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.9236199548467994,
+      1.1949747917242348,
+      1.40437699155882
+    ],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.9236199548467994,
+      1.1949747917242348,
+      1.40437699155882
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      489.5346279954538,
+      608.2253888016567,
+      724.3181790108792
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R1A_F01",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 71,
+      "2": 25,
+      "3": 4,
+      "1": 13
+    },
+    "l3_time_s": 0.800000011920929,
+    "min_active_body_gap_m": 3.2517673144510173,
+    "active_scene_frames": 421,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.989623018540442,
+      1.4347059885039914,
+      2.3651510127820075
+    ],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.9901240118779242,
+      1.4352555852383364,
+      2.365929016377777
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      509.73745895316824,
+      619.4982116459867,
+      702.8193849837407
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R1A_F02",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 84,
+      "2": 25,
+      "1": 7
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 3.9366267157130688,
+    "active_scene_frames": 433,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.8118990226648748,
+      0.9813860291615129,
+      1.1126609751954675
+    ],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.8118990226648748,
+      0.9813860291615129,
+      1.1126609751954675
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      475.01389248645864,
+      548.4197757323273,
+      703.8325479952618
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R1A_F02",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 84,
+      "2": 25,
+      "1": 7
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 3.9366267157130688,
+    "active_scene_frames": 433,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.8597449632361531,
+      1.4567615813575683,
+      2.27133696898818
+    ],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.8601509616710246,
+      1.4572397805750368,
+      2.271895995363593
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      504.81764401774853,
+      698.6080602364382,
+      769.5089729968458
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R1A_F02",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 81,
+      "2": 28,
+      "1": 9
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 3.8542505533192175,
+    "active_scene_frames": 442,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.9288045112043619,
+      1.2934250175021587,
+      1.3570739538408816
+    ],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.9288045112043619,
+      1.2934250175021587,
+      1.3570739538408816
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      537.286111008143,
+      743.5540092556032,
+      1290.119432960637
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R1A_F02",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 81,
+      "2": 28,
+      "1": 9
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 3.8542505533192175,
+    "active_scene_frames": 442,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      1.115889026550576,
+      2.0768299145856868,
+      2.735365997068584
+    ],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [
+      1.116709056077525,
+      2.077641111100092,
+      2.736058027949184
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      611.0750299703795,
+      799.8427039303344,
+      981.6566049703397
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R2A_F01",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 51,
+      "2": 136,
+      "1": 12
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 3.301371127758858,
+    "active_scene_frames": 765,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.8491800108458847,
+      1.6282642172882333,
+      8.175526978448033
+    ],
+    "field_search_p50_p95_max_ms": [
+      7.7702614944428205,
+      8.135000430047512,
+      8.175526978448033
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.8491800108458847,
+      1.6282642172882333,
+      8.175526978448033
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1437.3712500091642,
+      1678.8249114935752,
+      1795.847522036638
+    ],
+    "candidate_gates": {
+      "occupancy": 19,
+      "incumbent_cost": 1
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R2A_F01",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 51,
+      "2": 136,
+      "1": 12
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 3.301371127758858,
+    "active_scene_frames": 765,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.9384804870933294,
+      2.0787235407624394,
+      80.41983499424532
+    ],
+    "field_search_p50_p95_max_ms": [
+      78.02142750006169,
+      80.17999424482696,
+      80.41983499424532
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.9389424812979996,
+      2.079253798001446,
+      80.42024198221043
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      699.2194129852578,
+      920.215233595809,
+      1019.4397890008986
+    ],
+    "candidate_gates": {
+      "progress_regression": 79,
+      "incumbent_cost": 2,
+      "geometry_road": 1,
+      "occupancy": 56
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R2A_F01",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 79,
+      "3": 11,
+      "2": 106,
+      "1": 13
+    },
+    "l3_time_s": 2.2000000327825546,
+    "min_active_body_gap_m": 3.297879798241123,
+    "active_scene_frames": 805,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.8980929851531982,
+      1.0627889714669436,
+      6.901965010911226
+    ],
+    "field_search_p50_p95_max_ms": [
+      6.901965010911226,
+      6.901965010911226,
+      6.901965010911226
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.8980929851531982,
+      1.0627889714669436,
+      6.901965010911226
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1297.9238320258446,
+      1690.4973776312545,
+      1760.5380400200374
+    ],
+    "candidate_gates": {
+      "occupancy": 10
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R2A_F01",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 79,
+      "3": 11,
+      "2": 106,
+      "1": 13
+    },
+    "l3_time_s": 2.2000000327825546,
+    "min_active_body_gap_m": 3.297879798241123,
+    "active_scene_frames": 805,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      1.048119505867362,
+      2.1442249708343297,
+      48.64771297434345
+    ],
+    "field_search_p50_p95_max_ms": [
+      48.64771297434345,
+      48.64771297434345,
+      48.64771297434345
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      1.048551988787949,
+      2.1446549653774127,
+      48.648470954503864
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1170.1696810196154,
+      1572.709727997426,
+      1743.4185600141063
+    ],
+    "candidate_gates": {
+      "progress_regression": 39,
+      "incumbent_cost": 1,
+      "occupancy": 26
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R2A_F02",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 72,
+      "2": 121,
+      "1": 11
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 3.289673227417525,
+    "active_scene_frames": 786,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.8815390174277127,
+      1.7255560378544033,
+      22.86376798292622
+    ],
+    "field_search_p50_p95_max_ms": [
+      14.959241991164163,
+      22.073315383750014,
+      22.86376798292622
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.8815390174277127,
+      1.7255560378544033,
+      22.86376798292622
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      651.6755544871558,
+      1180.3731232037533,
+      1519.2081360146403
+    ],
+    "candidate_gates": {
+      "occupancy": 15,
+      "ranked": 2,
+      "incumbent_cost": 1,
+      "accepted": 1,
+      "native_safety": 1
+    },
+    "actual_field_selected": 1,
+    "lateral_field_selected": 1,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 1,
+    "accepted_native_safe": false,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      220
+    ]
+  },
+  {
+    "case": "R2A_F02",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 72,
+      "2": 122,
+      "1": 10
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 3.2896909896178044,
+    "active_scene_frames": 786,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.9122414921876043,
+      1.0502614255528895,
+      54.13821502588689
+    ],
+    "field_search_p50_p95_max_ms": [
+      53.44018404139206,
+      54.06841192743741,
+      54.13821502588689
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.9128729871008545,
+      1.0508486302569506,
+      54.13875903468579
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1275.8017725136597,
+      1477.047299046535,
+      1806.0742630041204
+    ],
+    "candidate_gates": {
+      "progress_regression": 74,
+      "incumbent_cost": 12,
+      "geometry_road": 5,
+      "occupancy": 122
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R2A_F02",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 75,
+      "3": 11,
+      "2": 170,
+      "1": 12
+    },
+    "l3_time_s": 2.2000000327825546,
+    "min_active_body_gap_m": 3.2755675012341445,
+    "active_scene_frames": 1040,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 1,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.9214229939971119,
+      1.0722148435888812,
+      11.98032998945564
+    ],
+    "field_search_p50_p95_max_ms": [
+      9.427410492207855,
+      11.725038039730862,
+      11.98032998945564
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.9214229939971119,
+      1.0722148435888812,
+      11.98032998945564
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1221.782197477296,
+      1423.9050333795603,
+      1493.3001540484838
+    ],
+    "candidate_gates": {
+      "occupancy": 15,
+      "accepted": 1,
+      "ranked": 4
+    },
+    "actual_field_selected": 1,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 1,
+    "accepted_native_safe": false,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      660
+    ]
+  },
+  {
+    "case": "R2A_F02",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 75,
+      "3": 11,
+      "2": 172,
+      "1": 10
+    },
+    "l3_time_s": 2.2000000327825546,
+    "min_active_body_gap_m": 3.291111728401421,
+    "active_scene_frames": 1040,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 1,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      1.16589548997581,
+      2.443093829788267,
+      60.763932997360826
+    ],
+    "field_search_p50_p95_max_ms": [
+      56.5309994854033,
+      60.34063964616507,
+      60.763932997360826
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      1.1664614721667022,
+      2.4435725412331517,
+      60.764694993849844
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      796.1828229890671,
+      1058.469138853252,
+      1716.5511480416171
+    ],
+    "candidate_gates": {
+      "progress_regression": 53,
+      "incumbent_cost": 2,
+      "occupancy": 80,
+      "geometry_road": 4
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R3A_F01",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 85,
+      "2": 141,
+      "3": 2
+    },
+    "l3_time_s": 0.4000000059604645,
+    "min_active_body_gap_m": 1.6032130236324453,
+    "active_scene_frames": 882,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      3.482870990410447,
+      5.394292005803436,
+      9.430853999219835
+    ],
+    "field_search_p50_p95_max_ms": [
+      3.910006955265999,
+      5.539649981074035,
+      9.430853999219835
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      3.482870990410447,
+      5.394292005803436,
+      9.430853999219835
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1226.8313439562917,
+      1898.266954105929,
+      2374.275795009453
+    ],
+    "candidate_gates": {
+      "native_safety": 134,
+      "native_safe": 846,
+      "accepted": 119
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R3A_F01",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 84,
+      "2": 175,
+      "3": 2
+    },
+    "l3_time_s": 0.4000000059604645,
+    "min_active_body_gap_m": 1.597228761791118,
+    "active_scene_frames": 1012,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      7.123836025130004,
+      17.270848894258947,
+      22.987750999163836
+    ],
+    "field_search_p50_p95_max_ms": [
+      7.126181008061394,
+      17.309660042519678,
+      22.987750999163836
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      7.187332026660442,
+      18.610972579335794,
+      135.93330996809527
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      951.1859550257213,
+      1241.4849970373325,
+      1669.4000919815153
+    ],
+    "candidate_gates": {
+      "native_safety": 11,
+      "native_safe": 9,
+      "progress_regression": 111,
+      "incumbent_cost": 173,
+      "accepted": 70
+    },
+    "actual_field_selected": 70,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 70,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 1,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      360,
+      520,
+      524,
+      528,
+      532,
+      540,
+      544,
+      548,
+      552,
+      556,
+      560,
+      564,
+      568,
+      572,
+      576,
+      580,
+      584,
+      588,
+      592,
+      596,
+      600,
+      604,
+      608,
+      612,
+      616,
+      620,
+      624,
+      628,
+      632,
+      636,
+      640,
+      644,
+      648,
+      652,
+      656,
+      660,
+      664,
+      668,
+      672,
+      676,
+      680,
+      684,
+      688,
+      692,
+      696,
+      700,
+      704,
+      708,
+      712,
+      716,
+      720,
+      724,
+      728,
+      732,
+      736,
+      740,
+      744,
+      748,
+      752,
+      756,
+      760,
+      764,
+      768,
+      772,
+      776,
+      780,
+      784,
+      788,
+      792,
+      796
+    ]
+  },
+  {
+    "case": "R3A_F01",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 45,
+      "2": 191,
+      "1": 1,
+      "3": 1
+    },
+    "l3_time_s": 0.20000000298023224,
+    "min_active_body_gap_m": 2.101072724923538,
+    "active_scene_frames": 920,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      4.872243036516011,
+      7.1519714838359505,
+      11.226736009120941
+    ],
+    "field_search_p50_p95_max_ms": [
+      4.8725005181040615,
+      7.191340232384378,
+      11.226736009120941
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      4.872243036516011,
+      7.1519714838359505,
+      11.226736009120941
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1795.7520890049636,
+      2443.5785223467974,
+      2579.166471026838
+    ],
+    "candidate_gates": {
+      "native_safety": 1862,
+      "native_safe": 174,
+      "accepted": 34
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R3A_F01",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 45,
+      "2": 191,
+      "1": 1,
+      "3": 1
+    },
+    "l3_time_s": 0.20000000298023224,
+    "min_active_body_gap_m": 2.101072724923538,
+    "active_scene_frames": 920,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      148.55470298789442,
+      159.5287689997349,
+      178.86022699531168
+    ],
+    "field_search_p50_p95_max_ms": [
+      148.60192697960883,
+      159.587551097502,
+      178.86022699531168
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      148.5550919896923,
+      159.52910200576298,
+      178.86060301680118
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1773.3215320040472,
+      1842.8260772489011,
+      2232.812367961742
+    ],
+    "candidate_gates": {
+      "native_safety": 1787,
+      "native_safe": 15,
+      "progress_regression": 22,
+      "incumbent_cost": 34
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R3A_F02",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 190,
+      "2": 19,
+      "1": 1,
+      "3": 7
+    },
+    "l3_time_s": 1.4000000208616257,
+    "min_active_body_gap_m": 3.7741566124991897,
+    "active_scene_frames": 837,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      4.404502979014069,
+      423.5257337393705,
+      434.0712919947691
+    ],
+    "field_search_p50_p95_max_ms": [
+      4.404502979014069,
+      423.5257337393705,
+      434.0712919947691
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      4.404502979014069,
+      423.5257337393705,
+      434.0712919947691
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      613.9117850107141,
+      1056.399443617556,
+      1658.855767978821
+    ],
+    "candidate_gates": {
+      "native_safety": 68,
+      "native_safe": 93,
+      "accepted": 14,
+      "occupancy": 6
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R3A_F02",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 40,
+      "2": 167,
+      "1": 2,
+      "3": 5
+    },
+    "l3_time_s": 1.0000000149011612,
+    "min_active_body_gap_m": 2.407915958756452,
+    "active_scene_frames": 827,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      154.05337000265718,
+      168.4594607912004,
+      475.14931502519175
+    ],
+    "field_search_p50_p95_max_ms": [
+      154.05337000265718,
+      168.4594607912004,
+      475.14931502519175
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      301.67150194756687,
+      378.81728801876307,
+      941.7546350159682
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      2335.7637279841583,
+      2475.0423351681093,
+      3137.802969024051
+    ],
+    "candidate_gates": {
+      "native_safety": 1772,
+      "native_safe": 9,
+      "progress_regression": 121,
+      "incumbent_cost": 61,
+      "ranked": 33,
+      "occupancy": 132,
+      "geometry_road": 23,
+      "accepted": 3
+    },
+    "actual_field_selected": 3,
+    "lateral_field_selected": 1,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 3,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 143,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      236,
+      244,
+      248
+    ]
+  },
+  {
+    "case": "R3A_F02",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 93,
+      "2": 74,
+      "3": 2
+    },
+    "l3_time_s": 0.4000000059604645,
+    "min_active_body_gap_m": 1.581415154412271,
+    "active_scene_frames": 645,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      2.8550869901664555,
+      6.694385860464536,
+      15.129187027923763
+    ],
+    "field_search_p50_p95_max_ms": [
+      3.791515016928315,
+      6.725484575144947,
+      15.129187027923763
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      2.8550869901664555,
+      6.694385860464536,
+      15.129187027923763
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1207.4441069853492,
+      1816.0318515845574,
+      2122.347560012713
+    ],
+    "candidate_gates": {
+      "native_safety": 128,
+      "native_safe": 337,
+      "accepted": 51
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R3A_F02",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 76,
+      "2": 170,
+      "3": 2
+    },
+    "l3_time_s": 0.4000000059604645,
+    "min_active_body_gap_m": 1.5869604225527498,
+    "active_scene_frames": 961,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      5.256246484350413,
+      10.00480105285532,
+      16.28593902569264
+    ],
+    "field_search_p50_p95_max_ms": [
+      5.265868006972596,
+      10.051746148383247,
+      16.28593902569264
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      5.2569884865079075,
+      10.005500982515507,
+      16.286572034005076
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1060.1833584951237,
+      1408.9232278900452,
+      1988.3807840524241
+    ],
+    "candidate_gates": {
+      "native_safety": 3,
+      "native_safe": 9,
+      "progress_regression": 195,
+      "incumbent_cost": 168,
+      "occupancy": 1
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R3A_F03",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 42,
+      "2": 165,
+      "1": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 3.5124500827619753,
+    "active_scene_frames": 807,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      4.918713006190956,
+      6.831866642460227,
+      501.63930194685236
+    ],
+    "field_search_p50_p95_max_ms": [
+      4.918713006190956,
+      6.831866642460227,
+      501.63930194685236
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      4.918713006190956,
+      6.831866642460227,
+      501.63930194685236
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1759.0146539732814,
+      2257.611179992091,
+      2567.519605974667
+    ],
+    "candidate_gates": {
+      "native_safety": 1856,
+      "native_safe": 77,
+      "accepted": 12
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R3A_F03",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 42,
+      "2": 162,
+      "1": 2,
+      "3": 3
+    },
+    "l3_time_s": 0.6000000089406967,
+    "min_active_body_gap_m": 3.419814987749224,
+    "active_scene_frames": 807,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      145.68626348045655,
+      149.5333330705762,
+      163.01880701212212
+    ],
+    "field_search_p50_p95_max_ms": [
+      145.7538010145072,
+      149.5448578207288,
+      163.01880701212212
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      284.1541910311207,
+      349.6088138432242,
+      710.6553729972802
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      2097.327791969292,
+      2236.8006706004962,
+      2906.2308029970154
+    ],
+    "candidate_gates": {
+      "native_safety": 1755,
+      "native_safe": 9,
+      "progress_regression": 42,
+      "incumbent_cost": 15,
+      "ranked": 14,
+      "geometry_road": 1,
+      "occupancy": 39,
+      "accepted": 1
+    },
+    "actual_field_selected": 1,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 1,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 148,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      240
+    ]
+  },
+  {
+    "case": "R3A_F03",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 191,
+      "2": 18,
+      "1": 4,
+      "3": 10
+    },
+    "l3_time_s": 2.0000000298023224,
+    "min_active_body_gap_m": 3.1989508690311035,
+    "active_scene_frames": 861,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      4.420242010382935,
+      456.2561339553213,
+      459.7038979991339
+    ],
+    "field_search_p50_p95_max_ms": [
+      4.420242010382935,
+      456.2561339553213,
+      459.7038979991339
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      4.420242010382935,
+      456.2561339553213,
+      459.7038979991339
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      611.7674399865791,
+      1545.9063118789336,
+      2164.1821510274895
+    ],
+    "candidate_gates": {
+      "native_safety": 56,
+      "native_safe": 91,
+      "accepted": 14,
+      "occupancy": 10
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "R3A_F03",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 47,
+      "2": 175,
+      "1": 13,
+      "3": 31
+    },
+    "l3_time_s": 6.200000092387199,
+    "min_active_body_gap_m": 2.4408842124909054,
+    "active_scene_frames": 1032,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      145.61843301635236,
+      150.78368511167355,
+      160.28986097080633
+    ],
+    "field_search_p50_p95_max_ms": [
+      145.64836100907996,
+      150.78683450701647,
+      160.28986097080633
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      284.9467530613765,
+      361.1093289800919,
+      724.8723490047269
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      2100.3276059927884,
+      2203.1457669945667,
+      2294.503262033686
+    ],
+    "candidate_gates": {
+      "native_safety": 1742,
+      "native_safe": 9,
+      "progress_regression": 94,
+      "incumbent_cost": 89,
+      "occupancy": 360,
+      "ranked": 399,
+      "accepted": 7,
+      "geometry_road": 69
+    },
+    "actual_field_selected": 7,
+    "lateral_field_selected": 6,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 7,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 180,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": [
+      244,
+      276,
+      324,
+      384,
+      452,
+      460,
+      468
+    ]
+  },
+  {
+    "case": "RTV_Q01",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 110,
+      "3": 23,
+      "2": 13
+    },
+    "l3_time_s": 4.6000000685453415,
+    "min_active_body_gap_m": 4.643787004875379,
+    "active_scene_frames": 337,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.7353455002885312,
+      7.35785859578754,
+      19.315126002766192
+    ],
+    "field_search_p50_p95_max_ms": [
+      19.315126002766192,
+      19.315126002766192,
+      19.315126002766192
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.7353455002885312,
+      7.35785859578754,
+      19.315126002766192
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1006.3893984770402,
+      1116.4332287444267,
+      1180.260752036702
+    ],
+    "candidate_gates": {
+      "occupancy": 10
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "RTV_Q01",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 110,
+      "3": 23,
+      "2": 13
+    },
+    "l3_time_s": 4.6000000685453415,
+    "min_active_body_gap_m": 4.643787004875379,
+    "active_scene_frames": 337,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.8275139844045043,
+      31.423947814619137,
+      87.77912199730054
+    ],
+    "field_search_p50_p95_max_ms": [
+      87.77912199730054,
+      87.77912199730054,
+      87.77912199730054
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.8279539761133492,
+      31.424408056773213,
+      87.77957898564637
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      476.7437264963519,
+      546.5403802518267,
+      615.334561036434
+    ],
+    "candidate_gates": {
+      "occupancy": 62
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "RTV_Q01",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 125,
+      "3": 28
+    },
+    "l3_time_s": 5.600000083446503,
+    "min_active_body_gap_m": 8.997894341745175,
+    "active_scene_frames": 423,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      835.1497339899652,
+      1105.1123600103892,
+      1236.9267549947836
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "RTV_Q01",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 125,
+      "3": 28
+    },
+    "l3_time_s": 5.600000083446503,
+    "min_active_body_gap_m": 8.997894341745175,
+    "active_scene_frames": 423,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      920.293961011339,
+      1212.0198498014363,
+      1308.2064320333302
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "RTV_Q07",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 112,
+      "3": 20,
+      "2": 20
+    },
+    "l3_time_s": 4.000000059604645,
+    "min_active_body_gap_m": 3.1112083447369137,
+    "active_scene_frames": 307,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      1.0278854751959443,
+      7.777188910404224,
+      12.477274052798748
+    ],
+    "field_search_p50_p95_max_ms": [
+      7.26149303955026,
+      11.240409541642293,
+      12.477274052798748
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      1.0278854751959443,
+      7.777188910404224,
+      12.477274052798748
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1034.2238339944743,
+      1129.402454389492,
+      1206.1378759681247
+    ],
+    "candidate_gates": {
+      "occupancy": 49,
+      "incumbent_cost": 10,
+      "native_safety": 1
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "RTV_Q07",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 112,
+      "3": 20,
+      "2": 20
+    },
+    "l3_time_s": 4.000000059604645,
+    "min_active_body_gap_m": 3.1112083447369137,
+    "active_scene_frames": 307,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      1.0110055154655129,
+      56.169248843798414,
+      56.46817298838869
+    ],
+    "field_search_p50_p95_max_ms": [
+      53.82238599122502,
+      56.3895087398123,
+      56.46817298838869
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      1.0113210300914943,
+      56.16980639460962,
+      56.468644994311035
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1014.7188224946149,
+      1120.944934702129,
+      1211.1378069967031
+    ],
+    "candidate_gates": {
+      "progress_regression": 145,
+      "incumbent_cost": 34,
+      "occupancy": 242,
+      "geometry_road": 9
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "RTV_Q07",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 67,
+      "3": 164,
+      "2": 15
+    },
+    "l3_time_s": 32.600000485777855,
+    "min_active_body_gap_m": 3.2349488197137,
+    "active_scene_frames": 696,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.992793997284025,
+      3.8445475744083475,
+      7.042232959065586
+    ],
+    "field_search_p50_p95_max_ms": [
+      7.042232959065586,
+      7.042232959065586,
+      7.042232959065586
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.992793997284025,
+      3.8445475744083475,
+      7.042232959065586
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      507.35184346558526,
+      684.3222530005733,
+      818.9029680215754
+    ],
+    "candidate_gates": {
+      "occupancy": 9,
+      "incumbent_cost": 1
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "RTV_Q07",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 67,
+      "3": 164,
+      "2": 15
+    },
+    "l3_time_s": 32.600000485777855,
+    "min_active_body_gap_m": 3.2349488197137,
+    "active_scene_frames": 696,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 1
+    },
+    "field_plan_p50_p95_max_ms": [
+      1.1187209747731686,
+      16.19037858326914,
+      50.97408703295514
+    ],
+    "field_search_p50_p95_max_ms": [
+      50.97408703295514,
+      50.97408703295514,
+      50.97408703295514
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      1.1194879771210253,
+      16.191097587579808,
+      50.97452603513375
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      479.66743202414364,
+      615.4729337722529,
+      815.5347860301845
+    ],
+    "candidate_gates": {
+      "progress_regression": 32,
+      "incumbent_cost": 1,
+      "occupancy": 40
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "RTV_Q08",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 112,
+      "3": 26,
+      "2": 22
+    },
+    "l3_time_s": 5.200000077486038,
+    "min_active_body_gap_m": 3.042282023817753,
+    "active_scene_frames": 333,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.8612184901721776,
+      9.656032532802781,
+      13.93049000762403
+    ],
+    "field_search_p50_p95_max_ms": [
+      7.23400799324736,
+      12.68599641625769,
+      13.93049000762403
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.8612184901721776,
+      9.656032532802781,
+      13.93049000762403
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1062.604035512777,
+      1175.317181518767,
+      1232.4509780155495
+    ],
+    "candidate_gates": {
+      "occupancy": 59,
+      "incumbent_cost": 10,
+      "native_safety": 1
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "RTV_Q08",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 112,
+      "3": 26,
+      "2": 22
+    },
+    "l3_time_s": 5.200000077486038,
+    "min_active_body_gap_m": 3.042282023817753,
+    "active_scene_frames": 333,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.8905625145416707,
+      53.47307584597729,
+      62.68037995323539
+    ],
+    "field_search_p50_p95_max_ms": [
+      48.41408698121086,
+      59.98463126597926,
+      62.68037995323539
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      0.8910990145523101,
+      53.47368579241447,
+      62.680979957804084
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      457.6388519781176,
+      530.7530411315382,
+      631.7237589973956
+    ],
+    "candidate_gates": {
+      "progress_regression": 158,
+      "incumbent_cost": 37,
+      "occupancy": 299,
+      "geometry_road": 10
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "RTV_Q08",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 114,
+      "3": 25,
+      "2": 34
+    },
+    "l3_time_s": 5.000000074505806,
+    "min_active_body_gap_m": 3.0117080771129316,
+    "active_scene_frames": 399,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      1.0315629770047963,
+      3.7016166141256583,
+      12.39643502049148
+    ],
+    "field_search_p50_p95_max_ms": [
+      9.632509987568483,
+      12.120042517199181,
+      12.39643502049148
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      1.0315629770047963,
+      3.7016166141256583,
+      12.39643502049148
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      517.5425710040145,
+      750.9181521949359,
+      1193.9071220112965
+    ],
+    "candidate_gates": {
+      "occupancy": 18,
+      "incumbent_cost": 1,
+      "native_safety": 1
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "RTV_Q08",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 114,
+      "3": 25,
+      "2": 34
+    },
+    "l3_time_s": 5.000000074505806,
+    "min_active_body_gap_m": 3.0117080771129316,
+    "active_scene_frames": 399,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      1.0633700294420123,
+      17.724495520815154,
+      50.132803968153894
+    ],
+    "field_search_p50_p95_max_ms": [
+      49.13177600246854,
+      50.03270117158536,
+      50.132803968153894
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      1.0638930252753198,
+      17.72487645794162,
+      50.13324896572158
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      461.7074489942752,
+      643.377199000679,
+      1142.6744969794527
+    ],
+    "candidate_gates": {
+      "progress_regression": 65,
+      "incumbent_cost": 2,
+      "occupancy": 74
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "ULT_Q01",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 182
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 4.928055471855774,
+    "active_scene_frames": 568,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      472.9971659835428,
+      529.0030232310528,
+      631.239790993277
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "ULT_Q01",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 182
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 4.928055471855774,
+    "active_scene_frames": 568,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      465.22240998456255,
+      505.2575031615561,
+      568.5955369845033
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "ULT_Q01",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 185
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 4.9285342921743345,
+    "active_scene_frames": 577,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      1138.5576039901935,
+      1333.1719092093408,
+      1411.7586629581638
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "ULT_Q01",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 185
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 4.9285342921743345,
+    "active_scene_frames": 577,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [],
+    "field_search_p50_p95_max_ms": [],
+    "field_and_continuation_p50_p95_max_ms": [],
+    "sensor_to_control_p50_p95_max_ms": [
+      462.2914739884436,
+      499.9560473836027,
+      571.116697974503
+    ],
+    "candidate_gates": {},
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "ULT_Q07",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 187,
+      "2": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 1.8529908254074834,
+    "active_scene_frames": 450,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      23.64313800353557,
+      24.381085787899792,
+      24.463079986162484
+    ],
+    "field_search_p50_p95_max_ms": [
+      23.64313800353557,
+      24.381085787899792,
+      24.463079986162484
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      23.64313800353557,
+      24.381085787899792,
+      24.463079986162484
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      498.5552729922347,
+      612.8727108123712,
+      843.354502983857
+    ],
+    "candidate_gates": {
+      "occupancy": 15,
+      "native_safety": 5
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "ULT_Q07",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 187,
+      "2": 2
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 1.8529908254074834,
+    "active_scene_frames": 450,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      55.611957010114565,
+      63.5591847152682,
+      64.44221001584083
+    ],
+    "field_search_p50_p95_max_ms": [
+      55.611957010114565,
+      63.5591847152682,
+      64.44221001584083
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      55.61243652482517,
+      63.559685394284315,
+      64.44271304644644
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      472.67506597563624,
+      541.9781571952626,
+      642.1316310297698
+    ],
+    "candidate_gates": {
+      "progress_regression": 99,
+      "incumbent_cost": 9,
+      "geometry_road": 2,
+      "occupancy": 38
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "ULT_Q07",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 177,
+      "2": 5,
+      "3": 6
+    },
+    "l3_time_s": 1.2000000178813934,
+    "min_active_body_gap_m": 2.9898213827640014,
+    "active_scene_frames": 444,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      7.429799996316433,
+      20.419638615567234,
+      23.61444302368909
+    ],
+    "field_search_p50_p95_max_ms": [
+      7.429799996316433,
+      20.419638615567234,
+      23.61444302368909
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      7.429799996316433,
+      20.419638615567234,
+      23.61444302368909
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      513.8843480090145,
+      929.2006038420368,
+      1020.62908699736
+    ],
+    "candidate_gates": {
+      "occupancy": 46,
+      "incumbent_cost": 2,
+      "native_safety": 2
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "ULT_Q07",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 177,
+      "2": 5,
+      "3": 6
+    },
+    "l3_time_s": 1.2000000178813934,
+    "min_active_body_gap_m": 2.9898213827640014,
+    "active_scene_frames": 444,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      74.06327000353485,
+      147.69143717130646,
+      147.72767096292228
+    ],
+    "field_search_p50_p95_max_ms": [
+      74.06327000353485,
+      147.69143717130646,
+      147.72767096292228
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      74.06403496861458,
+      147.69199156435207,
+      147.72822795202956
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      942.6369825087022,
+      1070.5716107331682,
+      1209.191114990972
+    ],
+    "candidate_gates": {
+      "progress_regression": 97,
+      "incumbent_cost": 71,
+      "geometry_road": 76,
+      "occupancy": 143,
+      "native_safety": 1
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "ULT_Q08",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 167,
+      "2": 5
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 1.5993132859321915,
+    "active_scene_frames": 380,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      17.870417970698327,
+      23.987380228936672,
+      24.372415035031736
+    ],
+    "field_search_p50_p95_max_ms": [
+      17.870417970698327,
+      23.987380228936672,
+      24.372415035031736
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      17.870417970698327,
+      23.987380228936672,
+      24.372415035031736
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      454.79758345754817,
+      527.7476445800858,
+      634.9317190470174
+    ],
+    "candidate_gates": {
+      "occupancy": 33,
+      "incumbent_cost": 8,
+      "native_safety": 9
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "ULT_Q08",
+    "condition": "C0",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 167,
+      "2": 5
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 1.5993132859321915,
+    "active_scene_frames": 380,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      51.7461679992266,
+      55.311957793310285,
+      55.54747598944232
+    ],
+    "field_search_p50_p95_max_ms": [
+      51.7461679992266,
+      55.311957793310285,
+      55.54747598944232
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      51.74675100715831,
+      55.31273459782824,
+      55.54823100101203
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      931.4813425007742,
+      1091.7453123256564,
+      1212.8080389811657
+    ],
+    "candidate_gates": {
+      "progress_regression": 153,
+      "incumbent_cost": 85,
+      "geometry_road": 19,
+      "occupancy": 125
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "ULT_Q08",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 177,
+      "2": 7
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 2.7104081307889,
+    "active_scene_frames": 428,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      6.876803992781788,
+      79.20300186960952,
+      103.39782695518807
+    ],
+    "field_search_p50_p95_max_ms": [
+      6.876803992781788,
+      79.20300186960952,
+      103.39782695518807
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      6.876803992781788,
+      79.20300186960952,
+      103.39782695518807
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      464.35738500440493,
+      549.4608772773063,
+      758.5364879923873
+    ],
+    "candidate_gates": {
+      "occupancy": 56,
+      "incumbent_cost": 7,
+      "native_safety": 7
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  },
+  {
+    "case": "ULT_Q08",
+    "condition": "C1",
+    "revision": "r19",
+    "level_decisions": {
+      "0": 177,
+      "2": 7
+    },
+    "l3_time_s": 0,
+    "min_active_body_gap_m": 2.7104081307889,
+    "active_scene_frames": 428,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      56.60095397615805,
+      123.05875599267888,
+      140.26161999208853
+    ],
+    "field_search_p50_p95_max_ms": [
+      56.60095397615805,
+      123.05875599267888,
+      140.26161999208853
+    ],
+    "field_and_continuation_p50_p95_max_ms": [
+      56.60135397920385,
+      123.05922849336635,
+      140.26212401222438
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      486.0099795332644,
+      580.774442278198,
+      801.3181919814087
+    ],
+    "candidate_gates": {
+      "progress_regression": 141,
+      "incumbent_cost": 108,
+      "occupancy": 227,
+      "geometry_road": 63,
+      "kinematics": 1
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "selected_geometry_matched": true,
+    "field_shift_log_discrepancy_steps": [],
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "protected_native_protocol": true,
+    "stationary_corridor_selected": 0,
+    "stationary_corridor_evidence": true,
+    "stationary_corridor_confirmation": true,
+    "continuation_appended": 0,
+    "continuation_confirmation": true,
+    "continuation_native_safety": true,
+    "continuation_exact_fused_forecasts": true,
+    "continuation_display_field": true,
+    "continuation_clock": true,
+    "selected_steps": []
+  }
+]

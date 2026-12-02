@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "full_matrix_and_validation": true,
+    "default_smoke": true,
+    "same_report": true,
+    "same_default_runner": true,
+    "working_policy_matches_frozen": true,
+    "portable_case_lists": true,
+    "native_parent_unchanged": true,
+    "smoke_traffic_and_route_rules": true,
+    "original_window_pngs": true,
+    "comparison_exports": true,
+    "documentation_links": true,
+    "unit_log": true
+  },
+  "traffic": {
+    "red_light": 0,
+    "stop_infraction": 0,
+    "route_dev": 0,
+    "outside_route_lanes": 0
+  },
+  "documentation_links": 38,
+  "missing_links": [],
+  "figures": {
+    "bev_field_planning": "7d67333b9c05b652dd572a0d54ac8c540494e8b0fee428a11255cc200b36e3d7",
+    "bev_turn_alignment": "706b4080d72e1a0f9df8f23e05a3103739346e0e0322a07f4109d52f93a4336f"
+  },
+  "main_report_sha256": "7187be5cd4e01a41d239a78a60f6039c1c376f5a48ef7862686d7c2a6b4baf4a",
+  "matrix_cells": 92,
+  "reused_baseline_cells": 31,
+  "new_native_matrix_runs": 61,
+  "additional_default_native_runs": 1,
+  "comparison_visual_qa": "PNG inspected; PDF exported from the same Matplotlib figure",
+  "remaining_failed_conditions": [
+    "R3A_F01_C1",
+    "R3A_F02_C0",
+    "R3A_F03_C0",
+    "R3A_F03_C1",
+    "RTV_Q07_C1"
+  ]
+}

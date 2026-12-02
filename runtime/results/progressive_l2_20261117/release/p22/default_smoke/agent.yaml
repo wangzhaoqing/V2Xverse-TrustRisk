@@ -1,0 +1,41 @@
+RSU:
+  change_rsu_frame: 5
+  rsu_distance: 12
+  rsu_height: 7.5
+  rsu_lane_side: right
+control:
+  brake_ratio: 1.1
+  brake_speed: 0.1
+  clip_delta: 0.35
+  collision_buffer:
+  - 2.5
+  - 1.2
+  detect_threshold: 0.04
+  max_speed: 8
+  max_throttle: 0.75
+  momentum: 0
+  speed_KD: 0.1
+  speed_KI: 1
+  speed_KP: 5.0
+  speed_n: 20
+  target_point_distance: 10
+  turn_KD: 0.1
+  turn_KI: 0.2
+  turn_KP: 1.0
+  turn_n: 5
+perception:
+  core_method: collaborative_perception
+  detect_threshold: 0.04
+  detection_range:
+  - 36
+  - 12
+  - 12
+  - 12
+  perception_model_dir: /media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24
+planning:
+  core_method: MotionNet
+  planner_config: codriving/hypes_yaml/codriving/end2end_codriving.yaml
+  planner_model_checkpoint: /media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt
+simulation:
+  ego_num: 1
+  skip_frames: 4

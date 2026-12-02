@@ -1,0 +1,146 @@
+[
+  {
+    "candidate_id": "ULT_J01_A",
+    "family": "ULT",
+    "slot": "ULT_Q11",
+    "variant": "SEALED",
+    "file": "candidate_bank/ULT_J01_A.json",
+    "sha256": "0850389154b294dc77aa3bdd60f3ddb16b5ab426db853859149d61bf6e089f34"
+  },
+  {
+    "candidate_id": "CUT_J01_A",
+    "family": "CUT",
+    "slot": "CUT_Q11",
+    "variant": "SEALED",
+    "file": "candidate_bank/CUT_J01_A.json",
+    "sha256": "6e2e4f2631e9c848e40c665a3285eb22e0ea51d987d4f4f3b3eafd3663443996"
+  },
+  {
+    "candidate_id": "CUT_J02_A",
+    "family": "CUT",
+    "slot": "CUT_Q12",
+    "variant": "SEALED",
+    "file": "candidate_bank/CUT_J02_A.json",
+    "sha256": "9dee8a1905317a4148b5ac4bcbc3045fd4559ed7f2fb5cd917a2b1ac2bf857d6"
+  },
+  {
+    "candidate_id": "CUT_J03_A",
+    "family": "CUT",
+    "slot": "CUT_Q13",
+    "variant": "SEALED",
+    "file": "candidate_bank/CUT_J03_A.json",
+    "sha256": "91269d759ce8f1f9c904954dd7fcf138a2911f750963a05b4fdf03bca3b3e7b3"
+  },
+  {
+    "candidate_id": "ULT_K02_A",
+    "family": "ULT",
+    "slot": "ULT_Q12",
+    "variant": "A",
+    "file": "candidate_bank/ULT_K02_A.json",
+    "sha256": "3f73c44887dd4a69b14f1de5f51a04d5e7f3b33c5b6dc131de82982a59283f0a"
+  },
+  {
+    "candidate_id": "ULT_K02_B",
+    "family": "ULT",
+    "slot": "ULT_Q12",
+    "variant": "B",
+    "file": "candidate_bank/ULT_K02_B.json",
+    "sha256": "d7288b7e81f63b0f3fa3a44263b87b698f88d3de5ba46d27e23791a72a26d515"
+  },
+  {
+    "candidate_id": "ULT_K03_A",
+    "family": "ULT",
+    "slot": "ULT_Q13",
+    "variant": "A",
+    "file": "candidate_bank/ULT_K03_A.json",
+    "sha256": "68bfb24786a0ea12ddc116dffad3bb5dd9e6b2a1c9534fc1a82f5d073ce0c2de"
+  },
+  {
+    "candidate_id": "ULT_K03_B",
+    "family": "ULT",
+    "slot": "ULT_Q13",
+    "variant": "B",
+    "file": "candidate_bank/ULT_K03_B.json",
+    "sha256": "833c235c4f6527e7d3f67d901f3c14b3ae55c8929f74ede8c5635ccc7504cf1c"
+  },
+  {
+    "candidate_id": "IVI_K01_A",
+    "family": "IVI",
+    "slot": "IVI_Q11",
+    "variant": "A",
+    "file": "candidate_bank/IVI_K01_A.json",
+    "sha256": "63208fab8049c1fa957f43754a69db18e7918ff63c7db7425948f2ce9400f854"
+  },
+  {
+    "candidate_id": "IVI_K01_B",
+    "family": "IVI",
+    "slot": "IVI_Q11",
+    "variant": "B",
+    "file": "candidate_bank/IVI_K01_B.json",
+    "sha256": "f7c661679d844304f10725db57c208b307b32a5683ca2d609ab486f9fbbafedd"
+  },
+  {
+    "candidate_id": "IVI_K02_A",
+    "family": "IVI",
+    "slot": "IVI_Q12",
+    "variant": "A",
+    "file": "candidate_bank/IVI_K02_A.json",
+    "sha256": "a956ffee8720a736841451dbffed2383ed2e48dd5a1f88ce1aa5deeae94e6de3"
+  },
+  {
+    "candidate_id": "IVI_K02_B",
+    "family": "IVI",
+    "slot": "IVI_Q12",
+    "variant": "B",
+    "file": "candidate_bank/IVI_K02_B.json",
+    "sha256": "eab60bf5604bde6ddc27d6a40a92a5c17dbe5a20e3fa483eb43e75966c101b4b"
+  },
+  {
+    "candidate_id": "IVI_K03_A",
+    "family": "IVI",
+    "slot": "IVI_Q13",
+    "variant": "A",
+    "file": "candidate_bank/IVI_K03_A.json",
+    "sha256": "f73a38d07e9c4e909fb927886aead435d48b8510400449416feaa7af15b9fcb3"
+  },
+  {
+    "candidate_id": "IVI_K03_B",
+    "family": "IVI",
+    "slot": "IVI_Q13",
+    "variant": "B",
+    "file": "candidate_bank/IVI_K03_B.json",
+    "sha256": "abeac1e434d9a594b0666319d74b96fa8c638cafb50db8c0a6a4abbdc388b0e5"
+  },
+  {
+    "candidate_id": "RTV_K01_A",
+    "family": "RTV",
+    "slot": "RTV_Q11",
+    "variant": "A",
+    "file": "candidate_bank/RTV_K01_A.json",
+    "sha256": "a92ec329a53f6579c340195528b7923b806dc10dcd2126ea9879881982cca3fb"
+  },
+  {
+    "candidate_id": "RTV_K01_B",
+    "family": "RTV",
+    "slot": "RTV_Q11",
+    "variant": "B",
+    "file": "candidate_bank/RTV_K01_B.json",
+    "sha256": "2ece119c722817686a8db23c92895e2b4bf40e08dc55e0345e6219d6dc282b5b"
+  },
+  {
+    "candidate_id": "RTV_K02_A",
+    "family": "RTV",
+    "slot": "RTV_Q12",
+    "variant": "A",
+    "file": "candidate_bank/RTV_K02_A.json",
+    "sha256": "b13b4b049c76405e4ecc0dc8c858508aeb2c403acdf18e83671b09e6fb61abfd"
+  },
+  {
+    "candidate_id": "RTV_K02_B",
+    "family": "RTV",
+    "slot": "RTV_Q12",
+    "variant": "B",
+    "file": "candidate_bank/RTV_K02_B.json",
+    "sha256": "cd5dcf8ef248bd647c986ecf9f15be12850b73ba3227dc8667527d4c464ee1ee"
+  }
+]

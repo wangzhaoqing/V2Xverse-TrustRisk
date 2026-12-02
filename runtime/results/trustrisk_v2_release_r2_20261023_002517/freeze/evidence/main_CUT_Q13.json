@@ -1,0 +1,741 @@
+{
+  "original": {
+    "candidate_id": "CUT_Q13",
+    "family": "CUT",
+    "case_file": "cases/CUT_Q13.json",
+    "case_sha256": "7fa3f371fd109410b901dcdb88ab72d064a812dfb9da47769d6551aa82b48291",
+    "operative_identity": "de88c71101d5722d4caca9b6ec37f1f4a62ce5d1154095ed19068dbc19bf06a1",
+    "geometry_identity": "198526166bdca8cf373583e0106c50e9947d2aa420aecdb0c8c719e58bab054c",
+    "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+    "engineering_evidence_reusable": true,
+    "inputs": [
+      {
+        "condition": "C0",
+        "file": "reused_inputs/CUT_Q13_C0.json",
+        "sha256": "d9f55c503c4896214ea61a788e95de3be4d8b58a8146610d0966a20443562580"
+      },
+      {
+        "condition": "C1",
+        "file": "reused_inputs/CUT_Q13_C1.json",
+        "sha256": "3225d110b9c49f649b30e5fd229164816781dad5f117578772c6401e840e2a12"
+      }
+    ],
+    "references": [
+      {
+        "condition": "C0",
+        "repeat": 0,
+        "file": "reference_reports/CUT_Q13_C0_r0.json",
+        "sha256": "6b1dc1605335c8da9d0178841f6060d16f948ea2fb2cf0ab54ba7ad99bf14954",
+        "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+        "target_script_completed": false,
+        "body_surface": {
+          "ego": {
+            "sample_frames": 105,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 945
+            }
+          },
+          "target": {
+            "sample_frames": 105,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 945
+            }
+          }
+        },
+        "tail_s": 12.550000187009573,
+        "tail_m": 60.75954233129836
+      },
+      {
+        "condition": "C1",
+        "repeat": 0,
+        "file": "reference_reports/CUT_Q13_C1_r0.json",
+        "sha256": "cd5253ed6c1c570bbf591af21970a0c5a56838ed2f5273d15b0b7c5864d757fb",
+        "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+        "target_script_completed": false,
+        "body_surface": {
+          "ego": {
+            "sample_frames": 105,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 945
+            }
+          },
+          "target": {
+            "sample_frames": 105,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 945
+            }
+          }
+        },
+        "tail_s": 12.550000187009573,
+        "tail_m": 60.75954233129836
+      }
+    ],
+    "physical_repeats": "Three original physical coast/reference pairs",
+    "original_physical_evidence": {
+      "candidate_id": "CUT_Q13",
+      "family": "CUT",
+      "case_sha256": "7fa3f371fd109410b901dcdb88ab72d064a812dfb9da47769d6551aa82b48291",
+      "operative_identity": "de88c71101d5722d4caca9b6ec37f1f4a62ce5d1154095ed19068dbc19bf06a1",
+      "geometry_identity": "198526166bdca8cf373583e0106c50e9947d2aa420aecdb0c8c719e58bab054c",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q13_r0_coast",
+          "reference_key": "CUT_Q13_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q13_r1_coast",
+          "reference_key": "CUT_Q13_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q13_r2_coast",
+          "reference_key": "CUT_Q13_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115480150,
+        "nearest_elapsed": 9.100000135600567,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 5.3691654111052225,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 6.113504086193966,
+        "nearest_frame": 115480396,
+        "nearest_elapsed": 7.250000108033419,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 5.3691654111052225,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    "live_reference_both_conditions": true,
+    "legal_approval": false,
+    "formal_risk_level": null,
+    "formal_qualified": false,
+    "local_action": "REUSE_EXISTING_EVIDENCE_NO_CARLA_RERUN",
+    "new_layout": false
+  },
+  "information": [
+    {
+      "condition": "C0",
+      "source_summary": "D:\\项目\\丰田\\4090\\five_qualification_complete_review_20261019\\evidence\\CUT_Q13_C0_a1\\smoke_summary.json",
+      "source_summary_sha256": "f8b6777491d8bb28e521e977d8e9497bbb313e3fcef8a184468695072bab8d47",
+      "site_sha256": "7fa3f371fd109410b901dcdb88ab72d064a812dfb9da47769d6551aa82b48291",
+      "evidence_complete": true,
+      "input_gate": {
+        "candidate_id": "CUT_Q13",
+        "family": "CUT",
+        "status": "INPUT_RECORDS_CONSISTENT",
+        "errors": [],
+        "inference_records": 53,
+        "perception_records": 53,
+        "native_records": 106,
+        "delivered_records": 53,
+        "unmatched_source_frames": [],
+        "event_trigger_world_time": 4.094862826168537,
+        "target_first_observed_motion_world_time": 4.894862838089466,
+        "event_exposure": "MOTION_OBSERVED",
+        "first_ego_box_hit_world_time": 5.04486284032464,
+        "first_rsu_box_hit_world_time": 5.04486284032464,
+        "first_delivered_rsu_box_hit_world_time": 5.04486284032464,
+        "raw_rsu_lead_s": 0.0,
+        "delivered_rsu_lead_s": 0.0,
+        "configured_delay_s": 0.0,
+        "queue_age_min_s": 0.0,
+        "queue_age_max_s": 0.0,
+        "source_aoi_min_s": 0.0,
+        "source_aoi_max_s": 0.0,
+        "timestamps": "Source time derived from synchronous sensor frames; application queue, not measured network timestamps",
+        "visibility_scope": "At least one native nonsemantic point inside same-frame target OBB after observed motion; possible contamination, not detection or occlusion proof",
+        "risk_tracker_observation": "REQUIRED",
+        "actual_target_detection": "NOT_ESTABLISHED",
+        "per_box_source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+        "calibration_trajectory_equivalence": false,
+        "legal_review": "PENDING",
+        "risk_label_status": "NOT_FROZEN",
+        "G0_G1": "NOT_APPROVED",
+        "formal_runs": 0
+      },
+      "opportunity": {
+        "status": "OBSERVATION_AUDITED",
+        "errors": [],
+        "policy": {
+          "version": "OFFLINE_FUSED_SPATIAL_V1",
+          "minimum_iou": 0.1,
+          "maximum_center_distance_m": 2.0,
+          "consecutive_max_gap_s": 0.25,
+          "required_consecutive_observations": 2,
+          "scope": "Association screen only; no risk threshold, source attribution or recognition guarantee"
+        },
+        "first_single_spatial_match": {
+          "frame": 119084596,
+          "step": 60,
+          "world_time": 5.04486284032464,
+          "elapsed": 0.9500000141561031,
+          "after_observed_motion": true,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.7302027940750122,
+              "iou": 0.828184316562285,
+              "center_distance_m": 0.22037920490000543
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 2
+        },
+        "first_two_observation_confirmation": {
+          "frame": 119084600,
+          "step": 64,
+          "world_time": 5.2448628433048725,
+          "elapsed": 1.1500000171363354,
+          "after_observed_motion": true,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.8107866644859314,
+              "iou": 0.659766105295239,
+              "center_distance_m": 0.2807588455023274
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 1
+        },
+        "motion_world_time": 4.894862838089466,
+        "target_detection_status": "SPATIALLY_ASSOCIATED_FUSED_BOX",
+        "source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+        "legal_approval": false,
+        "risk_level": null,
+        "information_constrained_feasibility": "NOT_YET_TESTED",
+        "G0_G1": "NOT_APPROVED",
+        "caveat": "Offline GT association never enters control. Matching is not semantic correctness, source identity, occlusion proof or a successful information-limited avoidance experiment.",
+        "candidate_id": "CUT_Q13",
+        "family": "CUT",
+        "prewarm": {
+          "inference_frames_before_ego_staging_ends": 8,
+          "policy": "Witness only: sensor bootstrap 8 ticks, native inference during remaining 40-tick settling; independent driver brakes throughout staging",
+          "deployed_method_warmup_equivalence": "NOT_ESTABLISHED"
+        },
+        "confirmed_match_to_first_callback_s": 7.9500001184642315,
+        "timing_margin_scope": "Observation-to-callback time only; not braking reaction budget or proof of avoidability"
+      },
+      "actual_model_loads": [
+        {
+          "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch_bestval_at15.pth",
+          "sha256": "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2",
+          "status": "torch.load_returned",
+          "scope": "File load identity; not proof every tensor was used"
+        },
+        {
+          "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt",
+          "sha256": "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "status": "torch.load_returned",
+          "scope": "File load identity; not proof every tensor was used"
+        }
+      ],
+      "calibration_driver": "INPUT_WITNESS_FIXED_COAST_V1",
+      "mode_audit": {
+        "expected": [
+          "True",
+          "perception"
+        ],
+        "markers": [
+          [
+            "True",
+            "perception"
+          ]
+        ],
+        "mode_verified": true,
+        "source_semantics": "full physical keep/cruise without risk arbitration",
+        "scope": "startup identity audit, not complete GT-isolation proof"
+      },
+      "not_deployed_method": true,
+      "formal_run": false
+    },
+    {
+      "condition": "C1",
+      "source_summary": "D:\\项目\\丰田\\4090\\five_qualification_complete_review_20261019\\evidence\\CUT_Q13_C1_a1\\smoke_summary.json",
+      "source_summary_sha256": "35e2b93b261cb613c745498adf748240526a9dad9ab9c41d249aebff7f8f5aad",
+      "site_sha256": "7fa3f371fd109410b901dcdb88ab72d064a812dfb9da47769d6551aa82b48291",
+      "evidence_complete": true,
+      "input_gate": {
+        "candidate_id": "CUT_Q13",
+        "family": "CUT",
+        "status": "INPUT_RECORDS_CONSISTENT",
+        "errors": [],
+        "inference_records": 53,
+        "perception_records": 53,
+        "native_records": 106,
+        "delivered_records": 51,
+        "unmatched_source_frames": [],
+        "event_trigger_world_time": 4.070220157504082,
+        "target_first_observed_motion_world_time": 4.870220169425011,
+        "event_exposure": "MOTION_OBSERVED",
+        "first_ego_box_hit_world_time": 5.020220171660185,
+        "first_rsu_box_hit_world_time": 5.020220171660185,
+        "first_delivered_rsu_box_hit_world_time": 5.420220177620649,
+        "raw_rsu_lead_s": 0.0,
+        "delivered_rsu_lead_s": -0.4000000059604645,
+        "configured_delay_s": 0.4,
+        "queue_age_min_s": 0.4000000059604645,
+        "queue_age_max_s": 0.4000000059604645,
+        "source_aoi_min_s": 0.4000000059604645,
+        "source_aoi_max_s": 0.4000000059604645,
+        "timestamps": "Source time derived from synchronous sensor frames; application queue, not measured network timestamps",
+        "visibility_scope": "At least one native nonsemantic point inside same-frame target OBB after observed motion; possible contamination, not detection or occlusion proof",
+        "risk_tracker_observation": "REQUIRED",
+        "actual_target_detection": "NOT_ESTABLISHED",
+        "per_box_source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+        "calibration_trajectory_equivalence": false,
+        "legal_review": "PENDING",
+        "risk_label_status": "NOT_FROZEN",
+        "G0_G1": "NOT_APPROVED",
+        "formal_runs": 0
+      },
+      "opportunity": {
+        "status": "OBSERVATION_AUDITED",
+        "errors": [],
+        "policy": {
+          "version": "OFFLINE_FUSED_SPATIAL_V1",
+          "minimum_iou": 0.1,
+          "maximum_center_distance_m": 2.0,
+          "consecutive_max_gap_s": 0.25,
+          "required_consecutive_observations": 2,
+          "scope": "Association screen only; no risk threshold, source attribution or recognition guarantee"
+        },
+        "first_single_spatial_match": {
+          "frame": 119087822,
+          "step": 60,
+          "world_time": 5.020220171660185,
+          "elapsed": 0.9500000141561031,
+          "after_observed_motion": true,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.7302029132843018,
+              "iou": 0.828184316562285,
+              "center_distance_m": 0.22037920490000543
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 2
+        },
+        "first_two_observation_confirmation": {
+          "frame": 119087826,
+          "step": 64,
+          "world_time": 5.220220174640417,
+          "elapsed": 1.1500000171363354,
+          "after_observed_motion": true,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.8107866644859314,
+              "iou": 0.659766105295239,
+              "center_distance_m": 0.2807588455023274
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 1
+        },
+        "motion_world_time": 4.870220169425011,
+        "target_detection_status": "SPATIALLY_ASSOCIATED_FUSED_BOX",
+        "source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+        "legal_approval": false,
+        "risk_level": null,
+        "information_constrained_feasibility": "NOT_YET_TESTED",
+        "G0_G1": "NOT_APPROVED",
+        "caveat": "Offline GT association never enters control. Matching is not semantic correctness, source identity, occlusion proof or a successful information-limited avoidance experiment.",
+        "candidate_id": "CUT_Q13",
+        "family": "CUT",
+        "prewarm": {
+          "inference_frames_before_ego_staging_ends": 8,
+          "policy": "Witness only: sensor bootstrap 8 ticks, native inference during remaining 40-tick settling; independent driver brakes throughout staging",
+          "deployed_method_warmup_equivalence": "NOT_ESTABLISHED"
+        },
+        "confirmed_match_to_first_callback_s": 7.9500001184642315,
+        "timing_margin_scope": "Observation-to-callback time only; not braking reaction budget or proof of avoidability"
+      },
+      "actual_model_loads": [
+        {
+          "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch_bestval_at15.pth",
+          "sha256": "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2",
+          "status": "torch.load_returned",
+          "scope": "File load identity; not proof every tensor was used"
+        },
+        {
+          "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt",
+          "sha256": "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "status": "torch.load_returned",
+          "scope": "File load identity; not proof every tensor was used"
+        }
+      ],
+      "calibration_driver": "INPUT_WITNESS_FIXED_COAST_V1",
+      "mode_audit": {
+        "expected": [
+          "True",
+          "perception"
+        ],
+        "markers": [
+          [
+            "True",
+            "perception"
+          ]
+        ],
+        "mode_verified": true,
+        "source_semantics": "full physical keep/cruise without risk arbitration",
+        "scope": "startup identity audit, not complete GT-isolation proof"
+      },
+      "not_deployed_method": true,
+      "formal_run": false
+    }
+  ],
+  "references": [
+    {
+      "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+      "errors": [],
+      "gate_opened": {
+        "frame": 135834018,
+        "t": 5.249291066080332,
+        "elapsed": 1.1500000171363354,
+        "first": {
+          "frame": 135834014,
+          "step": 60,
+          "t": 5.0492910631001,
+          "elapsed": 0.9500000141561031,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.7302027940750122,
+              "iou": 0.828184316562285,
+              "center_distance_m": 0.22037920490000543
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 2
+        },
+        "second": {
+          "frame": 135834018,
+          "step": 64,
+          "t": 5.249291066080332,
+          "elapsed": 1.1500000171363354,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.8107866644859314,
+              "iou": 0.659766105295239,
+              "center_distance_m": 0.2807588455023274
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 1
+        }
+      },
+      "first_reference_action": {
+        "frame": 135834018,
+        "elapsed": 1.1500000171363354
+      },
+      "reference_action_frames": 399,
+      "collision_events": [],
+      "overlap_frames": [],
+      "ego_road_anomaly_frames": [],
+      "body_surface": {
+        "ego": {
+          "sample_frames": 105,
+          "outside_driving_frames": [],
+          "lane_type_counts": {
+            "Driving": 945
+          }
+        },
+        "target": {
+          "sample_frames": 105,
+          "outside_driving_frames": [],
+          "lane_type_counts": {
+            "Driving": 945
+          }
+        }
+      },
+      "target_path_completed": false,
+      "post_gate_reached": true,
+      "completed_with_declared_tail": true,
+      "post_target_passage_tail_s": 12.550000187009573,
+      "post_target_passage_tail_m": 60.75954233129836,
+      "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+      "physical_reference_succeeded": true,
+      "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+      "legal_approval": false,
+      "risk_level": null,
+      "formal_qualified": false,
+      "G0_G1": "NOT_APPROVED",
+      "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+    },
+    {
+      "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+      "errors": [],
+      "gate_opened": {
+        "frame": 135837635,
+        "t": 5.250131472945213,
+        "elapsed": 1.1500000171363354,
+        "first": {
+          "frame": 135837631,
+          "step": 60,
+          "t": 5.050131469964981,
+          "elapsed": 0.9500000141561031,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.7302029132843018,
+              "iou": 0.828184316562285,
+              "center_distance_m": 0.22037920490000543
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 2
+        },
+        "second": {
+          "frame": 135837635,
+          "step": 64,
+          "t": 5.250131472945213,
+          "elapsed": 1.1500000171363354,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.8107866644859314,
+              "iou": 0.659766105295239,
+              "center_distance_m": 0.2807588455023274
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 1
+        }
+      },
+      "first_reference_action": {
+        "frame": 135837635,
+        "elapsed": 1.1500000171363354
+      },
+      "reference_action_frames": 399,
+      "collision_events": [],
+      "overlap_frames": [],
+      "ego_road_anomaly_frames": [],
+      "body_surface": {
+        "ego": {
+          "sample_frames": 105,
+          "outside_driving_frames": [],
+          "lane_type_counts": {
+            "Driving": 945
+          }
+        },
+        "target": {
+          "sample_frames": 105,
+          "outside_driving_frames": [],
+          "lane_type_counts": {
+            "Driving": 945
+          }
+        }
+      },
+      "target_path_completed": false,
+      "post_gate_reached": true,
+      "completed_with_declared_tail": true,
+      "post_target_passage_tail_s": 12.550000187009573,
+      "post_target_passage_tail_m": 60.75954233129836,
+      "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+      "physical_reference_succeeded": true,
+      "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+      "legal_approval": false,
+      "risk_level": null,
+      "formal_qualified": false,
+      "G0_G1": "NOT_APPROVED",
+      "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+    }
+  ],
+  "response_delay_probes": [
+    {
+      "version": "FIXED_RESPONSE_LATENCY_REFERENCE_V1",
+      "candidate_id": "CUT_Q13",
+      "family": "CUT",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "errors": [],
+      "restoration_errors": [],
+      "intervention_clock": {
+        "frame": 135834119,
+        "elapsed": 6.200000092387199,
+        "rule": "GT_FOLLOW",
+        "reason": "FOLLOW_SPEED_REDUCTION",
+        "returned_control": {
+          "throttle": 0.0,
+          "brake": 0.30000001192092896,
+          "steer": 0.00045695400331169367,
+          "reverse": false
+        },
+        "unused_nominal_control": {
+          "throttle": 0.4998917877674103,
+          "brake": 0.0,
+          "steer": 0.0005317500908859074,
+          "reverse": false
+        }
+      },
+      "extra_response_delay_s": 0.4,
+      "first_delayed_reference_action": {
+        "frame": 1382877,
+        "elapsed": 6.600000098347664
+      },
+      "prefix_samples": 124,
+      "prefix_max_position_difference_m": 0.014578448885537415,
+      "prefix_max_speed_difference_mps": 0.08068149589729712,
+      "terminal": "EVENT_AND_TAIL_COMPLETE",
+      "collision_callbacks": [],
+      "target_contact_callbacks": [],
+      "sampled_overlap_frames": [],
+      "outside_driving_frames": [],
+      "frames": 412,
+      "unmatched_collision_frames": [],
+      "frame_or_time_gaps": [],
+      "risk_outcome": "CLEAN_DELAYED_REFERENCE",
+      "source_timing_scope": "Recorded live-information C0 reference clock; prefix control/state validated; no new sensor/model or latest-safe-delay claim",
+      "model_runs": 0,
+      "formal_qualified": false
+    },
+    {
+      "version": "FIXED_RESPONSE_LATENCY_REFERENCE_V1",
+      "candidate_id": "CUT_Q13",
+      "family": "CUT",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "errors": [],
+      "restoration_errors": [],
+      "intervention_clock": {
+        "frame": 135834119,
+        "elapsed": 6.200000092387199,
+        "rule": "GT_FOLLOW",
+        "reason": "FOLLOW_SPEED_REDUCTION",
+        "returned_control": {
+          "throttle": 0.0,
+          "brake": 0.30000001192092896,
+          "steer": 0.00045695400331169367,
+          "reverse": false
+        },
+        "unused_nominal_control": {
+          "throttle": 0.4998917877674103,
+          "brake": 0.0,
+          "steer": 0.0005317500908859074,
+          "reverse": false
+        }
+      },
+      "extra_response_delay_s": 0.4,
+      "first_delayed_reference_action": {
+        "frame": 1396831,
+        "elapsed": 6.600000098347664
+      },
+      "prefix_samples": 124,
+      "prefix_max_position_difference_m": 0.014578448885537415,
+      "prefix_max_speed_difference_mps": 0.08068149589729712,
+      "terminal": "EVENT_AND_TAIL_COMPLETE",
+      "collision_callbacks": [],
+      "target_contact_callbacks": [],
+      "sampled_overlap_frames": [],
+      "outside_driving_frames": [],
+      "frames": 412,
+      "unmatched_collision_frames": [],
+      "frame_or_time_gaps": [],
+      "risk_outcome": "CLEAN_DELAYED_REFERENCE",
+      "source_timing_scope": "Recorded live-information C0 reference clock; prefix control/state validated; no new sensor/model or latest-safe-delay claim",
+      "model_runs": 0,
+      "formal_qualified": false
+    },
+    {
+      "version": "FIXED_RESPONSE_LATENCY_REFERENCE_V1",
+      "candidate_id": "CUT_Q13",
+      "family": "CUT",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "errors": [],
+      "restoration_errors": [],
+      "intervention_clock": {
+        "frame": 135834119,
+        "elapsed": 6.200000092387199,
+        "rule": "GT_FOLLOW",
+        "reason": "FOLLOW_SPEED_REDUCTION",
+        "returned_control": {
+          "throttle": 0.0,
+          "brake": 0.30000001192092896,
+          "steer": 0.00045695400331169367,
+          "reverse": false
+        },
+        "unused_nominal_control": {
+          "throttle": 0.4998917877674103,
+          "brake": 0.0,
+          "steer": 0.0005317500908859074,
+          "reverse": false
+        }
+      },
+      "extra_response_delay_s": 0.4,
+      "first_delayed_reference_action": {
+        "frame": 1410787,
+        "elapsed": 6.600000098347664
+      },
+      "prefix_samples": 124,
+      "prefix_max_position_difference_m": 0.014578448885537415,
+      "prefix_max_speed_difference_mps": 0.08068149589729712,
+      "terminal": "EVENT_AND_TAIL_COMPLETE",
+      "collision_callbacks": [],
+      "target_contact_callbacks": [],
+      "sampled_overlap_frames": [],
+      "outside_driving_frames": [],
+      "frames": 412,
+      "unmatched_collision_frames": [],
+      "frame_or_time_gaps": [],
+      "risk_outcome": "CLEAN_DELAYED_REFERENCE",
+      "source_timing_scope": "Recorded live-information C0 reference clock; prefix control/state validated; no new sensor/model or latest-safe-delay claim",
+      "model_runs": 0,
+      "formal_qualified": false
+    }
+  ],
+  "case_sha256": "7fa3f371fd109410b901dcdb88ab72d064a812dfb9da47769d6551aa82b48291",
+  "family": "CUT",
+  "declared_corridor": {
+    "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+    "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+    "signal": "No new signal claim",
+    "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+  },
+  "risk": {
+    "label": "BOUNDARY",
+    "reason": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED"
+  },
+  "condition_reference_feasibility": {
+    "C0": true,
+    "C1": true
+  },
+  "method_scores_used": false,
+  "global_legal_certificate": false
+}

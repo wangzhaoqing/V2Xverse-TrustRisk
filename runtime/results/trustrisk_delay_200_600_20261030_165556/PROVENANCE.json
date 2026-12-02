@@ -1,0 +1,32 @@
+{
+  "main_archive_sha256": "15d5ba890df65bdc9216861688995314ca99533222a6b85f2ef554f4b08fb1ed",
+  "main_pins": {
+    "state.json": "56c31583e6f26171425474ab4c2e27ba52f8b3361dcddebd3a133472f28ff207",
+    "summary.json": "805743e4312038b8f8e6413fc5898817d5d6bdf895c8bd2531d501847a016d1f",
+    "EVIDENCE.sha256.json": "6464e89c2519f5990590ca707cea5405bd2638a886ac687607166b82834315ea",
+    "IMPORTED_RESULT_PROVENANCE.json": "2741af300db8e7c3575c07809a64c46646442c7f3695437c947b26c26b04d823",
+    "ORIGINAL_UNRESOLVED_REVIEW.json": "04f5d8c8bbec14607a47d9d97de48c478deb7add1c1cdd0143dd7c80532f35ff"
+  },
+  "origin_pins": {
+    "state.json": "04372eb125c5506be8c228a7d33db51b707b95d4987a77e0ece516aef2c3de04",
+    "EVIDENCE.sha256.json": "d470fc3a4b446cfa7bd418dabce207a4b754f2e2ed01228930b743ca25a2a812",
+    "freeze/MAIN_QUALIFICATION.json": "68e2e0d838210318c6dc9db3790340fc5a06e90cd22ed7b770b63c3c2145ba85",
+    "freeze/FROZEN_PROTOCOL.json": "ae05bff101893b153112e0d0cf1eac3162da2b6d995765617b2429c78b7d5692",
+    "freeze/FREEZE_REPORT.json": "1e3567a290721104e2fbed7f32d1e9058b62fd024f7a606446f630a119cc4033"
+  },
+  "original_package_manifest_sha256": "a75dbd40b8d1bdd02e23cfb6e8848f95e8da3d93573b489fa5e913f820ae7549",
+  "new_jobs": 200,
+  "reference_full_M2_runs_reused": 100,
+  "selection": "All50 frozen physical instances x M1/M2 x 200/600ms; no score/activation selection",
+  "original_main_registered_jobs": 400,
+  "original_main_valid": 399,
+  "original_main_unresolved": 1,
+  "rec_ablation_archive_sha256": "6015de0973bd2d36bb2bddad545171afa6a918ff32769195fd5be31d4fe97a62",
+  "rec_ablation_pins": {
+    "EVIDENCE.sha256.json": "de60354505a7fb734aed2687ff63d5f59883c9d5d3a84b30ec5b64928794c135",
+    "state.json": "e1f8484b737ff247a4ddcf194c0713762cbef0ab2ac3292e9c380847aea053f6",
+    "summary.json": "0e6d34141fff39939c7b87f67062351b1b4e4f33ec2e2c85a6a19537470c429b",
+    "FULL_M2_REFERENCE_RESULTS.json": "7d2c7cd4fb835829a810abbbc8462c63ae89dae47b610b0c01c7a3494966b989"
+  },
+  "reference_M1_runs_reused": 100
+}

@@ -1,0 +1,37 @@
+{
+  "status": "DEPLOYMENT_IDENTITY_AND_STAGING_RECEIPT_ACCEPTED",
+  "archive": "D:\\项目\\丰田\\4090\\高风险\\trustrisk_existing_freeze_20261020_233110.tar.gz",
+  "bytes": 257970,
+  "sha256": "be3d86cbd6df7c7c24c330d6f86cd2fd50bb9ec3c2bdb473f044ade01afb74c2",
+  "gzip_crc_ok": true,
+  "files": 174,
+  "manifest_entries": 173,
+  "errors": [],
+  "source_files": 20,
+  "model_files": 2,
+  "four_methods": [
+    {
+      "method": "M0",
+      "staged_agent_sha256": "655cfde8a12fafc8cda30007c6b6e8f5f91319f187b118e53786299068def42e"
+    },
+    {
+      "method": "M1",
+      "staged_agent_sha256": "655cfde8a12fafc8cda30007c6b6e8f5f91319f187b118e53786299068def42e"
+    },
+    {
+      "method": "M2",
+      "staged_agent_sha256": "655cfde8a12fafc8cda30007c6b6e8f5f91319f187b118e53786299068def42e"
+    },
+    {
+      "method": "O_CV",
+      "staged_agent_sha256": "655cfde8a12fafc8cda30007c6b6e8f5f91319f187b118e53786299068def42e"
+    }
+  ],
+  "identity_check_closed": true,
+  "actual_CARLA_startup_tested": false,
+  "original_source_modified": false,
+  "formal_main_runs": 0,
+  "formal_recovery_runs": 0,
+  "planned_main_jobs_retained": 400,
+  "existing_case_identities_retained": 50
+}

@@ -1,0 +1,166 @@
+{
+  "revision": "p20",
+  "reason": "Model and certify exactly the final outer-applied command, including the existing strict small-brake deadband, throttle cut and state overrides, before actual .2s prefix and optional .4s ranking. Pin unchanged real outer execution source and log same-frame decision context. Retain all P19 joint-search/core/contact/road checks and engineering envelopes. Reuse the same verified per-frame map object for exact cache hits; no geometry/query/decision weakening.",
+  "cells": [
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ],
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ]
+  ],
+  "scope": "6 known instances / 7 predeclared conditions; development and regression, not independent new validation.",
+  "source_policy_count": 35,
+  "acceptance": {
+    "safety": "All seven fresh source-identical 35-source conditions must pass native task/evidence/BEV, collision and all recorded 50ms observed full BEV-body road grids, original prior-body tube and actual first-control-prefix coverage. Every selected/handoff action passes old two-second checks plus actual first0.2s command road/contact guards; actual F..F+3 controls bind prepared authority and physical response F+1..F+4 stays inside its previously fixed support envelope (1mm numeric tolerance). Actual NAV longitudinal domain is checked without replaying a stateful PID. Backup/emergency negative certificates remain honest diagnostics, never called guaranteed-safe. Initial tracking-margin recovery remains explicitly scoped as P17. The finite bank/support bound are engineering assumptions, not a dynamics guarantee. Selected road-continuation proof must independently reconstruct exact first.2 prefix plus declared hypothetical continuation; preview False fallback is explicit and does not replace any core gate.",
+    "efficiency": "All six paired completed-route total time must not exceed P12 205.50s; CUT should improve over P12 33.30s, and RTV should not regress from P12 34.95s. Also disclose per-case r19 differences; r19 CUT28.55/RTV32.60 are improvement goals, not fabricated success gates.",
+    "fallback": "P12 accepted archived milestone; never mix revisions."
+  },
+  "unchanged_core": "P18 actual first0.2s30banks+B.04, all original2s hypotheses/contact/4road/body compound, prepared returned control, actual50ms response, complete observed full BEV body and BEV alignment.",
+  "new_preview": "Only public-map future-road preference. No added actors or predictions, no additional tick, no temporary mutation of frozen policy. B(t) uses original .04 per .2s growth; .4 endpoint .08. Current core safety remains decisive; no preview-only emergency stop. The remote28m full-geometry diagnostic remains recorded; its former soft preference yields to the new actual-control road preview and original within-tier cost order. No two-second road gate is removed.",
+  "predecessor_rejection": {
+    "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/P19_REJECTED.json",
+    "reason": "Selected464 prepared/NAV brake0.011907624 was actually zeroed by the unchanged outer source; native/evidence fail, partial aborted. Never counted as complete."
+  },
+  "control_normalization": {
+    "contract": "pnp_final_command_normalization_v1",
+    "source_relative_path": "simulation/leaderboard/team_code/pnp_infer_action_e2e.py",
+    "source_sha256": "de1b2c313aceed81d4f2c0c1fd3994cbbba00539077776395191bfeb83878af8",
+    "brake_deadband": 0.05,
+    "throttle_cutoff": 0.1,
+    "strict": true
+  },
+  "development_findings": {
+    "status": "EXACT_SAVED_STATE_PRODUCTION_API_NOT_NATIVE_ACCEPTANCE",
+    "source": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/diagnostics/p20_selection_api_replay.json",
+      "sha256": "ed0f98b56bde133b6a3fcc030956db323098f9deed97d805163b6023973adc7c"
+    },
+    "selected": [
+      {
+        "step": 464,
+        "index": 21,
+        "shift": 0.0,
+        "cap": 1.499105184506126,
+        "control": {
+          "steer": 0.4511933657337392,
+          "throttle": 0.0,
+          "brake": 0.0
+        },
+        "raw": {
+          "steer": 0.4511933657337392,
+          "throttle": 0.0,
+          "brake": 0.011907624036163883
+        },
+        "context": {
+          "decision_active": true,
+          "control_mode": "recommended_trajectory",
+          "physical_execution": true
+        },
+        "attempts": 16,
+        "seconds": 43.44123379299708,
+        "core_pass": true,
+        "preview_pass": true
+      },
+      {
+        "step": 468,
+        "index": 46,
+        "shift": 0.0,
+        "cap": 1.4223615125759999,
+        "control": {
+          "steer": 0.3800423782704531,
+          "throttle": 0.0,
+          "brake": 0.0
+        },
+        "raw": {
+          "steer": 0.3800423782704531,
+          "throttle": 0.0,
+          "brake": 0.0
+        },
+        "context": {
+          "decision_active": true,
+          "control_mode": "recommended_trajectory",
+          "physical_execution": true
+        },
+        "attempts": 6,
+        "seconds": 19.032964963989798,
+        "core_pass": true,
+        "preview_pass": true
+      }
+    ],
+    "not_independent_validation": true
+  },
+  "predecessor_sources": [
+    {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/P19_REJECTED.json",
+      "sha256": "29773f99797fe22beb82e71748f712d00745ef4aace12a9cd141fb5184db125b"
+    },
+    {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/diagnostics/p19_step464_outer_normalization_root_cause.json",
+      "sha256": "419df8f41f8fd9fb9063aad8ff8a4df840adb4b7be71422cb6776e755a0a8023"
+    }
+  ],
+  "offline_fixture_scope": "The P20 selection diagnostic uses exact saved P18 observations/installed geometry and original candidate cost order. Since those observations have no world id, a stable synthetic offline world handle0 is used only for cache binding; it is not claimed as an original native world id. Fresh native testing required.",
+  "cache_equivalence": {
+    "source": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/diagnostics/p20_bound_map_cache_equivalence.json",
+      "sha256": "d65ac94d1bcd8b9f5c2a25d417d48b896afd72f30a5582609f0a9ee5dbef6f74"
+    },
+    "scope": "Controlled offline19-candidate replay of completed P19 step484. Vary only wrapper identity versus bound same-frame map. Exact models/81hulls/checked point sequences/classifications/failure points and outcomes match; actual cache/raw counts differ honestly. Frozen source plus intervention reproduces original per-candidate counts, not an observation of original native Python object ids.",
+    "candidate_count": 19,
+    "first41_repeated_raw_queries_old": 219848,
+    "first41_repeated_raw_queries_new": 0,
+    "total_raw_old": 368285,
+    "total_raw_new": 141580,
+    "offline_preview_old_s": 17.098,
+    "offline_preview_new_s": 11.731,
+    "no_native_wall_clock_realtime_claim": true
+  },
+  "independent_offline_selected_review": {
+    "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/diagnostics/p20_independent_selected_preview_rebuild.json",
+    "sha256": "d28eba219f3579343fced94d906d89c61ce0337c99e98be9a500a0b173b2f568",
+    "scope": "Both exact saved-state production API selected plans independently rebuilt (30branches .2/.4, first41, fixedB,81hulls/query/cachecontext) and allsamplepoints re-queried on local recordedOpenDRIVE+pinned resolver. 464 finalbrake0 fromraw.011907624 independentlybound. Offlinehandle0 only; not new native acceptance."
+  },
+  "checks_history": {
+    "failed_full_run": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/p20_final_checks_failed_01.log",
+      "sha256": "e4badf5809f60566d7bba8a9837c3a41706365ae5b591b8b08abaae6dbcf6c2b",
+      "tests": 474,
+      "seconds": 109.615,
+      "reason": "Old fixture changed top step16 but not nesteddecision.step12; new audit correctly rejected stalecontext. Only fixture nestedstep synchronized, no production or auditcondition change."
+    },
+    "after_fix_full_audit_tests": 140,
+    "after_fix_full_audit_seconds": 97.214
+  },
+  "final_checks": {
+    "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/p20_final_checks.log",
+    "sha256": "3e74ee3cc906100c5e55fa639f207686c155ea3c95a98b9aeb850e01b3e0e120",
+    "main_tests": 474,
+    "main_seconds": 105.244,
+    "report_tests": 11,
+    "report_seconds": 0.031,
+    "all_passed": true
+  }
+}

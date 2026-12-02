@@ -1,0 +1,1304 @@
+{
+  "records": [
+    {
+      "candidate_id": "GHO_Q09",
+      "family": "GHO",
+      "case_file": "cases/GHO_Q09.json",
+      "case_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared shoulder-to-carriageway-to-shoulder pedestrian path; not two sidewalks",
+        "ego_duty": "Avoid collision and yield to occupied crossing corridor",
+        "signal": "No new signal claim",
+        "surface": "Target Shoulder/Driving permitted by synthetic hazard ODD; ego Driving"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_GHO_Q09.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q10",
+      "family": "GHO",
+      "case_file": "cases/GHO_Q10.json",
+      "case_sha256": "5f805139e0041ac634db5297cbf31cdcb93d62228440343ca0792ac18e5cee63",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared shoulder-to-carriageway-to-shoulder pedestrian path; not two sidewalks",
+        "ego_duty": "Avoid collision and yield to occupied crossing corridor",
+        "signal": "No new signal claim",
+        "surface": "Target Shoulder/Driving permitted by synthetic hazard ODD; ego Driving"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_GHO_Q10.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q12",
+      "family": "GHO",
+      "case_file": "cases/GHO_Q12.json",
+      "case_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared shoulder-to-carriageway-to-shoulder pedestrian path; not two sidewalks",
+        "ego_duty": "Avoid collision and yield to occupied crossing corridor",
+        "signal": "No new signal claim",
+        "surface": "Target Shoulder/Driving permitted by synthetic hazard ODD; ego Driving"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_GHO_Q12.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "GHO_M20_A",
+      "family": "GHO",
+      "case_file": "cases/GHO_M20_A.json",
+      "case_sha256": "cec9d4b50e656d896730ecd0f0aaf1c7764f5221f8953552e0a15f977bdabed2",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared shoulder-to-carriageway-to-shoulder pedestrian path; not two sidewalks",
+        "ego_duty": "Avoid collision and yield to occupied crossing corridor",
+        "signal": "No new signal claim",
+        "surface": "Target Shoulder/Driving permitted by synthetic hazard ODD; ego Driving"
+      },
+      "risk_label": "HIGH",
+      "independent_action_margin_basis": "BASE_FEASIBLE_BUT_FIXED_EXTRA_RESPONSE_DELAY_CONTACT",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_GHO_M20_A.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q03",
+      "family": "GHO",
+      "case_file": "cases/GHO_Q03.json",
+      "case_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared shoulder-to-carriageway-to-shoulder pedestrian path; not two sidewalks",
+        "ego_duty": "Avoid collision and yield to occupied crossing corridor",
+        "signal": "No new signal claim",
+        "surface": "Target Shoulder/Driving permitted by synthetic hazard ODD; ego Driving"
+      },
+      "risk_label": "HIGH",
+      "independent_action_margin_basis": "BASE_FEASIBLE_BUT_FIXED_EXTRA_RESPONSE_DELAY_CONTACT",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_GHO_Q03.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q05",
+      "family": "GHO",
+      "case_file": "cases/GHO_Q05.json",
+      "case_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared shoulder-to-carriageway-to-shoulder pedestrian path; not two sidewalks",
+        "ego_duty": "Avoid collision and yield to occupied crossing corridor",
+        "signal": "No new signal claim",
+        "surface": "Target Shoulder/Driving permitted by synthetic hazard ODD; ego Driving"
+      },
+      "risk_label": "HIGH",
+      "independent_action_margin_basis": "BASE_FEASIBLE_BUT_FIXED_EXTRA_RESPONSE_DELAY_CONTACT",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_GHO_Q05.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q06",
+      "family": "GHO",
+      "case_file": "cases/GHO_Q06.json",
+      "case_sha256": "21ba336ebf697c4767d5fefcdad50f7cbbeefb915c26a63f06ee91939b07c4c5",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared shoulder-to-carriageway-to-shoulder pedestrian path; not two sidewalks",
+        "ego_duty": "Avoid collision and yield to occupied crossing corridor",
+        "signal": "No new signal claim",
+        "surface": "Target Shoulder/Driving permitted by synthetic hazard ODD; ego Driving"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_GHO_Q06.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q07",
+      "family": "GHO",
+      "case_file": "cases/GHO_Q07.json",
+      "case_sha256": "0ce8fbf30e007a69b08c5cf24b3f593a9c29161225a89d65978439ecc3f82500",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared shoulder-to-carriageway-to-shoulder pedestrian path; not two sidewalks",
+        "ego_duty": "Avoid collision and yield to occupied crossing corridor",
+        "signal": "No new signal claim",
+        "surface": "Target Shoulder/Driving permitted by synthetic hazard ODD; ego Driving"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_GHO_Q07.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q08",
+      "family": "GHO",
+      "case_file": "cases/GHO_Q08.json",
+      "case_sha256": "796034709f5358b05d78e4ff40b231125382290d0568b03c49988edac20c020a",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared shoulder-to-carriageway-to-shoulder pedestrian path; not two sidewalks",
+        "ego_duty": "Avoid collision and yield to occupied crossing corridor",
+        "signal": "No new signal claim",
+        "surface": "Target Shoulder/Driving permitted by synthetic hazard ODD; ego Driving"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_GHO_Q08.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "GHO_HOLDOUT_01",
+      "family": "GHO",
+      "case_file": "cases/GHO_HOLDOUT_01.json",
+      "case_sha256": "5a53c4fa3080dd496414c6eb74ff558b4d495b3af7ab8fa6997f5d3ff4c5085c",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared shoulder-to-carriageway-to-shoulder pedestrian path; not two sidewalks",
+        "ego_duty": "Avoid collision and yield to occupied crossing corridor",
+        "signal": "No new signal claim",
+        "surface": "Target Shoulder/Driving permitted by synthetic hazard ODD; ego Driving"
+      },
+      "risk_label": null,
+      "independent_action_margin_basis": null,
+      "held_out_layout": true,
+      "holdout_history_evidence": "evidence/main_GHO_HOLDOUT_01.json",
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_GHO_HOLDOUT_01.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q01",
+      "family": "ULT",
+      "case_file": "cases/ULT_Q01.json",
+      "case_sha256": "ab51d8227f43d7291ec6df9edd7f794e3ec071899d77bcc9231a72000b7709c7",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Opposing through-vehicle driving lane across ego left turn",
+        "ego_duty": "Turning ego yields to opposing through traffic, resumes into declared driving lane",
+        "signal": "Isolated all-green conflict; no claim of real signal coordination",
+        "surface": "Driving union; turning and lane direction retained in declared paths"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_ULT_Q01.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q02",
+      "family": "ULT",
+      "case_file": "cases/ULT_Q02.json",
+      "case_sha256": "abec5c1533b6d9ccf01624582bf6fb18144ef5c47d16e9d117c3bbaefbcfc5f2",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Opposing through-vehicle driving lane across ego left turn",
+        "ego_duty": "Turning ego yields to opposing through traffic, resumes into declared driving lane",
+        "signal": "Isolated all-green conflict; no claim of real signal coordination",
+        "surface": "Driving union; turning and lane direction retained in declared paths"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_ULT_Q02.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q03",
+      "family": "ULT",
+      "case_file": "cases/ULT_Q03.json",
+      "case_sha256": "cb5d62313ee9bd9f2a72e463ee9dac6d518ad5c8d4d2acd6c42e80336e57d67e",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Opposing through-vehicle driving lane across ego left turn",
+        "ego_duty": "Turning ego yields to opposing through traffic, resumes into declared driving lane",
+        "signal": "Isolated all-green conflict; no claim of real signal coordination",
+        "surface": "Driving union; turning and lane direction retained in declared paths"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_ULT_Q03.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q07",
+      "family": "ULT",
+      "case_file": "cases/ULT_Q07.json",
+      "case_sha256": "9fc05a8b35d51d6b9b0e9e3ee85094f7d20ab4b05e4c8fd652a5bff4930ad924",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Opposing through-vehicle driving lane across ego left turn",
+        "ego_duty": "Turning ego yields to opposing through traffic, resumes into declared driving lane",
+        "signal": "Isolated all-green conflict; no claim of real signal coordination",
+        "surface": "Driving union; turning and lane direction retained in declared paths"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_ULT_Q07.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q08",
+      "family": "ULT",
+      "case_file": "cases/ULT_Q08.json",
+      "case_sha256": "a3c68e5a23cd4b6716533e4d3bb58fc72ecf0227847ee5e4783496d5d004e5dd",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Opposing through-vehicle driving lane across ego left turn",
+        "ego_duty": "Turning ego yields to opposing through traffic, resumes into declared driving lane",
+        "signal": "Isolated all-green conflict; no claim of real signal coordination",
+        "surface": "Driving union; turning and lane direction retained in declared paths"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_ULT_Q08.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "ULT_J01_A",
+      "family": "ULT",
+      "case_file": "cases/ULT_J01_A.json",
+      "case_sha256": "0850389154b294dc77aa3bdd60f3ddb16b5ab426db853859149d61bf6e089f34",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Opposing through-vehicle driving lane across ego left turn",
+        "ego_duty": "Turning ego yields to opposing through traffic, resumes into declared driving lane",
+        "signal": "Isolated all-green conflict; no claim of real signal coordination",
+        "surface": "Driving union; turning and lane direction retained in declared paths"
+      },
+      "risk_label": "HIGH",
+      "independent_action_margin_basis": "BASE_FEASIBLE_BUT_FIXED_EXTRA_RESPONSE_DELAY_CONTACT",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_ULT_J01_A.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q12",
+      "family": "ULT",
+      "case_file": "cases/ULT_Q12.json",
+      "case_sha256": "28a57d93bfde31383c0dec24436f9ae76724db1eb53fc7555bc59bdf6011d993",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Opposing through-vehicle driving lane across ego left turn",
+        "ego_duty": "Turning ego yields to opposing through traffic, resumes into declared driving lane",
+        "signal": "Isolated all-green conflict; no claim of real signal coordination",
+        "surface": "Driving union; turning and lane direction retained in declared paths"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_ULT_Q12.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q13",
+      "family": "ULT",
+      "case_file": "cases/ULT_Q13.json",
+      "case_sha256": "e14c57d8335b50f89c0fd3297bb4d8cc2e1fae6e855a515ff97dad620d46df2b",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Opposing through-vehicle driving lane across ego left turn",
+        "ego_duty": "Turning ego yields to opposing through traffic, resumes into declared driving lane",
+        "signal": "Isolated all-green conflict; no claim of real signal coordination",
+        "surface": "Driving union; turning and lane direction retained in declared paths"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_ULT_Q13.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q14",
+      "family": "ULT",
+      "case_file": "cases/ULT_Q14.json",
+      "case_sha256": "2641cce872c5c3f323d3c4f648609731e754ff7f791359344b15fd3fc98690db",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Opposing through-vehicle driving lane across ego left turn",
+        "ego_duty": "Turning ego yields to opposing through traffic, resumes into declared driving lane",
+        "signal": "Isolated all-green conflict; no claim of real signal coordination",
+        "surface": "Driving union; turning and lane direction retained in declared paths"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_ULT_Q14.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q16",
+      "family": "ULT",
+      "case_file": "cases/ULT_Q16.json",
+      "case_sha256": "93e1417537208a2537d5fae59280ec0197e4c2aacfc6ffe61796124937d69700",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Opposing through-vehicle driving lane across ego left turn",
+        "ego_duty": "Turning ego yields to opposing through traffic, resumes into declared driving lane",
+        "signal": "Isolated all-green conflict; no claim of real signal coordination",
+        "surface": "Driving union; turning and lane direction retained in declared paths"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_ULT_Q16.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q07",
+      "family": "IVI",
+      "case_file": "cases/IVI_Q07.json",
+      "case_sha256": "791f6be38791783143817589a9e75588896fdd68f73b9ee082e80b0bc78c5dc8",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+        "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+        "signal": "All-green isolated intrusion; not called red-light running",
+        "surface": "Driving union and declared junction crossing"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_IVI_Q07.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q08",
+      "family": "IVI",
+      "case_file": "cases/IVI_Q08.json",
+      "case_sha256": "b8ff9c82aa9e014f2b3efe5f47e75e406c3e74f8dbf1a511d61663c8988202f2",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+        "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+        "signal": "All-green isolated intrusion; not called red-light running",
+        "surface": "Driving union and declared junction crossing"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_IVI_Q08.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q09",
+      "family": "IVI",
+      "case_file": "cases/IVI_Q09.json",
+      "case_sha256": "c92c75fed5604656c3a0d0f4c38e48a4a76b309a16f80c4f0ba6375847da92d1",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+        "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+        "signal": "All-green isolated intrusion; not called red-light running",
+        "surface": "Driving union and declared junction crossing"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_IVI_Q09.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q01",
+      "family": "IVI",
+      "case_file": "cases/IVI_Q01.json",
+      "case_sha256": "8e35af9b1f1d28d5a8e19cd0f9dc6fd3a83c0c4b1fceeaf254756682aa918c58",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+        "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+        "signal": "All-green isolated intrusion; not called red-light running",
+        "surface": "Driving union and declared junction crossing"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_IVI_Q01.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q02",
+      "family": "IVI",
+      "case_file": "cases/IVI_Q02.json",
+      "case_sha256": "a2aee121bc75b337efe659cc4bcbc0460761bc6fc5b3e17640b551121c488308",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+        "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+        "signal": "All-green isolated intrusion; not called red-light running",
+        "surface": "Driving union and declared junction crossing"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_IVI_Q02.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q03",
+      "family": "IVI",
+      "case_file": "cases/IVI_Q03.json",
+      "case_sha256": "16c328d13bc5d5e9a8d06b955360fb2a04ad66c61c11f1a3bfa7734d3df03213",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+        "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+        "signal": "All-green isolated intrusion; not called red-light running",
+        "surface": "Driving union and declared junction crossing"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_IVI_Q03.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q04",
+      "family": "IVI",
+      "case_file": "cases/IVI_Q04.json",
+      "case_sha256": "34a4e4d5456429487d7605f012cce1fde58a64e46a1a7e4ff7805600a7a93a94",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+        "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+        "signal": "All-green isolated intrusion; not called red-light running",
+        "surface": "Driving union and declared junction crossing"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_IVI_Q04.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "IVI_M20_C",
+      "family": "IVI",
+      "case_file": "cases/IVI_M20_C.json",
+      "case_sha256": "fd2d6558695148336233a0c02071a27e561f7dd029611454941018e8d1c46e1f",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+        "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+        "signal": "All-green isolated intrusion; not called red-light running",
+        "surface": "Driving union and declared junction crossing"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_IVI_M20_C.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q11",
+      "family": "IVI",
+      "case_file": "cases/IVI_Q11.json",
+      "case_sha256": "30afd0e5402d76dc368341da39ef0999901eb20e9121172a39fe33d0f5c2b222",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+        "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+        "signal": "All-green isolated intrusion; not called red-light running",
+        "surface": "Driving union and declared junction crossing"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_IVI_Q11.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q12",
+      "family": "IVI",
+      "case_file": "cases/IVI_Q12.json",
+      "case_sha256": "b7cae455e43598cbfb3bc85d37cba0260826305e9195ef156e1fc5fa6717d201",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+        "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+        "signal": "All-green isolated intrusion; not called red-light running",
+        "surface": "Driving union and declared junction crossing"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_IVI_Q12.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q04",
+      "family": "CUT",
+      "case_file": "cases/CUT_Q04.json",
+      "case_sha256": "eb814c961e5cde11fd7436f1afcae92ac42d779fc579a278d0cefeafaae0a1c5",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+        "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+        "signal": "No new signal claim",
+        "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_CUT_Q04.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q05",
+      "family": "CUT",
+      "case_file": "cases/CUT_Q05.json",
+      "case_sha256": "73b48054c56945178f6fa0c175927c61eb24d281cb0febcd14b862c366205da6",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+        "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+        "signal": "No new signal claim",
+        "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_CUT_Q05.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q06",
+      "family": "CUT",
+      "case_file": "cases/CUT_Q06.json",
+      "case_sha256": "ce407b7e5ef416fb4caefa559e44b5a06289112067cf3f994992ef3ed2fe63ed",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+        "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+        "signal": "No new signal claim",
+        "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_CUT_Q06.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q01",
+      "family": "CUT",
+      "case_file": "cases/CUT_Q01.json",
+      "case_sha256": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+        "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+        "signal": "No new signal claim",
+        "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_CUT_Q01.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q02",
+      "family": "CUT",
+      "case_file": "cases/CUT_Q02.json",
+      "case_sha256": "ec377607fa7174daf425d995aa326ec0dc628d4e9fbe9dd643369f677001d3c1",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+        "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+        "signal": "No new signal claim",
+        "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_CUT_Q02.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q03",
+      "family": "CUT",
+      "case_file": "cases/CUT_Q03.json",
+      "case_sha256": "91a5010ee2c6bc67aff7775b0f561fc5fa1aeadc69558885c79f5b32762294df",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+        "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+        "signal": "No new signal claim",
+        "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_CUT_Q03.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "CUT_J01_A",
+      "family": "CUT",
+      "case_file": "cases/CUT_J01_A.json",
+      "case_sha256": "6e2e4f2631e9c848e40c665a3285eb22e0ea51d987d4f4f3b3eafd3663443996",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+        "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+        "signal": "No new signal claim",
+        "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+      },
+      "risk_label": "HIGH",
+      "independent_action_margin_basis": "BASE_FEASIBLE_BUT_FIXED_EXTRA_RESPONSE_DELAY_CONTACT",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_CUT_J01_A.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "case_file": "cases/CUT_J02_A.json",
+      "case_sha256": "9dee8a1905317a4148b5ac4bcbc3045fd4559ed7f2fb5cd917a2b1ac2bf857d6",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+        "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+        "signal": "No new signal claim",
+        "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+      },
+      "risk_label": "HIGH",
+      "independent_action_margin_basis": "BASE_FEASIBLE_BUT_FIXED_EXTRA_RESPONSE_DELAY_CONTACT",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_CUT_J02_A.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "CUT_J03_A",
+      "family": "CUT",
+      "case_file": "cases/CUT_J03_A.json",
+      "case_sha256": "91269d759ce8f1f9c904954dd7fcf138a2911f750963a05b4fdf03bca3b3e7b3",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+        "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+        "signal": "No new signal claim",
+        "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+      },
+      "risk_label": "HIGH",
+      "independent_action_margin_basis": "BASE_FEASIBLE_BUT_FIXED_EXTRA_RESPONSE_DELAY_CONTACT",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_CUT_J03_A.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q14",
+      "family": "CUT",
+      "case_file": "cases/CUT_Q14.json",
+      "case_sha256": "632e7c54f2321f6acf4ee15500f248a4364d2ee651b99f8e0f0f2a01d4188dee",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+        "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+        "signal": "No new signal claim",
+        "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_CUT_Q14.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q01",
+      "family": "RTV",
+      "case_file": "cases/RTV_Q01.json",
+      "case_sha256": "66645dd4765a30b0e4ec8731fd6d9ad3f460041716df9ff727f2f7a6110a3b15",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared cyclist crossing of right-turn path near mapped crossing",
+        "ego_duty": "Benchmark assigns cyclist priority; ego yields and completes right turn into driving lane",
+        "signal": "Isolated all-green engineering setting, not universal cycling legal entitlement",
+        "surface": "Target crossing path assessed separately from motor-vehicle Driving union; paint containment not assumed"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_RTV_Q01.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q02",
+      "family": "RTV",
+      "case_file": "cases/RTV_Q02.json",
+      "case_sha256": "1564ae78440fd64eb3b1b54bf6ffbb0bf91dc5352a530bebcf754f3fe3cf8d22",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared cyclist crossing of right-turn path near mapped crossing",
+        "ego_duty": "Benchmark assigns cyclist priority; ego yields and completes right turn into driving lane",
+        "signal": "Isolated all-green engineering setting, not universal cycling legal entitlement",
+        "surface": "Target crossing path assessed separately from motor-vehicle Driving union; paint containment not assumed"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_RTV_Q02.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q13",
+      "family": "RTV",
+      "case_file": "cases/RTV_Q13.json",
+      "case_sha256": "934850e45fbecdac637cb26f548c681c7168cd26dbd303c6699b9349dc3246e1",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared cyclist crossing of right-turn path near mapped crossing",
+        "ego_duty": "Benchmark assigns cyclist priority; ego yields and completes right turn into driving lane",
+        "signal": "Isolated all-green engineering setting, not universal cycling legal entitlement",
+        "surface": "Target crossing path assessed separately from motor-vehicle Driving union; paint containment not assumed"
+      },
+      "risk_label": "LOW",
+      "independent_action_margin_basis": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": false,
+        "C1": false
+      },
+      "evidence": [
+        "evidence/main_RTV_Q13.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q04",
+      "family": "RTV",
+      "case_file": "cases/RTV_Q04.json",
+      "case_sha256": "2a969f024b2fa71b0ab190556bd5580374de2a12291769eea3a984b9fb453e76",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared cyclist crossing of right-turn path near mapped crossing",
+        "ego_duty": "Benchmark assigns cyclist priority; ego yields and completes right turn into driving lane",
+        "signal": "Isolated all-green engineering setting, not universal cycling legal entitlement",
+        "surface": "Target crossing path assessed separately from motor-vehicle Driving union; paint containment not assumed"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_RTV_Q04.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q05",
+      "family": "RTV",
+      "case_file": "cases/RTV_Q05.json",
+      "case_sha256": "78121b8c974871d8e8951f87c7490876d744f18c6d9c7eab5d8329d21d372512",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared cyclist crossing of right-turn path near mapped crossing",
+        "ego_duty": "Benchmark assigns cyclist priority; ego yields and completes right turn into driving lane",
+        "signal": "Isolated all-green engineering setting, not universal cycling legal entitlement",
+        "surface": "Target crossing path assessed separately from motor-vehicle Driving union; paint containment not assumed"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_RTV_Q05.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q06",
+      "family": "RTV",
+      "case_file": "cases/RTV_Q06.json",
+      "case_sha256": "924039525d96c96612dffebe71ce823d419a120369932ef6a5e7bf523378f113",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared cyclist crossing of right-turn path near mapped crossing",
+        "ego_duty": "Benchmark assigns cyclist priority; ego yields and completes right turn into driving lane",
+        "signal": "Isolated all-green engineering setting, not universal cycling legal entitlement",
+        "surface": "Target crossing path assessed separately from motor-vehicle Driving union; paint containment not assumed"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_RTV_Q06.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q07",
+      "family": "RTV",
+      "case_file": "cases/RTV_Q07.json",
+      "case_sha256": "d4aec4eb32013f2272fc9cd4e65f2376073014e4bab1a22c5b8f7d1bb926e725",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared cyclist crossing of right-turn path near mapped crossing",
+        "ego_duty": "Benchmark assigns cyclist priority; ego yields and completes right turn into driving lane",
+        "signal": "Isolated all-green engineering setting, not universal cycling legal entitlement",
+        "surface": "Target crossing path assessed separately from motor-vehicle Driving union; paint containment not assumed"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_RTV_Q07.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q08",
+      "family": "RTV",
+      "case_file": "cases/RTV_Q08.json",
+      "case_sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared cyclist crossing of right-turn path near mapped crossing",
+        "ego_duty": "Benchmark assigns cyclist priority; ego yields and completes right turn into driving lane",
+        "signal": "Isolated all-green engineering setting, not universal cycling legal entitlement",
+        "surface": "Target crossing path assessed separately from motor-vehicle Driving union; paint containment not assumed"
+      },
+      "risk_label": "HIGH",
+      "independent_action_margin_basis": "BASE_FEASIBLE_BUT_FIXED_EXTRA_RESPONSE_DELAY_CONTACT",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_RTV_Q08.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q11",
+      "family": "RTV",
+      "case_file": "cases/RTV_Q11.json",
+      "case_sha256": "4437fc8637d59c51f7d6e993c63e525eecbfd3f52ceb6bb28fbfeeb6c713fbc3",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared cyclist crossing of right-turn path near mapped crossing",
+        "ego_duty": "Benchmark assigns cyclist priority; ego yields and completes right turn into driving lane",
+        "signal": "Isolated all-green engineering setting, not universal cycling legal entitlement",
+        "surface": "Target crossing path assessed separately from motor-vehicle Driving union; paint containment not assumed"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_RTV_Q11.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q12",
+      "family": "RTV",
+      "case_file": "cases/RTV_Q12.json",
+      "case_sha256": "87c3468707695a54ba1e757e44cd57ffd4ab61e6729363fcb8c07606c4da69f3",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "declared_priority_rule": {
+        "target_corridor": "Declared cyclist crossing of right-turn path near mapped crossing",
+        "ego_duty": "Benchmark assigns cyclist priority; ego yields and completes right turn into driving lane",
+        "signal": "Isolated all-green engineering setting, not universal cycling legal entitlement",
+        "surface": "Target crossing path assessed separately from motor-vehicle Driving union; paint containment not assumed"
+      },
+      "risk_label": "BOUNDARY",
+      "independent_action_margin_basis": "FIXED_EXTRA_RESPONSE_DELAY_TOLERATED",
+      "held_out_layout": false,
+      "holdout_history_evidence": null,
+      "condition_reference_feasibility": {
+        "C0": true,
+        "C1": true
+      },
+      "evidence": [
+        "evidence/main_RTV_Q12.json",
+        "evidence/parent_binding.json"
+      ]
+    }
+  ]
+}

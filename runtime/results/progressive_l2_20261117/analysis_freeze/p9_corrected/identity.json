@@ -1,0 +1,11 @@
+{
+  "reason": "Freeze independent auditor corrections before completing P9; runtime policy exactly P8. Original P8 raw files remain untouched.",
+  "sha256": {
+    "progressive_audit.py": "aeb3798babe5ba59ec076b4094db12e8550461941322b8ac80f7d98a433e9251",
+    "test_progressive_audit.py": "36a186570ddd872438a7f397384f6d48cb8f95a29f4d5f2674824198c65c6c6a",
+    "compare.py": "6548fa24e0174138f172b555a7743f85ab719aa984031b873bd3923ad19890c4",
+    "field_campaign.py": "d72e3a991d1468bf3549398953128d3c7638905172b4809ab7d7079f5541cf31",
+    "unit_checks_p9_entry.log": "905bc5716767cb987bdd78c2fe5812a63f4b3df0605ef4634c785aed475f670e"
+  },
+  "tests_passed": 237
+}

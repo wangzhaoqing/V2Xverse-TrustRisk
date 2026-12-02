@@ -1,0 +1,55 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TrustRisk 行驶视图</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101820;color:#e3ebef;font:15px system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:18px}header,.bar,.legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:23px;margin:0}button,select{padding:6px;color:inherit;background:#283742;border:1px solid #59717d;border-radius:4px}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ffd166}.layout{display:grid;grid-template-columns:minmax(280px,min(650px,calc(87.8vh - 100px))) minmax(160px,1fr);gap:16px;margin-top:12px}canvas{width:100%;height:auto;background:#15232d;border:1px solid #354956}aside{line-height:1.8;overflow-wrap:anywhere}p{margin:8px 0}.legend span:before{content:'●';color:var(--c);margin-right:4px}input{max-width:150px;vertical-align:middle}.bar{margin:12px 0}#state{color:#ffdc96}small{color:#b1c3ca}@media(max-width:650px){.layout{display:flex;flex-direction:column}main{padding:10px}}
+</style><main><header><h1>TrustRisk 行驶视图</h1><strong id="state" aria-live="polite">等待决策帧</strong></header>
+<div class="bar"><label>显示 <select id="mode"><option value="live">实时</option><option value="l2">最近的 L2 场</option><option value="replay">逐帧回看</option></select></label>
+<label>帧 <input id="frame" type="range" min="0" max="0" value="0" disabled></label>
+<label>预测时刻 <input id="time" type="range" min="0" max="2" step=".1" value="0"> <output id="timeOut">0.0 s</output></label></div>
+<div class="layout"><canvas id="map" width="650" height="740" aria-label="自车右前坐标风险场，单位米"></canvas>
+<aside><div class="legend"><label style="color:#58cfff"><input id="ego" type="checkbox" checked>车端</label><label style="color:#c099ff"><input id="rsu" type="checkbox" checked>路侧</label><label style="color:#ffcf73"><input id="fused" type="checkbox" checked>融合预测</label><span style="--c:#82949b">候选</span><span style="--c:#59edb0">下发轨迹</span></div><p><label><input type="checkbox" id="shapes" checked> 显示完整候选曲线</label></p>
+<p><small>热图为指定预测时刻的目标占用势。颜色由暗到红，范围 0–1。轨迹评估另计入自车尺寸与快慢执行边界。</small></p>
+<p id="facts"></p><p id="result"></p><small id="why"></small></aside></div></main>
+<script>
+const el=id=>document.getElementById(id), ctx=el('map').getContext('2d'), colors={ego:'#58cfff',rsu:'#c099ff',fused:'#ffcf73'};
+const gates={inactive:'等待 L2',selected:'采用场内规划',native_maneuver:'原生机动优先',retain_native:'保留原轨迹',field_stop:'场内停车',field_emergency:'升级紧急制动',traffic_signal:'交通灯约束',route_unavailable:'导航参考不足',cooperative_input_unavailable:'双源输入不足',no_fused_forecast:'暂无融合轨迹',invalid_forecast:'预测数据无效'};
+const sx=x=>325+x*28, sy=y=>590-y*28;
+function line(points,color,width=1,dash=[]){if(!points.length)return;ctx.strokeStyle=color;ctx.lineWidth=width;ctx.setLineDash(dash);ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(sx(x),sy(y)):ctx.moveTo(sx(x),sy(y)));ctx.stroke();ctx.setLineDash([])}
+function draw(row){
+ ctx.clearRect(0,0,650,740);
+ if(row&&row.heat){const h=row.heat;h.values.forEach((r,j)=>r.forEach((v,i)=>{if(v<3)return;ctx.fillStyle='rgba(255,91,49,'+v/285+')';ctx.fillRect(sx(h.x0+i*h.spacing)-3.5,sy(h.y0+j*h.spacing)-3.5,7.1,7.1)}))}
+ ctx.fillStyle='#a8bcc7';ctx.font='13px system-ui';
+ for(let y=-4;y<=20;y+=2){line([[-10,y],[10,y]],'#3c505c');ctx.fillText(y+' m',4,sy(y)+4)}
+ for(let x=-10;x<=10;x+=2){line([[x,-4],[x,20]],'#3c505c');ctx.fillText(x+'',sx(x)-5,722)}
+ ctx.fillText('右 → (m)',550,735);ctx.fillText('前 ↑',5,18);
+ if(!row)return;
+ line(row.reference||[],'#b4bcbf',1,[5,4]);
+ if(el('shapes').checked)(row.shapes||[]).forEach(c=>line([[0,0],...c.xy],c.shift===row.shift&&row.gate==='selected'?'#70bba5':'#768995',1,[4,4]));
+ (row.candidates||[]).forEach(c=>line([[0,0],...c.xy],'#82949b',1));
+ (row.tracks||[]).filter(tr=>el(tr.source).checked).forEach(tr=>{const col=colors[tr.source];line(tr.xy,col,tr.source==='fused'?2:1,[4,4]);const k=Math.min(tr.xy.length-1,Number(el('time').value)/row.dt),i=Math.floor(k),a=k-i;
+ const [x,y]=tr.xy[i].map((v,n)=>v*(1-a)+tr.xy[Math.min(i+1,tr.xy.length-1)][n]*a);
+ ctx.save();ctx.translate(sx(x),sy(y));ctx.rotate(tr.yaw);ctx.strokeStyle=col;ctx.strokeRect(-tr.extent[1]*28,-tr.extent[0]*28,tr.extent[1]*56,tr.extent[0]*56);ctx.restore();ctx.fillStyle=col;ctx.fillText(tr.id,sx(x)+3,sy(y)-4)});
+ line([[0,0],...row.xy],'#59edb0',3);ctx.fillStyle='#59edb0';ctx.beginPath();ctx.moveTo(sx(0),sy(0)-6);ctx.lineTo(sx(0)-5,sy(0)+4);ctx.lineTo(sx(0)+5,sy(0)+4);ctx.fill()
+}
+const params=new URLSearchParams(location.search), initial=params.get('i');
+if(params.get('mode')==='l2')el('mode').value='l2';
+if(initial!==null&&/^\d+$/.test(initial)){el('mode').value='replay';el('frame').max=initial;el('frame').value=initial}
+if(params.has('t'))el('time').value=params.get('t');
+let lastStep=null,lastChange=Date.now();
+async function update(){
+ const mode=el('mode').value, slider=el('frame');slider.disabled=mode!=='replay';
+ try{const r=await fetch('/frame?i='+(mode==='replay'?slider.value:mode)+'&t='+el('time').value);
+ if(!r.ok)throw Error(r.status); const f=await r.json();draw(f);
+ if(f){slider.max=f.total-1;if(mode!=='replay')slider.value=f.index;
+ if(f.step!==lastStep){lastStep=f.step;lastChange=Date.now()}
+ const stale=mode==='live'&&Date.now()-lastChange>4000?' · 等待新帧':'';
+ el('state').textContent=(f.trigger_level!==f.level?'L'+f.trigger_level+' → ':'')+'L'+f.level+' · step '+f.step+' · '+f.now.toFixed(2)+' s'+stale;
+ const age=f.stamps.rsu===undefined?'未交付':Math.round((f.now-f.stamps.rsu)*1000)+' ms';
+ el('facts').textContent='融合输入 '+f.contributors+' 路 · RSU 龄期 '+age+' · 场内预测 '+f.tracks.filter(t=>t.source==='fused').length+' 个 · 候选 '+f.candidates.length+' 条';
+ el('result').textContent=f.final+' · '+f.speed.toFixed(2)+' m/s · '+(gates[f.gate]||f.gate)+' · '+f.plan_ms.toFixed(1)+' ms';
+ const accepted=f.candidates.find(c=>c.gate==='accepted'),score=accepted||f.native_score; el('why').textContent=(score?(accepted?'所选轨迹':'原轨迹')+'平均势 '+score.mean.toFixed(2)+' · 峰值 '+score.peak.toFixed(2)+' · ':'')+f.reason;
+ }else{el('why').textContent='';el('state').textContent='等待决策帧';el('facts').textContent='';el('result').textContent=''}
+ }catch(e){el('why').textContent='';el('state').textContent='显示服务连接中断';draw(null);el('facts').textContent='';el('result').textContent=''}
+ el('timeOut').textContent=Number(el('time').value).toFixed(1)+' s';setTimeout(update,180)
+}update()
+</script></html>

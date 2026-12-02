@@ -1,0 +1,380 @@
+[
+  {
+    "interaction": "DynamicObjectCrossing / Scenario3",
+    "route_id": "20",
+    "family": "Scenario3",
+    "condition": "C0",
+    "approach_m": 12.200007140636444,
+    "after_m": 40.069996654987335,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario3_DynamicObjectCrossing/route.xml": "afa24e5ca9873f7825edc98a5cfb484c3843dbcb64c71ae6158da1c93cc2a4e0",
+      "complete_routes_open_crossing/Scenario3_DynamicObjectCrossing/scenarios.json": "6647f67dc93d188b5c091c2a489f03a372b44ca72e10b0e53c95b590c3a67a94",
+      "complete_routes_open_crossing/Scenario3_DynamicObjectCrossing/scenario.yaml": "b7dc838637ddefca7c9438467061314f39773cef7da7ec15a7a709d16eed5f14"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario3_DynamicObjectCrossing/scenario.yaml",
+    "kind": "DynamicObjectCrossing",
+    "case": "Scenario3_DynamicObjectCrossing",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "ConstructionSetupCrossing / Scenario3",
+    "route_id": "111",
+    "family": "Scenario3",
+    "condition": "C0",
+    "approach_m": 13.000003814697266,
+    "after_m": 36.9999942779541,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario3_ConstructionSetupCrossing/route.xml": "6d91243977b849522845f7eb26e981298af3d81d79cca92b06d55635d20cf95d",
+      "complete_routes_open_crossing/Scenario3_ConstructionSetupCrossing/scenarios.json": "d90af9e13086bf96f4f144feb7ad821ea761adb22ce271ec2a1a14c1e962785f",
+      "complete_routes_open_crossing/Scenario3_ConstructionSetupCrossing/scenario.yaml": "fe262da860f894a9d36a2d179fb666ab5d27f19a8ebce33ec76489324ad82673"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario3_ConstructionSetupCrossing/scenario.yaml",
+    "kind": "ConstructionSetupCrossing",
+    "case": "Scenario3_ConstructionSetupCrossing",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "ChangeLane / Scenario2",
+    "route_id": "306",
+    "family": "Scenario2",
+    "condition": "C0",
+    "approach_m": 30.513534545898438,
+    "after_m": 47.00000673532486,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario2_ChangeLane/route.xml": "e57755214f73cf67da0d34b06f9dc73259a23139c8653ffbece9c481fe8e196e",
+      "complete_routes_open_crossing/Scenario2_ChangeLane/scenarios.json": "a8c9702542e93a5d5455cc77158b7621ab64512fb3661651d8f9a1f43ec4e2bd",
+      "complete_routes_open_crossing/Scenario2_ChangeLane/scenario.yaml": "4874272f172285c29c8e6fa495c0e8dcb0bb10a99a4a3a88c9b3a69dfe9d9317"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario2_ChangeLane/scenario.yaml",
+    "kind": "ChangeLane",
+    "case": "Scenario2_ChangeLane",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "CutIn / Scenario2",
+    "route_id": "305",
+    "family": "Scenario2",
+    "condition": "C0",
+    "approach_m": 30.513534545898438,
+    "after_m": 47.00000673532486,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario2_CutIn/route.xml": "cf50f6406b4f9350ce98a043f4cbb6402cca611d8fd8ed5299da98a18011ca41",
+      "complete_routes_open_crossing/Scenario2_CutIn/scenarios.json": "a8c9702542e93a5d5455cc77158b7621ab64512fb3661651d8f9a1f43ec4e2bd",
+      "complete_routes_open_crossing/Scenario2_CutIn/scenario.yaml": "cf93a7cc5a579e524ce7890927f0d821df79fe543ae0824c4b7003ea09342a7e"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario2_CutIn/scenario.yaml",
+    "kind": "CutIn",
+    "case": "Scenario2_CutIn",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "FollowLeadingVehicle / Scenario2",
+    "route_id": "319",
+    "family": "Scenario2",
+    "condition": "C0",
+    "approach_m": 26.29551190137863,
+    "after_m": 46.63055193424225,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario2_FollowLeadingVehicle/route.xml": "b2908581a5322f1edce36851fd9431c75a8651579ecd55723b415f8a251af63b",
+      "complete_routes_open_crossing/Scenario2_FollowLeadingVehicle/scenarios.json": "92d64cb437f85ec568b82673d201729f6ab9cce74642e692e57faf17f1c34179",
+      "complete_routes_open_crossing/Scenario2_FollowLeadingVehicle/scenario.yaml": "24803c50381a234c142a49d7ede7d623f959e5c32804578f552a62f6bd586cb8"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario2_FollowLeadingVehicle/scenario.yaml",
+    "kind": "FollowLeadingVehicle",
+    "case": "Scenario2_FollowLeadingVehicle",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "FollowLeadingVehicleWithObstacle / Scenario2",
+    "route_id": "328",
+    "family": "Scenario2",
+    "condition": "C0",
+    "approach_m": 29.999993085861206,
+    "after_m": 46.2000167965889,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario2_FollowLeadingVehicleWithObstacle/route.xml": "8b7790e8e7f8f88a65189f67982daf19660a7995471b8f90f6dfdbfdbd5326ba",
+      "complete_routes_open_crossing/Scenario2_FollowLeadingVehicleWithObstacle/scenarios.json": "f6bfa3e7e62af1eba9c2694f3e3259ee921c9ad4f33f657cc49741f085ac991d",
+      "complete_routes_open_crossing/Scenario2_FollowLeadingVehicleWithObstacle/scenario.yaml": "cb9a8b57d74dc99d218386494ca268a97c85d242bff0f3185d68c70143ee8445"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario2_FollowLeadingVehicleWithObstacle/scenario.yaml",
+    "kind": "FollowLeadingVehicleWithObstacle",
+    "case": "Scenario2_FollowLeadingVehicleWithObstacle",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "HighRiskForcedCutIn / Scenario1",
+    "route_id": "305",
+    "family": "Scenario1",
+    "condition": "C0",
+    "approach_m": 40.11302274465561,
+    "after_m": 30.070009469985962,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario1_HighRiskForcedCutIn/route.xml": "cf50f6406b4f9350ce98a043f4cbb6402cca611d8fd8ed5299da98a18011ca41",
+      "complete_routes_open_crossing/Scenario1_HighRiskForcedCutIn/scenarios.json": "ff69174bc3747961355d29a8cc8c08a98111a7b4a187cf47e1b17d6978562d6e",
+      "complete_routes_open_crossing/Scenario1_HighRiskForcedCutIn/scenario.yaml": "9cf670c553625983aea3c3a2334e7743ded115e4e1cdbb28257f079ae9222c79"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario1_HighRiskForcedCutIn/scenario.yaml",
+    "kind": "HighRiskForcedCutIn",
+    "case": "Scenario1_HighRiskForcedCutIn",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "HighRiskIllegalJunctionIntrusion / Scenario7",
+    "route_id": "100",
+    "family": "Scenario7",
+    "condition": "C0",
+    "approach_m": 44.84636753797531,
+    "after_m": 19.464534878730774,
+    "clipped": false,
+    "files": {
+      "complete_routes_open_crossing/Scenario7_HighRiskIllegalJunctionIntrusion/route.xml": "33782cd67f5e424da7cd7ceeec5a794f2ce121d6d1b6632c03e12163e207c283",
+      "complete_routes_open_crossing/Scenario7_HighRiskIllegalJunctionIntrusion/scenarios.json": "22ec66f7fe4379e17f00b38578b749108fc53aabb96d14e20ac1ed1a26f6d337",
+      "complete_routes_open_crossing/Scenario7_HighRiskIllegalJunctionIntrusion/scenario.yaml": "168282586885a1f88798af29778fa2e4f63ae166c74852040289058125fb4a05"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario7_HighRiskIllegalJunctionIntrusion/scenario.yaml",
+    "kind": "HighRiskIllegalJunctionIntrusion",
+    "case": "Scenario7_HighRiskIllegalJunctionIntrusion",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "HighRiskUnprotectedLeftTurn / Scenario8",
+    "route_id": "31",
+    "family": "Scenario8",
+    "condition": "C0",
+    "approach_m": 15.895120620727539,
+    "after_m": 99.93679976463318,
+    "clipped": false,
+    "files": {
+      "complete_routes_open_crossing/Scenario8_HighRiskUnprotectedLeftTurn/route.xml": "867eb42ca7ddcdb9c6a72fb9b112b13970c650c9a7c2258ada82cad767069b43",
+      "complete_routes_open_crossing/Scenario8_HighRiskUnprotectedLeftTurn/scenarios.json": "22edc4fa4a216b7bb01a9706f8318b3213e97fdbaad52b596f09f4cefbb2e138",
+      "complete_routes_open_crossing/Scenario8_HighRiskUnprotectedLeftTurn/scenario.yaml": "10a201c985dc805d88094167c2ff5b7ff5589d93d02c57656938ead32d5ac20b"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario8_HighRiskUnprotectedLeftTurn/scenario.yaml",
+    "kind": "HighRiskUnprotectedLeftTurn",
+    "case": "Scenario8_HighRiskUnprotectedLeftTurn",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "ManeuverOppositeDirection / Scenario6",
+    "route_id": "113",
+    "family": "Scenario6",
+    "condition": "C0",
+    "approach_m": 26.999998092651367,
+    "after_m": 19.999996185302734,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario6_ManeuverOppositeDirection/route.xml": "374bb6fdcd11f326b2082cb42580e83fb0145246d1d70c1d4ba6a674c3c9ff81",
+      "complete_routes_open_crossing/Scenario6_ManeuverOppositeDirection/scenarios.json": "865ba840693d70499c628b530ad523f51a0b3b9bb7dd8af70c88ada74d6b8396",
+      "complete_routes_open_crossing/Scenario6_ManeuverOppositeDirection/scenario.yaml": "767cae36eaaf284f663916aa9cf0a6f2a7dc1d96a6b6c1c6de039cf07307f977"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario6_ManeuverOppositeDirection/scenario.yaml",
+    "kind": "ManeuverOppositeDirection",
+    "case": "Scenario6_ManeuverOppositeDirection",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "NoSignalJunctionCrossing / Scenario10",
+    "route_id": "140",
+    "family": "Scenario10",
+    "condition": "C0",
+    "approach_m": 29.920002102851868,
+    "after_m": 31.99999237060547,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario10_NoSignalJunctionCrossing/route.xml": "db364f50d3e35736c9282ea6a29f8e64bec87076e1caeef5bf743fc7fcc498fe",
+      "complete_routes_open_crossing/Scenario10_NoSignalJunctionCrossing/scenarios.json": "3dd70524df5d01d5569ba9c165bc0cc542ea0e83754913e19cc6809888d43fd5",
+      "complete_routes_open_crossing/Scenario10_NoSignalJunctionCrossing/scenario.yaml": "acf3667d0b01f877064ec2518c2ccb2b6d89d67411c1dc406121798577b86dc0"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario10_NoSignalJunctionCrossing/scenario.yaml",
+    "kind": "NoSignalJunctionCrossing",
+    "case": "Scenario10_NoSignalJunctionCrossing",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "NoSignalJunctionCrossingRoute / Scenario7",
+    "route_id": "24",
+    "family": "Scenario7",
+    "condition": "C0",
+    "approach_m": 15.421124160289764,
+    "after_m": 66.85020726919174,
+    "clipped": false,
+    "files": {
+      "complete_routes_open_crossing/Scenario7_NoSignalJunctionCrossingRoute/route.xml": "ead58646064c61249d076e733bf8ce922ca50da612064652d8d659de0eb0c492",
+      "complete_routes_open_crossing/Scenario7_NoSignalJunctionCrossingRoute/scenarios.json": "5c2a2e8a23d9d34e0513b35963ab8ddd53d4052afb2532dc13a7ac0aa6def3dd",
+      "complete_routes_open_crossing/Scenario7_NoSignalJunctionCrossingRoute/scenario.yaml": "c8cc1921ab71813db6b6ac066353ad824fcfce291888c6a487e6612e5fd953b3"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario7_NoSignalJunctionCrossingRoute/scenario.yaml",
+    "kind": "NoSignalJunctionCrossingRoute",
+    "case": "Scenario7_NoSignalJunctionCrossingRoute",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "OppositeVehicleRunningRedLight / Scenario7",
+    "route_id": "138",
+    "family": "Scenario7",
+    "condition": "C0",
+    "approach_m": 15.224327623844147,
+    "after_m": 50.86225724220276,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario7_OppositeVehicleRunningRedLight/route.xml": "0b832e4f830a6ef1a831ffe0423b79f5dae8d2ce563fe44a57cc6075b3c292b5",
+      "complete_routes_open_crossing/Scenario7_OppositeVehicleRunningRedLight/scenarios.json": "90317dd0b97ded71bfccefce53f4295c4ff294dcc3febf7906b401ba51aadeb7",
+      "complete_routes_open_crossing/Scenario7_OppositeVehicleRunningRedLight/scenario.yaml": "71c379c97ccfac21fd364d4cff2614814f29832d8bf7ea8e454471a2a5fea667"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario7_OppositeVehicleRunningRedLight/scenario.yaml",
+    "kind": "OppositeVehicleRunningRedLight",
+    "case": "Scenario7_OppositeVehicleRunningRedLight",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "OtherLeadingVehicle / Scenario5",
+    "route_id": "321",
+    "family": "Scenario5",
+    "condition": "C0",
+    "approach_m": 26.29551190137863,
+    "after_m": 46.63055193424225,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario5_OtherLeadingVehicle/route.xml": "752d569864fff79f71197c64888134e9b104e17ddeb791a26471da38db2b1b7a",
+      "complete_routes_open_crossing/Scenario5_OtherLeadingVehicle/scenarios.json": "bcbe90dbf8c97dc7b9e7ed1aecfd50c43c5a97fd5346ba5ceae5d8af053474be",
+      "complete_routes_open_crossing/Scenario5_OtherLeadingVehicle/scenario.yaml": "17097fe03a1a04cc9aa566a683306d907c20dcefee2fa671c6c9e804a0d2a486"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario5_OtherLeadingVehicle/scenario.yaml",
+    "kind": "OtherLeadingVehicle",
+    "case": "Scenario5_OtherLeadingVehicle",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "SignalJunctionCrossingRoute / Scenario7",
+    "route_id": "146",
+    "family": "Scenario7",
+    "condition": "C0",
+    "approach_m": 51.13001108169556,
+    "after_m": 49.740070044994354,
+    "clipped": false,
+    "files": {
+      "complete_routes_open_crossing/Scenario7_SignalJunctionCrossingRoute/route.xml": "59d9e1611008d790bb63fd6799c3177590b52fd0b1ae256cd3bcbde8ac140cf0",
+      "complete_routes_open_crossing/Scenario7_SignalJunctionCrossingRoute/scenarios.json": "da1b5a8f79cf70eeb4ae1375cdd06b181c8c2b8e7db6d05daf284e680f3d03cb",
+      "complete_routes_open_crossing/Scenario7_SignalJunctionCrossingRoute/scenario.yaml": "688eea8e23636268caa03fec3347d9da9cda44131bc318b8052bf309e184c9f5"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario7_SignalJunctionCrossingRoute/scenario.yaml",
+    "kind": "SignalJunctionCrossingRoute",
+    "case": "Scenario7_SignalJunctionCrossingRoute",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "SignalizedJunctionLeftTurn / Scenario8",
+    "route_id": "1",
+    "family": "Scenario8",
+    "condition": "C0",
+    "approach_m": 14.21825623512268,
+    "after_m": 54.08894318342209,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario8_SignalizedJunctionLeftTurn/route.xml": "7501744a00f452013723dabac7fb0c182071733255d9e74f4e320a722d11987d",
+      "complete_routes_open_crossing/Scenario8_SignalizedJunctionLeftTurn/scenarios.json": "e5633095b14474dba688adaa8041b4f80a04f956c9137f8cbe71f6bae4280fb4",
+      "complete_routes_open_crossing/Scenario8_SignalizedJunctionLeftTurn/scenario.yaml": "209a9891ae90daebceb1fd4154ee5eb0330bda3049c845d6e35e6964ea99c2f0"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario8_SignalizedJunctionLeftTurn/scenario.yaml",
+    "kind": "SignalizedJunctionLeftTurn",
+    "case": "Scenario8_SignalizedJunctionLeftTurn",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "SignalizedJunctionRightTurn / Scenario9",
+    "route_id": "326",
+    "family": "Scenario9",
+    "condition": "C0",
+    "approach_m": 34.058146834373474,
+    "after_m": 44.44419741630554,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario9_SignalizedJunctionRightTurn/route.xml": "fa53e27a03d3e12da5b25b9222580a21d848fde3abceba4151c60cece947ee91",
+      "complete_routes_open_crossing/Scenario9_SignalizedJunctionRightTurn/scenarios.json": "b17379aee3daf9b5c9f4e81a59e4427ada8daeafd787fa8b10cf61076b91ed1a",
+      "complete_routes_open_crossing/Scenario9_SignalizedJunctionRightTurn/scenario.yaml": "3d9c3501ea1bc6ca89f1ad868dee19e34e93fd6dfe6df4e7845c3d028b75540c"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario9_SignalizedJunctionRightTurn/scenario.yaml",
+    "kind": "SignalizedJunctionRightTurn",
+    "case": "Scenario9_SignalizedJunctionRightTurn",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "StationaryObjectCrossing / Scenario3",
+    "route_id": "20",
+    "family": "Scenario3",
+    "condition": "C0",
+    "approach_m": 32.54243212938309,
+    "after_m": 47.79493033885956,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario3_StationaryObjectCrossing/route.xml": "afa24e5ca9873f7825edc98a5cfb484c3843dbcb64c71ae6158da1c93cc2a4e0",
+      "complete_routes_open_crossing/Scenario3_StationaryObjectCrossing/scenarios.json": "6647f67dc93d188b5c091c2a489f03a372b44ca72e10b0e53c95b590c3a67a94",
+      "complete_routes_open_crossing/Scenario3_StationaryObjectCrossing/scenario.yaml": "51470e41c179066825e8fe2a3eba6b84d541f0388e7c0d64177df4349af62069"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario3_StationaryObjectCrossing/scenario.yaml",
+    "kind": "StationaryObjectCrossing",
+    "case": "Scenario3_StationaryObjectCrossing",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "VehicleTurningLeft / Scenario4",
+    "route_id": "313",
+    "family": "Scenario4",
+    "condition": "C0",
+    "approach_m": 40.84357935190201,
+    "after_m": 64.63698810338974,
+    "clipped": false,
+    "files": {
+      "complete_routes_open_crossing/Scenario4_VehicleTurningLeft/route.xml": "e1dfe569da2fd722b29f7eb7cb28f7007a5d8fbd11fd0db3e5766e1db3db10a4",
+      "complete_routes_open_crossing/Scenario4_VehicleTurningLeft/scenarios.json": "a5e12c3487b076bac83ea05024ac6345b442fd7d7fffe753fa8be3a59a38c873",
+      "complete_routes_open_crossing/Scenario4_VehicleTurningLeft/scenario.yaml": "8fda9f480a20b9779111ca805d61ac9c61f7b358e931ce2602228eea46ed8f6c"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario4_VehicleTurningLeft/scenario.yaml",
+    "kind": "VehicleTurningLeft",
+    "case": "Scenario4_VehicleTurningLeft",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "VehicleTurningRight / Scenario4",
+    "route_id": "3",
+    "family": "Scenario4",
+    "condition": "C0",
+    "approach_m": 34.26375985145569,
+    "after_m": 42.7104726433754,
+    "clipped": true,
+    "files": {
+      "complete_routes_open_crossing/Scenario4_VehicleTurningRight/route.xml": "6e745b94d95ad40fce920dba7ec8e10ef4ade10688dcf8a2825baea2044e462b",
+      "complete_routes_open_crossing/Scenario4_VehicleTurningRight/scenarios.json": "e5431310a0b8a1c0121834b27f3c0f15fefa1ee00f9548b2da3a77d4a69bc712",
+      "complete_routes_open_crossing/Scenario4_VehicleTurningRight/scenario.yaml": "91464259fc5553acedd4b9a637e7358af9ed9529cde731b7cba193a082e6130c"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario4_VehicleTurningRight/scenario.yaml",
+    "kind": "VehicleTurningRight",
+    "case": "Scenario4_VehicleTurningRight",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  },
+  {
+    "interaction": "VehicleTurningRoute / Scenario4",
+    "route_id": "315",
+    "family": "Scenario4",
+    "condition": "C0",
+    "approach_m": 40.84357935190201,
+    "after_m": 64.63698810338974,
+    "clipped": false,
+    "files": {
+      "complete_routes_open_crossing/Scenario4_VehicleTurningRoute/route.xml": "67064e0b4e6160de532c0990833e460742c42efc5d98be31672c875f58ab048c",
+      "complete_routes_open_crossing/Scenario4_VehicleTurningRoute/scenarios.json": "a5e12c3487b076bac83ea05024ac6345b442fd7d7fffe753fa8be3a59a38c873",
+      "complete_routes_open_crossing/Scenario4_VehicleTurningRoute/scenario.yaml": "81296690533fb943f40d0c45f38a7a02a720592381575ecfc862529052f5354b"
+    },
+    "cfg": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/scenario_diversity/complete_routes_open_crossing/Scenario4_VehicleTurningRoute/scenario.yaml",
+    "kind": "VehicleTurningRoute",
+    "case": "Scenario4_VehicleTurningRoute",
+    "protocol": "COMPLETE_INTERACTION_V2"
+  }
+]

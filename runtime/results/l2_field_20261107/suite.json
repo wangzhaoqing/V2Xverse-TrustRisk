@@ -1,0 +1,79 @@
+{
+  "checks": {
+    "shared_policy": true,
+    "shared_models": true,
+    "distinct_cells": true,
+    "native_routes": true,
+    "per_frame": true,
+    "selected_in_vehicle": true,
+    "lateral_in_vehicle": true
+  },
+  "cells": [
+    {
+      "directory": "gho_c0_final",
+      "case": "GHO_Q12",
+      "condition": "C0",
+      "completed": true,
+      "collisions": 0,
+      "overlaps": 0,
+      "checks": true,
+      "decisions": 328,
+      "game_s": 66.10000098496675,
+      "wall_s": 386.711816072464,
+      "built": 91,
+      "searched": 60,
+      "applied": 42,
+      "shifted": 11,
+      "plan_p95_ms": 20.60889103449881,
+      "search_p95_ms": 21.82121471269056,
+      "sensor_to_control_p95_ms": 724.5135918958113
+    },
+    {
+      "directory": "gho_c1",
+      "case": "GHO_Q12",
+      "condition": "C1",
+      "completed": true,
+      "collisions": 0,
+      "overlaps": 0,
+      "checks": true,
+      "decisions": 326,
+      "game_s": 65.8000009804964,
+      "wall_s": 384.2999486923218,
+      "built": 65,
+      "searched": 49,
+      "applied": 24,
+      "shifted": 7,
+      "plan_p95_ms": 22.492320835590363,
+      "search_p95_ms": 24.15257422253488,
+      "sensor_to_control_p95_ms": 729.780686669983
+    },
+    {
+      "directory": "rtv_c0",
+      "case": "RTV_Q08",
+      "condition": "C0",
+      "completed": true,
+      "collisions": 0,
+      "overlaps": 0,
+      "checks": true,
+      "decisions": 160,
+      "game_s": 32.600000485777855,
+      "wall_s": 182.53026747703552,
+      "built": 22,
+      "searched": 7,
+      "applied": 0,
+      "shifted": 0,
+      "plan_p95_ms": 8.192767621949313,
+      "search_p95_ms": 9.238965157419441,
+      "sensor_to_control_p95_ms": 672.5236439728178
+    }
+  ],
+  "totals": {
+    "decisions": 814,
+    "built": 178,
+    "searched": 116,
+    "applied": 66,
+    "shifted": 18,
+    "collisions": 0,
+    "overlaps": 0
+  }
+}

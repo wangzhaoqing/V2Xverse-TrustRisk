@@ -1,0 +1,5 @@
+{
+  "before_commit": [],
+  "after_commit": [],
+  "only_verified_after_evaluator_exit": true
+}

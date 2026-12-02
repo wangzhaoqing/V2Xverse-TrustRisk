@@ -1,0 +1,44 @@
+{
+  "map_derived_tail_all_inside_pinned_driving_corridor": true,
+  "scope": "Independent OpenDRIVE continuation and real old-control prefix replay; actual native waypoint construction and new route completion still require server run",
+  "checks": [
+    {
+      "condition": "C0",
+      "scene_sha256": "952b9218283cf82f75583e84fc6531b7b3d0b03d84733fc8bdc2ca8920d99373",
+      "identical_control_frames_before_unchanged_boundary": 514,
+      "first_control_difference": {
+        "frame": 241599,
+        "ego_s": 89.12540319092759
+      },
+      "old_stop_ego_s": 97.04667467992486,
+      "original_path_arc_m": 97.79736606893555,
+      "native_penultimate_sample_completion_percent": 98.88889688852784,
+      "new_reference_command_at_old_stopped_pose": {
+        "throttle": 0.7,
+        "brake": 0.0,
+        "steer": -0.1075102995126829
+      },
+      "new_physics_executed": false,
+      "new_native_completion_observed": false
+    },
+    {
+      "condition": "C1",
+      "scene_sha256": "8d9524ede6617922e227537de162e972be5c3a3b957e6826e117ede0ace157d8",
+      "identical_control_frames_before_unchanged_boundary": 514,
+      "first_control_difference": {
+        "frame": 245848,
+        "ego_s": 89.12540319092759
+      },
+      "old_stop_ego_s": 97.04667467992486,
+      "original_path_arc_m": 97.79736606893555,
+      "native_penultimate_sample_completion_percent": 98.88889688852784,
+      "new_reference_command_at_old_stopped_pose": {
+        "throttle": 0.7,
+        "brake": 0.0,
+        "steer": -0.1075102995126829
+      },
+      "new_physics_executed": false,
+      "new_native_completion_observed": false
+    }
+  ]
+}

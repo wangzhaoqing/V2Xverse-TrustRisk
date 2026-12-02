@@ -1,0 +1,15 @@
+{
+  "variant": "M2+RiskField",
+  "case": "GHO_Q03",
+  "condition": "C1",
+  "sha256": {
+    "risk_field_agent.py": "36b14de76c47db7ef28c3c72b1e9fbd5897be45792eaf768f2a0e66a78d49fdc",
+    "tr_rsu_agent.py": "655cfde8a12fafc8cda30007c6b6e8f5f91319f187b118e53786299068def42e",
+    "eval_research.sh": "21ae4c95eec47b531c84f0819b6d79746bbe0b88043918ef908a0ec34285b850",
+    "site.json": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+    "navigation_route.json": "dd55d10d554b92eb52c248fca882a3b886d5bfd19fefc72c851cf61a9b3a8a36",
+    "live_policy.py": "6409823ee8485474a42d3448b4dc31ecfda532702a397b4cb1a0edd303825623",
+    "risk_field.py": "c94fc510efb433e78cacdec3dae175942a3282537b534eb5eaafe1b94a3401c2",
+    "planning.py": "3cdb1a980ec5721bb7e4f99eab14fc32875718e1c8a0b4c8f9a4b8c8a4d57281"
+  }
+}

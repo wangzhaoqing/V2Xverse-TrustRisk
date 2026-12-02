@@ -1,0 +1,15 @@
+{
+  "families": [
+    "GHO"
+  ],
+  "candidate": "GHO_LAYOUT_01",
+  "max_launches": 8,
+  "jobs": "2 solo + initial coast/reference pair + up to 2 repeated pairs",
+  "automatic_retries": 0,
+  "formal_qualified": false,
+  "selected_before_method_outcomes": true,
+  "prior_failed_construction_attempts": 1,
+  "new_launch_cap": 8,
+  "total_construction_attempt_cap": 9,
+  "initialization_revision": "WALKER_VERTICAL_CLEARANCE_1P2_V1"
+}

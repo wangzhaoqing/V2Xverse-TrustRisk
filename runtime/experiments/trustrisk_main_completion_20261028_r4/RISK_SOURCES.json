@@ -1,0 +1,308 @@
+[
+  {
+    "candidate_id": "GHO_M20_A",
+    "family": "GHO",
+    "case_sha256": "cec9d4b50e656d896730ecd0f0aaf1c7764f5221f8953552e0a15f977bdabed2",
+    "source_dir": "risk_sources/GHO_M20_A",
+    "scene_sha256": "800d968e3d53cbe690341444a8487d4b71007d79fc3651dd1985f856cb0ae3b6",
+    "control_sha256": "ff160773ad0b26032a21b697257893c3eed1abf069e8fe281cb9beffdadf46fb",
+    "base_reference_file": "reference_reports/GHO_M20_A_C0_r0.json"
+  },
+  {
+    "candidate_id": "GHO_Q03",
+    "family": "GHO",
+    "case_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+    "source_dir": "risk_sources/GHO_Q03",
+    "scene_sha256": "314a3e501bc892adbf426addfb46ccc5ed4ae42a72bcf2e680d06b652e2b2aa6",
+    "control_sha256": "dc36833aee9589e5df6c631cf62e2375838b6c4d742615af3b635138d29a5295",
+    "base_reference_file": "reference_reports/GHO_Q03_C0_r0.json"
+  },
+  {
+    "candidate_id": "GHO_Q05",
+    "family": "GHO",
+    "case_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+    "source_dir": "risk_sources/GHO_Q05",
+    "scene_sha256": "411d9a925413e85fad7b1e48fd9fdd89a580848eff50b5f7ff81bf3b04e19ff2",
+    "control_sha256": "f25c1fd731a782c49eb1e427fd35dd9005f5696d5cd7297969a6ab04a67531da",
+    "base_reference_file": "reference_reports/GHO_Q05_C0_r0.json"
+  },
+  {
+    "candidate_id": "GHO_Q06",
+    "family": "GHO",
+    "case_sha256": "21ba336ebf697c4767d5fefcdad50f7cbbeefb915c26a63f06ee91939b07c4c5",
+    "source_dir": "risk_sources/GHO_Q06",
+    "scene_sha256": "2c9bb57f8bedc8cc215e2d03f8036320296ef05762c8d44b58223f192758f9d7",
+    "control_sha256": "f0d260deed9189d3d5cb2ed629c8c5a6394d80fa863c526f0c47fa204d22f0e7",
+    "base_reference_file": "reference_reports/GHO_Q06_C0_r0.json"
+  },
+  {
+    "candidate_id": "GHO_Q07",
+    "family": "GHO",
+    "case_sha256": "0ce8fbf30e007a69b08c5cf24b3f593a9c29161225a89d65978439ecc3f82500",
+    "source_dir": "risk_sources/GHO_Q07",
+    "scene_sha256": "9fce0b34e0988470da0f3ad68f4ff622b70c31b2f15d91fd6ced7f84cf04aca7",
+    "control_sha256": "1a7ba2fbb352852df601fac630e937e44ed26f48daf39525521fe22c47768353",
+    "base_reference_file": "reference_reports/GHO_Q07_C0_r0.json"
+  },
+  {
+    "candidate_id": "GHO_Q08",
+    "family": "GHO",
+    "case_sha256": "796034709f5358b05d78e4ff40b231125382290d0568b03c49988edac20c020a",
+    "source_dir": "risk_sources/GHO_Q08",
+    "scene_sha256": "0ebc93421a3f098d9be1e010c97e9985c0a0dcf753f05ad75f48954cad8fc5a5",
+    "control_sha256": "de2ca630ab40f5124bcb83dfbf3c08241f302eafff5c6e04717a8d605b3b63b9",
+    "base_reference_file": "reference_reports/GHO_Q08_C0_r0.json"
+  },
+  {
+    "candidate_id": "ULT_Q07",
+    "family": "ULT",
+    "case_sha256": "9fc05a8b35d51d6b9b0e9e3ee85094f7d20ab4b05e4c8fd652a5bff4930ad924",
+    "source_dir": "risk_sources/ULT_Q07",
+    "scene_sha256": "302be26c46df6df0c63d94cb7dc49d4884cbfacfd77da81808bd1ba03b7120a4",
+    "control_sha256": "ca56f9c4925d62e016aaa07d5a3f7004bffcb943d7c18764b51e016f72a3d0a9",
+    "base_reference_file": "reference_reports/ULT_Q07_C0_r0.json"
+  },
+  {
+    "candidate_id": "ULT_Q08",
+    "family": "ULT",
+    "case_sha256": "a3c68e5a23cd4b6716533e4d3bb58fc72ecf0227847ee5e4783496d5d004e5dd",
+    "source_dir": "risk_sources/ULT_Q08",
+    "scene_sha256": "417e3dee35298dae78ab87e2656b9521598d984abae3c1a4302cfb664bf006a6",
+    "control_sha256": "fb4bcca62d9d9cb3065090548bc38443127ce66320bf43c8dc2b30643fd6f9f2",
+    "base_reference_file": "reference_reports/ULT_Q08_C0_r0.json"
+  },
+  {
+    "candidate_id": "ULT_Q11",
+    "family": "ULT",
+    "case_sha256": "2627b6a99ee20ba5714222f805a9fdec717ff13be6ea766e5753b7103b481e9b",
+    "source_dir": "risk_sources/ULT_Q11",
+    "scene_sha256": "cd6912ea976f0dd82333b4e88f72bd172335880bf10ec1b1307392d018dc6f92",
+    "control_sha256": "8fd44e49afa0279213cb2fa792baffeaa9174ca2d21a36ff4895d7e29cf2bb11",
+    "base_reference_file": "reference_reports/ULT_Q11_C0_r0.json"
+  },
+  {
+    "candidate_id": "ULT_Q12",
+    "family": "ULT",
+    "case_sha256": "28a57d93bfde31383c0dec24436f9ae76724db1eb53fc7555bc59bdf6011d993",
+    "source_dir": "risk_sources/ULT_Q12",
+    "scene_sha256": "1d0c4064972a13a1cbc3fe3f5b5c2925c55e9ce7139bd49e348d5aba4928f489",
+    "control_sha256": "290080e5ebfe802a93e0f98431d431936672797d165e710a9bba208c012e17d7",
+    "base_reference_file": "reference_reports/ULT_Q12_C0_r0.json"
+  },
+  {
+    "candidate_id": "ULT_Q13",
+    "family": "ULT",
+    "case_sha256": "e14c57d8335b50f89c0fd3297bb4d8cc2e1fae6e855a515ff97dad620d46df2b",
+    "source_dir": "risk_sources/ULT_Q13",
+    "scene_sha256": "68fca9c418da91ff0556419bceb4bb268db2cbbce5a37ae1a2908f9124134173",
+    "control_sha256": "29807ab2c9be03bdd9f543dce10a8d2380c9fffaaff0e7a6463b50f62feb316e",
+    "base_reference_file": "reference_reports/ULT_Q13_C0_r0.json"
+  },
+  {
+    "candidate_id": "ULT_Q14",
+    "family": "ULT",
+    "case_sha256": "2641cce872c5c3f323d3c4f648609731e754ff7f791359344b15fd3fc98690db",
+    "source_dir": "risk_sources/ULT_Q14",
+    "scene_sha256": "5900d2cec67350c59bece062b4110f5a7690c833fffb752e07f392fb813bf69a",
+    "control_sha256": "51edfdef2ff4a3a863bb5400ffe6b0a8cc4b6df133e0f302577efa2c5b86c2dc",
+    "base_reference_file": "reference_reports/ULT_Q14_C0_r0.json"
+  },
+  {
+    "candidate_id": "ULT_Q16",
+    "family": "ULT",
+    "case_sha256": "93e1417537208a2537d5fae59280ec0197e4c2aacfc6ffe61796124937d69700",
+    "source_dir": "risk_sources/ULT_Q16",
+    "scene_sha256": "a4df92905567589caa1e0ccae965e25a04db4e979a6ca78a9196e0d2fd84c1a1",
+    "control_sha256": "eca05a1f418fa54c6e742b7e49c2e0cface93a20227d4c6c84103e39724c2e23",
+    "base_reference_file": "reference_reports/ULT_Q16_C0_r0.json"
+  },
+  {
+    "candidate_id": "IVI_Q01",
+    "family": "IVI",
+    "case_sha256": "8e35af9b1f1d28d5a8e19cd0f9dc6fd3a83c0c4b1fceeaf254756682aa918c58",
+    "source_dir": "risk_sources/IVI_Q01",
+    "scene_sha256": "3396254dbfc2aa8e8022aa3b24a68632ad86654aee2d786927b28650ab3e6981",
+    "control_sha256": "197042aa66a8ac17cd5a9c4d5b1020600f5869ba35bf446c4ff9b77642b4c482",
+    "base_reference_file": "reference_reports/IVI_Q01_C0_r0.json"
+  },
+  {
+    "candidate_id": "IVI_Q02",
+    "family": "IVI",
+    "case_sha256": "a2aee121bc75b337efe659cc4bcbc0460761bc6fc5b3e17640b551121c488308",
+    "source_dir": "risk_sources/IVI_Q02",
+    "scene_sha256": "c2391aa5602f2778476c019bdbec12b8809198b373adddd4d5e2ef9474384ffb",
+    "control_sha256": "5fcbdeedf85d3f553354ef644b13b1a5034c7910c809c68ba024be3d1cf13c71",
+    "base_reference_file": "reference_reports/IVI_Q02_C0_r0.json"
+  },
+  {
+    "candidate_id": "IVI_Q03",
+    "family": "IVI",
+    "case_sha256": "16c328d13bc5d5e9a8d06b955360fb2a04ad66c61c11f1a3bfa7734d3df03213",
+    "source_dir": "risk_sources/IVI_Q03",
+    "scene_sha256": "7d1f4aeaccafd7300d4570ba49ce9851d0a0165d39e13a67dc83c10b8764a30a",
+    "control_sha256": "ce05c72cd1451c7a341ed3b702ef20ffa288b84928aca7fd31b3e11c833b2cfd",
+    "base_reference_file": "reference_reports/IVI_Q03_C0_r0.json"
+  },
+  {
+    "candidate_id": "IVI_Q04",
+    "family": "IVI",
+    "case_sha256": "34a4e4d5456429487d7605f012cce1fde58a64e46a1a7e4ff7805600a7a93a94",
+    "source_dir": "risk_sources/IVI_Q04",
+    "scene_sha256": "00bb72f16dfac322eb50ab7f17f920def2d6bbac59ae11bea6cb17dbd2292ab9",
+    "control_sha256": "a3513b80e89043186d5b99989db4e85ba56bb6b0bf69d966aeac654c1107e82c",
+    "base_reference_file": "reference_reports/IVI_Q04_C0_r0.json"
+  },
+  {
+    "candidate_id": "IVI_M20_C",
+    "family": "IVI",
+    "case_sha256": "fd2d6558695148336233a0c02071a27e561f7dd029611454941018e8d1c46e1f",
+    "source_dir": "risk_sources/IVI_M20_C",
+    "scene_sha256": "3ffa7e26f7cba3031f601f98aa1ea02173b4934cc537dbe4d8b980c65ae6512a",
+    "control_sha256": "1106409be4c8c39433dd038142e0d578f336eee7bcd26fb5b5729128f4304e38",
+    "base_reference_file": "reference_reports/IVI_M20_C_C0_r0.json"
+  },
+  {
+    "candidate_id": "IVI_Q11",
+    "family": "IVI",
+    "case_sha256": "30afd0e5402d76dc368341da39ef0999901eb20e9121172a39fe33d0f5c2b222",
+    "source_dir": "risk_sources/IVI_Q11",
+    "scene_sha256": "c65edea7425332e5becb344946ab988080754b2bebb78e403cf725ac2491625c",
+    "control_sha256": "79b537000f2538ace2de910564efaf7caecc787b5afa13c749f34ac252e7b48f",
+    "base_reference_file": "reference_reports/IVI_Q11_C0_r0.json"
+  },
+  {
+    "candidate_id": "IVI_Q12",
+    "family": "IVI",
+    "case_sha256": "b7cae455e43598cbfb3bc85d37cba0260826305e9195ef156e1fc5fa6717d201",
+    "source_dir": "risk_sources/IVI_Q12",
+    "scene_sha256": "867141e3889112ae812f66224eb9b61a1637c1715271fe1da774398cc9c18276",
+    "control_sha256": "d239b14697678c5857b2b6502d3c4e2dca9d7434fd6d01c3fd678cd4464f4f2f",
+    "base_reference_file": "reference_reports/IVI_Q12_C0_r0.json"
+  },
+  {
+    "candidate_id": "CUT_Q01",
+    "family": "CUT",
+    "case_sha256": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+    "source_dir": "risk_sources/CUT_Q01",
+    "scene_sha256": "125510ce4cdf313adc86019d84b6bb5131296c25bcab179ed99ab0e29347d71b",
+    "control_sha256": "86fc0ce93635baa7dfb3d52396391039161f7ad1445e9e0c4508e34151faaba5",
+    "base_reference_file": "reference_reports/CUT_Q01_C0_r0.json"
+  },
+  {
+    "candidate_id": "CUT_Q02",
+    "family": "CUT",
+    "case_sha256": "ec377607fa7174daf425d995aa326ec0dc628d4e9fbe9dd643369f677001d3c1",
+    "source_dir": "risk_sources/CUT_Q02",
+    "scene_sha256": "20ec7cfe0943b4d2e62178a4df6dd8a11343850d457f4097a8896a695084845d",
+    "control_sha256": "449ad9c95868b5fe53ef11f2ad03ba942eb007ff68cc6cf6380a4b82e102c59f",
+    "base_reference_file": "reference_reports/CUT_Q02_C0_r0.json"
+  },
+  {
+    "candidate_id": "CUT_Q03",
+    "family": "CUT",
+    "case_sha256": "91a5010ee2c6bc67aff7775b0f561fc5fa1aeadc69558885c79f5b32762294df",
+    "source_dir": "risk_sources/CUT_Q03",
+    "scene_sha256": "49eca068ff3b7cb30bd4f055d63cca6445d2a9e8d64bda06980de696753abb71",
+    "control_sha256": "62a1f385b23764ac83fc9dc86afc04663101ac507e03a20d082d064a1041fe9f",
+    "base_reference_file": "reference_reports/CUT_Q03_C0_r0.json"
+  },
+  {
+    "candidate_id": "CUT_Q11",
+    "family": "CUT",
+    "case_sha256": "718ad1feeddaedc4d95c3fbaad8ae3acc8b3cd817fd95cdab5dfe8c67d268fc5",
+    "source_dir": "risk_sources/CUT_Q11",
+    "scene_sha256": "1a15d79cf42df2a8947e5577b660e286f1adffdaaf24f2301f0af841f0074301",
+    "control_sha256": "7d0f87ad3cff05fd2447826bf4c6c7fa074ab098d75c308d35904d74fe8a848c",
+    "base_reference_file": "reference_reports/CUT_Q11_C0_r0.json"
+  },
+  {
+    "candidate_id": "CUT_Q12",
+    "family": "CUT",
+    "case_sha256": "fb7deb7a93f5c170ecddae93b3b8971b883e1f2696fb6197ec79261ece33b14a",
+    "source_dir": "risk_sources/CUT_Q12",
+    "scene_sha256": "7202f545f8dc40cc93e95b890c13dc4e62fe79eb96b673e9e20bf10824b6c76b",
+    "control_sha256": "5957b6e061fc3de5c33ef4b5e20b0ba04634f443893104f18349054421f101f2",
+    "base_reference_file": "reference_reports/CUT_Q12_C0_r0.json"
+  },
+  {
+    "candidate_id": "CUT_Q13",
+    "family": "CUT",
+    "case_sha256": "7fa3f371fd109410b901dcdb88ab72d064a812dfb9da47769d6551aa82b48291",
+    "source_dir": "risk_sources/CUT_Q13",
+    "scene_sha256": "42a43c2f3e7c7e26e6f4998245acc0595327f655f14a982df6bb857d114c8236",
+    "control_sha256": "a8620ec8fb617f6a2dfa6b3870a13afba859235815e4f4564360d7f7a4514d07",
+    "base_reference_file": "reference_reports/CUT_Q13_C0_r0.json"
+  },
+  {
+    "candidate_id": "CUT_Q14",
+    "family": "CUT",
+    "case_sha256": "632e7c54f2321f6acf4ee15500f248a4364d2ee651b99f8e0f0f2a01d4188dee",
+    "source_dir": "risk_sources/CUT_Q14",
+    "scene_sha256": "19228a18dff9f63f6d08a5c5d369f6993853f6970a2dcd8335f858ac319e3d29",
+    "control_sha256": "f5a580e016572d17d19e8eb98bbc6d571846a154a2c605d05586f52bd93ef207",
+    "base_reference_file": "reference_reports/CUT_Q14_C0_r0.json"
+  },
+  {
+    "candidate_id": "RTV_Q04",
+    "family": "RTV",
+    "case_sha256": "2a969f024b2fa71b0ab190556bd5580374de2a12291769eea3a984b9fb453e76",
+    "source_dir": "risk_sources/RTV_Q04",
+    "scene_sha256": "fed509e6c6fd7534c7256198bd6b0148f80ef7cce3393c0c52cfeb4fd0882d0d",
+    "control_sha256": "62df4b00e211cf3de547a05e84c98d9afa3fc7ed100a9317d0f75b2d985325f6",
+    "base_reference_file": "reference_reports/RTV_Q04_C0_r0.json"
+  },
+  {
+    "candidate_id": "RTV_Q05",
+    "family": "RTV",
+    "case_sha256": "78121b8c974871d8e8951f87c7490876d744f18c6d9c7eab5d8329d21d372512",
+    "source_dir": "risk_sources/RTV_Q05",
+    "scene_sha256": "ef463a1183dd3678b27b01947780dff1111f11723f7e806d950923a59dd18bdb",
+    "control_sha256": "a496397d8d16a359a6363dce27808e4978e3aeab0cc23a09b76ded822ba8209e",
+    "base_reference_file": "reference_reports/RTV_Q05_C0_r0.json"
+  },
+  {
+    "candidate_id": "RTV_Q06",
+    "family": "RTV",
+    "case_sha256": "924039525d96c96612dffebe71ce823d419a120369932ef6a5e7bf523378f113",
+    "source_dir": "risk_sources/RTV_Q06",
+    "scene_sha256": "05c18559635116e098d50a2e9bec98369217f105d02f6461bfdd877e267dbd74",
+    "control_sha256": "539033a6ccc1d957d0777aaebc5e4c55e0a0000062859030696ebd2f30e9cdb2",
+    "base_reference_file": "reference_reports/RTV_Q06_C0_r0.json"
+  },
+  {
+    "candidate_id": "RTV_Q07",
+    "family": "RTV",
+    "case_sha256": "d4aec4eb32013f2272fc9cd4e65f2376073014e4bab1a22c5b8f7d1bb926e725",
+    "source_dir": "risk_sources/RTV_Q07",
+    "scene_sha256": "8b2b938337a0f222814c8abf21549a349f141f4759da3143709c5648b22371b9",
+    "control_sha256": "147cfa0f9d39702d8a25cfd8c4ef782adf03010313ccce0ab5c11820be14d0f3",
+    "base_reference_file": "reference_reports/RTV_Q07_C0_r0.json"
+  },
+  {
+    "candidate_id": "RTV_Q08",
+    "family": "RTV",
+    "case_sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+    "source_dir": "risk_sources/RTV_Q08",
+    "scene_sha256": "0dd622404fe38741566faf671270c694a4e015593f76d6b42eb4c0e1defa9176",
+    "control_sha256": "311f66ac6b1cb478d5737c5c05b3b1d624c3dbe26db4976d105ec6959b9d743a",
+    "base_reference_file": "reference_reports/RTV_Q08_C0_r0.json"
+  },
+  {
+    "candidate_id": "RTV_Q11",
+    "family": "RTV",
+    "case_sha256": "4437fc8637d59c51f7d6e993c63e525eecbfd3f52ceb6bb28fbfeeb6c713fbc3",
+    "source_dir": "risk_sources/RTV_Q11",
+    "scene_sha256": "383b9d5bcae8044f7cec6ddb0003347730bb559c0c4c6f8ce12edd8435e199a9",
+    "control_sha256": "7238c2542c952b741a6c23e33b904cd7a71e361a45afda957d8666b4a6e5f5cb",
+    "base_reference_file": "reference_reports/RTV_Q11_C0_r0.json"
+  },
+  {
+    "candidate_id": "RTV_Q12",
+    "family": "RTV",
+    "case_sha256": "87c3468707695a54ba1e757e44cd57ffd4ab61e6729363fcb8c07606c4da69f3",
+    "source_dir": "risk_sources/RTV_Q12",
+    "scene_sha256": "9f4f4ee7243c84f23be1bd6c621777d33a309c95ec772f345a22129f0f6c1b44",
+    "control_sha256": "77b40b7672d190fd63cbdb93349b60b797840fd489bd67a3f36a3673a8f1a625",
+    "base_reference_file": "reference_reports/RTV_Q12_C0_r0.json"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "candidate_id": "GHO_LAYOUT_01",
+    "family": "GHO",
+    "file": "cases/GHO_LAYOUT_01.json",
+    "sha256": "e88f91da7fede98ed618a7b3ac77e3317f64c3854efc04d08a7730b8419a6a5a",
+    "source_layout_sha256": "42ed985cd72dba3e4feb2e8b4669386f402c81f58340f2adfcd4d26122b989ca",
+    "geometry_changes": [
+      "Prepend 1.5m pedestrian shoulder approach so waiting target stands behind proposed shoulder van; original crossing segment preserved"
+    ]
+  }
+]

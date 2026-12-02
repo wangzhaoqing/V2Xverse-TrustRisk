@@ -1,0 +1,9 @@
+{
+  "candidate_id": "R2A_F04",
+  "state": "R2A",
+  "prior_summary_sha256": "27527eed4c5ec1633d20715befcc9317bd26b71665070eed6092c2513bbf0498",
+  "raw_surface_passed": true,
+  "physical_substrate_accepted": true,
+  "basis": "ORIGINAL_SEALED_RAW_SURFACE",
+  "formal_qualified": false
+}

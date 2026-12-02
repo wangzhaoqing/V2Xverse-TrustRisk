@@ -1,0 +1,119 @@
+[
+  {
+    "condition": "ALL",
+    "metric": "collision",
+    "direction": "FULL_M2_MINUS_NO_REC_CAND_V5",
+    "family_macro_difference": 0.0,
+    "paired_physical_bootstrap_95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen layouts, reused earlier M2 batch; other recovery retained. Degenerate collision interval is not zero-risk/equivalence proof. Total stopping includes failures."
+  },
+  {
+    "condition": "ALL",
+    "metric": "safe_event_completion",
+    "direction": "FULL_M2_MINUS_NO_REC_CAND_V5",
+    "family_macro_difference": 0.18,
+    "paired_physical_bootstrap_95": [
+      0.13999999999999999,
+      0.2
+    ],
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen layouts, reused earlier M2 batch; other recovery retained. Degenerate collision interval is not zero-risk/equivalence proof. Total stopping includes failures."
+  },
+  {
+    "condition": "ALL",
+    "metric": "total_stopped_s",
+    "direction": "FULL_M2_MINUS_NO_REC_CAND_V5",
+    "family_macro_difference": -0.7600000113248825,
+    "paired_physical_bootstrap_95": [
+      -1.3525625201547518,
+      -0.16948750252556063
+    ],
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen layouts, reused earlier M2 batch; other recovery retained. Degenerate collision interval is not zero-risk/equivalence proof. Total stopping includes failures."
+  },
+  {
+    "condition": "C0",
+    "metric": "collision",
+    "direction": "FULL_M2_MINUS_NO_REC_CAND_V5",
+    "family_macro_difference": 0.0,
+    "paired_physical_bootstrap_95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen layouts, reused earlier M2 batch; other recovery retained. Degenerate collision interval is not zero-risk/equivalence proof. Total stopping includes failures."
+  },
+  {
+    "condition": "C0",
+    "metric": "safe_event_completion",
+    "direction": "FULL_M2_MINUS_NO_REC_CAND_V5",
+    "family_macro_difference": 0.18,
+    "paired_physical_bootstrap_95": [
+      0.13999999999999999,
+      0.2
+    ],
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen layouts, reused earlier M2 batch; other recovery retained. Degenerate collision interval is not zero-risk/equivalence proof. Total stopping includes failures."
+  },
+  {
+    "condition": "C0",
+    "metric": "total_stopped_s",
+    "direction": "FULL_M2_MINUS_NO_REC_CAND_V5",
+    "family_macro_difference": -1.0410000155121089,
+    "paired_physical_bootstrap_95": [
+      -1.7650500263012945,
+      -0.24800000369548797
+    ],
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen layouts, reused earlier M2 batch; other recovery retained. Degenerate collision interval is not zero-risk/equivalence proof. Total stopping includes failures."
+  },
+  {
+    "condition": "C1",
+    "metric": "collision",
+    "direction": "FULL_M2_MINUS_NO_REC_CAND_V5",
+    "family_macro_difference": 0.0,
+    "paired_physical_bootstrap_95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen layouts, reused earlier M2 batch; other recovery retained. Degenerate collision interval is not zero-risk/equivalence proof. Total stopping includes failures."
+  },
+  {
+    "condition": "C1",
+    "metric": "safe_event_completion",
+    "direction": "FULL_M2_MINUS_NO_REC_CAND_V5",
+    "family_macro_difference": 0.18,
+    "paired_physical_bootstrap_95": [
+      0.13999999999999999,
+      0.2
+    ],
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen layouts, reused earlier M2 batch; other recovery retained. Degenerate collision interval is not zero-risk/equivalence proof. Total stopping includes failures."
+  },
+  {
+    "condition": "C1",
+    "metric": "total_stopped_s",
+    "direction": "FULL_M2_MINUS_NO_REC_CAND_V5",
+    "family_macro_difference": -0.4790000071376562,
+    "paired_physical_bootstrap_95": [
+      -1.0740000160038472,
+      0.09500000141561031
+    ],
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen layouts, reused earlier M2 batch; other recovery retained. Degenerate collision interval is not zero-risk/equivalence proof. Total stopping includes failures."
+  }
+]

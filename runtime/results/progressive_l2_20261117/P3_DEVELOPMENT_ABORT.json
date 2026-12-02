@@ -1,0 +1,12 @@
+{
+  "status": "DEVELOPMENT_ABORT_NOT_COMPLETED_BENCHMARK",
+  "reason": "Stopped after observing finite negative speed jitter incorrectly rejected by steering mapper",
+  "last_step": 612,
+  "last_simulation_s": 30.65000045672059,
+  "last_error": null,
+  "only_own_process_groups_stopped": [
+    1365505
+  ],
+  "preserved": "trials/p3",
+  "next_revision": "p4"
+}

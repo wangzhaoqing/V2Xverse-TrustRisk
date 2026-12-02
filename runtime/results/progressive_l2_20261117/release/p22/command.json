@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "bash",
+    "/home/wangzhaoqing/V2Xverse/runtime/scripts/with_legacy_paths.sh",
+    "/home/wangzhaoqing/miniconda3/envs/v2xverse/bin/python",
+    "-u",
+    "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/run_cell.py",
+    "--l2-field",
+    "--no-field-window",
+    "--show-bev",
+    "--case",
+    "GHO_Q09",
+    "--condition",
+    "C1",
+    "--port",
+    "41000",
+    "--out",
+    "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/release/p22/default_smoke"
+  ],
+  "frozen_policy": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/policies/p22/identity.json",
+  "frozen_policy_identity_sha256": "9296e7d6461812a4ee250a461dabc54d190d0579b183b2bd70c9b39c26f6532f"
+}

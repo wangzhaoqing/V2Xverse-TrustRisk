@@ -1,0 +1,272 @@
+{
+  "planned_configurations": 30,
+  "reviewed": 30,
+  "source_reports": [
+    "initial_30_report.json",
+    "activation_retry_report.json"
+  ],
+  "results": [
+    {
+      "case": "Scenario10_SignalJunctionCrossingRoute",
+      "constructed_classes": [
+        "SignalJunctionCrossingRoute"
+      ],
+      "actor_count": 0,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario10_NoSignalJunctionCrossingRoute",
+      "constructed_classes": [
+        "NoSignalJunctionCrossingRoute"
+      ],
+      "actor_count": 0,
+      "native_status": "Failed - Agent timed out",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario10_NoSignalJunctionCrossing",
+      "constructed_classes": [],
+      "actor_count": 0,
+      "native_status": "NO_NATIVE_TERMINAL",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario2_FollowLeadingVehicle",
+      "constructed_classes": [
+        "FollowLeadingVehicle"
+      ],
+      "actor_count": 1,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario2_FollowLeadingVehicleWithObstacle",
+      "constructed_classes": [
+        "FollowLeadingVehicleWithObstacle"
+      ],
+      "actor_count": 2,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario2_CutIn",
+      "constructed_classes": [
+        "CutIn"
+      ],
+      "actor_count": 1,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario2_ChangeLane",
+      "constructed_classes": [
+        "ChangeLane"
+      ],
+      "actor_count": 2,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario6_ManeuverOppositeDirection",
+      "constructed_classes": [
+        "ManeuverOppositeDirection"
+      ],
+      "actor_count": 3,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario1_ControlLoss",
+      "constructed_classes": [
+        "ControlLoss"
+      ],
+      "actor_count": 3,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario1_CutIn",
+      "constructed_classes": [
+        "CutIn"
+      ],
+      "actor_count": 0,
+      "native_status": "NO_NATIVE_TERMINAL",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario1_HighRiskForcedCutIn",
+      "constructed_classes": [
+        "HighRiskForcedCutIn"
+      ],
+      "actor_count": 1,
+      "native_status": "Failed - Agent got blocked",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario3_StationaryObjectCrossing",
+      "constructed_classes": [
+        "StationaryObjectCrossing"
+      ],
+      "actor_count": 1,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario3_DynamicObjectCrossing",
+      "constructed_classes": [
+        "DynamicObjectCrossing"
+      ],
+      "actor_count": 2,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario3_ConstructionSetupCrossing",
+      "constructed_classes": [
+        "ConstructionSetupCrossing"
+      ],
+      "actor_count": 11,
+      "native_status": "Failed - Agent timed out",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario4_VehicleTurningRight",
+      "constructed_classes": [
+        "VehicleTurningRight"
+      ],
+      "actor_count": 1,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario4_VehicleTurningLeft",
+      "constructed_classes": [
+        "VehicleTurningLeft"
+      ],
+      "actor_count": 1,
+      "native_status": "Failed - Agent timed out",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario4_VehicleTurningRoute",
+      "constructed_classes": [
+        "VehicleTurningRoute"
+      ],
+      "actor_count": 1,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario5_OtherLeadingVehicle",
+      "constructed_classes": [
+        "OtherLeadingVehicle"
+      ],
+      "actor_count": 2,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario5_CutIn",
+      "constructed_classes": [
+        "CutIn"
+      ],
+      "actor_count": 1,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario7_SignalJunctionCrossingRoute",
+      "constructed_classes": [
+        "SignalJunctionCrossingRoute"
+      ],
+      "actor_count": 0,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario7_NoSignalJunctionCrossingRoute",
+      "constructed_classes": [
+        "NoSignalJunctionCrossingRoute"
+      ],
+      "actor_count": 0,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario7_OppositeVehicleRunningRedLight",
+      "constructed_classes": [],
+      "actor_count": 0,
+      "native_status": "NO_NATIVE_TERMINAL",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario7_HighRiskIllegalJunctionIntrusion",
+      "constructed_classes": [
+        "HighRiskIllegalJunctionIntrusion"
+      ],
+      "actor_count": 1,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario8_SignalJunctionCrossingRoute",
+      "constructed_classes": [
+        "SignalJunctionCrossingRoute"
+      ],
+      "actor_count": 0,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario8_NoSignalJunctionCrossingRoute",
+      "constructed_classes": [
+        "NoSignalJunctionCrossingRoute"
+      ],
+      "actor_count": 0,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario8_SignalizedJunctionLeftTurn",
+      "constructed_classes": [],
+      "actor_count": 0,
+      "native_status": "NO_NATIVE_TERMINAL",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario8_HighRiskUnprotectedLeftTurn",
+      "constructed_classes": [
+        "HighRiskUnprotectedLeftTurn"
+      ],
+      "actor_count": 1,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario9_SignalJunctionCrossingRoute",
+      "constructed_classes": [
+        "SignalJunctionCrossingRoute"
+      ],
+      "actor_count": 0,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario9_NoSignalJunctionCrossingRoute",
+      "constructed_classes": [
+        "NoSignalJunctionCrossingRoute"
+      ],
+      "actor_count": 0,
+      "native_status": "Completed",
+      "dynamic_interaction_verified": false
+    },
+    {
+      "case": "Scenario9_SignalizedJunctionRightTurn",
+      "constructed_classes": [],
+      "actor_count": 0,
+      "native_status": "NO_NATIVE_TERMINAL",
+      "dynamic_interaction_verified": false
+    }
+  ]
+}

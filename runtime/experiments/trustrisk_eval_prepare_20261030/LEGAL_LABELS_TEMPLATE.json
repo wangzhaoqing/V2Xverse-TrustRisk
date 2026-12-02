@@ -1,0 +1,5 @@
+{
+  "version": "TR_LEGAL_INTERVAL_WITNESS_V1",
+  "records": {},
+  "help": "Optional records keyed by exact job_id: scene_sha256,road_sha256,case_sha256,approved=true,derived_from_controller=false,reviewer,independent_source,intervals[{start_frame,end_frame,state:FREE/BLOCKED/UNKNOWN,evidence}]. Unlabeled time stays unknown. Template asserts no clearance."
+}

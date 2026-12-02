@@ -1,0 +1,7 @@
+{
+  "stage": "FIRST_PASS_COMPLETE",
+  "planned_trials": 42,
+  "measured_trials": 42,
+  "campaign": "ALL_TYPES_PAIRED",
+  "report_path": "/home/wangzhaoqing/V2Xverse/runtime/results/scenario_diversity_20261128/fixture_regression_v3/report.json"
+}

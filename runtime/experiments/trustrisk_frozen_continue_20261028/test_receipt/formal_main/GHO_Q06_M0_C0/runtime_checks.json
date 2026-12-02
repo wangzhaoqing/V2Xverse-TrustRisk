@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "recovery_revision": true,
+    "navigation": true,
+    "startup_controls": true,
+    "mode": true,
+    "input_timing": true,
+    "native_observers": true,
+    "perception": true,
+    "m1_records": true,
+    "model_records": true,
+    "scene_end": true,
+    "staged_lock": true,
+    "no_unexpected_errors": true,
+    "recognized_end": true,
+    "not_skipped": true,
+    "evaluator_exit": true,
+    "valid_scene": false,
+    "published_route": true,
+    "initial_state": true,
+    "model_hashes": true
+  },
+  "failed": [
+    "valid_scene"
+  ],
+  "mode_audit": {
+    "expected": [
+      "False",
+      "perception"
+    ],
+    "markers": [
+      [
+        "False",
+        "perception"
+      ]
+    ],
+    "mode_verified": true,
+    "source_semantics": "CoDriving with shared NAV_PP_V1 steering; TrustRisk disabled; not untouched native or B_PHY",
+    "scope": "startup identity audit, not complete GT-isolation proof"
+  },
+  "subprocess_returncode": 0
+}

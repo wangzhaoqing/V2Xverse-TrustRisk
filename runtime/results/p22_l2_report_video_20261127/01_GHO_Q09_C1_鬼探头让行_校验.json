@@ -1,0 +1,38 @@
+{
+  "archived_run": "results/progressive_l2_20261117/trials/p22/GHO_Q09/C1/run",
+  "carla_recording_sha256": "46307d9a785b356eb3b2e7e183ab5147b3a32124825a9c9dcc6101521a74480d",
+  "replay_port": 41880,
+  "original_start_frame": 17292917,
+  "original_l2_frame": 17293007,
+  "original_terminal_frame": 17293252,
+  "last_aligned_rgb_frame": 17293251,
+  "simulator_fps": 20,
+  "original_start_level": 0,
+  "first_l2_in_video_s": 4.5,
+  "source_frames": 335,
+  "video_duration_s": 16.75,
+  "maximum_ego_xy_replay_error_m": 0.0,
+  "maximum_target_xy_replay_error_m": 0.0,
+  "frames_linked_to_actual_bev": true,
+  "verified_risk_steps": 14,
+  "native_route_completion_percent": 100.0,
+  "native_collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "clips": {
+    "camera_crop": [
+      0,
+      0,
+      1152,
+      648
+    ],
+    "bev_crop": [
+      1152,
+      0,
+      648,
+      648
+    ]
+  }
+}

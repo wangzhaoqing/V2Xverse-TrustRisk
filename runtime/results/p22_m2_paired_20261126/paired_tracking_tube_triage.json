@@ -1,0 +1,586 @@
+{
+  "status": "FROZEN_P22_TRACKING_TUBE_TRIAGE",
+  "cases": [
+    {
+      "case": "RTV_Q07",
+      "condition": "C0",
+      "source": "cells/RTV_Q07/C0/P22_attempt_1",
+      "native_status": "Failed - Agent got blocked",
+      "collision_events": 0,
+      "observed_overlap": 0,
+      "offroad_frames": 0,
+      "field_audit_sha256": "9cd5e47591f8823cb47139c551be4c76ca9b1527583955ed7175d7bc8094d211",
+      "numeric_allowance_m": 0.001,
+      "maximum_outside_m": 0.05558386266188151,
+      "physical_prefix_hull_violation_count": 0,
+      "defects": [
+        {
+          "step": 256,
+          "gate": "selected",
+          "applied_level": 2,
+          "input_level": 2,
+          "final": "field_progressive_offset_-0.48_d6.0+cap_0.30",
+          "actual_commands": [
+            {
+              "frame": 137148,
+              "provider": "METHOD",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 0.375,
+                  "steer": 0.3631085753440857,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 137149,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 0.375,
+                  "steer": 0.3631085753440857,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 137150,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 0.375,
+                  "steer": 0.3631085753440857,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 137151,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 0.375,
+                  "steer": 0.3631085753440857,
+                  "reverse": false
+                }
+              ]
+            }
+          ],
+          "violations": [
+            {
+              "step": 256,
+              "decision_frame": 137148,
+              "actual_frame": 137152,
+              "elapsed_s": 0.2,
+              "outside_m": 0.05558386266188151,
+              "bound_at_decision_m": 0.08,
+              "effective_extent": [
+                2.5348846310935915,
+                1.1441667617346685
+              ],
+              "actual_corners_local": [
+                [
+                  -1.126948407884608,
+                  -1.78607418688222
+                ],
+                [
+                  0.9955827348304118,
+                  -1.9430001169680802
+                ],
+                [
+                  1.3569943986371307,
+                  2.945341225667258
+                ],
+                [
+                  -0.765536744077889,
+                  3.1022671557531183
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "RTV_Q07",
+      "condition": "C1",
+      "source": "cells/RTV_Q07/C1/P22_attempt_1",
+      "native_status": "Failed - Agent got blocked",
+      "collision_events": 0,
+      "observed_overlap": 0,
+      "offroad_frames": 0,
+      "field_audit_sha256": "14b7d9f3c212e3e689937f70d57a8c49079637032ea2bd39fbc8487afa8a6258",
+      "numeric_allowance_m": 0.001,
+      "maximum_outside_m": 0.007938789841879016,
+      "physical_prefix_hull_violation_count": 0,
+      "defects": [
+        {
+          "step": 244,
+          "gate": "field_emergency",
+          "applied_level": 3,
+          "input_level": 2,
+          "final": "keep+emergency_stop",
+          "actual_commands": [
+            {
+              "frame": 3340934,
+              "provider": "METHOD",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 1.0,
+                  "steer": 0.2594996988773346,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 3340935,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 1.0,
+                  "steer": 0.2594996988773346,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 3340936,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 1.0,
+                  "steer": 0.2594996988773346,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 3340937,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 1.0,
+                  "steer": 0.2594996988773346,
+                  "reverse": false
+                }
+              ]
+            }
+          ],
+          "violations": [
+            {
+              "step": 244,
+              "decision_frame": 3340934,
+              "actual_frame": 3340937,
+              "elapsed_s": 0.15000000223517418,
+              "outside_m": 0.007938789841879016,
+              "bound_at_decision_m": 0.08,
+              "effective_extent": [
+                2.5348846310935915,
+                1.1441667617346685
+              ],
+              "actual_corners_local": [
+                [
+                  -1.1104754293259727,
+                  -1.892468626590813
+                ],
+                [
+                  1.0151569739484119,
+                  -1.9994783713732636
+                ],
+                [
+                  1.2616080855282354,
+                  2.8960053965964017
+                ],
+                [
+                  -0.8640243177461491,
+                  3.003015141378852
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "RTV_Q08",
+      "condition": "C0",
+      "source": "cells/RTV_Q08/C0/P22_attempt_1",
+      "native_status": "Completed",
+      "collision_events": 0,
+      "observed_overlap": 0,
+      "offroad_frames": 0,
+      "field_audit_sha256": "cbc7e294db777db3dc3996f041b9f169add6d340be7d195c9923ecac44bc5f6b",
+      "numeric_allowance_m": 0.001,
+      "maximum_outside_m": 0.05558386266188151,
+      "physical_prefix_hull_violation_count": 0,
+      "defects": [
+        {
+          "step": 256,
+          "gate": "selected",
+          "applied_level": 2,
+          "input_level": 2,
+          "final": "field_progressive_offset_-0.48_d6.0+cap_0.30",
+          "actual_commands": [
+            {
+              "frame": 8000638,
+              "provider": "METHOD",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 0.375,
+                  "steer": 0.3631085753440857,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 8000639,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 0.375,
+                  "steer": 0.3631085753440857,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 8000640,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 0.375,
+                  "steer": 0.3631085753440857,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 8000641,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 0.375,
+                  "steer": 0.3631085753440857,
+                  "reverse": false
+                }
+              ]
+            }
+          ],
+          "violations": [
+            {
+              "step": 256,
+              "decision_frame": 8000638,
+              "actual_frame": 8000642,
+              "elapsed_s": 0.2,
+              "outside_m": 0.05558386266188151,
+              "bound_at_decision_m": 0.08,
+              "effective_extent": [
+                2.5348846310935915,
+                1.1441667617346685
+              ],
+              "actual_corners_local": [
+                [
+                  -1.126948407884608,
+                  -1.78607418688222
+                ],
+                [
+                  0.9955827348304118,
+                  -1.9430001169680802
+                ],
+                [
+                  1.3569943986371307,
+                  2.945341225667258
+                ],
+                [
+                  -0.765536744077889,
+                  3.1022671557531183
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "RTV_Q08",
+      "condition": "C1",
+      "source": "cells/RTV_Q08/C1/P22_attempt_1",
+      "native_status": "Completed",
+      "collision_events": 0,
+      "observed_overlap": 0,
+      "offroad_frames": 0,
+      "field_audit_sha256": "4db5a2082eaa692959cdbed6dc5ff78a3741098fc49b8ff3e54062880d44e93e",
+      "numeric_allowance_m": 0.001,
+      "maximum_outside_m": 0.007938789841879016,
+      "physical_prefix_hull_violation_count": 0,
+      "defects": [
+        {
+          "step": 244,
+          "gate": "field_emergency",
+          "applied_level": 3,
+          "input_level": 2,
+          "final": "keep+emergency_stop",
+          "actual_commands": [
+            {
+              "frame": 8558485,
+              "provider": "METHOD",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 1.0,
+                  "steer": 0.2594996988773346,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 8558486,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 1.0,
+                  "steer": 0.2594996988773346,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 8558487,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 1.0,
+                  "steer": 0.2594996988773346,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 8558488,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.0,
+                  "brake": 1.0,
+                  "steer": 0.2594996988773346,
+                  "reverse": false
+                }
+              ]
+            }
+          ],
+          "violations": [
+            {
+              "step": 244,
+              "decision_frame": 8558485,
+              "actual_frame": 8558488,
+              "elapsed_s": 0.15000000223517418,
+              "outside_m": 0.007938789841879016,
+              "bound_at_decision_m": 0.08,
+              "effective_extent": [
+                2.5348846310935915,
+                1.1441667617346685
+              ],
+              "actual_corners_local": [
+                [
+                  -1.1104754293259727,
+                  -1.892468626590813
+                ],
+                [
+                  1.0151569739484119,
+                  -1.9994783713732636
+                ],
+                [
+                  1.2616080855282354,
+                  2.8960053965964017
+                ],
+                [
+                  -0.8640243177461491,
+                  3.003015141378852
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "RTV_Q01",
+      "condition": "C1",
+      "source": "cells/RTV_Q01/C1/P22_attempt_1",
+      "native_status": "Completed",
+      "collision_events": 0,
+      "observed_overlap": 0,
+      "offroad_frames": 0,
+      "field_audit_sha256": "143a7365850b35fa11db269a561f0324da0f1f9ff5dc2faf1372f54da009f4e2",
+      "numeric_allowance_m": 0.001,
+      "maximum_outside_m": 0.0055872173655156145,
+      "physical_prefix_hull_violation_count": 0,
+      "defects": [
+        {
+          "step": 424,
+          "gate": "handoff",
+          "applied_level": 0,
+          "input_level": 0,
+          "final": "keep+cruise",
+          "actual_commands": [
+            {
+              "frame": 9940476,
+              "provider": "METHOD",
+              "controls": [
+                {
+                  "throttle": 0.75,
+                  "brake": 0.0,
+                  "steer": -0.04762743413448334,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 9940477,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.75,
+                  "brake": 0.0,
+                  "steer": -0.04762743413448334,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 9940478,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.75,
+                  "brake": 0.0,
+                  "steer": -0.04762743413448334,
+                  "reverse": false
+                }
+              ]
+            },
+            {
+              "frame": 9940479,
+              "provider": "HELD_PREVIOUS",
+              "controls": [
+                {
+                  "throttle": 0.75,
+                  "brake": 0.0,
+                  "steer": -0.04762743413448334,
+                  "reverse": false
+                }
+              ]
+            }
+          ],
+          "violations": [
+            {
+              "step": 424,
+              "decision_frame": 9940476,
+              "actual_frame": 9940478,
+              "elapsed_s": 0.10000000149011612,
+              "outside_m": 0.0017941019011269528,
+              "bound_at_decision_m": 0.08,
+              "effective_extent": [
+                2.5348846310935915,
+                1.1441667617346685
+              ],
+              "actual_corners_local": [
+                [
+                  -1.0808589166031035,
+                  -2.012158658471614
+                ],
+                [
+                  1.0470976895338848,
+                  -2.051717244472512
+                ],
+                [
+                  1.1382039482420754,
+                  2.849119329264425
+                ],
+                [
+                  -0.9897526578949131,
+                  2.888677915265323
+                ]
+              ]
+            },
+            {
+              "step": 424,
+              "decision_frame": 9940476,
+              "actual_frame": 9940479,
+              "elapsed_s": 0.15000000223517418,
+              "outside_m": 0.0055872173655156145,
+              "bound_at_decision_m": 0.08,
+              "effective_extent": [
+                2.5348846310935915,
+                1.1441667617346685
+              ],
+              "actual_corners_local": [
+                [
+                  -1.073969913289326,
+                  -1.8069484226566472
+                ],
+                [
+                  1.0540499106331107,
+                  -1.842946038154928
+                ],
+                [
+                  1.1369549990604346,
+                  3.0580361306726895
+                ],
+                [
+                  -0.9910648248620021,
+                  3.0940337461709704
+                ]
+              ]
+            },
+            {
+              "step": 424,
+              "decision_frame": 9940476,
+              "actual_frame": 9940480,
+              "elapsed_s": 0.2,
+              "outside_m": 0.002423932256263081,
+              "bound_at_decision_m": 0.08,
+              "effective_extent": [
+                2.5348846310935915,
+                1.1441667617346685
+              ],
+              "actual_corners_local": [
+                [
+                  -1.0663252270878254,
+                  -1.603945423009525
+                ],
+                [
+                  1.06180544396749,
+                  -1.6326516286468513
+                ],
+                [
+                  1.1279178929125913,
+                  3.268585829072156
+                ],
+                [
+                  -1.0002127781427241,
+                  3.2972920347094825
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "interpretation": "The nominal tracking tube is exceeded on measured held-command frames. Q07 and Q08 repeat the same first violation at each delay. Compare the vehicle response against the decision-time command model in both full-brake and L0 handoff cases. Keep the frozen 1 mm numeric allowance and existing contact, corridor and body-surface gates. Validate new executed tubes from fresh native traces."
+}

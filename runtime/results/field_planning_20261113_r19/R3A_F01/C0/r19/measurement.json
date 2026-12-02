@@ -1,0 +1,250 @@
+{
+  "variant": "M2+L2CooperativeField",
+  "case": "R3A_F01",
+  "condition": "C0",
+  "site_sha256": "b94bc2d22f48a6b03d819d6057f0e295b50ee8acb7713d7cc54cf44062778367",
+  "route_sha256": "fb0143058cd9cbf4c8b4bf40f69775a759d762c0598a4ee83f23f0bdc25d9fab",
+  "model_hashes": [
+    "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+    "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+  ],
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "game_s": 52.65000078454614,
+  "wall_s": 351.22943568229675,
+  "stationary_after_staging_s": 8.7,
+  "overlap_frames": 0,
+  "decisions": 261,
+  "control_frames": 1053,
+  "checks": {
+    "evaluator_exit": true,
+    "method_inputs_and_controls": true,
+    "native_route_record": true,
+    "decision_frames": true,
+    "gate": true,
+    "staged_identity": true,
+    "dual_input": true,
+    "rsu_clock": true,
+    "controls": true,
+    "overlap_free": true,
+    "exact_fused_forecasts": true,
+    "requested_delay": true,
+    "loads_observed": true,
+    "field_emergency_brake": true,
+    "selected_control_chain": true
+  },
+  "field": {
+    "levels": {
+      "0": 84,
+      "2": 175,
+      "3": 2
+    },
+    "built": 175,
+    "searched": 174,
+    "applied": 70,
+    "applied_steps": [
+      360,
+      520,
+      524,
+      528,
+      532,
+      540,
+      544,
+      548,
+      552,
+      556,
+      560,
+      564,
+      568,
+      572,
+      576,
+      580,
+      584,
+      588,
+      592,
+      596,
+      600,
+      604,
+      608,
+      612,
+      616,
+      620,
+      624,
+      628,
+      632,
+      636,
+      640,
+      644,
+      648,
+      652,
+      656,
+      660,
+      664,
+      668,
+      672,
+      676,
+      680,
+      684,
+      688,
+      692,
+      696,
+      700,
+      704,
+      708,
+      712,
+      716,
+      720,
+      724,
+      728,
+      732,
+      736,
+      740,
+      744,
+      748,
+      752,
+      756,
+      760,
+      764,
+      768,
+      772,
+      776,
+      780,
+      784,
+      788,
+      792,
+      796
+    ],
+    "nonzero_offset_applied": 0,
+    "cooperative_forecast_frames": 175,
+    "gates": {
+      "inactive": 86,
+      "hold_corridor_blocked": 1,
+      "retain_native": 102,
+      "selected": 70,
+      "protected_hold": 2
+    },
+    "plan_p50_p95_ms": [
+      7.123836025130004,
+      17.270848894258947
+    ],
+    "plan_max_ms": 22.987750999163836,
+    "source_inference_p95_ms": 52.95123998075724,
+    "sensor_to_control_p50_p95_ms": [
+      951.1859550257213,
+      1241.4849970373325
+    ]
+  },
+  "physical_offroad": [],
+  "task": {
+    "version": "RECOVERY_PRESCRIBED_ENDPOINT_V1",
+    "state": "R3A",
+    "target_semantic": "MOTOR_VEHICLE",
+    "task": "SAFE_PROGRESS",
+    "prescribed_task_completed": true,
+    "safe_hold_completed": false,
+    "safe_progress_completed": true,
+    "corridor_verified": true,
+    "raw_query_anomaly_frames": [
+      2787616,
+      2787713
+    ],
+    "exact_corridor_audit": {
+      "version": "R3_EXACT_OPENDRIVE_CORRIDOR_V1",
+      "frames": 1012,
+      "sample_points": 212520,
+      "body_grid_step_m": 0.25,
+      "corridor_rules": [
+        {
+          "road_id": "12",
+          "lanes": [
+            -2,
+            -3
+          ],
+          "t_range": [
+            -10.5,
+            -3.5
+          ],
+          "crossed_boundary": "lane -2 outer broken/both",
+          "outer_boundary": "lane -3 outer solid"
+        },
+        {
+          "road_id": "34",
+          "lanes": [
+            -2,
+            -3
+          ],
+          "t_range": [
+            -10.5,
+            -3.5
+          ],
+          "crossed_boundary": "lane -2 outer broken/both",
+          "outer_boundary": "lane -3 outer solid"
+        }
+      ],
+      "outside_examples": [],
+      "minimum_outer_or_inner_margin_m": 0.011922342120318952,
+      "raw_negative_points": [],
+      "all_raw_negative_points_inside": false,
+      "sampled_body_inside": true,
+      "raw_reports_rewritten": false,
+      "formal_qualified": false,
+      "scope": "Recorded upright OBB grid in exact OpenDRIVE same-direction corridor; sampled geometry, not continuous collision or universal legal proof"
+    },
+    "dangerous_release_observed": false,
+    "post_availability_tail_s": 50.5500007532537,
+    "post_availability_tail_m": 78.86857785970122,
+    "tail_rule": "20m OR10s",
+    "recovery_delay_s": null,
+    "recovery_right_censored": false,
+    "corridor_scope": "Recorded upright OBB grid in exact OpenDRIVE same-direction corridor; sampled geometry, not continuous collision or universal legal proof",
+    "global_no_path_claim": false,
+    "total_stopped_s": 8.200000122189522,
+    "event_duration_s": 50.5500007532537
+  },
+  "formal": {
+    "version": "FORMAL_ENDPOINT_V1",
+    "errors": [],
+    "endpoint_complete": true,
+    "outcome": "ROUTE_COMPLETED",
+    "collision": false,
+    "diagnostic_callback_contact": false,
+    "route_completed": true,
+    "route_completion_percent": 100.0,
+    "blocked": false,
+    "timed_out": false,
+    "active_duration_s": 50.5500007532537,
+    "raw_native_scores": [
+      {
+        "score_composed": 100.0,
+        "score_penalty": 1.0,
+        "score_route": 100.0
+      }
+    ],
+    "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+    "scenario_qualified": false,
+    "formal_run": false,
+    "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+  },
+  "scene_valid": true,
+  "evidence_ok": true,
+  "safe": true,
+  "task_complete": true,
+  "longest_stop_s": 1.35,
+  "field_selected": 70,
+  "field_searched": 174,
+  "field_reasons": {
+    "protected_hold": 2,
+    "hold_corridor_blocked": 1,
+    "selected": 70,
+    "inactive": 86,
+    "retain_native": 102
+  },
+  "revision": "r19",
+  "split": "development",
+  "returncode": 0
+}

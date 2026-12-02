@@ -1,0 +1,21 @@
+{
+  "completed": true,
+  "steps": [
+    "27 offline tests",
+    "campaign.py",
+    "campaign_report.py",
+    "campaign_report.py",
+    "historical_p1.py",
+    "historical_m0.py",
+    "verify_campaign.py",
+    "render_campaign.py"
+  ],
+  "finished_utc": "2026-11-06T08:28:25.247677",
+  "needs": [],
+  "delivery_complete": true,
+  "plots_visually_checked": true,
+  "documentation_links_checked": true,
+  "working_policy_matches_tested_snapshot": true,
+  "carla_stopped": true,
+  "delivered_utc": "2026-11-06T08:39:50.897714"
+}

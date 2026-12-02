@@ -1,0 +1,16 @@
+{
+  "unit_tests": 13,
+  "unit_tests_passed": true,
+  "real_old_input_cells_replayed": 100,
+  "pre_gate_control_frames_matched": 27872,
+  "real_source_stages": 5,
+  "return_paths_verified_per_stage": 4,
+  "reviewer_contract_fixtures": 10,
+  "command_tamper_checks": 10,
+  "python37_syntax_passed": true,
+  "case_files_unchanged": 50,
+  "shared_files_unchanged": 18,
+  "carla_execution": 0,
+  "gpu_execution": 0,
+  "new_reference_physics_validated": false
+}

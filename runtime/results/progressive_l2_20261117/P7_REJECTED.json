@@ -1,0 +1,24 @@
+{
+  "revision": "p7",
+  "reason": "Zero collisions/offroad; complete independent control/contact/50ms prior-tube audit passed, but route stopped at 92.405% before finite public endpoint. Coarse native NAV circle rejected by Frenet first-tangent guard prevents legitimate handoff, and minimum6m transition leaves no finite-terminal candidate.",
+  "checks": {
+    "execution_exit": false,
+    "evidence": true,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "candidate": {
+    "native_status": "Failed - Agent got blocked",
+    "route_pct": 92.40526055160215,
+    "game_s": 60.700000904500484,
+    "wall_s": 605.9924020767212,
+    "stationary_after_staging_s": 31.3,
+    "longest_stop_s": 29.950000000000003,
+    "field_selected": 106,
+    "task_complete": false,
+    "safe": true
+  },
+  "handoff_diagnostic": "diagnostics/p7_handoff_diagnosis.json"
+}

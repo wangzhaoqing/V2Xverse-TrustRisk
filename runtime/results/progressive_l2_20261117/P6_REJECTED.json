@@ -1,0 +1,29 @@
+{
+  "revision": "p6",
+  "reason": "Native R3A_F01/C0 remained blocked; Frenet curvature reset defers lateral motion. Explicit controller audit also found cached install physics differs from later actor wheel geometry. Preserve complete raw failure.",
+  "checks": {
+    "execution_exit": false,
+    "evidence": false,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "candidate": {
+    "native_status": "Failed - Agent got blocked",
+    "route_pct": 31.647316445455793,
+    "game_s": 46.000000685453415,
+    "wall_s": 1037.5801076889038,
+    "stationary_after_staging_s": 31.75,
+    "longest_stop_s": 29.950000000000003,
+    "field_selected": 31,
+    "task_complete": false,
+    "safe": true
+  },
+  "next_fixes": [
+    "retain actual initial curvature",
+    "add feasible speed boundary",
+    "immediate braking slow envelope",
+    "share actual installed controller physics"
+  ]
+}

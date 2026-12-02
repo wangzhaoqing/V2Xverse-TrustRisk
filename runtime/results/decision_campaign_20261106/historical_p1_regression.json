@@ -1,0 +1,102 @@
+{
+  "candidate": "p4",
+  "scope": "All four earlier accepted P1 cells; historical supplementary comparison, not the new development/validation cohort.",
+  "paired": 4,
+  "missing": [],
+  "p1_total_game_s": 212.00000315904617,
+  "candidate_total_game_s": 197.50000294297934,
+  "pairs": [
+    {
+      "case": "GHO_Q03",
+      "condition": "C0",
+      "checks": {
+        "matched_inputs": true,
+        "old_p1_accepted": true,
+        "evidence": true,
+        "p1_identity": true,
+        "candidate_identity": true
+      },
+      "p1_folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_pilot1/GHO_Q03_C0",
+      "candidate_folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression/GHO_Q03_C0",
+      "p1_game_s": 52.950000789016485,
+      "candidate_game_s": 57.350000854581594,
+      "saved_game_s": -4.400000065565109,
+      "p1_stop_s": 18.2,
+      "candidate_stop_s": 22.3,
+      "p1_min_gap_m": 2.341119709525959,
+      "candidate_min_gap_m": 3.8682020653801983,
+      "candidate_native_complete": true,
+      "candidate_regression_passed": true,
+      "within_main_time_tolerance": true
+    },
+    {
+      "case": "GHO_Q03",
+      "condition": "C1",
+      "checks": {
+        "matched_inputs": true,
+        "old_p1_accepted": true,
+        "evidence": true,
+        "p1_identity": true,
+        "candidate_identity": true
+      },
+      "p1_folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_pilot1/GHO_Q03_C1",
+      "candidate_folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression/GHO_Q03_C1",
+      "p1_game_s": 55.85000083222985,
+      "candidate_game_s": 43.60000064969063,
+      "saved_game_s": 12.250000182539225,
+      "p1_stop_s": 21.25,
+      "candidate_stop_s": 9.5,
+      "p1_min_gap_m": 2.776318236765648,
+      "candidate_min_gap_m": 2.160995387082774,
+      "candidate_native_complete": true,
+      "candidate_regression_passed": true,
+      "within_main_time_tolerance": true
+    },
+    {
+      "case": "GHO_Q05",
+      "condition": "C0",
+      "checks": {
+        "matched_inputs": true,
+        "old_p1_accepted": true,
+        "evidence": true,
+        "p1_identity": true,
+        "candidate_identity": true
+      },
+      "p1_folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_pilot1/GHO_Q05_C0",
+      "candidate_folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression/GHO_Q05_C0",
+      "p1_game_s": 51.35000076517463,
+      "candidate_game_s": 53.450000796467066,
+      "saved_game_s": -2.1000000312924385,
+      "p1_stop_s": 15.9,
+      "candidate_stop_s": 18.6,
+      "p1_min_gap_m": 5.456592937646493,
+      "candidate_min_gap_m": 4.811532714092441,
+      "candidate_native_complete": true,
+      "candidate_regression_passed": true,
+      "within_main_time_tolerance": true
+    },
+    {
+      "case": "GHO_Q05",
+      "condition": "C1",
+      "checks": {
+        "matched_inputs": true,
+        "old_p1_accepted": true,
+        "evidence": true,
+        "p1_identity": true,
+        "candidate_identity": true
+      },
+      "p1_folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_pilot1/GHO_Q05_C1",
+      "candidate_folder": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression/GHO_Q05_C1",
+      "p1_game_s": 51.85000077262521,
+      "candidate_game_s": 43.10000064224005,
+      "saved_game_s": 8.75000013038516,
+      "p1_stop_s": 16.7,
+      "candidate_stop_s": 8.7,
+      "p1_min_gap_m": 5.644463077488618,
+      "candidate_min_gap_m": 5.863790741180139,
+      "candidate_native_complete": true,
+      "candidate_regression_passed": true,
+      "within_main_time_tolerance": true
+    }
+  ]
+}

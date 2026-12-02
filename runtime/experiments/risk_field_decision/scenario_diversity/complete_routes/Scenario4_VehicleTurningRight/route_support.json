@@ -1,0 +1,81 @@
+{
+  "protocol": "COMPLETE_INTERACTION_V2",
+  "source_route": "simulation/leaderboard/data/evaluation_routes/town05_short_r3.xml",
+  "source_route_id": "3",
+  "required_post_event_m": 80.0,
+  "original_post_event_m": 42.7104726433754,
+  "actual_post_event_m": 80.0,
+  "completion": "Actual behavior SUCCESS plus three seconds; native safety/blocked/timeout criteria remain active",
+  "public_route_extension": [
+    {
+      "x": 38.111358642578125,
+      "y": -137.42550659179688,
+      "z": 1.52587890625e-05,
+      "choices": 2,
+      "road_id": 2306,
+      "lane_id": 2
+    },
+    {
+      "x": 38.164833068847656,
+      "y": -139.42478942871094,
+      "z": 1.52587890625e-05,
+      "choices": 1,
+      "road_id": 2306,
+      "lane_id": 2
+    },
+    {
+      "x": 38.21830749511719,
+      "y": -141.42408752441406,
+      "z": 1.52587890625e-05,
+      "choices": 1,
+      "road_id": 2306,
+      "lane_id": 2
+    },
+    {
+      "x": 38.27177810668945,
+      "y": -143.4233856201172,
+      "z": 1.52587890625e-05,
+      "choices": 1,
+      "road_id": 2306,
+      "lane_id": 2
+    },
+    {
+      "x": 38.325252532958984,
+      "y": -145.4226837158203,
+      "z": 1.52587890625e-05,
+      "choices": 1,
+      "road_id": 2306,
+      "lane_id": 2
+    },
+    {
+      "x": 38.378726959228516,
+      "y": -147.42196655273438,
+      "z": 1.52587890625e-05,
+      "choices": 1,
+      "road_id": 2306,
+      "lane_id": 2
+    },
+    {
+      "x": 38.43220138549805,
+      "y": -149.42124938964844,
+      "z": 1.52587890625e-05,
+      "choices": 1,
+      "road_id": 2306,
+      "lane_id": 2
+    },
+    {
+      "x": 38.48567199707031,
+      "y": -151.42054748535156,
+      "z": 1.52587890625e-05,
+      "choices": 1,
+      "road_id": 2306,
+      "lane_id": 2
+    }
+  ],
+  "approach_correction": null,
+  "original_prepared_files": {
+    "prepared/Scenario4_VehicleTurningRight/route.xml": "f15b635502161047bb2e92dd5c2c1e5ffce4f7fcbdb0ba15228c5212fa183461",
+    "prepared/Scenario4_VehicleTurningRight/scenarios.json": "e5431310a0b8a1c0121834b27f3c0f15fefa1ee00f9548b2da3a77d4a69bc712",
+    "prepared/Scenario4_VehicleTurningRight/scenario.yaml": "91464259fc5553acedd4b9a637e7358af9ed9529cde731b7cba193a082e6130c"
+  }
+}

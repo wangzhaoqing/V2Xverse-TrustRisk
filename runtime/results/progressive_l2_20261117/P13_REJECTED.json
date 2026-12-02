@@ -1,0 +1,31 @@
+{
+  "status": "REJECTED_DEVELOPMENT_COUNTEREXAMPLE",
+  "revision": "p13",
+  "reason": "Throttle .75 improves actual speed but exposes false-null road lookup on legal neighbouring lane footprint. Development stopped after loss of CUT efficiency and persistent no-motion; not a completed benchmark.",
+  "comparison": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p13/CUT_Q01/C1/comparison.json",
+  "comparison_sha256": "99a1b5ab22690ba884af934a89e06513a3de743d9cb411988eb0647548c48c8f",
+  "checks": {
+    "execution_exit": false,
+    "evidence": true,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "candidate": {
+    "native_status": "Failed",
+    "route_pct": 95.9698560368607,
+    "game_s": 38.05000056698918,
+    "wall_s": 530.9605469703674,
+    "stationary_after_staging_s": 10.15,
+    "longest_stop_s": 7.5,
+    "field_selected": 70,
+    "task_complete": false,
+    "safe": true
+  },
+  "physical_offroad_frames": 0,
+  "completed_conditions": 0,
+  "seven_condition_set_completed": false,
+  "remaining_not_run": true,
+  "source_preserved": true
+}

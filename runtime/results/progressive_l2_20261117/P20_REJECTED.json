@@ -1,0 +1,43 @@
+{
+  "status": "REJECTED_PREDECLARED_TASK_CORRIDOR_FAILURE",
+  "revision": "p20",
+  "failed": [
+    "R3A_F01",
+    "C0"
+  ],
+  "checks": {
+    "execution_exit": true,
+    "evidence": true,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "candidate": {
+    "native_status": "Completed",
+    "route_pct": 100.0,
+    "game_s": 22.90000034123659,
+    "wall_s": 548.8139052391052,
+    "stationary_after_staging_s": 1.4,
+    "longest_stop_s": 1.35,
+    "field_selected": 63,
+    "task_complete": false,
+    "safe": true
+  },
+  "reason": "NativeCompleted100% and all control/contact/Driving evidence passed, but actual full body crossed the fixed published-route one-hop prescribed corridor into road34/lane\u22121; task qualifier correctly rejected. Preserve both earlier case passes, never mix into another revision or claim all-seven acceptance.",
+  "corridor": {
+    "outside_frames": 61,
+    "outside_points": 4394,
+    "raw_driving_wrong_lane_points": 4322,
+    "raw_none_boundary_points": 72,
+    "maximum_excess_m": 1.56224
+  },
+  "root_cause_source": {
+    "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/diagnostics/p20_r3_exact_corridor_root_cause.json",
+    "sha256": "784b99311e74f3b2ec63623767ca4f4df4915b2e88c32e88a336c7dbb526822e"
+  },
+  "counted_as_success": false,
+  "default_changed": false,
+  "source_count": 35,
+  "next_revision": "P21 fixed public-route one-hop full-body corridor hard gate + exact positive-cache-run performance optimization; preserve all original safety gates/task qualifier; new full seven required"
+}

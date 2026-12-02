@@ -1,0 +1,22 @@
+{
+  "available_scenarios": [
+    {
+      "Town05": [
+        {
+          "scenario_type": "Scenario5",
+          "available_event_configurations": [
+            {
+              "transform": {
+                "pitch": "0.0",
+                "x": "203.1",
+                "y": "98.4",
+                "yaw": "270.0",
+                "z": "0.0"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

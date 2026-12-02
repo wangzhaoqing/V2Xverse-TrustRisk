@@ -1,0 +1,44 @@
+{
+  "revision": "p21",
+  "reason": "Reject candidate footprints that cross beyond one legal neighbor of the published route; preserve joint lateral/longitudinal search within it.",
+  "cells": [
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ]
+  ],
+  "scope": "6 known instances / 7 predeclared conditions; development and regression, not independent new validation.",
+  "source_policy_count": 36,
+  "acceptance": {
+    "safety": "All seven fresh source-identical 36-source conditions must pass native task/evidence/BEV, collision and all recorded 50ms observed full BEV-body road grids, original prior-body tube and actual first-control-prefix coverage. Every selected/handoff action passes old two-second checks plus actual first0.2s command road/contact guards; actual F..F+3 controls bind prepared authority and physical response F+1..F+4 stays inside its previously fixed support envelope (1mm numeric tolerance). Actual NAV longitudinal domain is checked without replaying a stateful PID. Backup/emergency negative certificates remain honest diagnostics, never called guaranteed-safe. Initial tracking-margin recovery remains explicitly scoped as P17. The finite bank/support bound are engineering assumptions, not a dynamics guarantee. Selected road-continuation proof must independently reconstruct exact first.2 prefix plus declared hypothetical continuation; preview False fallback is explicit and does not replace any core gate. Hard-check fixed public route corridor on moving and handoff full physical plans and actual command prefixes.",
+    "efficiency": "All six paired completed-route total time must not exceed P12 205.50s; CUT should improve over P12 33.30s, and RTV should not regress from P12 34.95s. Also disclose per-case r19 differences; r19 CUT28.55/RTV32.60 are improvement goals, not fabricated success gates.",
+    "fallback": "P12 accepted archived milestone; never mix revisions."
+  },
+  "predecessor_rejection": "P20_REJECTED.json",
+  "offline_counterexample": "diagnostics/p21_r3_step192_selection_replay.json",
+  "independent_historical_screen": "diagnostics/p21_archived_route_coverage.json"
+}

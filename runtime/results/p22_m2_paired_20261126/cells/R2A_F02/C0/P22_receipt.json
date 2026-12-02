@@ -1,0 +1,37 @@
+{
+  "method": "P22",
+  "case": "R2A_F02",
+  "condition": "C0",
+  "identity": {
+    "site_sha256": "878c1256b2b487867a5add34b7798c8557e3e7af07346552f3aa0abd472ea1b1",
+    "route_sha256": "467b649cbcab90184b7adf257e1d84881d7a27c79e16857b91a07748fed87841",
+    "model_hashes": [
+      "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+      "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+    ]
+  },
+  "native_status": "Failed - Agent got blocked",
+  "route_pct": 38.6258654028679,
+  "native_full_passage": false,
+  "safe_full_passage": false,
+  "safe_hold": true,
+  "collision_events": 0,
+  "collision_by_type": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "overlap_frames": 0,
+  "offroad_frames": 0,
+  "stop_s": 32.1,
+  "stop_count": 3,
+  "game_s": 40.90000060945749,
+  "wall_s": 524.2534604072571,
+  "failed_safety_checks": [],
+  "returncode": 3,
+  "source": "cells/R2A_F02/C0/P22_attempt_1",
+  "data_sha256": {
+    "native_execution": "05bc2d4562d30c8b6e37a38a9e6f47c6c81c0554b584eee542bea1d549c109e9",
+    "trajectory": "dbf74a3ed1984c96c041d85ae793504f0186c61b1ab639e7971a7e314d43522c"
+  }
+}

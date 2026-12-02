@@ -1,0 +1,180 @@
+[
+  {
+    "case": "GHO_Q09",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 191,
+      "2": 64,
+      "3": 83
+    },
+    "l3_time_s": 16.600000247359276,
+    "min_active_body_gap_m": 7.9231923080236095,
+    "active_scene_frames": 1024,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      13.254526013042778,
+      78.33603682229278,
+      115.63595302868634
+    ],
+    "field_search_p50_p95_max_ms": [
+      16.186193970497698,
+      91.33596298925113,
+      115.63595302868634
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1074.383687984664,
+      1167.3761797661425,
+      1300.8298879722133
+    ],
+    "candidate_gates": {
+      "accepted": 28,
+      "incumbent_cost": 71,
+      "ranked": 118,
+      "occupancy": 258,
+      "native_safety": 5
+    },
+    "actual_field_selected": 28,
+    "lateral_field_selected": 13,
+    "accepted_native_rechecks": 28,
+    "accepted_native_safe": false,
+    "selected_steps": [
+      376,
+      380,
+      428,
+      432,
+      436,
+      444,
+      448,
+      452,
+      460,
+      464,
+      468,
+      476,
+      488,
+      500,
+      504,
+      512,
+      976,
+      980,
+      984,
+      992,
+      1040,
+      1044,
+      1048,
+      1064,
+      1200,
+      1204,
+      1208,
+      1212
+    ]
+  },
+  {
+    "case": "RTV_Q08",
+    "condition": "C0",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 112,
+      "3": 26,
+      "2": 22
+    },
+    "l3_time_s": 5.200000077486038,
+    "min_active_body_gap_m": 3.042282023817753,
+    "active_scene_frames": 333,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      0.8612184901721776,
+      9.656032532802781,
+      13.93049000762403
+    ],
+    "field_search_p50_p95_max_ms": [
+      7.23400799324736,
+      12.68599641625769,
+      13.93049000762403
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      1062.604035512777,
+      1175.317181518767,
+      1232.4509780155495
+    ],
+    "candidate_gates": {
+      "occupancy": 59,
+      "incumbent_cost": 10,
+      "native_safety": 1
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "selected_steps": []
+  },
+  {
+    "case": "RTV_Q08",
+    "condition": "C1",
+    "revision": "baseline",
+    "level_decisions": {
+      "0": 114,
+      "3": 25,
+      "2": 34
+    },
+    "l3_time_s": 5.000000074505806,
+    "min_active_body_gap_m": 3.0117080771129316,
+    "active_scene_frames": 399,
+    "infractions": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "outside_route_lanes": 0,
+      "red_light": 0,
+      "route_dev": 0,
+      "route_timeout": 0,
+      "stop_infraction": 0,
+      "vehicle_blocked": 0
+    },
+    "field_plan_p50_p95_max_ms": [
+      1.0315629770047963,
+      3.7016166141256583,
+      12.39643502049148
+    ],
+    "field_search_p50_p95_max_ms": [
+      9.632509987568483,
+      12.120042517199181,
+      12.39643502049148
+    ],
+    "sensor_to_control_p50_p95_max_ms": [
+      517.5425710040145,
+      750.9181521949359,
+      1193.9071220112965
+    ],
+    "candidate_gates": {
+      "occupancy": 18,
+      "incumbent_cost": 1,
+      "native_safety": 1
+    },
+    "actual_field_selected": 0,
+    "lateral_field_selected": 0,
+    "accepted_native_rechecks": 0,
+    "accepted_native_safe": true,
+    "selected_steps": []
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "status": "SHARED_STARTUP_INTERFACE_VERIFIED",
+  "errors": [],
+  "scene_frames": 1187,
+  "control_records": 1188,
+  "inferences": 294,
+  "fixed_settling_inference_frames": [
+    45788,
+    45792,
+    45796,
+    45800,
+    45804,
+    45808,
+    45812,
+    45816
+  ],
+  "active_control_frames": 1147,
+  "computed_method_returns": 294,
+  "startup_version": "SHARED_SENSOR_BOOTSTRAP8_SETTLE40_V1",
+  "fixed_wait_and_actual_method_separated": true,
+  "method_performance_criterion_used": false,
+  "scope": "This case and both tested information conditions only; no all-case GT isolation or risk/legal approval"
+}

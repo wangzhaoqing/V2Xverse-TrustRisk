@@ -1,0 +1,14 @@
+{
+  "scope": "Offline staged road adapter and independent audit. The native closed-loop pilot is pending.",
+  "case": "IVI_Q09",
+  "condition": "C1",
+  "step": 972,
+  "road_results": {
+    "sampled_driving_and_boundaries": 199,
+    "opposes_lane_direction": 15
+  },
+  "independently_reconciled": {
+    "verified_published_origin_connector": 199
+  },
+  "independently_rebuilt_associations": 214
+}

@@ -1,0 +1,54 @@
+{
+  "revision": "p22",
+  "reused": [
+    [
+      "GHO_Q08",
+      "C1"
+    ]
+  ],
+  "fresh": [
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ]
+  ],
+  "interrupted": "interrupted_attempts/p22/R3A_F01/C0/attempt_01",
+  "interrupted_identity_sha256": "6eddf8e29f7afeefbebbded7d0117d8c6321bdb9c3d4da83a42ea8b319db32ed",
+  "original_freeze_sha256": "ca90e224a0fdfc9b86e3068af8971f0ca48c2e63cd08ca0f0feefc649ca88236",
+  "policy_identity_sha256": "9296e7d6461812a4ee250a461dabc54d190d0579b183b2bd70c9b39c26f6532f",
+  "prior_pass_sha256": {
+    "comparison.json": "005975b1ce56c5d9e7129d2e287636631f6e44ebe31d0337b8b13e85ebf86dbf",
+    "host_memory.json": "43a0da4db89afc920136adfc95bb9ff426d5c125ab49df1c106885ae0e0b1102",
+    "command.json": "288a4637417efd7140fd9931c4d5aaab6fa9249b6660e82c63380818ea7c1159",
+    "run/measurement.json": "674c573ac32d990e4d1dbba5695eb8bdba7b19d5936fb057b1e603f9211274a2",
+    "run/field_audit.json": "4487898e4947750e38bfaccfe220c792b215497f447259de412510f01c3becd3",
+    "run/development_identity.json": "5cbb0904cb74dab9e29e959224eb374e6627788181cf076f8fa06edba1077b9d",
+    "run/evaluator_process.json": "07bb12fdab0b0b258bb0e7716886c6ebe94c6773cfe59d9d4aefba88dbdabbcc"
+  },
+  "harness_identity_sha256": "591e1777a5c2667426484b62964b89fe741d2e1afb6e73e28254077ae285c299",
+  "pids": {
+    "queue": 1270795,
+    "metrics": 1270796,
+    "report": 1270797
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "version": "NAV_PP_V1",
+  "route_sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+  "points": 72,
+  "rear_offset_m": 1.4,
+  "minimum_lookahead_m": 2.5,
+  "lookahead_seconds": 0.6,
+  "physics": [
+    2.871128794961022,
+    1.2217303432379762,
+    [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        20.0,
+        0.8999999761581421
+      ],
+      [
+        60.0,
+        0.800000011920929
+      ],
+      [
+        120.0,
+        0.699999988079071
+      ]
+    ]
+  ],
+  "execution_geometry": {
+    "contract": "same_frame_own_world_wheel_geometry_v1",
+    "actor_id": 3694,
+    "actor_type": "vehicle.lincoln.mkz2017",
+    "capture_frame": 17912812,
+    "capture_timestamp": 2.272084541618824,
+    "world_snapshot": {
+      "frame": 17912812,
+      "elapsed_seconds": 2.272084541618824
+    },
+    "actor_transform": {
+      "x": 210.95741271972656,
+      "y": 20.92898178100586,
+      "z": 0.018520621582865715,
+      "yaw": -89.33535766601562,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    "actor_basis_right_forward_up": [
+      [
+        0.9999327063560486,
+        0.011599952355027199,
+        -0.0
+      ],
+      [
+        0.011599952355027199,
+        -0.9999327063560486,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "actor_basis_source": "Transform.get_matrix columns right=1 forward=0 up=2",
+    "wheel_world_m": [
+      [
+        210.19248046875,
+        19.442479248046876,
+        0.3543040084838867
+      ],
+      [
+        211.75664062500002,
+        19.460625,
+        0.3543040466308594
+      ],
+      [
+        210.1591796875,
+        22.31341552734375,
+        0.3543040084838867
+      ],
+      [
+        211.72333984375,
+        22.33156005859375,
+        0.3543040466308594
+      ]
+    ],
+    "wheel_actor_right_forward_up_m": [
+      [
+        -0.7821241344559641,
+        1.4775293231206459,
+        0.335783386901021
+      ],
+      [
+        0.7821412536155119,
+        1.4775289755494248,
+        0.3357834250479937
+      ],
+      [
+        -0.7821199507208902,
+        -1.3936000478883273,
+        0.335783386901021
+      ],
+      [
+        0.7821454231904879,
+        -1.3935991748385714,
+        0.3357834250479937
+      ]
+    ],
+    "rear_wheel_indices": [
+      2,
+      3
+    ],
+    "front_wheel_indices": [
+      1,
+      0
+    ],
+    "rear_axle_actor_right_forward_up_m": [
+      1.2736234798804702e-05,
+      -1.3935996113634492,
+      0.33578340597450734
+    ],
+    "front_axle_actor_right_forward_up_m": [
+      8.559579773914638e-06,
+      1.4775291493350353,
+      0.33578340597450734
+    ],
+    "rear_to_actor_forward_m": 1.3935996113634492,
+    "rear_to_actor_right_m": -1.2736234798804702e-05,
+    "measured_wheelbase_m": 2.8711287607015223,
+    "cached_wheelbase_difference_m": -3.425949968161035e-08,
+    "wheelbase_check_tolerance_m": 0.001,
+    "maximum_steer_angle_rad": 1.2217303432379762,
+    "steering_curve_kmh": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        20.0,
+        0.8999999761581421
+      ],
+      [
+        60.0,
+        0.800000011920929
+      ],
+      [
+        120.0,
+        0.699999988079071
+      ]
+    ],
+    "execution_physics": {
+      "wheelbase_m": 2.871128794961022,
+      "maximum_steer_angle_rad": 1.2217303432379762,
+      "steering_curve_kmh": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          20.0,
+          0.8999999761581421
+        ],
+        [
+          60.0,
+          0.800000011920929
+        ],
+        [
+          120.0,
+          0.699999988079071
+        ]
+      ]
+    },
+    "source": "own WheelPhysicsControl WORLD centimetres; same-frame actor full3D basis",
+    "scope": "installed own axle geometry; no other actors or map truth used",
+    "sha256": "03216db9abc1967963abb0a447c990e2badc929742ae4c07ae8d50c358c32833"
+  },
+  "inputs": "public dense GPS route, GNSS, compass, own speed/static physics",
+  "scope": "Shared execution variant; original M0 is a separate historical baseline"
+}

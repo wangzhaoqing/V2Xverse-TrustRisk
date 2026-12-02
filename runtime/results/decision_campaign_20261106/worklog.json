@@ -1,0 +1,85 @@
+{
+  "task": "Large-scene test / diagnose / optimize / retest",
+  "carla_pid": 5152,
+  "port": 41000,
+  "p1_parent_pid": 5716,
+  "continuation_pid": 78047,
+  "continuation": "/tmp/tr_campaign_continue.py",
+  "logs": [
+    "/tmp/tr_campaign_p1.log",
+    "/tmp/tr_campaign_continue.log",
+    "/tmp/tr_campaign_probe4.log",
+    "/tmp/tr_campaign_finalize.log"
+  ],
+  "candidate": "p4",
+  "policy_snapshot": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/policies/p4_probe",
+  "development": [
+    "GHO_Q09",
+    "CUT_Q01",
+    "IVI_Q01",
+    "ULT_Q01",
+    "RTV_Q01",
+    "R1A_F01",
+    "R2A_F01",
+    "R3A_F01"
+  ],
+  "validation": [
+    "GHO_Q12",
+    "CUT_Q06",
+    "IVI_Q09",
+    "ULT_Q08",
+    "RTV_Q08",
+    "GHO_HOLDOUT_01"
+  ],
+  "rejected": {
+    "p2_probe": "GHO_Q09/C0 blocked at 61.99%; public route discarded after release",
+    "p3_probe": "GHO_Q09/C0 blocked at 63.80%; preferred stop pool omitted admitted continuation",
+    "p5_probe": "R3A_F01/C0 blocked24.05%, zero collision,6.170m target gap; max continuous cue0.6s below0.8s, zero early confirmations. Native swept footprint veto retained; no performance change."
+  },
+  "probe_pass": {
+    "p4_probe": {
+      "case": "GHO_Q09_C0",
+      "seconds": 36.35,
+      "stationary_s": 3.65,
+      "baseline_seconds": 69.6,
+      "baseline_stationary": 33.3,
+      "complete": 100,
+      "collisions": 0,
+      "min_body_gap_m": 7.0045
+    }
+  },
+  "execution_plan": "P1 dev16 (retry two preflight-only R2 failures) -> P4 dev16 -> old GHO4 vs M2 -> P1/P4 validation12 each -> paired gates -> report",
+  "audit_note": "compare.py now uses actual dual packet inputs rather than requiring nonempty detections from both sources. IVI_Q01/C0 has zero dual-local-object frames despite native completion. Keep coverage failure separate, keep original runner exit2. Stats version2 reanalyses all.",
+  "offline_tests": "27 tests passed: existing 23 + 4 anticipatory safety/evidence tests; 384 geometry combinations are separate from CARLA runs",
+  "final_cleanup": "Stop own CARLA 5152 only after all owned evaluator jobs are done. Other research processes are unrelated, do not stop.",
+  "sources_modified": "run_cell policy-dir optional helper, live_policy fast single-source heads, route_progress L3 pool + active continuity + ordinary pool fallback, compare audit correction; all only experiment directory.",
+  "analysis_version": 3,
+  "baseline_development": "16 valid: 12 routes completed without infractions, 2 R2A correct SAFE_HOLD, 2 R3A blocked around 24.05%; all zero collision",
+  "p4_confirmed": "GHO_Q09 C0 36.35s/3.65s stopped vs P1 69.60/33.30; C1 43.55/9.20 vs P1 66.30/30.45. CUT C0/C1 and IVI C0 identical to baseline, safe-complete.",
+  "manual_final_steps": [],
+  "historical_m0": "All8 matched: M0 7/8 safe with1 pedestrian collision; P4 8/8 safe. Common7 time149.20->316.60s; improved clearance but slower. Historical supplement only.",
+  "report_status": "Report now includes stratified.csv by split/family/latency. Final audit additionally checks recorded stage evidence and exact single-head outputs for every trial, including rejected probes.",
+  "comfort": "All-time accel P95 rises when stopped fraction shrinks; motion-conditioned P95 and RMS slightly lower for GHO. render_campaign.py retains both and stop counts; not an acceptance metric or formal comfort claim.",
+  "continuation_status": "Finished; all native evaluators and finalizer exited; own CARLA stopped.",
+  "p4_development": "16 complete: 12 safe-completed routes, 2 correct SAFE_HOLD, 2 R3 blocked; 56.0s saved across 12 successful pairs =12.8%",
+  "next": "Old GHO four vs M2 -> P1 validation12 -> P4 validation12 -> complete all paired and evidence audits",
+  "planned_native_attempts": 64,
+  "planned_preflight_failures": 2,
+  "old_regression_first": "GHO_Q03/C0 P4 57.35s vs M2 59.40 (formal pass), historical P1 52.95 (4.40s slower, within10%). Report all four P1 comparisons, not just M2 gains.",
+  "old_regression": "All4 accepted, P4 total197.50s vs M2 246.20s (-19.8%) and historical P1 212.00s (-6.8%); two gains/two slowdowns vs P1, all within main time tolerance.",
+  "finalization_pid": 656792,
+  "finalization_script": "/tmp/tr_campaign_finalize_wait.py",
+  "status": "REGISTERED_CAMPAIGN_COMPLETED_AND_VERIFIED",
+  "actual_native_attempts": 64,
+  "actual_preflight_failures": 2,
+  "actual_total_attempts": 66,
+  "p4_validation": "12/12 safe complete and paired gates passed; 480.45 ->403.85s (-15.94%), 2 wins/10 ties/0 losses.",
+  "p4_main": "28 cells:24 safe routes,2 correct holds,2 R3 blocked;24 successful pairs917.75->785.15s (-14.45%).",
+  "delivery_files": [
+    "实测报告.md",
+    "attempts.csv",
+    "final_audit.json",
+    "source_snapshot",
+    "provenance_manifest.json"
+  ]
+}

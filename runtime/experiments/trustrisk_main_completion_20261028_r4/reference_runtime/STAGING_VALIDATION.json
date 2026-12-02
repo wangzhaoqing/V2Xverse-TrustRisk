@@ -1,0 +1,35 @@
+{
+  "results": [
+    {
+      "candidate_id": "GHO_Q02",
+      "return_paths": 4,
+      "required_modules_matched": true,
+      "staged_agent_sha256": "d4fdbea3eb7c1681e1bf5b00fcd0a80fcf03c58ded423dd72055c6f2d1c02d24"
+    },
+    {
+      "candidate_id": "ULT_Q07",
+      "return_paths": 4,
+      "required_modules_matched": true,
+      "staged_agent_sha256": "d4fdbea3eb7c1681e1bf5b00fcd0a80fcf03c58ded423dd72055c6f2d1c02d24"
+    },
+    {
+      "candidate_id": "IVI_Q01",
+      "return_paths": 4,
+      "required_modules_matched": true,
+      "staged_agent_sha256": "d4fdbea3eb7c1681e1bf5b00fcd0a80fcf03c58ded423dd72055c6f2d1c02d24"
+    },
+    {
+      "candidate_id": "CUT_Q01",
+      "return_paths": 4,
+      "required_modules_matched": true,
+      "staged_agent_sha256": "d4fdbea3eb7c1681e1bf5b00fcd0a80fcf03c58ded423dd72055c6f2d1c02d24"
+    },
+    {
+      "candidate_id": "RTV_Q04",
+      "return_paths": 4,
+      "required_modules_matched": true,
+      "staged_agent_sha256": "d4fdbea3eb7c1681e1bf5b00fcd0a80fcf03c58ded423dd72055c6f2d1c02d24"
+    }
+  ],
+  "carla_execution": 0
+}

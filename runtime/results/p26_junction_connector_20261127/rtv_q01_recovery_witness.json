@@ -1,0 +1,94 @@
+{
+  "source": "cells/RTV_Q01/C0/P26_attempt_1",
+  "scope": "Archived pre-stop ranking witness. Newly preferred paths require the original native safety checks.",
+  "observations": [
+    {
+      "step": 340,
+      "original_level": 0,
+      "alignment": {
+        "ok": false,
+        "reason": "public_route_not_settled",
+        "lateral_error_m": 0.3864410848998604,
+        "heading_error_deg": 6.4306880296657924,
+        "body_margin_m": 0.031137824168908868,
+        "lane_width_m": 3.5
+      },
+      "observed_path": "field_progressive_offset_-0.49_d9.0+cap_2.00",
+      "observed_centering_cost": 0.3215367851660591,
+      "proposed_path": "field_progressive_offset_-0.49_d9.0+cap_2.00",
+      "proposed_original_gate": "accepted",
+      "proposed_centering_cost": 0.3215367851660591
+    },
+    {
+      "step": 360,
+      "original_level": 0,
+      "alignment": {
+        "ok": false,
+        "reason": "public_route_not_settled",
+        "lateral_error_m": 0.6040091836710988,
+        "heading_error_deg": 6.008654041469299,
+        "body_margin_m": -0.16930358859069594,
+        "lane_width_m": 3.5
+      },
+      "observed_path": "field_progressive_offset_+0.08_d6.0+cap_0.60",
+      "observed_centering_cost": 1.6504599627651142,
+      "proposed_path": "field_progressive_offset_-0.01_d6.0+cap_0.60",
+      "proposed_original_gate": "certified",
+      "proposed_centering_cost": 1.6291212378518636
+    },
+    {
+      "step": 660,
+      "original_level": 0,
+      "alignment": {
+        "ok": false,
+        "reason": "public_route_not_settled",
+        "lateral_error_m": 0.6432705345810544,
+        "heading_error_deg": 6.236322927652071,
+        "body_margin_m": -0.21781296195967514,
+        "lane_width_m": 3.5
+      },
+      "observed_path": "field_progressive_offset_-0.49_d6.0+cap_2.21",
+      "observed_centering_cost": 0.3634697523830046,
+      "proposed_path": "field_progressive_offset_-0.49_d6.0+cap_2.21",
+      "proposed_original_gate": "accepted",
+      "proposed_centering_cost": 0.3634697523830046
+    }
+  ],
+  "native_terminal": {
+    "step": 1276,
+    "final_ego_s_m": 45.69033250231787,
+    "final_lateral_error_m": 0.5712546606650856,
+    "target_completed": true,
+    "collision_events": [],
+    "final_alignment": {
+      "ok": false,
+      "reason": "public_route_not_settled",
+      "lateral_error_m": 0.5831279585395596,
+      "heading_error_deg": 12.340709508465421,
+      "body_margin_m": -0.3973751309606133,
+      "lane_width_m": 3.5
+    },
+    "candidate_gates": {
+      "execution_prefix": 66,
+      "road": 6
+    },
+    "prefix_road_rejections": 66,
+    "prefix_contact_rejections": 0,
+    "prefix_roi_rejections": 0,
+    "example_failed_prefix_query": {
+      "pose_index": 40,
+      "time_s": 0.2,
+      "reason": "outside_driving_surface",
+      "query_index": 196,
+      "world_xy": [
+        -197.3793482234158,
+        99.81607702089983
+      ],
+      "lookup": {
+        "driving": false,
+        "waypoint": null,
+        "z_error_m": null
+      }
+    }
+  }
+}

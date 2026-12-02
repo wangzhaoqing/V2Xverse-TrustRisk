@@ -1,0 +1,15 @@
+{
+  "version": "CLOSEOUT_TERMINAL_AND_ENDPOINT_V1",
+  "startup": "Accepted SHARED_SENSOR_BOOTSTRAP8_SETTLE40_V1; agent and method bytes unchanged",
+  "native_terminal": "Intercept only declared PilotEnd inside native manager, tick native criteria once at current frame, stop and use original statistics; no fabricated events or score changes",
+  "collision": "Native ego collision criterion; callback discrepancies are evidence errors, never imputed zeros",
+  "blocked": "Native blocked criterion or declared 30s post-motion stop; retain as method result",
+  "timeout": "Native route timeout or declared 120s active horizon; retain as method result",
+  "recovery_window": "60s active window; no-path stationary behavior assessed independently",
+  "event_completion": "Route complete + declared event clearance/merge + post-event gate + tail20m OR10s + no collision/overlap or sampled Driving anomaly",
+  "counterfactual_legal_scope": "Benchmark-specific declared priority; no universal road-law claim",
+  "raw_native_score_scope": "Native criteria under modified benchmark termination, not untouched leaderboard ranking",
+  "formal_execution": "Disabled until evidence-backed package-pinned qualification covers instances, risk strata, corridor and held-out layout",
+  "risk_strata": "Existing measured spatial reserves recorded; dynamic additional-response margins not fabricated",
+  "missing_evidence": "Preserve failure, mark incomplete, no automatic scene replacement or algorithm retuning"
+}

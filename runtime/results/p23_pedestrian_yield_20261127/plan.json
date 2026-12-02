@@ -1,0 +1,208 @@
+{
+  "port": 41000,
+  "carla_build": "784d9b9f",
+  "map": "Town05",
+  "schedules": {
+    "paired": [
+      [
+        "CUT_Q01",
+        "C0"
+      ],
+      [
+        "CUT_Q01",
+        "C1"
+      ],
+      [
+        "RTV_Q07",
+        "C0"
+      ],
+      [
+        "RTV_Q07",
+        "C1"
+      ],
+      [
+        "GHO_Q08",
+        "C0"
+      ],
+      [
+        "GHO_Q08",
+        "C1"
+      ],
+      [
+        "GHO_Q10",
+        "C0"
+      ],
+      [
+        "GHO_Q10",
+        "C1"
+      ],
+      [
+        "GHO_Q09",
+        "C0"
+      ],
+      [
+        "GHO_Q09",
+        "C1"
+      ],
+      [
+        "IVI_Q01",
+        "C0"
+      ],
+      [
+        "IVI_Q01",
+        "C1"
+      ],
+      [
+        "ULT_Q01",
+        "C0"
+      ],
+      [
+        "ULT_Q01",
+        "C1"
+      ],
+      [
+        "RTV_Q08",
+        "C0"
+      ],
+      [
+        "RTV_Q08",
+        "C1"
+      ],
+      [
+        "RTV_Q01",
+        "C0"
+      ],
+      [
+        "RTV_Q01",
+        "C1"
+      ],
+      [
+        "GHO_Q12",
+        "C0"
+      ],
+      [
+        "GHO_Q12",
+        "C1"
+      ],
+      [
+        "CUT_Q06",
+        "C0"
+      ],
+      [
+        "CUT_Q06",
+        "C1"
+      ],
+      [
+        "IVI_Q09",
+        "C0"
+      ],
+      [
+        "IVI_Q09",
+        "C1"
+      ],
+      [
+        "ULT_Q08",
+        "C0"
+      ],
+      [
+        "ULT_Q08",
+        "C1"
+      ],
+      [
+        "CUT_Q05",
+        "C0"
+      ],
+      [
+        "CUT_Q05",
+        "C1"
+      ],
+      [
+        "IVI_Q08",
+        "C0"
+      ],
+      [
+        "IVI_Q08",
+        "C1"
+      ],
+      [
+        "ULT_Q07",
+        "C0"
+      ],
+      [
+        "ULT_Q07",
+        "C1"
+      ]
+    ],
+    "recovery": [
+      [
+        "R3A_F01",
+        "C0"
+      ],
+      [
+        "R3A_F01",
+        "C1"
+      ],
+      [
+        "R1A_F01",
+        "C0"
+      ],
+      [
+        "R1A_F01",
+        "C1"
+      ],
+      [
+        "R2A_F01",
+        "C0"
+      ],
+      [
+        "R2A_F01",
+        "C1"
+      ],
+      [
+        "R3A_F02",
+        "C0"
+      ],
+      [
+        "R3A_F02",
+        "C1"
+      ],
+      [
+        "R1A_F02",
+        "C0"
+      ],
+      [
+        "R1A_F02",
+        "C1"
+      ],
+      [
+        "R2A_F02",
+        "C0"
+      ],
+      [
+        "R2A_F02",
+        "C1"
+      ],
+      [
+        "R3A_F03",
+        "C0"
+      ],
+      [
+        "R3A_F03",
+        "C1"
+      ]
+    ]
+  },
+  "reference_safe_passages": 37,
+  "frozen_sha256": {
+    "results/field_planning_20261113_r19/evaluation_plan.json": "826c9a36c20424e8aa6c14368bc31db36f412e0df6d001b5fee18df2488d4c2f",
+    "results/field_planning_20261113_r19/report_r19_all.json": "7187be5cd4e01a41d239a78a60f6039c1c376f5a48ef7862686d7c2a6b4baf4a",
+    "results/p23_pedestrian_yield_20261127/policy/identity.json": "5aa2d8cdd851ffb05ec0869eeb559f9a15641d3ca42d50e1f576b1fb164fdb70",
+    "results/trustrisk_main_completion_r4_20261028_021930/freeze/runtime/CASE_MANIFEST.json": "5633421f492acb124c2fc22ceda4b2e1beeacd1bc1dcf539e84747d589ec6d48",
+    "results/trustrisk_main_completion_r4_20261028_021930/freeze/runtime/run_method_cell.py": "cce70176cc87dee342f10f050d6e096097a6e9065d243f1fd3c553d13a9f83f4",
+    "experiments/risk_field_decision/run_cell.py": "6396d324a4bc0d0b94300504ee5db35fc2d6cab0e0006a51916ba289065e52c1",
+    "experiments/risk_field_decision/progressive_audit.py": "1a16aa356c0e83533ecb71dcea29b6f45d8d694dee6039b114e868f3cae739df",
+    "experiments/risk_field_decision/field_campaign.py": "9d263aced8f78e63794527f5321468b146d231995f0ca4f32b53e62310f60940",
+    "simulation/leaderboard/team_code/trustrisk/multilevel_decision.py": "d3c4e777a20a897cd6031db34cb331784267a506bb4f726a70d145708603f2ac",
+    "simulation/leaderboard/team_code/pnp_infer_action_e2e.py": "de1b2c313aceed81d4f2c0c1fd3994cbbba00539077776395191bfeb83878af8"
+  }
+}

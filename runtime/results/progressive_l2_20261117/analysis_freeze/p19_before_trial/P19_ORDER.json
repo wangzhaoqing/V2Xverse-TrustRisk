@@ -1,0 +1,86 @@
+{
+  "revision": "p19",
+  "reason": "Retain all P18 two-second and first0.2-second collision/road/core gates, fixed B=.04 and all30 banks. Prefer a currently core-safe moving candidate whose continuation of the same first control remains road-covered through0.4s (81 nodes, original B growth to.08); original cost orders candidates within this preference. Examine at most19 currently core-safe previews; if no preview-positive candidate is found or preview unavailable, return the first core-safe candidate, with explicit fallback evidence. Handoff and braking unchanged. Road continuation is a ranking heuristic, not0.4-second applied-control/contact/dynamics certification.",
+  "cells": [
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ],
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ]
+  ],
+  "scope": "6 known instances / 7 predeclared conditions; development and regression, not independent new validation.",
+  "source_policy_count": 35,
+  "acceptance": {
+    "safety": "All seven fresh source-identical 35-source conditions must pass native task/evidence/BEV, collision and all recorded 50ms observed full BEV-body road grids, original prior-body tube and actual first-control-prefix coverage. Every selected/handoff action passes old two-second checks plus actual first0.2s command road/contact guards; actual F..F+3 controls bind prepared authority and physical response F+1..F+4 stays inside its previously fixed support envelope (1mm numeric tolerance). Actual NAV longitudinal domain is checked without replaying a stateful PID. Backup/emergency negative certificates remain honest diagnostics, never called guaranteed-safe. Initial tracking-margin recovery remains explicitly scoped as P17. The finite bank/support bound are engineering assumptions, not a dynamics guarantee. Selected road-continuation proof must independently reconstruct exact first.2 prefix plus declared hypothetical continuation; preview False fallback is explicit and does not replace any core gate.",
+    "efficiency": "All six paired completed-route total time must not exceed P12 205.50s; CUT should improve over P12 33.30s, and RTV should not regress from P12 34.95s. Also disclose per-case r19 differences; r19 CUT28.55/RTV32.60 are improvement goals, not fabricated success gates.",
+    "fallback": "P12 accepted archived milestone; never mix revisions."
+  },
+  "development_findings": {
+    "source": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/diagnostics/p19_bounded_control_preview.json",
+      "sha256": "5ceb1a9a741e48ff835fe3b726c0aa586fdd7a45879cfec935a86b3917a7ebb2"
+    },
+    "earlier_valid_alternative_steps": [
+      464,
+      468
+    ],
+    "late_bounded_search_no_positive_steps": [
+      472,
+      476
+    ],
+    "not_independent_validation": true
+  },
+  "unchanged_core": "P18 actual first0.2s30banks+B.04, all original2s hypotheses/contact/4road/body compound, prepared returned control, actual50ms response, complete observed full BEV body and BEV alignment.",
+  "new_preview": "Only public-map future-road preference. No added actors or predictions, no additional tick, no temporary mutation of frozen policy. B(t) uses original .04 per .2s growth; .4 endpoint .08. Current core safety remains decisive; no preview-only emergency stop. The remote28m full-geometry diagnostic remains recorded; its former soft preference yields to the new actual-control road preview and original within-tier cost order. No two-second road gate is removed.",
+  "production_selection_API": {
+    "source": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/diagnostics/p19_selection_api_replay.json",
+      "sha256": "36ed3c8b58856e188b6eaa6cfb9c5f43dac933e12650e15b6956dffb44e8a44d"
+    },
+    "scope": "New production select_moving traverses the original cost/index order and bounded19 core-safe previews on saved states. Every chosen command is bound to its own current core proof. No original outcome, report, action or source is rewritten; fresh native full-seven testing still required.",
+    "selected": [
+      {
+        "step": 464,
+        "index": 21,
+        "speed": 1.499105184506126,
+        "shift": 0.0,
+        "steer": 0.4511933657337392,
+        "attempts": 16,
+        "first_core_index": 6
+      },
+      {
+        "step": 468,
+        "index": 46,
+        "speed": 1.4223615125759999,
+        "shift": 0.0,
+        "steer": 0.3800423782704531,
+        "attempts": 6,
+        "first_core_index": 23
+      }
+    ],
+    "difference_from_prototype": "Prototype searched least-steer12 plus cost-first8; production uses original cost/index order and19 core-safe preview budget. Known prototype2/18 alternatives remain hard-safe and previewTrue, but original-cost-first production21/46 are encountered earlier. No lower-steering claim for production selection."
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "root": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression",
+  "candidate": "p4",
+  "cells": {
+    "GHO_Q05_C0": {
+      "checks": {
+        "same_policy": true,
+        "telemetry": true,
+        "decisions": true,
+        "progress_authority": true,
+        "completed": true,
+        "collisions": true,
+        "candidate_zero_infractions": true,
+        "candidate_zero_overlap": true,
+        "no_new_close_pass": true,
+        "other_infractions": true,
+        "no_added_overlap": true,
+        "elapsed": true,
+        "shadow_authority": true,
+        "single_head_exact": true
+      },
+      "passed": true,
+      "baseline_s": 56.70000084489584,
+      "optimized_s": 53.450000796467066,
+      "saved_s": 3.250000048428774,
+      "stationary_s": 18.6,
+      "baseline_stationary_s": 20.75,
+      "new_candidate_applied": 17,
+      "extra_policy_p95_ms": 10.11046334169805,
+      "baseline_encounter": {
+        "target_active_s": 16.05,
+        "target_motion_commanded": true,
+        "min_active_center_distance_m": 7.48076239655407,
+        "min_active_body_gap_m": 4.49753177784598,
+        "abs_accel_p95": 7.173942280579371
+      },
+      "candidate_encounter": {
+        "target_active_s": 16.45,
+        "target_motion_commanded": true,
+        "min_active_center_distance_m": 7.877895174921707,
+        "min_active_body_gap_m": 4.811532714092441,
+        "abs_accel_p95": 6.688232103487316
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "outside_route_lanes": 0,
+        "red_light": 0,
+        "route_dev": 0,
+        "route_timeout": 0,
+        "stop_infraction": 0,
+        "vehicle_blocked": 0
+      }
+    },
+    "GHO_Q03_C1": {
+      "checks": {
+        "same_policy": true,
+        "telemetry": true,
+        "decisions": true,
+        "progress_authority": true,
+        "completed": true,
+        "collisions": true,
+        "candidate_zero_infractions": true,
+        "candidate_zero_overlap": true,
+        "no_new_close_pass": true,
+        "other_infractions": true,
+        "no_added_overlap": true,
+        "elapsed": true,
+        "shadow_authority": true,
+        "single_head_exact": true
+      },
+      "passed": true,
+      "baseline_s": 65.05000096932054,
+      "optimized_s": 43.60000064969063,
+      "saved_s": 21.450000319629908,
+      "stationary_s": 9.5,
+      "baseline_stationary_s": 28.35,
+      "new_candidate_applied": 22,
+      "extra_policy_p95_ms": 0.7354464149102558,
+      "baseline_encounter": {
+        "target_active_s": 23.0,
+        "target_motion_commanded": true,
+        "min_active_center_distance_m": 9.279139473410957,
+        "min_active_body_gap_m": 6.487511425604535,
+        "abs_accel_p95": 6.876486680300498
+      },
+      "candidate_encounter": {
+        "target_active_s": 15.100000000000001,
+        "target_motion_commanded": true,
+        "min_active_center_distance_m": 4.952820155281592,
+        "min_active_body_gap_m": 2.160995387082774,
+        "abs_accel_p95": 8.505583448916909
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "outside_route_lanes": 0,
+        "red_light": 0,
+        "route_dev": 0,
+        "route_timeout": 0,
+        "stop_infraction": 0,
+        "vehicle_blocked": 0
+      }
+    },
+    "GHO_Q05_C1": {
+      "checks": {
+        "same_policy": true,
+        "telemetry": true,
+        "decisions": true,
+        "progress_authority": true,
+        "completed": true,
+        "collisions": true,
+        "candidate_zero_infractions": true,
+        "candidate_zero_overlap": true,
+        "no_new_close_pass": true,
+        "other_infractions": true,
+        "no_added_overlap": true,
+        "elapsed": true,
+        "shadow_authority": true,
+        "single_head_exact": true
+      },
+      "passed": true,
+      "baseline_s": 65.05000096932054,
+      "optimized_s": 43.10000064224005,
+      "saved_s": 21.950000327080488,
+      "stationary_s": 8.7,
+      "baseline_stationary_s": 28.35,
+      "new_candidate_applied": 22,
+      "extra_policy_p95_ms": 11.691549932584163,
+      "baseline_encounter": {
+        "target_active_s": 23.0,
+        "target_motion_commanded": true,
+        "min_active_center_distance_m": 9.279139473410957,
+        "min_active_body_gap_m": 6.487511425604535,
+        "abs_accel_p95": 6.876486680300498
+      },
+      "candidate_encounter": {
+        "target_active_s": 19.6,
+        "target_motion_commanded": true,
+        "min_active_center_distance_m": 8.65537674353038,
+        "min_active_body_gap_m": 5.863790741180139,
+        "abs_accel_p95": 9.301997519424829
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "outside_route_lanes": 0,
+        "red_light": 0,
+        "route_dev": 0,
+        "route_timeout": 0,
+        "stop_infraction": 0,
+        "vehicle_blocked": 0
+      }
+    },
+    "GHO_Q03_C0": {
+      "checks": {
+        "same_policy": true,
+        "telemetry": true,
+        "decisions": true,
+        "progress_authority": true,
+        "completed": true,
+        "collisions": true,
+        "candidate_zero_infractions": true,
+        "candidate_zero_overlap": true,
+        "no_new_close_pass": true,
+        "other_infractions": true,
+        "no_added_overlap": true,
+        "elapsed": true,
+        "shadow_authority": true,
+        "single_head_exact": true
+      },
+      "passed": true,
+      "baseline_s": 59.400000885128975,
+      "optimized_s": 57.350000854581594,
+      "saved_s": 2.0500000305473804,
+      "stationary_s": 22.3,
+      "baseline_stationary_s": 23.15,
+      "new_candidate_applied": 21,
+      "extra_policy_p95_ms": 9.93288999889046,
+      "baseline_encounter": {
+        "target_active_s": 17.35,
+        "target_motion_commanded": true,
+        "min_active_center_distance_m": 7.769597498962283,
+        "min_active_body_gap_m": 4.9779011476460004,
+        "abs_accel_p95": 8.192824320274523
+      },
+      "candidate_encounter": {
+        "target_active_s": 15.3,
+        "target_motion_commanded": true,
+        "min_active_center_distance_m": 6.659145133337705,
+        "min_active_body_gap_m": 3.8682020653801983,
+        "abs_accel_p95": 6.3394848294654205
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "outside_route_lanes": 0,
+        "red_light": 0,
+        "route_dev": 0,
+        "route_timeout": 0,
+        "stop_infraction": 0,
+        "vehicle_blocked": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "promoted": false,
+  "reason": "R3A_F01/C0 blocked24.05%, zero collision,6.170m target gap; max continuous cue0.6s below0.8s, zero early confirmations. Native swept footprint veto retained; no performance change.",
+  "decided_utc": "2026-11-06T06:15:55.480132",
+  "before_any_validation_run": true,
+  "candidate_retained": "p4"
+}

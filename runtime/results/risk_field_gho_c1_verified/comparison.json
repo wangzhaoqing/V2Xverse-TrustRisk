@@ -1,0 +1,2373 @@
+{
+  "baseline": {
+    "variant": "M2",
+    "case": "GHO_Q03",
+    "condition": "C1",
+    "site_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+    "route_sha256": "dd55d10d554b92eb52c248fca882a3b886d5bfd19fefc72c851cf61a9b3a8a36",
+    "model_hashes": [
+      "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+      "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+    ],
+    "native_status": "Completed",
+    "route_pct": 100.0,
+    "collisions": {
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "collisions_layout": 0
+    },
+    "game_s": 65.05000096932054,
+    "wall_s": 370.29649448394775,
+    "stationary_after_staging_s": 28.35,
+    "overlap_frames": 0,
+    "decisions": 323,
+    "control_frames": 1301,
+    "checks": {
+      "evaluator_exit": true,
+      "method_inputs_and_controls": true,
+      "native_route_record": true,
+      "frozen_runtime_checks": true
+    }
+  },
+  "research": {
+    "variant": "M2+RiskField",
+    "case": "GHO_Q03",
+    "condition": "C1",
+    "site_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+    "route_sha256": "dd55d10d554b92eb52c248fca882a3b886d5bfd19fefc72c851cf61a9b3a8a36",
+    "model_hashes": [
+      "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+      "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+    ],
+    "native_status": "Failed - Agent got blocked",
+    "route_pct": 63.80040841247088,
+    "collisions": {
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "collisions_layout": 0
+    },
+    "game_s": 89.75000133737922,
+    "wall_s": 560.9528958797455,
+    "stationary_after_staging_s": 64.45,
+    "overlap_frames": 0,
+    "decisions": 446,
+    "control_frames": 1795,
+    "checks": {
+      "evaluator_exit": true,
+      "method_inputs_and_controls": true,
+      "native_route_record": true,
+      "measured_rsu_timing": true,
+      "applied_control_matches_navigation": true,
+      "active_agent_files": true,
+      "actual_agent_script": true,
+      "decision_steps": true,
+      "speed_and_level_match": true,
+      "navigation_longitudinal": true,
+      "dual_source_evidence": true,
+      "safety_branch_protected": true
+    },
+    "research": {
+      "dual_packets": 444,
+      "dual_local_modes": 359,
+      "corroborated_stationary_frames": 359,
+      "measured_box_frames": 365,
+      "final_level_changes": 0,
+      "associated_modes_frames": 359,
+      "risk_scored_frames": 163,
+      "alternative_comparisons": 163,
+      "changed_and_applied": 162,
+      "changes": [
+        {
+          "step": 968,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -1.222562445946096e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 972,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00041268361383117735,
+            "reverse": false
+          }
+        },
+        {
+          "step": 976,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00041486407280899584,
+            "reverse": false
+          }
+        },
+        {
+          "step": 980,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00041914544999599457,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1048,
+          "initial": "keep+decel_0.70",
+          "final": "keep+decel_0.40",
+          "action": "ranked",
+          "command_mps": 0.4701589628146411,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.75,
+            "brake": 0.0,
+            "steer": 0.00038492417661473155,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1052,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -0.0002665526408236474,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1056,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -0.00026322418125346303,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1060,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -0.00025955354794859886,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1064,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -0.00026032375171780586,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1124,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -0.0003028555656783283,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1128,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -0.0002903954009525478,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1192,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -0.00010634062346071005,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1196,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -2.3060523744788952e-05,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1200,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -1.961813904927112e-05,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1204,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -2.052226227533538e-05,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1208,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.450028301216662e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1212,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.550471986585762e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1216,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1220,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1224,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1228,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1232,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1236,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1240,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1244,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1248,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1252,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1256,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1260,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1264,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1268,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1272,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1276,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1280,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1284,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1288,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1292,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1296,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1300,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1304,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1308,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1312,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1316,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1320,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1324,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1328,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1332,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1336,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1340,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1344,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1348,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1352,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1356,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1360,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1364,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1368,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1372,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1376,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1380,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1384,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1388,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1392,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1396,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1400,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1404,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1408,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1412,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1416,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1420,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1424,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1428,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1432,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1436,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1440,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1444,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1448,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1452,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1456,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1460,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1464,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1468,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1472,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1476,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1480,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1484,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1488,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1492,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1496,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1500,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1504,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1508,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1512,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1516,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1520,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1524,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1528,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1532,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1536,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1540,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1544,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1548,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1552,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1556,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1560,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1564,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1568,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1572,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1576,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1580,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1584,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1588,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1592,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1596,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1600,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1604,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1608,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1612,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1616,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1620,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1624,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1628,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1632,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1636,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1640,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1644,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1648,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1652,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1656,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1660,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1664,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1668,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1672,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1676,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1680,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1684,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1688,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1692,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1696,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1700,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1704,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1708,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1712,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1716,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1720,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1724,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1728,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1732,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1736,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1740,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1744,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1748,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1752,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1756,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1760,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1764,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1768,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1772,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1776,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1780,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1784,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1788,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1792,
+          "initial": "keep_recovery+recovery_0p8",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -9.617475370760076e-06,
+            "reverse": false
+          }
+        }
+      ],
+      "actions": {
+        "monitor": 156,
+        "native_protected": 122,
+        "confirmed_recovery": 5,
+        "yield_stop": 4,
+        "hold_wait": 157,
+        "ranked": 2
+      },
+      "sensor_ms_p95": 192.7487525390461,
+      "policy_ms_p95": 8.953814336564392
+    },
+    "local_walker_matches_1p5m": {
+      "ego": {
+        "frames": 0,
+        "active_frames": 0,
+        "first_step": null
+      },
+      "rsu": {
+        "frames": 23,
+        "active_frames": 5,
+        "first_step": 464
+      }
+    }
+  }
+}

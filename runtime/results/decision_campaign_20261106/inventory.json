@@ -1,0 +1,1719 @@
+[
+  {
+    "case": "GHO_Q09",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.95741271972656,
+      "y": 20.92898178100586
+    },
+    "target_speed": 1.4,
+    "trigger": 18.0,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0,
+    "online": null
+  },
+  {
+    "case": "GHO_Q10",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.95741271972656,
+      "y": 20.92898178100586
+    },
+    "target_speed": 1.4,
+    "trigger": 26.0,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0,
+    "online": null
+  },
+  {
+    "case": "GHO_Q12",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.95741271972656,
+      "y": 20.92898178100586
+    },
+    "target_speed": 1.4,
+    "trigger": 30.0,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0,
+    "online": null
+  },
+  {
+    "case": "GHO_M20_A",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.95741271972656,
+      "y": 20.92898178100586
+    },
+    "target_speed": 1.4,
+    "trigger": 3.4,
+    "recovery": null,
+    "status": "TARGETED_MARGIN_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0,
+    "online": null
+  },
+  {
+    "case": "GHO_Q03",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.95741271972656,
+      "y": 20.92898178100586
+    },
+    "target_speed": 1.4,
+    "trigger": 4.0,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0,
+    "online": null
+  },
+  {
+    "case": "GHO_Q05",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.95741271972656,
+      "y": 20.92898178100586
+    },
+    "target_speed": 1.4,
+    "trigger": 6.5,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0,
+    "online": null
+  },
+  {
+    "case": "GHO_Q06",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.95741271972656,
+      "y": 20.92898178100586
+    },
+    "target_speed": 1.4,
+    "trigger": 7.5,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0,
+    "online": null
+  },
+  {
+    "case": "GHO_Q07",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.95741271972656,
+      "y": 20.92898178100586
+    },
+    "target_speed": 1.4,
+    "trigger": 9.0,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0,
+    "online": null
+  },
+  {
+    "case": "GHO_Q08",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.95741271972656,
+      "y": 20.92898178100586
+    },
+    "target_speed": 1.4,
+    "trigger": 12.0,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0,
+    "online": null
+  },
+  {
+    "case": "GHO_HOLDOUT_01",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20261020,
+    "ego_start": {
+      "x": 207.97285014519153,
+      "y": -117.62237468455766
+    },
+    "target_speed": 1.4,
+    "trigger": 1000.0,
+    "recovery": null,
+    "status": "NEW_LAYOUT_PHYSICAL_CALIBRATION_ONLY",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "ULT_Q01",
+    "family": "ULT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": -31.633350372314453,
+      "y": 91.5304946899414
+    },
+    "target_speed": 8.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "ULT",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_window_s": [
+        0.0,
+        60.0
+      ],
+      "minimum_trigger_speed_mps": 0.5,
+      "measured_target_arrival_s": 5.800000086426735,
+      "arrival_bias_s": 3.0
+    }
+  },
+  {
+    "case": "ULT_Q02",
+    "family": "ULT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": -31.633350372314453,
+      "y": 91.5304946899414
+    },
+    "target_speed": 8.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "ULT",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_window_s": [
+        0.0,
+        60.0
+      ],
+      "minimum_trigger_speed_mps": 0.5,
+      "measured_target_arrival_s": 5.800000086426735,
+      "arrival_bias_s": 2.5
+    }
+  },
+  {
+    "case": "ULT_Q03",
+    "family": "ULT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": -31.633350372314453,
+      "y": 91.5304946899414
+    },
+    "target_speed": 8.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "ULT",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_window_s": [
+        0.0,
+        60.0
+      ],
+      "minimum_trigger_speed_mps": 0.5,
+      "measured_target_arrival_s": 5.800000086426735,
+      "arrival_bias_s": 1.5
+    }
+  },
+  {
+    "case": "ULT_Q07",
+    "family": "ULT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": -31.633350372314453,
+      "y": 91.5304946899414
+    },
+    "target_speed": 8.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "ULT",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_window_s": [
+        0.0,
+        60.0
+      ],
+      "minimum_trigger_speed_mps": 0.5,
+      "measured_target_arrival_s": 5.800000086426735,
+      "arrival_bias_s": -1.25
+    }
+  },
+  {
+    "case": "ULT_Q08",
+    "family": "ULT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": -31.633350372314453,
+      "y": 91.5304946899414
+    },
+    "target_speed": 8.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "ULT",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_window_s": [
+        0.0,
+        60.0
+      ],
+      "minimum_trigger_speed_mps": 0.5,
+      "measured_target_arrival_s": 5.800000086426735,
+      "arrival_bias_s": -1.5
+    }
+  },
+  {
+    "case": "ULT_J01_A",
+    "family": "ULT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": -31.633350372314453,
+      "y": 91.5304946899414
+    },
+    "target_speed": 8.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "ULT_K02_A",
+    "family": "ULT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": -31.633350372314453,
+      "y": 91.5304946899414
+    },
+    "target_speed": 8.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "ULT_K03_A",
+    "family": "ULT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": -31.633350372314453,
+      "y": 91.5304946899414
+    },
+    "target_speed": 8.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "ULT_Q14",
+    "family": "ULT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": -31.633350372314453,
+      "y": 91.5304946899414
+    },
+    "target_speed": 8.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "ULT",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_window_s": [
+        0.0,
+        60.0
+      ],
+      "minimum_trigger_speed_mps": 0.5,
+      "measured_target_arrival_s": 5.800000086426735,
+      "arrival_bias_s": -1.35
+    }
+  },
+  {
+    "case": "ULT_Q16",
+    "family": "ULT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": -31.633350372314453,
+      "y": 91.5304946899414
+    },
+    "target_speed": 8.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "ULT",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_window_s": [
+        0.0,
+        60.0
+      ],
+      "minimum_trigger_speed_mps": 0.5,
+      "measured_target_arrival_s": 5.800000086426735,
+      "arrival_bias_s": -0.95
+    }
+  },
+  {
+    "case": "IVI_Q07",
+    "family": "IVI",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 69.50469207763672,
+      "y": -89.80498504638672
+    },
+    "target_speed": 5.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 2.2,
+    "online": null
+  },
+  {
+    "case": "IVI_Q08",
+    "family": "IVI",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 69.50469207763672,
+      "y": -89.80498504638672
+    },
+    "target_speed": 5.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 2.6,
+    "online": null
+  },
+  {
+    "case": "IVI_Q09",
+    "family": "IVI",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 69.50469207763672,
+      "y": -89.80498504638672
+    },
+    "target_speed": 5.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 3.0,
+    "online": null
+  },
+  {
+    "case": "IVI_Q01",
+    "family": "IVI",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 69.50469207763672,
+      "y": -89.80498504638672
+    },
+    "target_speed": 5.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.2,
+    "online": null
+  },
+  {
+    "case": "IVI_Q02",
+    "family": "IVI",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 69.50469207763672,
+      "y": -89.80498504638672
+    },
+    "target_speed": 5.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.5,
+    "online": null
+  },
+  {
+    "case": "IVI_K01_A",
+    "family": "IVI",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 79.14118957519531,
+      "y": -85.96875
+    },
+    "target_speed": 5.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "IVI_K02_A",
+    "family": "IVI",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 79.14118957519531,
+      "y": -85.96875
+    },
+    "target_speed": 5.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "IVI_K03_A",
+    "family": "IVI",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 79.14118957519531,
+      "y": -85.96875
+    },
+    "target_speed": 5.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "TARGETED_MARGIN_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "IVI_Q11",
+    "family": "IVI",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 69.50469207763672,
+      "y": -89.80498504638672
+    },
+    "target_speed": 5.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.35,
+    "online": null
+  },
+  {
+    "case": "IVI_Q12",
+    "family": "IVI",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 69.50469207763672,
+      "y": -89.80498504638672
+    },
+    "target_speed": 5.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.65,
+    "online": null
+  },
+  {
+    "case": "CUT_Q04",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 211.03939819335938,
+      "y": 13.861496925354004
+    },
+    "target_speed": 6.5,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "CUT_Q05",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 211.03939819335938,
+      "y": 13.861496925354004
+    },
+    "target_speed": 7.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "CUT_Q06",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 211.03939819335938,
+      "y": 13.861496925354004
+    },
+    "target_speed": 7.5,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "CUT_Q01",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 211.03939819335938,
+      "y": 13.861496925354004
+    },
+    "target_speed": 4.5,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "CUT_Q02",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 211.03939819335938,
+      "y": 13.861496925354004
+    },
+    "target_speed": 5.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "CUT_Q03",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 211.03939819335938,
+      "y": 13.861496925354004
+    },
+    "target_speed": 5.5,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "CUT_J01_A",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 211.03939819335938,
+      "y": 13.861496925354004
+    },
+    "target_speed": 6.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "CUT_J02_A",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 211.0414377262722,
+      "y": 13.661507324860635
+    },
+    "target_speed": 6.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "CUT_J03_A",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 211.043477259185,
+      "y": 13.461517724367265
+    },
+    "target_speed": 6.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "CUT_Q14",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 211.03939819335938,
+      "y": 13.861496925354004
+    },
+    "target_speed": 5.4,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "RTV_Q01",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -239.1158447265625,
+      "y": 94.79312896728516
+    },
+    "target_speed": 4.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "RTV",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_ego_s": 26.0
+    }
+  },
+  {
+    "case": "RTV_Q02",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -239.1158447265625,
+      "y": 94.79312896728516
+    },
+    "target_speed": 4.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "RTV",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_ego_s": 27.0
+    }
+  },
+  {
+    "case": "RTV_Q13",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -239.1158447265625,
+      "y": 94.79312896728516
+    },
+    "target_speed": 4.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "RTV",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_ego_s": 24.0
+    }
+  },
+  {
+    "case": "RTV_Q04",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -239.1158447265625,
+      "y": 94.79312896728516
+    },
+    "target_speed": 4.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "RTV",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_ego_s": 30.5
+    }
+  },
+  {
+    "case": "RTV_Q05",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -239.1158447265625,
+      "y": 94.79312896728516
+    },
+    "target_speed": 4.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "RTV",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_ego_s": 31.5
+    }
+  },
+  {
+    "case": "RTV_Q06",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -239.1158447265625,
+      "y": 94.79312896728516
+    },
+    "target_speed": 4.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "RTV",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_ego_s": 33.5
+    }
+  },
+  {
+    "case": "RTV_Q07",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -239.1158447265625,
+      "y": 94.79312896728516
+    },
+    "target_speed": 4.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "RTV",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_ego_s": 34.5
+    }
+  },
+  {
+    "case": "RTV_Q08",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -239.1158447265625,
+      "y": 94.79312896728516
+    },
+    "target_speed": 4.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": {
+      "version": "ENV_TIMING_V1",
+      "family": "RTV",
+      "scope": "Shared scenario target timing only; no ego control",
+      "release_ego_s": 35.5
+    }
+  },
+  {
+    "case": "RTV_L01_A",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -239.1158447265625,
+      "y": 94.79312896728516
+    },
+    "target_speed": 2.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "RTV_K02_A",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -239.1158447265625,
+      "y": 94.79312896728516
+    },
+    "target_speed": 2.0,
+    "trigger": null,
+    "recovery": null,
+    "status": "NEW_PARAMETER_CANDIDATE_UNCALIBRATED",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R1A_F01",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.52574267923137,
+      "y": -29.56626427673853
+    },
+    "target_speed": 1.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R1A",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R1A_F02",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.5199061893039,
+      "y": -30.06623021096338
+    },
+    "target_speed": 1.2,
+    "trigger": 6.049144972932723,
+    "recovery": "R1A",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R1A_F03",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.51406969937642,
+      "y": -30.56619614518823
+    },
+    "target_speed": 1.5,
+    "trigger": 6.049144972932723,
+    "recovery": "R1A",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R1A_F04",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.50823320944897,
+      "y": -31.06616207941308
+    },
+    "target_speed": 2.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R1A",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R1A_F05",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.50239447320757,
+      "y": -31.566127987406418
+    },
+    "target_speed": 2.5,
+    "trigger": 6.049144972932723,
+    "recovery": "R1A",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R1B_F01",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.52574267923137,
+      "y": -29.56626427673853
+    },
+    "target_speed": 1.4,
+    "trigger": 6.049144972932723,
+    "recovery": "R1B",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R1B_F02",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.5199061893039,
+      "y": -30.06623021096338
+    },
+    "target_speed": 1.4,
+    "trigger": 6.049144972932723,
+    "recovery": "R1B",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R1B_F03",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.51406969937642,
+      "y": -30.56619614518823
+    },
+    "target_speed": 1.4,
+    "trigger": 6.049144972932723,
+    "recovery": "R1B",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R1B_F04",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.50823320944897,
+      "y": -31.06616207941308
+    },
+    "target_speed": 2.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R1B",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R1B_F05",
+    "family": "GHO",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.50239447320757,
+      "y": -31.566127987406418
+    },
+    "target_speed": 2.5,
+    "trigger": 6.049144972932723,
+    "recovery": "R1B",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R2A_F01",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -221.61585617748244,
+      "y": 94.81314848543062
+    },
+    "target_speed": 2.0,
+    "trigger": null,
+    "recovery": "R2A",
+    "status": "CROSSWALK_CANDIDATE_PENDING_PHYSICS",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R2A_F02",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -221.11585650490022,
+      "y": 94.81372068964576
+    },
+    "target_speed": 2.0,
+    "trigger": null,
+    "recovery": "R2A",
+    "status": "CROSSWALK_CANDIDATE_PENDING_PHYSICS",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R2A_F03",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -220.615856832318,
+      "y": 94.81429289386091
+    },
+    "target_speed": 2.0,
+    "trigger": null,
+    "recovery": "R2A",
+    "status": "CROSSWALK_CANDIDATE_PENDING_PHYSICS",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R2A_F04",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -220.11585715973575,
+      "y": 94.81486509807606
+    },
+    "target_speed": 2.0,
+    "trigger": null,
+    "recovery": "R2A",
+    "status": "CROSSWALK_CANDIDATE_PENDING_PHYSICS",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R2A_F05",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -219.61585748715353,
+      "y": 94.81543730229119
+    },
+    "target_speed": 2.0,
+    "trigger": null,
+    "recovery": "R2A",
+    "status": "CROSSWALK_CANDIDATE_PENDING_PHYSICS",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R2B_F01",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -221.61585617748244,
+      "y": 94.81314848543062
+    },
+    "target_speed": 1.5,
+    "trigger": null,
+    "recovery": "R2B",
+    "status": "CROSSWALK_CANDIDATE_PENDING_PHYSICS",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R2B_F02",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -221.11585650490022,
+      "y": 94.81372068964576
+    },
+    "target_speed": 1.75,
+    "trigger": null,
+    "recovery": "R2B",
+    "status": "CROSSWALK_CANDIDATE_PENDING_PHYSICS",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R2B_F03",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -220.615856832318,
+      "y": 94.81429289386091
+    },
+    "target_speed": 2.25,
+    "trigger": null,
+    "recovery": "R2B",
+    "status": "CROSSWALK_CANDIDATE_PENDING_PHYSICS",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R2B_F04",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -220.11585715973575,
+      "y": 94.81486509807606
+    },
+    "target_speed": 2.5,
+    "trigger": null,
+    "recovery": "R2B",
+    "status": "CROSSWALK_CANDIDATE_PENDING_PHYSICS",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R2B_F05",
+    "family": "RTV",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": null,
+    "ego_start": {
+      "x": -219.61585748715353,
+      "y": 94.81543730229119
+    },
+    "target_speed": 2.75,
+    "trigger": null,
+    "recovery": "R2B",
+    "status": "CROSSWALK_CANDIDATE_PENDING_PHYSICS",
+    "qualification": "NOT_APPROVED",
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R3A_F01",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 211.00723634837476,
+      "y": 3.361922395401983
+    },
+    "target_speed": 0.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R3A",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R3A_F02",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.9980217225353,
+      "y": 2.862007311942163
+    },
+    "target_speed": 0.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R3A",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R3A_F03",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.98816785244725,
+      "y": 2.362104920572921
+    },
+    "target_speed": 0.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R3A",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R3A_F04",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.97753157338823,
+      "y": 1.8622180638065335
+    },
+    "target_speed": 0.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R3A",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R3A_F05",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.9663987623206,
+      "y": 1.36234238935516
+    },
+    "target_speed": 0.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R3A",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R3B_F01",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 211.00723634837476,
+      "y": 3.361922395401983
+    },
+    "target_speed": 0.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R3B",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R3B_F02",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.9980217225353,
+      "y": 2.862007311942163
+    },
+    "target_speed": 0.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R3B",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R3B_F03",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.98816785244725,
+      "y": 2.362104920572921
+    },
+    "target_speed": 0.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R3B",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R3B_F04",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.97753157338823,
+      "y": 1.8622180638065335
+    },
+    "target_speed": 0.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R3B",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  },
+  {
+    "case": "R3B_F05",
+    "family": "CUT",
+    "case_hash_ok": true,
+    "route_accepted": true,
+    "route_case_hash_ok": true,
+    "map": "Town05",
+    "seed": 20260930,
+    "ego_start": {
+      "x": 210.9663987623206,
+      "y": 1.36234238935516
+    },
+    "target_speed": 0.0,
+    "trigger": 6.049144972932723,
+    "recovery": "R3B",
+    "status": "UNVERIFIED_CANDIDATE",
+    "qualification": null,
+    "target_delay": 0.0,
+    "online": null
+  }
+]

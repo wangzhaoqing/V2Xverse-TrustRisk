@@ -1,0 +1,16 @@
+{
+  "files": {
+    "fast_eval.py": {
+      "after_sha256": "6b3eb28614b03d6c29f414b78f40ef9f4f5e550bc5572c7a8f89fc819089c5e1"
+    },
+    "pnp_agent_e2e.py": {
+      "after_sha256": "2362b6dae04f140b073a641b4540d62d84aa2fd7cf742448af04b5583a72b0d4",
+      "before_sha256": "42da0a50238389df24bd20eb5547461484d70fec2a81715658d2ad04bced5da7"
+    },
+    "pnp_infer_action_e2e.py": {
+      "after_sha256": "4b45472db008c3989f46636c413fe1cb94445710c4010d1ce1cfc915c49ec651",
+      "before_sha256": "6ca0429bf78be6525083ea64ad209095a2ea57caa9c048e50b3e146ea933e4e9"
+    }
+  },
+  "patch_id": "fast_eval_fix_20260815"
+}

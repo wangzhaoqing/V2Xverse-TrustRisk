@@ -1,0 +1,32 @@
+{
+  "status": "PASSED",
+  "revision": "p22",
+  "checks": {
+    "bash_blocks": 16,
+    "local_links": 95,
+    "parsed_policy_modes": 4,
+    "documented_default": "GHO_Q09/C1",
+    "port": 41000,
+    "show_bev": true,
+    "no_field_window": true
+  },
+  "documents": {
+    "\u4f7f\u7528\u6307\u5357.md": "9b2e01c941f38a3e365fffac7d5d1046a835f43d0d5be84e3f70b75b4576a1f3",
+    "experiments/risk_field_decision/\u98ce\u9669\u573a\u89c4\u5212\u4f7f\u7528\u8bf4\u660e.md": "8984822c0c74d866afe39d5bc587136a4c87e125f189935f8151fd090cbf7075",
+    "experiments/risk_field_decision/README.md": "b0a71f06118975c65d08330366bb23a3e4ec03015d23b81e997551baee14c4af",
+    "experiments/risk_field_decision/variants/stable_continuation/README.md": "fff76ccfdddb44a4783d265e7ae8e9089a9377c8b6528a4c806192cfcf0451a6",
+    "experiments/risk_field_decision/variants/progressive_l2/README.md": "1abf83fb647f6854dbe95bf38c83fec142c1616cc691db35a4e27bf8143e5aaa",
+    "experiments/risk_field_decision/variants/progressive_l2/L2\u8054\u5408\u89c4\u5212\u4efb\u52a1\u4e66.md": "3c8f4a73570039b0dfdc20d5bd1d14d8c7ffad4390b0eb3e8d6bafeee6e8232f"
+  },
+  "sources": {
+    "results/progressive_l2_20261117/release_docs_p22.final.patch": "abca7a684237912e2bce93ab2e3a39e5d1fc8b96c9b90e73d525d8ff47bb8872",
+    "results/progressive_l2_20261117/release_docs_p22.final.patch.json": "4a3b477946f81b18e69a6ee9caa29f904a77760afff9b90b62fa8f717bf91e6d",
+    "results/progressive_l2_20261117/release/p22/validation.json": "2b53ad11227c22469c7d64c3db2b96e1cde4aa58f0d45456a56ec5b675f53f9f",
+    "results/progressive_l2_20261117/report_p22.json": "317149464bf21d31d905587ddd6f3ae9ddbd9496c41e821c9189089e46677bc9",
+    "results/progressive_l2_20261117/report_p22.md": "5f1606324dfbc555272694c5c4bcf7a17c624a1667fe749f27f42d4ee26cbc2f",
+    "results/progressive_l2_20261117/p22_vs_p12.json": "46ed3bc000006e89b9c5f6fdd98dcfb2a9327f18b569b9d5e6a65489cdaf25f1",
+    "experiments/risk_field_decision/run_cell.py": "6396d324a4bc0d0b94300504ee5db35fc2d6cab0e0006a51916ba289065e52c1",
+    "results/progressive_l2_20261117/prepare_release_docs.py": "4d36106eda4c86fbabe53a67c32553702e119ced621a380b1cf3d1314bfa0a2a"
+  },
+  "verified_at": "2026-11-24T08:55:58.651130+00:00"
+}

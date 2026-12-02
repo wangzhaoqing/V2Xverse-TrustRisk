@@ -1,0 +1,178 @@
+[
+  {
+    "candidate_id": "ULT_J01_A",
+    "family": "ULT",
+    "slot": "ULT_Q11",
+    "variant": "A",
+    "file": "revised_bank/ULT_J01_A.json",
+    "sha256": "1915ff9ae1e532e0c36dcbd006c1baa4243458d9de6df5ac633efcc5cab3095c"
+  },
+  {
+    "candidate_id": "ULT_J01_B",
+    "family": "ULT",
+    "slot": "ULT_Q11",
+    "variant": "B",
+    "file": "revised_bank/ULT_J01_B.json",
+    "sha256": "bea409088862322f7e28742d35bd6026867e4671ce545d0c912d08e25b6cd552"
+  },
+  {
+    "candidate_id": "ULT_J02_A",
+    "family": "ULT",
+    "slot": "ULT_Q12",
+    "variant": "A",
+    "file": "revised_bank/ULT_J02_A.json",
+    "sha256": "5844e8cb9560c2fb5f5bf51bcca25787d670ca70810fe19226fec767649de6a3"
+  },
+  {
+    "candidate_id": "ULT_J02_B",
+    "family": "ULT",
+    "slot": "ULT_Q12",
+    "variant": "B",
+    "file": "revised_bank/ULT_J02_B.json",
+    "sha256": "9fbe34db9acf376dfa8c32707db7c1372d29da6ee22a4b7bfa5e25fa5268f202"
+  },
+  {
+    "candidate_id": "ULT_J03_A",
+    "family": "ULT",
+    "slot": "ULT_Q13",
+    "variant": "A",
+    "file": "revised_bank/ULT_J03_A.json",
+    "sha256": "5dab7af2728d2ad48267135e5aa3a1348a2534584a3704b1ab6fedb0d7279c1f"
+  },
+  {
+    "candidate_id": "ULT_J03_B",
+    "family": "ULT",
+    "slot": "ULT_Q13",
+    "variant": "B",
+    "file": "revised_bank/ULT_J03_B.json",
+    "sha256": "cf1dc7b07db94a34298c2095ed4e32612327eed8aa3a8f7b32ddc8cd60563f18"
+  },
+  {
+    "candidate_id": "IVI_J01_A",
+    "family": "IVI",
+    "slot": "IVI_Q03",
+    "variant": "A",
+    "file": "revised_bank/IVI_J01_A.json",
+    "sha256": "97ded922ad7e4091bc1523c8a69e2489b52b933a88d5eade8639fe7db8d8d238"
+  },
+  {
+    "candidate_id": "IVI_J01_B",
+    "family": "IVI",
+    "slot": "IVI_Q03",
+    "variant": "B",
+    "file": "revised_bank/IVI_J01_B.json",
+    "sha256": "72a5650df13251476bd59df8e5c44555e57b3996711e5af1aedccec88fab1608"
+  },
+  {
+    "candidate_id": "IVI_J02_A",
+    "family": "IVI",
+    "slot": "IVI_Q04",
+    "variant": "A",
+    "file": "revised_bank/IVI_J02_A.json",
+    "sha256": "dbefbed894e4c69043019897911ddc0c0e15a1975c7ed2bbb548b7917c42552e"
+  },
+  {
+    "candidate_id": "IVI_J02_B",
+    "family": "IVI",
+    "slot": "IVI_Q04",
+    "variant": "B",
+    "file": "revised_bank/IVI_J02_B.json",
+    "sha256": "e552b44a6ec1a4ef6af68841333615e0d9dee1a791b79040bbfb56a7621a128d"
+  },
+  {
+    "candidate_id": "IVI_J03_A",
+    "family": "IVI",
+    "slot": "IVI_M20_C",
+    "variant": "A",
+    "file": "revised_bank/IVI_J03_A.json",
+    "sha256": "fc92d7da724f06d2db184bcfeb1fc57202ba4d3a9805321421d0d34e9f8c04fb"
+  },
+  {
+    "candidate_id": "IVI_J03_B",
+    "family": "IVI",
+    "slot": "IVI_M20_C",
+    "variant": "B",
+    "file": "revised_bank/IVI_J03_B.json",
+    "sha256": "f4982c30380f4a31fd3f6803cdb182cd7ebe51148e91ca9617bcef673e310873"
+  },
+  {
+    "candidate_id": "CUT_J01_A",
+    "family": "CUT",
+    "slot": "CUT_Q11",
+    "variant": "A",
+    "file": "revised_bank/CUT_J01_A.json",
+    "sha256": "9877e52d3483a79f32e9cbcfe8f63e5ca2e0b7e4d132c868cc68ba9282834284"
+  },
+  {
+    "candidate_id": "CUT_J01_B",
+    "family": "CUT",
+    "slot": "CUT_Q11",
+    "variant": "B",
+    "file": "revised_bank/CUT_J01_B.json",
+    "sha256": "328fdd9d2f7567248899a8835c4dab29c55231dc2c5b7d8d4c1aa2d7b421bd83"
+  },
+  {
+    "candidate_id": "CUT_J02_A",
+    "family": "CUT",
+    "slot": "CUT_Q12",
+    "variant": "A",
+    "file": "revised_bank/CUT_J02_A.json",
+    "sha256": "4137fa6d9bd8fc18bc4bf37154c4761eabe1f8ef4b2650fa3d803ee8d6c91830"
+  },
+  {
+    "candidate_id": "CUT_J02_B",
+    "family": "CUT",
+    "slot": "CUT_Q12",
+    "variant": "B",
+    "file": "revised_bank/CUT_J02_B.json",
+    "sha256": "f182e43cf14effa66779c96e1bf075155e43e55640eaecf9464c7935a4dd5d4b"
+  },
+  {
+    "candidate_id": "CUT_J03_A",
+    "family": "CUT",
+    "slot": "CUT_Q13",
+    "variant": "A",
+    "file": "revised_bank/CUT_J03_A.json",
+    "sha256": "7a19f356d33c65cee22c0b3eed6dff5b385683d540fa3064d91e0f7f37b5ff74"
+  },
+  {
+    "candidate_id": "CUT_J03_B",
+    "family": "CUT",
+    "slot": "CUT_Q13",
+    "variant": "B",
+    "file": "revised_bank/CUT_J03_B.json",
+    "sha256": "334fa276f0b643ea1131520b11395d55ce5f64718aa324b283fd0872337dfeae"
+  },
+  {
+    "candidate_id": "RTV_J01_A",
+    "family": "RTV",
+    "slot": "RTV_Q11",
+    "variant": "A",
+    "file": "revised_bank/RTV_J01_A.json",
+    "sha256": "918121f099f8a5ce5692e1ed27447cd4f459d67c49febc2d7abb0c5d433030d0"
+  },
+  {
+    "candidate_id": "RTV_J01_B",
+    "family": "RTV",
+    "slot": "RTV_Q11",
+    "variant": "B",
+    "file": "revised_bank/RTV_J01_B.json",
+    "sha256": "0f0d04c59ac7cdb4529c04feb3812dc7bc0497e0ca4f2bf43252b7a1814b3e5b"
+  },
+  {
+    "candidate_id": "RTV_J02_A",
+    "family": "RTV",
+    "slot": "RTV_Q12",
+    "variant": "A",
+    "file": "revised_bank/RTV_J02_A.json",
+    "sha256": "deefa65247d80102844bd23806fc1f041385769b9664c4dc4caddb9eebb108f4"
+  },
+  {
+    "candidate_id": "RTV_J02_B",
+    "family": "RTV",
+    "slot": "RTV_Q12",
+    "variant": "B",
+    "file": "revised_bank/RTV_J02_B.json",
+    "sha256": "7a3c817112203805c3fc81d2cc27e3ed6833707eeeac0be99167f7a653f0f054"
+  }
+]

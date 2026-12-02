@@ -1,0 +1,1889 @@
+[
+  {
+    "step": 12,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.637351989746094,
+        "x": 0.12190914154052734,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 16,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.66026496887207,
+        "x": 0.09089308977127075,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0675413644231039,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 20,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.661699295043945,
+        "x": 0.09551316499710083,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.039423134465896265,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 24,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.661306381225586,
+        "x": 0.0957653820514679,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.024885354324121853,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 28,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.660490036010742,
+        "x": 0.09756648540496826,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.012999300511420512,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 32,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.660484313964844,
+        "x": 0.09756633639335632,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.008374471363202704,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 36,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.660480499267578,
+        "x": 0.09755095839500427,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.005432211681164277,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 40,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.660484313964844,
+        "x": 0.09759676456451416,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0035796538490877653,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 44,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.660486221313477,
+        "x": 0.09758162498474121,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0022999479430424945,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 48,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.660818099975586,
+        "x": 0.09882375597953796,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0020971504050063855,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 52,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.661380767822266,
+        "x": 0.09968888759613037,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0031177318221168367,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 56,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.661298751831055,
+        "x": 0.09918385744094849,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0014284107388001313,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 60,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.661163330078125,
+        "x": 0.09918120503425598,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0006858679305886625,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 64,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.66114616394043,
+        "x": 0.09911990165710449,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0003624555459246338,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 68,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.660213470458984,
+        "x": 0.09824347496032715,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.02707979238552675,
+        "clear": 0.2
+      },
+      {
+        "id": 2,
+        "y": 6.699370861053467,
+        "x": -9.9056978225708,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 72,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 29.43610191345215,
+        "x": 0.08354830741882324,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.041331861413058245,
+        "clear": 0.2
+      },
+      {
+        "id": 2,
+        "y": 6.500479221343994,
+        "x": -9.904769897460938,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 76,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 28.939342498779297,
+        "x": 0.08610939979553223,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.2587169301613137,
+        "clear": 0.2
+      },
+      {
+        "id": 2,
+        "y": 6.143927574157715,
+        "x": -9.902673721313477,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 80,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 28.447917938232422,
+        "x": 0.08900526165962219,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.1797693583396753,
+        "clear": 0.2
+      },
+      {
+        "id": 2,
+        "y": 5.66165828704834,
+        "x": -9.899922370910645,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 84,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 27.93841552734375,
+        "x": 0.11359357833862305,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.02836668475107053,
+        "clear": 0.2
+      },
+      {
+        "id": 2,
+        "y": 5.07535982131958,
+        "x": -9.896766662597656,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 88,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 27.176265716552734,
+        "x": 0.15087613463401794,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.11283273255832042,
+        "clear": 0.2
+      },
+      {
+        "id": 2,
+        "y": 4.3936662673950195,
+        "x": -9.892431259155273,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 92,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 26.468053817749023,
+        "x": 0.15925279259681702,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.06461826903408723,
+        "clear": 0.2
+      },
+      {
+        "id": 2,
+        "y": 3.620591402053833,
+        "x": -9.886785507202148,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 96,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 25.637981414794922,
+        "x": 0.18646961450576782,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.12220563621512734,
+        "clear": 0.2
+      },
+      {
+        "id": 2,
+        "y": 2.7575082778930664,
+        "x": -9.881199836730957,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 100,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 24.65850067138672,
+        "x": 0.19320696592330933,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.053364664494130395,
+        "clear": 0.2
+      },
+      {
+        "id": 2,
+        "y": 1.8248980045318604,
+        "x": -9.877580642700195,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.0,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 104,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 23.671289443969727,
+        "x": 0.19681444764137268,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.07929151691283105,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 108,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 23.200098037719727,
+        "x": 0.31320327520370483,
+        "native": false,
+        "ref": false,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.8053696303273156,
+        "clear": 0.2
+      }
+    ]
+  },
+  {
+    "step": 112,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 21.686235427856445,
+        "x": 0.1752033829689026,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.3908808629980499,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 116,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 20.668514251708984,
+        "x": 0.16165485978126526,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.20061959090087925,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 120,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 19.956430435180664,
+        "x": 0.12437188625335693,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.13407243703687313,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 124,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 19.68326759338379,
+        "x": 0.13640829920768738,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.1240225698989212,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 128,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 19.46762466430664,
+        "x": 0.06922993063926697,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.05820281018644775,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 132,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 19.16370964050293,
+        "x": 0.10114887356758118,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.12002209284062329,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 136,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 18.66733169555664,
+        "x": 0.07667601108551025,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.03285880903489042,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 140,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 18.163326263427734,
+        "x": 0.07409793138504028,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.09240852001024732,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 144,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 17.645709991455078,
+        "x": 0.09910154342651367,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.1521058411989561,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 148,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 17.157716751098633,
+        "x": 0.06018255650997162,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.12091982557333512,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 152,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 16.91130256652832,
+        "x": 0.048071324825286865,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.2414084789376327,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 156,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 16.486351013183594,
+        "x": -0.07195642590522766,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.22884562042545148,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 160,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 16.201030731201172,
+        "x": -0.07977455854415894,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.1592230293423212,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 164,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 15.675385475158691,
+        "x": 0.08957566320896149,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.367150798112907,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 168,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 15.193194389343262,
+        "x": -0.05185669660568237,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.1878493518935491,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 172,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 14.655485153198242,
+        "x": 0.07177591323852539,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.15243935585246,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 176,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 14.161667823791504,
+        "x": -0.07808336615562439,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.2422919861279595,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 180,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 13.656911849975586,
+        "x": -0.07854753732681274,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.19028098483913372,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 184,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "confirmed": false,
+      "reason": "none"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 13.422390937805176,
+        "x": -0.04376663267612457,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.34157393254505275,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 188,
+    "level": 2,
+    "reason": "persistent_blocker_l2_keep_until_bypass:blocker_no_safe_lane_candidate:left[left+cruise=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.40=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.70=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint];right[generation=boundary_forbids_change:pure_solid_marking_forbids:type=solid:perm=none]",
+    "diag": {
+      "actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": -0.07339207828044891,
+        "current_forward": 12.939902305603027,
+        "current_clearance": 8.08890233039856,
+        "min_clearance": 3.5588569522088154,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.06199794290115328,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          -0.08531579375267029,
+          12.9340238571167
+        ],
+        "alignment_error": 0.01329402718693018,
+        "actor_radius": 1.2,
+        "combined_radius": 2.354024139046669,
+        "lateral_velocity": -0.05961857736110687,
+        "forward_velocity": -0.029392242431640625,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": false,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.06647013375736971,
+        "current_path_relevant": true,
+        "time_to_clear": null,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "straight_ahead_route_reference_fallback",
+        "path_relevance_radius": 1.354024139046669,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": true,
+        "blocker_candidate": true,
+        "blocker_confirmed": true,
+        "blocker_kind": "cooperative_stationary_vehicle",
+        "blocker_duration": 0.800000011920929
+      },
+      "confirmed": true,
+      "kind": "cooperative_stationary_vehicle",
+      "duration": 0.800000011920929,
+      "actor_speed": 0.06647013375736971,
+      "time_to_clear": null,
+      "reason": "cooperative_same_lane_stationary_confirmed"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 12.939902305603027,
+        "x": -0.07339207828044891,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": true,
+        "duration": 0.800000011920929,
+        "speed": 0.06647013375736971,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 192,
+    "level": 2,
+    "reason": "persistent_blocker_l2_keep_until_bypass:blocker_no_safe_lane_candidate:left[left+cruise=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.40=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.70=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint];right[generation=boundary_forbids_change:pure_solid_marking_forbids:type=solid:perm=none]",
+    "diag": {
+      "actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.0744299590587616,
+        "current_forward": 12.631665229797363,
+        "current_clearance": 7.780665254592895,
+        "min_clearance": 3.1283185059299323,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.07201087191593356,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.11811338365077972,
+          12.664555549621582
+        ],
+        "alignment_error": 0.05468102544546127,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3548779457807543,
+        "lateral_velocity": 0.21841712296009064,
+        "forward_velocity": 0.16445159912109375,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": false,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.2734051353863864,
+        "current_path_relevant": true,
+        "time_to_clear": null,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "straight_ahead_route_reference_fallback",
+        "path_relevance_radius": 1.354877945780754,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": true,
+        "blocker_candidate": true,
+        "blocker_confirmed": true,
+        "blocker_kind": "cooperative_stationary_vehicle",
+        "blocker_duration": 1.0000000149011612
+      },
+      "confirmed": true,
+      "kind": "cooperative_stationary_vehicle",
+      "duration": 1.0000000149011612,
+      "actor_speed": 0.2734051353863864,
+      "time_to_clear": null,
+      "reason": "cooperative_same_lane_stationary_confirmed"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 12.631665229797363,
+        "x": 0.0744299590587616,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": true,
+        "duration": 1.0000000149011612,
+        "speed": 0.2734051353863864,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 196,
+    "level": 2,
+    "reason": "persistent_blocker_l2_keep_until_bypass:blocker_no_safe_lane_candidate:left[left+cruise=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.40=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.70=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint];right[generation=boundary_forbids_change:pure_solid_marking_forbids:type=solid:perm=none]",
+    "diag": {
+      "actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.08821754157543182,
+        "current_forward": 12.20942211151123,
+        "current_clearance": 7.358422136306762,
+        "min_clearance": 3.4534510388044732,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.07171636815813637,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.12108498811721802,
+          12.262272834777832
+        ],
+        "alignment_error": 0.06223719194531441,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3550337076187136,
+        "lateral_velocity": 0.16433723270893097,
+        "forward_velocity": 0.2642536163330078,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": false,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.3111859569445604,
+        "current_path_relevant": true,
+        "time_to_clear": null,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "straight_ahead_route_reference_fallback",
+        "path_relevance_radius": 1.3550337076187133,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": true,
+        "blocker_candidate": true,
+        "blocker_confirmed": true,
+        "blocker_kind": "cooperative_stationary_vehicle",
+        "blocker_duration": 1.2000000178813934
+      },
+      "confirmed": true,
+      "kind": "cooperative_stationary_vehicle",
+      "duration": 1.2000000178813934,
+      "actor_speed": 0.3111859569445604,
+      "time_to_clear": null,
+      "reason": "cooperative_same_lane_stationary_confirmed"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 12.20942211151123,
+        "x": 0.08821754157543182,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": true,
+        "duration": 1.2000000178813934,
+        "speed": 0.3111859569445604,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 200,
+    "level": 2,
+    "reason": "persistent_blocker_l2_keep_until_bypass:blocker_no_safe_lane_candidate:left[left+cruise=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.40=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.70=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint];right[generation=boundary_forbids_change:pure_solid_marking_forbids:type=solid:perm=none]",
+    "diag": {
+      "actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.07250091433525085,
+        "current_forward": 11.699682235717773,
+        "current_clearance": 6.848682260513305,
+        "min_clearance": 4.826688277695076,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.028413642350106197,
+        "closing": false,
+        "path_relevant": false,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.08808761835098267,
+          11.742437362670898
+        ],
+        "alignment_error": 0.04550765082240105,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3546886265277864,
+        "lateral_velocity": 0.07793352007865906,
+        "forward_velocity": 0.213775634765625,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.22753825078719545,
+        "current_path_relevant": true,
+        "time_to_clear": null,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "straight_ahead_route_reference_fallback",
+        "path_relevance_radius": 1.3546886265277862,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": true,
+        "blocker_candidate": true,
+        "blocker_confirmed": true,
+        "blocker_kind": "cooperative_stationary_vehicle",
+        "blocker_duration": 1.4000000208616257
+      },
+      "confirmed": true,
+      "kind": "cooperative_stationary_vehicle",
+      "duration": 1.4000000208616257,
+      "actor_speed": 0.22753825078719545,
+      "time_to_clear": null,
+      "reason": "cooperative_same_lane_stationary_confirmed"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 11.699682235717773,
+        "x": 0.07250091433525085,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": true,
+        "duration": 1.4000000208616257,
+        "speed": 0.22753825078719545,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 204,
+    "level": 2,
+    "reason": "persistent_blocker_l2_keep_until_bypass:blocker_no_safe_lane_candidate:left[left+cruise=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.40=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.70=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint];right[generation=boundary_forbids_change:pure_solid_marking_forbids:type=solid:perm=none]",
+    "diag": {
+      "actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": -0.08740964531898499,
+        "current_forward": 11.173091888427734,
+        "current_clearance": 6.322091913223266,
+        "min_clearance": 2.760463115329889,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.08949029714371619,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          -0.133399099111557,
+          11.145797729492188
+        ],
+        "alignment_error": 0.05347897484898567,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3548530608415605,
+        "lateral_velocity": -0.2299472689628601,
+        "forward_velocity": -0.13647079467773438,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.2673948845872902,
+        "current_path_relevant": true,
+        "time_to_clear": null,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "straight_ahead_route_reference_fallback",
+        "path_relevance_radius": 1.3548530608415603,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": true,
+        "blocker_candidate": true,
+        "blocker_confirmed": true,
+        "blocker_kind": "cooperative_stationary_vehicle",
+        "blocker_duration": 1.600000023841858
+      },
+      "confirmed": true,
+      "kind": "cooperative_stationary_vehicle",
+      "duration": 1.600000023841858,
+      "actor_speed": 0.2673948845872902,
+      "time_to_clear": null,
+      "reason": "cooperative_same_lane_stationary_confirmed"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 11.173091888427734,
+        "x": -0.08740964531898499,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": true,
+        "duration": 1.600000023841858,
+        "speed": 0.2673948845872902,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 208,
+    "level": 2,
+    "reason": "persistent_blocker_l2_keep_until_bypass:blocker_no_safe_lane_candidate:left[left+cruise=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.40=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.70=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint];right[generation=boundary_forbids_change:pure_solid_marking_forbids:type=solid:perm=none]",
+    "diag": {
+      "actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": -0.08034913241863251,
+        "current_forward": 11.152234077453613,
+        "current_clearance": 6.301234102249145,
+        "min_clearance": 3.835080080069648,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.04668293724322744,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          -0.10783696174621582,
+          11.145249366760254
+        ],
+        "alignment_error": 0.0283613633364439,
+        "actor_radius": 1.2,
+        "combined_radius": 2.354334992170334,
+        "lateral_velocity": -0.13743914663791656,
+        "forward_velocity": -0.034923553466796875,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.14180681794366218,
+        "current_path_relevant": true,
+        "time_to_clear": null,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "straight_ahead_route_reference_fallback",
+        "path_relevance_radius": 1.3543349921703338,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": true,
+        "blocker_candidate": true,
+        "blocker_confirmed": true,
+        "blocker_kind": "cooperative_stationary_vehicle",
+        "blocker_duration": 1.8000000268220901
+      },
+      "confirmed": true,
+      "kind": "cooperative_stationary_vehicle",
+      "duration": 1.8000000268220901,
+      "actor_speed": 0.14180681794366218,
+      "time_to_clear": null,
+      "reason": "cooperative_same_lane_stationary_confirmed"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 11.152234077453613,
+        "x": -0.08034913241863251,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": true,
+        "duration": 1.8000000268220901,
+        "speed": 0.14180681794366218,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 212,
+    "level": 0,
+    "reason": "l0_safe_planner_owned",
+    "diag": {
+      "actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": -0.09244343638420105,
+        "current_forward": 11.146084785461426,
+        "current_clearance": 6.295084810256958,
+        "min_clearance": 3.4747111151440286,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.05192760825849415,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          -0.10943951457738876,
+          11.168694496154785
+        ],
+        "alignment_error": 0.0282854326069355,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3543335020542147,
+        "lateral_velocity": -0.08498039096593857,
+        "forward_velocity": 0.11304855346679688,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.1414271624888904,
+        "current_path_relevant": true,
+        "time_to_clear": null,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "straight_ahead_route_reference_fallback",
+        "path_relevance_radius": 1.3543335020542144,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": true,
+        "blocker_candidate": true,
+        "blocker_confirmed": false,
+        "blocker_kind": "slow_vehicle",
+        "blocker_duration": 0.6000000089406967
+      },
+      "confirmed": false,
+      "kind": "slow_vehicle",
+      "duration": 0.6000000089406967,
+      "time_to_clear": null,
+      "predicted_delay": null,
+      "delay_cost": 0.0,
+      "actor_speed": 0.1414271624888904,
+      "desired_speed": 6.0,
+      "occupancy_radius": 1.0,
+      "occupancy_reason": "straight_ahead_route_reference_fallback",
+      "reason": "persistent_blocker_shadow_confirmation"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 11.146084785461426,
+        "x": -0.09244343638420105,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": false,
+        "duration": 0.0,
+        "speed": 0.1414271624888904,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 216,
+    "level": 2,
+    "reason": "persistent_blocker_l2_keep_until_bypass:blocker_no_safe_lane_candidate:left[left+cruise=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.40=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint,left+decel_0.70=inadmissible:collision_free_only:actor=1:reason=physical_swept_footprint];right[generation=boundary_forbids_change:pure_solid_marking_forbids:type=solid:perm=none]",
+    "diag": {
+      "actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": -0.08310557901859283,
+        "current_forward": 10.685572624206543,
+        "current_clearance": 5.834572649002075,
+        "min_clearance": 2.7186329095785933,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.10276201983698229,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          -0.08649973571300507,
+          10.605666160583496
+        ],
+        "alignment_error": 0.07997851818799973,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3553995311260225,
+        "lateral_velocity": -0.016970783472061157,
+        "forward_velocity": -0.3995323181152344,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.39989258646565135,
+        "current_path_relevant": true,
+        "time_to_clear": null,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "straight_ahead_route_reference_fallback",
+        "path_relevance_radius": 1.3553995311260223,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": true,
+        "blocker_candidate": true,
+        "blocker_confirmed": true,
+        "blocker_kind": "slow_vehicle",
+        "blocker_duration": 0.800000011920929
+      },
+      "confirmed": true,
+      "kind": "slow_vehicle",
+      "duration": 0.800000011920929,
+      "time_to_clear": null,
+      "predicted_delay": null,
+      "delay_cost": 0.0,
+      "actor_speed": 0.39989258646565135,
+      "desired_speed": 6.0,
+      "occupancy_radius": 1.0,
+      "occupancy_reason": "straight_ahead_route_reference_fallback",
+      "reason": "persistent_blocker_confirmed"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 10.685572624206543,
+        "x": -0.08310557901859283,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": true,
+        "duration": 0.800000011920929,
+        "speed": 0.39989258646565135,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 220,
+    "level": 2,
+    "reason": "fresh_safe_gap_follow_replaces_obsolete_stop",
+    "diag": {
+      "confirmed": false,
+      "reason": "safe_follow_available"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 10.874860763549805,
+        "x": 0.027421191334724426,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": true,
+        "duration": 1.0000000149011612,
+        "speed": 0.600213796290795,
+        "clear": null
+      }
+    ]
+  },
+  {
+    "step": 224,
+    "level": 2,
+    "reason": "persistent_blocker_l2_keep_until_bypass:blocker_no_safe_lane_candidate:left[left+cruise=inadmissible:unsafe:actor=1:reason=physical_swept_footprint,left+decel_0.40=inadmissible:unsafe:actor=1:reason=physical_swept_footprint,left+decel_0.70=inadmissible:unsafe:actor=1:reason=physical_swept_footprint];right[generation=boundary_forbids_change:pure_solid_marking_forbids:type=solid:perm=none]",
+    "diag": {
+      "actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.051112234592437744,
+        "current_forward": 10.703707695007324,
+        "current_clearance": 5.852707719802856,
+        "min_clearance": 4.560853005210546,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.030996184488862998,
+        "closing": false,
+        "path_relevant": false,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.0837027058005333,
+          10.727743148803711
+        ],
+        "alignment_error": 0.04049495980143547,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3545851528644564,
+        "lateral_velocity": 0.16295234858989716,
+        "forward_velocity": 0.1201772689819336,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.20247479816243644,
+        "current_path_relevant": true,
+        "time_to_clear": null,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "straight_ahead_route_reference_fallback",
+        "path_relevance_radius": 1.3545851528644561,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": true,
+        "blocker_candidate": true,
+        "blocker_confirmed": true,
+        "blocker_kind": "slow_vehicle",
+        "blocker_duration": 1.2000000178813934
+      },
+      "confirmed": true,
+      "kind": "slow_vehicle",
+      "duration": 1.2000000178813934,
+      "time_to_clear": null,
+      "predicted_delay": null,
+      "delay_cost": 0.0,
+      "actor_speed": 0.20247479816243644,
+      "desired_speed": 6.0,
+      "occupancy_radius": 1.0,
+      "occupancy_reason": "straight_ahead_route_reference_fallback",
+      "reason": "persistent_blocker_confirmed"
+    },
+    "actors": [
+      {
+        "id": 1,
+        "y": 10.703707695007324,
+        "x": 0.051112234592437744,
+        "native": false,
+        "ref": true,
+        "hard": false,
+        "confirmed": true,
+        "duration": 1.2000000178813934,
+        "speed": 0.20247479816243644,
+        "clear": null
+      }
+    ]
+  }
+]

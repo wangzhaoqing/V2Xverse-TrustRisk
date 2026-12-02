@@ -1,0 +1,1100 @@
+{
+  "planned": 30,
+  "measured": 30,
+  "results": [
+    {
+      "case": "Scenario10_SignalJunctionCrossingRoute",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 49.900000743567944,
+            "duration_system": 385.8356556892395,
+            "route_length": 66.84770200788597
+          },
+          "route_id": "RouteScenario_101",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "SignalJunctionCrossingRoute",
+            "actors": []
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario10_NoSignalJunctionCrossingRoute",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [
+              "Agent collided against object with type=vehicle.diamondback.century and id=2120 at (x=-121.49, y=-28.894, z=0.033), at time=2.600000038743019"
+            ],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [
+              "Route timeout."
+            ],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 38.05000056698918,
+            "duration_system": 268.06107878685,
+            "route_length": 39.00000444975526
+          },
+          "route_id": "RouteScenario_104",
+          "scores": {
+            "score_composed": 0.0,
+            "score_penalty": 0.6,
+            "score_route": 0.0
+          },
+          "status": "Failed - Agent timed out"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "NoSignalJunctionCrossingRoute",
+            "actors": []
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario10_NoSignalJunctionCrossing",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [],
+      "scenario_instantiation": null
+    },
+    {
+      "case": "Scenario2_FollowLeadingVehicle",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 19.80000029504299,
+            "duration_system": 122.68871808052063,
+            "route_length": 73.9197767925783
+          },
+          "route_id": "RouteScenario_319",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "FollowLeadingVehicle",
+            "actors": [
+              {
+                "id": 3377,
+                "type": "vehicle.nissan.patrol"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario2_FollowLeadingVehicleWithObstacle",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 22.500000335276127,
+            "duration_system": 133.5464792251587,
+            "route_length": 77.20001004281781
+          },
+          "route_id": "RouteScenario_328",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "FollowLeadingVehicleWithObstacle",
+            "actors": [
+              {
+                "id": 4312,
+                "type": "vehicle.nissan.patrol"
+              },
+              {
+                "id": 4313,
+                "type": "vehicle.diamondback.century"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario2_CutIn",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 22.40000033378601,
+            "duration_system": 122.11390113830566,
+            "route_length": 78.50642583455026
+          },
+          "route_id": "RouteScenario_305",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "CutIn",
+            "actors": []
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario2_ChangeLane",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 25.100000374019146,
+            "duration_system": 140.65641951560974,
+            "route_length": 78.50642583455026
+          },
+          "route_id": "RouteScenario_306",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "ChangeLane",
+            "actors": [
+              {
+                "id": 6284,
+                "type": "vehicle.volkswagen.t2"
+              },
+              {
+                "id": 6285,
+                "type": "vehicle.yamaha.yzf"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario6_ManeuverOppositeDirection",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [],
+      "scenario_instantiation": null
+    },
+    {
+      "case": "Scenario1_ControlLoss",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 25.350000377744436,
+            "duration_system": 174.6677131652832,
+            "route_length": 57.695717604939674
+          },
+          "route_id": "RouteScenario_103",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "ControlLoss",
+            "actors": [
+              {
+                "id": 7554,
+                "type": "static.prop.dirtdebris01"
+              },
+              {
+                "id": 7555,
+                "type": "static.prop.dirtdebris01"
+              },
+              {
+                "id": 7556,
+                "type": "static.prop.dirtdebris01"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario1_CutIn",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 55.050000820308924,
+            "duration_system": 354.93371987342834,
+            "route_length": 80.34437701833875
+          },
+          "route_id": "RouteScenario_137",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "CutIn",
+            "actors": []
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario1_HighRiskForcedCutIn",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": [
+              "Agent got blocked at (x=95.833, y=-193.859, z=0.033)"
+            ]
+          },
+          "meta": {
+            "duration_game": 62.45000093057752,
+            "duration_system": 382.82472944259644,
+            "route_length": 62.67531262436711
+          },
+          "route_id": "RouteScenario_147",
+          "scores": {
+            "score_composed": 97.15586079613493,
+            "score_penalty": 1.0,
+            "score_route": 97.15586079613493
+          },
+          "status": "Failed - Agent got blocked"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "HighRiskForcedCutIn",
+            "actors": [
+              {
+                "id": 10240,
+                "type": "vehicle.audi.a2"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario3_StationaryObjectCrossing",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 38.95000058040023,
+            "duration_system": 214.4698977470398,
+            "route_length": 80.8678079553034
+          },
+          "route_id": "RouteScenario_20",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        []
+      ]
+    },
+    {
+      "case": "Scenario3_DynamicObjectCrossing",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 15.900000236928463,
+            "duration_system": 80.38866329193115,
+            "route_length": 53.280004549355375
+          },
+          "route_id": "RouteScenario_4",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        []
+      ]
+    },
+    {
+      "case": "Scenario3_ConstructionSetupCrossing",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 22.550000336021185,
+            "duration_system": 125.09910702705383,
+            "route_length": 51.000000033120195
+          },
+          "route_id": "RouteScenario_111",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        []
+      ]
+    },
+    {
+      "case": "Scenario4_VehicleTurningRight",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 23.300000347197056,
+            "duration_system": 123.73975563049316,
+            "route_length": 77.75154640515868
+          },
+          "route_id": "RouteScenario_3",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "VehicleTurningRight",
+            "actors": [
+              {
+                "id": 15176,
+                "type": "walker.pedestrian.0002"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario4_VehicleTurningLeft",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [
+              "Route timeout."
+            ],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 92.05000137165189,
+            "duration_system": 539.9295647144318,
+            "route_length": 70.71067811865476
+          },
+          "route_id": "RouteScenario_313",
+          "scores": {
+            "score_composed": 86.6132084267142,
+            "score_penalty": 1.0,
+            "score_route": 86.6132084267142
+          },
+          "status": "Failed - Agent timed out"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "VehicleTurningLeft",
+            "actors": [
+              {
+                "id": 16181,
+                "type": "vehicle.diamondback.century"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario4_VehicleTurningRoute",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 40.550000604242086,
+            "duration_system": 230.9569172859192,
+            "route_length": 73.00849043291457
+          },
+          "route_id": "RouteScenario_315",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "VehicleTurningRoute",
+            "actors": [
+              {
+                "id": 18561,
+                "type": "vehicle.diamondback.century"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario5_OtherLeadingVehicle",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 24.100000359117985,
+            "duration_system": 119.40773248672485,
+            "route_length": 73.9197767925783
+          },
+          "route_id": "RouteScenario_321",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "OtherLeadingVehicle",
+            "actors": [
+              {
+                "id": 19911,
+                "type": "vehicle.nissan.patrol"
+              },
+              {
+                "id": 19912,
+                "type": "vehicle.audi.tt"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario5_CutIn",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [],
+      "scenario_instantiation": null
+    },
+    {
+      "case": "Scenario7_SignalJunctionCrossingRoute",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 63.45000094547868,
+            "duration_system": 272.72283244132996,
+            "route_length": 94.5918856677578
+          },
+          "route_id": "RouteScenario_146",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "SignalJunctionCrossingRoute",
+            "actors": []
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario7_NoSignalJunctionCrossingRoute",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 36.200000539422035,
+            "duration_system": 153.19433903694153,
+            "route_length": 70.71067272385835
+          },
+          "route_id": "RouteScenario_24",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "NoSignalJunctionCrossingRoute",
+            "actors": []
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario7_OppositeVehicleRunningRedLight",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [],
+      "scenario_instantiation": null
+    },
+    {
+      "case": "Scenario7_HighRiskIllegalJunctionIntrusion",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 28.450000423938036,
+            "duration_system": 134.1077482700348,
+            "route_length": 58.521121758267164
+          },
+          "route_id": "RouteScenario_100",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "HighRiskIllegalJunctionIntrusion",
+            "actors": [
+              {
+                "id": 24453,
+                "type": "vehicle.audi.tt"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario8_SignalJunctionCrossingRoute",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 42.400000631809235,
+            "duration_system": 220.51297807693481,
+            "route_length": 70.71067272385835
+          },
+          "route_id": "RouteScenario_327",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "SignalJunctionCrossingRoute",
+            "actors": []
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario8_NoSignalJunctionCrossingRoute",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 32.100000478327274,
+            "duration_system": 159.0214192867279,
+            "route_length": 68.38370015517293
+          },
+          "route_id": "RouteScenario_28",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "NoSignalJunctionCrossingRoute",
+            "actors": []
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario8_SignalizedJunctionLeftTurn",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [],
+      "scenario_instantiation": null
+    },
+    {
+      "case": "Scenario8_HighRiskUnprotectedLeftTurn",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 44.950000669807196,
+            "duration_system": 247.4616014957428,
+            "route_length": 70.71067811865476
+          },
+          "route_id": "RouteScenario_31",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "HighRiskUnprotectedLeftTurn",
+            "actors": [
+              {
+                "id": 28350,
+                "type": "vehicle.audi.tt"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario9_SignalJunctionCrossingRoute",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 26.400000393390656,
+            "duration_system": 154.43085885047913,
+            "route_length": 63.69571801220859
+          },
+          "route_id": "RouteScenario_136",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "SignalJunctionCrossingRoute",
+            "actors": []
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario9_NoSignalJunctionCrossingRoute",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 33.55000049993396,
+            "duration_system": 181.8039972782135,
+            "route_length": 72.40819878885397
+          },
+          "route_id": "RouteScenario_316",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "NoSignalJunctionCrossingRoute",
+            "actors": []
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario9_SignalizedJunctionRightTurn",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [],
+      "scenario_instantiation": null
+    }
+  ]
+}

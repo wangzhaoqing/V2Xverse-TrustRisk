@@ -1,0 +1,66 @@
+{
+  "case": "GHO_Q09",
+  "condition": "C1",
+  "rsu_delay_s": 0.4,
+  "port": 41000,
+  "build": "784d9b9f",
+  "checks": {
+    "original_carla": true,
+    "evaluator_exited": true,
+    "evidence": true,
+    "safe": true,
+    "completed": true,
+    "actual_field_planning": true,
+    "accepted_policy": true,
+    "diagnostics": true,
+    "bev": true,
+    "actual_desktop": true
+  },
+  "previous": {
+    "native_status": "Failed - Agent got blocked",
+    "route_pct": 63.80040841247088,
+    "safe": true,
+    "task_complete": false
+  },
+  "this_run": {
+    "native_status": "Completed",
+    "route_pct": 100.0,
+    "game_s": 43.7500006519258,
+    "field_selected": 30,
+    "collisions": {
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "collisions_layout": 0
+    },
+    "physical_offroad": [],
+    "task_complete": true,
+    "safe": true
+  },
+  "bev": {
+    "checks": {
+      "every_control_frame": true,
+      "consecutive_ticks": true,
+      "snapshot_pose": true,
+      "ego_heading_up": true,
+      "exact_planning_field": true,
+      "selected_plan_world_alignment": true,
+      "selected_field_control": true,
+      "l2_only": true,
+      "expected_turn": true,
+      "actual_pngs": true
+    },
+    "frames": 875,
+    "captures": 34,
+    "selected_field_captures": 30,
+    "turning_observed": false,
+    "actual_yaw_range_deg": 5.402175903320309,
+    "max_own_pose_error_m": 0.0,
+    "coobserved_pose_frames": 874,
+    "unobserved_bootstrap_frames": [
+      6142
+    ],
+    "max_selected_plan_world_error_m": 7.669280952172572e-06,
+    "max_nose_heading_error_deg": 0.00014385968236751978
+  },
+  "remaining_dynamic_actors": []
+}

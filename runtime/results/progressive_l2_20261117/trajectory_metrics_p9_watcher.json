@@ -1,0 +1,6 @@
+{
+  "pid": 445572,
+  "revision": "p9",
+  "purpose": "Read-only per-completed-case actual trajectory quality; P8 and P7 excluded",
+  "output": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trajectory_metrics_p9.json"
+}

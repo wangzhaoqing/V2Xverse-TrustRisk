@@ -1,0 +1,10 @@
+{
+  "native_rejected": 3,
+  "adaptive_safe": 9,
+  "caps": [
+    0.8,
+    1.2,
+    1.8
+  ],
+  "committed_transition": 9.0
+}

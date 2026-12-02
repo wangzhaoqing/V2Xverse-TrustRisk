@@ -1,0 +1,2 @@
+cd /media/ubuntu/D0DA6771DA6752B0/V2Xverse && tar --keep-old-files -xzf trustrisk_main_completion_20261028_r4.tar.gz && python trustrisk_main_completion_20261028_r4/verify_package.py
+cd /media/ubuntu/D0DA6771DA6752B0/V2Xverse && export RUN="$PWD/results/trustrisk_main_completion_r4_$(date +%Y%m%d_%H%M%S)" && env -u LD_LIBRARY_PATH python trustrisk_main_completion_20261028_r4/run_complete.py --root "$PWD" --previous-run "$PWD/results/trustrisk_main_completion_r3_20261028_001738" --port 41000 --out "$RUN" --execute --exclusive-world --run-main

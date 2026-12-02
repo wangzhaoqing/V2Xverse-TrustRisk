@@ -1,0 +1,87 @@
+{
+  "updated": "2026-11-13T07:24:56.197534",
+  "task": "User requested same BEV risk field drive TrustRisk planning, research/implementation/large native matched tests; continue autonomously until accepted, do not finalize partial.",
+  "current_revision": "r18",
+  "native_build": "784d9b9f",
+  "port": 41000,
+  "conda_python": "/home/wangzhaoqing/miniconda3/envs/v2xverse/bin/python",
+  "workflow": "run_r18_sequence.sh",
+  "workflow_log": "r18_workflow.log",
+  "workflow_exec_session": 69725,
+  "scope": "14 development/regression + 8 fresh validation instances x C0/C1 x baseline/new = 88 cells. 28 original baseline records reused with per-file provenance, not native rerun claims. New revision candidates all actually run.",
+  "prior_rejections": {
+    "r16": "Old root field_planning_20261112: complete 56 cells, 5% paired time improvement but R3A_F02/C1 actual offroad -> rejected. Source version kept immutable.",
+    "r17": "New root: F02/C1 safe100% 50.10s, GHO09/C0 safe49.95s exactly999 controls matchingr16; F01/C0 safe but93.67% by fixed60s active endpoint, taskregression -> rejected."
+  },
+  "r18_changes": [
+    "Keep handoff tied to actual NAV_PP public reference, projected body margin>=.15m, lateral<=.35m, heading<=5deg, full nominal road check.",
+    "Return geometry/target unchanged, risk-field retiming up to existing return generator1.2mps even if native initially chose.8; all native/road/bounds/preferred/risk gates remain. Outward bypass cap unchanged.",
+    "Pool-selected shift metadata fixed."
+  ],
+  "r18_results": {
+    "R3A_F01/C0": "Completed100%,safe,evidence,52.65s,stationary8.70s,70 actual field controls; diagnostics passed all; slower than safe old46.15s but completes unlike r17.",
+    "R3A_F02/C1": "Completed100%, safe/evidence, 50.10s, stationary7.95, actual offroad0, fieldselected0(native return already optimal).",
+    "GHO_Q09/C0": "Safe complete49.95s,58field controls; old68.15s.",
+    "GHO_Q09/C1": "Safe complete43.75s,30field controls; oldblocked63.8%.",
+    "CUT_Q01/C0+C1": "Safe complete28.80/28.55s exactly old times, zero L2 field interventions.",
+    "IVI_Q01/C0": "Safe complete30.35s exactly old.",
+    "GHO_Q12/C0": "Safe complete61.25s vsold66.10; stationary25.60vs28.55;57actualfieldcontrols.",
+    "GHO_Q12/C1": "Safe complete49.25svsold65.80;stationary12.00vs27.70;53actualfieldcontrols.",
+    "R3A_F01/C1": "Unchanged blocked29.1157%,48.05s,safe,0field; all961 actual controls identical to baseline.",
+    "Other ordinary regressions so far": "CUT_Q01,CUT_Q06,IVI_Q01,IVI_Q09,ULT_Q01,RTV_Q08,RTV_Q01 both conditions,ULT_Q08/C0 allsafe complete,exact oldtimes."
+  },
+  "current_running": "Development ALL gates passed. Fresh validation started automatically: GHO_Q10/C0/baseline. 32 new native validation cells (8 cases x C0/C1 x both arms) remain, see state.json.",
+  "tests": "72 distinct checks all passed via run_checks.sh; log unit_checks_r18.log. Repeat after final CLI default promotion if changed.",
+  "gui_plan": "Both main GUI native cells and combined bev.audit_campaign have passed, root bev_audit_r18.json exists. Original field/turn PNGs visually inspected and figures/captions created.",
+  "possible_gui_audit_caveat": "Initial native scene starts after tick, display/control before; audit_capture permits only first unobserved bootstrap pose, all later exact. Need actual runs and visual QA.",
+  "cli": "Default --l2-field still legacy until accepted. New requires --field-planner. --legacy-field-planner option now exists and campaign baseline explicitly uses it; candidate explicitly --field-planner. After all gates pass promote default new, retain old explicitflag, run actual default GUI smoke.",
+  "remaining": [
+    "Finish native r18 pilots and full declared matrix; stop/diagnose any candidate unsafe/evidence/task regression. Frozen policies never overwritten.",
+    "If validation used for tuning then select fresh untouched holdout; currently r18 validation has NOT started.",
+    "After accepted, promote --l2-field defaultnew by resolving a.field_planner = a.l2_field and not a.legacy_field_planner after argument validation. Candidate native matrix currently uses explicit --field-planner, baseline explicit --legacy-field-planner. Actual default smoke should use --l2-field WITHOUT --field-planner, --show-bev --no-field-window, GHO_Q09/C0. Use root/release/default_smoke (not */C?/*/measurement glob, to avoid duplicate benchmark case entries). Assert identity.field_plannerTrue, policy hashes matchr18, measure safe/complete, audit BEV and positive selectedcaptures, display_driverx11. Then final72tests/docs/reports.",
+    "After accepted promote --l2-field defaultnew, update docs, actual default command smoke, final full71 checks appropriate.",
+    "Generate/check final complete paired report MD/JSON and PNG/PDF; final concise Chinese with honest aggregate metrics, unresolved cases and absolute paths."
+  ],
+  "files": {
+    "planner": "experiments/risk_field_decision/l2_field/risk_planner.py",
+    "handoff": "experiments/risk_field_decision/l2_field/handoff.py",
+    "plan": "evaluation_plan.json",
+    "research": "experiments/risk_field_decision/风险场规划任务书.md",
+    "guide": "experiments/risk_field_decision/风险场规划使用说明.md"
+  },
+  "constraints": [
+    "Only original project CARLA41000; external2000 belongs to another task, never touch.",
+    "One native worker/model at a time due RAM/GPU. Do not kill unrelated jobs.",
+    "No agents/delegation allowed by latest developer. No goal tools.",
+    "Keep commentary meaningful around60s; do not claim win before complete matrix and GUI evidence."
+  ],
+  "gui_files": {
+    "figure": "figures/bev_field_planning.png",
+    "metadata": "figures/bev_field_planning.json",
+    "turn": "figures/bev_turn_alignment.png",
+    "captions": "figures/README.md"
+  },
+  "gui_style_update": "After seeing short plans hidden in blue ego fill, changed pure display to cyan dashes with thin white keyline and terminal point. Actual GHO12 capture verifies this style. Capture limit100. Then added display_driver metadata for future default-entry smoke; main GUI captures predate only this logging addition.",
+  "data_integrity": "Full hashes of all28 reused baseline cells verified, no mismatches. Interim analysis initially replaced copied derived diagnostics.json; restored exact original reports from hash-checked source and saved new analysis separately as diagnostics_r18.json. field_analysis now uses diagnostic_file(folder,revision) for any reused evidence, report reads it. Root report now gates reused_evidence_identity and prescribed_r3_corridor. This changes analysis only, never policy/control.",
+  "interim_audit": "20 candidate cells independently diagnosed,268 actual field controls, all accepted native/protocol/geometry/clock/exact-display-field/corridor audits passed. More normal cells have since completed. Full auto analysis repeats at dev/end.",
+  "development_acceptance": {
+    "all_checks_passed": true,
+    "report": "report_r18_development.json",
+    "baseline_tasks": "24/28 (22 safe routes,2 holds)",
+    "new_tasks": "26/28 (24 safe routes,2 holds)",
+    "new_collisions": 0,
+    "new_actual_offroad": 0,
+    "old_actual_offroad_frames": 29,
+    "paired_safe_routes": 22,
+    "old_game_s": 807.750012036413,
+    "new_game_s": 775.1500115506351,
+    "time_improvement_pct": 4.035902197462082,
+    "old_stationary_s": 151.8,
+    "new_stationary_s": 118.15,
+    "actual_field_controls": 273,
+    "remaining_failures": [
+      "R3A_F01/C1",
+      "R3A_F02/C0"
+    ]
+  }
+}

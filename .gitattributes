@@ -1,0 +1,2 @@
+# Preserve exact bytes: frozen policy checks rely on source SHA-256.
+* -text

@@ -1,0 +1,27 @@
+{
+  "status": "REJECTED_TASK_REGRESSION",
+  "case": "R3A_F01/C0",
+  "result": {
+    "native_status": "Failed - Agent got blocked",
+    "route_pct": 22.78678241127803,
+    "game_s": 40.050000596791506,
+    "wall_s": 636.8020105361938,
+    "stationary_after_staging_s": 31.3,
+    "longest_stop_s": 29.950000000000003,
+    "field_selected": 14,
+    "task_complete": false,
+    "safe": true
+  },
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "reason": "Repeated road rejection; native .05m width allowance counted again with measured tracking tube; also a native shadow path lock restricted the new joint planner",
+  "p5_corrections": [
+    "Do not double-count native .05m width allowance, mathematically retain complete requested footprint",
+    "New planner explicitly owns lateral/longitudinal path while active, native shadow commits are deferred",
+    "Public-route aligned certified handoff remains required"
+  ],
+  "preserved": "trials/p4"
+}

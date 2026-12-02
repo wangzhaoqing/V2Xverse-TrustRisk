@@ -1,0 +1,41 @@
+{
+  "frozen_qualification_validated": true,
+  "registered_jobs": 400,
+  "physical_instances": 50,
+  "all_family_allocations": {
+    "GHO": {
+      "LOW": 3,
+      "HIGH": 3,
+      "BOUNDARY": 4
+    },
+    "ULT": {
+      "LOW": 3,
+      "BOUNDARY": 4,
+      "HIGH": 3
+    },
+    "IVI": {
+      "LOW": 3,
+      "BOUNDARY": 4,
+      "HIGH": 3
+    },
+    "CUT": {
+      "LOW": 3,
+      "BOUNDARY": 4,
+      "HIGH": 3
+    },
+    "RTV": {
+      "LOW": 3,
+      "BOUNDARY": 4,
+      "HIGH": 3
+    }
+  },
+  "valid_records_exactly_preserved": 50,
+  "unresolved_event_retained": [
+    "GHO_Q06_M0_C0"
+  ],
+  "next_original_job": "GHO_Q06_M1_C0",
+  "new_run_budget": 349,
+  "all50_endpoint_and_completion_replays_equal": true,
+  "new_carla_runs": 0,
+  "new_model_runs": 0
+}

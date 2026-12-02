@@ -1,0 +1,22 @@
+{
+  "verified_through_step": 188,
+  "differences_through188": [],
+  "first_difference": 360,
+  "baseline188": [
+    {
+      "throttle": 0.0,
+      "brake": 1.0,
+      "steer": -0.00035692707751877606,
+      "reverse": false
+    }
+  ],
+  "candidate188": [
+    {
+      "throttle": 0.0,
+      "brake": 1.0,
+      "steer": -0.00035692707751877606,
+      "reverse": false
+    }
+  ],
+  "scope": "Offline actual-control join; no scenario identity used in policy."
+}

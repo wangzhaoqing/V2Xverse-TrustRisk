@@ -1,0 +1,35 @@
+{
+  "status": "TRIALS_COMPLETE",
+  "revision": "p12",
+  "passed": [
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ]
+  ],
+  "remaining": []
+}

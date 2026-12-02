@@ -1,0 +1,79 @@
+{
+  "variant": "M2+L2CooperativeField",
+  "case": "CUT_Q05",
+  "condition": "C0",
+  "site_sha256": "73b48054c56945178f6fa0c175927c61eb24d281cb0febcd14b862c366205da6",
+  "route_sha256": "6b17118b4427fa15d067e409ea6306a71aad7d3ff1dfeae92c2e58d1ab5dcd5e",
+  "model_hashes": [
+    "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+    "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+  ],
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "game_s": 26.55000039562583,
+  "wall_s": 124.77885150909424,
+  "stationary_after_staging_s": 1.35,
+  "overlap_frames": 0,
+  "decisions": 130,
+  "control_frames": 531,
+  "checks": {
+    "evaluator_exit": true,
+    "method_inputs_and_controls": true,
+    "native_route_record": true,
+    "decision_frames": true,
+    "gate": true,
+    "staged_identity": true,
+    "dual_input": true,
+    "rsu_clock": true,
+    "controls": true,
+    "overlap_free": true,
+    "exact_fused_forecasts": true,
+    "requested_delay": true,
+    "loads_observed": true,
+    "field_emergency_brake": true,
+    "selected_control_chain": true
+  },
+  "field": {
+    "levels": {
+      "0": 128,
+      "1": 2
+    },
+    "built": 0,
+    "searched": 0,
+    "applied": 0,
+    "applied_steps": [],
+    "nonzero_offset_applied": 0,
+    "cooperative_forecast_frames": 0,
+    "gates": {
+      "inactive": 130
+    },
+    "plan_p50_p95_ms": [],
+    "plan_max_ms": 0.0,
+    "source_inference_p95_ms": 50.24794641940388,
+    "sensor_to_control_p50_p95_ms": [
+      475.8494700072333,
+      568.0492110725027
+    ]
+  },
+  "physical_offroad": [],
+  "task": null,
+  "formal": null,
+  "scene_valid": true,
+  "evidence_ok": true,
+  "safe": true,
+  "task_complete": true,
+  "longest_stop_s": 1.35,
+  "field_selected": 0,
+  "field_searched": 0,
+  "field_reasons": {
+    "inactive": 130
+  },
+  "revision": "r19",
+  "split": "validation",
+  "returncode": 0
+}

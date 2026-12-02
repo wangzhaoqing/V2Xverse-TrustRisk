@@ -1,0 +1,13 @@
+{
+  "pid": 43671,
+  "rpc": 41000,
+  "args": [
+    "./CarlaUE4.sh",
+    "-opengl",
+    "-carla-port=41000",
+    "-windowed",
+    "-ResX=960",
+    "-ResY=600",
+    "-nosound"
+  ]
+}

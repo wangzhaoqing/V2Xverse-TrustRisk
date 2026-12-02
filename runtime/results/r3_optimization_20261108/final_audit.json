@@ -1,0 +1,94 @@
+{
+  "checks": {
+    "identity": true,
+    "native_complete": true,
+    "no_collision": true,
+    "no_overlap": true,
+    "evidence": true,
+    "executed_lateral": true,
+    "actual_body_driving": true,
+    "forward_rejoin_seen": true
+  },
+  "before": {
+    "native_status": "Failed - Agent got blocked",
+    "route_pct": 24.052572243897345,
+    "game_s": 41.05000061169267,
+    "stationary_after_staging_s": 31.45
+  },
+  "after": {
+    "variant": "M2+L2CooperativeField",
+    "case": "R3A_F01",
+    "condition": "C0",
+    "site_sha256": "b94bc2d22f48a6b03d819d6057f0e295b50ee8acb7713d7cc54cf44062778367",
+    "route_sha256": "fb0143058cd9cbf4c8b4bf40f69775a759d762c0598a4ee83f23f0bdc25d9fab",
+    "model_hashes": [
+      "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+      "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+    ],
+    "native_status": "Completed",
+    "route_pct": 100.0,
+    "collisions": {
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "collisions_layout": 0
+    },
+    "game_s": 46.15000068768859,
+    "wall_s": 398.27074694633484,
+    "stationary_after_staging_s": 6.6,
+    "overlap_frames": 0,
+    "decisions": 228,
+    "control_frames": 923,
+    "checks": {
+      "evaluator_exit": true,
+      "method_inputs_and_controls": true,
+      "native_route_record": true,
+      "decision_frames": true,
+      "gate": true,
+      "staged_identity": true,
+      "dual_input": true,
+      "rsu_clock": true,
+      "controls": true,
+      "overlap_free": true,
+      "exact_fused_forecasts": true,
+      "requested_delay": true,
+      "loads_observed": true,
+      "field_emergency_brake": true,
+      "selected_control_chain": true
+    },
+    "field": {
+      "levels": {
+        "0": 85,
+        "2": 141,
+        "3": 2
+      },
+      "built": 141,
+      "searched": 121,
+      "applied": 0,
+      "applied_steps": [],
+      "nonzero_offset_applied": 0,
+      "cooperative_forecast_frames": 141,
+      "gates": {
+        "inactive": 87,
+        "native_maneuver": 141
+      },
+      "plan_p50_p95_ms": [
+        3.2790409968583845,
+        4.978518998541404
+      ],
+      "plan_max_ms": 7.680260998313315,
+      "source_inference_p95_ms": 211.2605740010622,
+      "sensor_to_control_p50_p95_ms": [
+        1248.5751364984026,
+        1561.3249660513247
+      ]
+    }
+  },
+  "actual_controlled_lateral_frames": 138,
+  "observed_levels": {
+    "0": 85,
+    "2": 141,
+    "3": 2
+  },
+  "raw_null_or_non_driving_frames": 1,
+  "physical_uncovered_corners": []
+}

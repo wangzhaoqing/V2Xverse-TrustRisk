@@ -1,0 +1,7 @@
+{
+  "case": "GHO_Q09",
+  "condition": "C0",
+  "reason": "Task regression: baseline complete, candidate blocked at 63.8004%",
+  "promoted": false,
+  "next": "r6: field continuation pool with native release confirmation"
+}

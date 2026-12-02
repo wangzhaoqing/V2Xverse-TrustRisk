@@ -1,0 +1,8 @@
+{
+  "stage": "before_simulation",
+  "failure": "Original project RPC41000 did not answer within80seconds",
+  "native_algorithm_trial": false,
+  "policy_revision": "p1",
+  "preserved": "trials/p1/GHO_Q09/C1",
+  "followup": "P2 correctness fixes and original CARLA restart"
+}

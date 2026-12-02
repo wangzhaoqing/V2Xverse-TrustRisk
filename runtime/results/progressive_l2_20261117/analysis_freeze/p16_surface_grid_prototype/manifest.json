@@ -1,0 +1,25 @@
+{
+  "status": "superseded prototype; offline evidence only",
+  "sources": [
+    {
+      "source": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/variants/progressive_l2/l2_field/driving_surface.py",
+      "archived": "driving_surface.py",
+      "sha256": "edb6c88412bc0f9d2128a9a26e8a5a677943ce6eabe8a8c9beacefeaf73c47ee"
+    },
+    {
+      "source": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/test_progressive_driving_surface.py",
+      "archived": "test_progressive_driving_surface.py",
+      "sha256": "97a2d7df73cd4c3f69e0af82c103bf5749a105296fb7a5ae65abe4f1a5e7e79b"
+    },
+    {
+      "source": "/home/wangzhaoqing/V2Xverse/results/progressive_l2_20261117/diagnostics/p16_rtv_surface_preflight.py",
+      "archived": "p16_rtv_surface_preflight.py",
+      "sha256": "8e7b1c7077d49e0492cc7cd86790c54f6af21caecfe24c93e0c1fec5def8a4a3"
+    },
+    {
+      "source": "/home/wangzhaoqing/V2Xverse/results/progressive_l2_20261117/diagnostics/p16_rtv_surface_preflight.json",
+      "archived": "p16_rtv_surface_preflight.json",
+      "sha256": "ff738342509fd6ed15a6a61b1fe2ad5a7c6d076f34b7ff0f53b5d4ff8bd58627"
+    }
+  ]
+}

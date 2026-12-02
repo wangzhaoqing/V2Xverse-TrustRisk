@@ -1,0 +1,85 @@
+{
+  "variant": "M2+L2CooperativeField",
+  "case": "ULT_Q07",
+  "condition": "C1",
+  "site_sha256": "9fc05a8b35d51d6b9b0e9e3ee85094f7d20ab4b05e4c8fd652a5bff4930ad924",
+  "route_sha256": "b5629c00095c76dec130dc9f5fb1d6434ed12d31799035df15489d2f434fc44f",
+  "model_hashes": [
+    "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+    "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+  ],
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "game_s": 38.05000056698918,
+  "wall_s": 267.91578578948975,
+  "stationary_after_staging_s": 3.25,
+  "overlap_frames": 0,
+  "decisions": 188,
+  "control_frames": 761,
+  "checks": {
+    "evaluator_exit": true,
+    "method_inputs_and_controls": true,
+    "native_route_record": true,
+    "decision_frames": true,
+    "gate": true,
+    "staged_identity": true,
+    "dual_input": true,
+    "rsu_clock": true,
+    "controls": true,
+    "overlap_free": true,
+    "exact_fused_forecasts": true,
+    "requested_delay": true,
+    "loads_observed": true,
+    "field_emergency_brake": true,
+    "selected_control_chain": true
+  },
+  "field": {
+    "levels": {
+      "0": 177,
+      "2": 5,
+      "3": 6
+    },
+    "built": 5,
+    "searched": 5,
+    "applied": 0,
+    "applied_steps": [],
+    "nonzero_offset_applied": 0,
+    "cooperative_forecast_frames": 5,
+    "gates": {
+      "inactive": 183,
+      "retain_native": 5
+    },
+    "plan_p50_p95_ms": [
+      74.06327000353485,
+      147.69143717130646
+    ],
+    "plan_max_ms": 147.72767096292228,
+    "source_inference_p95_ms": 203.784156308393,
+    "sensor_to_control_p50_p95_ms": [
+      942.6369825087022,
+      1070.5716107331682
+    ]
+  },
+  "physical_offroad": [],
+  "task": null,
+  "formal": null,
+  "scene_valid": true,
+  "evidence_ok": true,
+  "safe": true,
+  "task_complete": true,
+  "longest_stop_s": 1.35,
+  "field_selected": 0,
+  "field_searched": 5,
+  "field_reasons": {
+    "inactive": 183,
+    "retain_native": 5
+  },
+  "revision": "r19",
+  "split": "validation",
+  "returncode": 0
+}

@@ -1,0 +1,47 @@
+{
+  "scope": "DEDICATED_DECISION_TIMING_ENGINEERING_ONLY",
+  "planned": 10,
+  "attempted": 5,
+  "completed": 4,
+  "error": "ValueError('Decision timing coverage differs from actual nonstaging method returns')",
+  "pending": 5,
+  "automatic_retries": 0,
+  "original_formal_runs_modified": 0,
+  "original_source_modified": false,
+  "aggregate": [
+    {
+      "method": "M1",
+      "completed_cells": 2,
+      "pooled_calls": {
+        "status": "OBSERVED_WALL_CLOCK",
+        "samples": 355,
+        "failed_calls": 0,
+        "p50_ms": 85.3056781925261,
+        "p95_ms": 90.64098536036909,
+        "p99_ms": 95.86091532371935,
+        "budget_ms": 200.0,
+        "deadline_miss_rate": 0.0,
+        "synchronization": "HOST_WALL_NO_ACCELERATOR_COMPLETION_GUARANTEE"
+      },
+      "caution": "Call-weighted engineering sample; per-family/cell results retained; not a population timing guarantee"
+    },
+    {
+      "method": "M2",
+      "completed_cells": 2,
+      "pooled_calls": {
+        "status": "OBSERVED_WALL_CLOCK",
+        "samples": 464,
+        "failed_calls": 0,
+        "p50_ms": 292.14625619351864,
+        "p95_ms": 324.23021034337575,
+        "p99_ms": 376.6223139548674,
+        "budget_ms": 200.0,
+        "deadline_miss_rate": 1.0,
+        "synchronization": "HOST_WALL_NO_ACCELERATOR_COMPLETION_GUARANTEE"
+      },
+      "caution": "Call-weighted engineering sample; per-family/cell results retained; not a population timing guarantee"
+    }
+  ],
+  "full_stack_latency_measured": false,
+  "freeze_thresholds_retuned": false
+}

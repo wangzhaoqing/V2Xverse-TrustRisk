@@ -1,0 +1,11 @@
+{
+  "families": [
+    "GHO"
+  ],
+  "candidate": "GHO_LAYOUT_01",
+  "max_launches": 8,
+  "jobs": "2 solo + initial coast/reference pair + up to 2 repeated pairs",
+  "automatic_retries": 0,
+  "formal_qualified": false,
+  "selected_before_method_outcomes": true
+}

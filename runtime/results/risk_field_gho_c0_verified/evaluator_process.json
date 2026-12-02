@@ -1,0 +1,18 @@
+{
+  "command": [
+    "bash",
+    "/home/wangzhaoqing/V2Xverse/runtime/results/risk_field_gho_c0_verified/eval_research.sh",
+    "0",
+    "41000",
+    "risk_field_GHO_Q03_C0_6ee4f8225e",
+    "0",
+    "codriving_local_8_10",
+    ""
+  ],
+  "cwd": "/home/wangzhaoqing/V2Xverse/runtime",
+  "result_root": "/home/wangzhaoqing/V2Xverse/runtime/results/results_driving_risk_field_GHO_Q03_C0_6ee4f8225e",
+  "python_unbuffered": true,
+  "status": "EXITED",
+  "returncode": 0,
+  "stdout_sha256": "53c75c8e97789c1d5798e6e9ac446e4a04f3f719c92080863cfc5e92cb557534"
+}

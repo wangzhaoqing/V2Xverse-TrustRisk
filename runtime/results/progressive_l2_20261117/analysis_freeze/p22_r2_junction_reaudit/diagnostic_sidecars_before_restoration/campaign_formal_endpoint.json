@@ -1,0 +1,24 @@
+{
+  "version": "FORMAL_ENDPOINT_V1",
+  "errors": [],
+  "endpoint_complete": true,
+  "outcome": "EVALUATOR_BLOCKED",
+  "collision": false,
+  "diagnostic_callback_contact": false,
+  "route_completed": false,
+  "route_completion_percent": 38.625864888102434,
+  "blocked": true,
+  "timed_out": false,
+  "active_duration_s": 40.20000059902668,
+  "raw_native_scores": [
+    {
+      "score_composed": 38.625864888102434,
+      "score_penalty": 1.0,
+      "score_route": 38.625864888102434
+    }
+  ],
+  "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+  "scenario_qualified": false,
+  "formal_run": false,
+  "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+}

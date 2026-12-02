@@ -1,0 +1,25 @@
+{
+  "source": "D:\\项目\\丰田\\4090\\trustrisk_five_candidates_20261018_r4",
+  "byte_identical_modules": {
+    "arrival_trigger.py": "02fcfc2aa7cec3e6fc426aa3845bd2091cd705775b390bf4cf2160200aa94a5b",
+    "ego_tracking.py": "ee30f3da6491f6f4403e5464c1b85fc2b59dcb19f310b3236e6c73d31e77616a",
+    "event_protocol.py": "c034e1cdfda16bb08cf95fdee839bd8a9b31e176cdf6724988ce1b6acec25e31",
+    "gho_scene.py": "e960b2140544935544540fe439bbee8d05ece79fe5285c490d9004e5e20ff4dd",
+    "motion.py": "7082e0e8d15fc2bb990284a65e63713adc5d6459d9b5157904c8e13ac79b5fd6",
+    "online_contract.py": "52576fb710a6bf8ff9acebb8d09bf9e271533d39a9a95e3c2786c729fbee87b8",
+    "road_occupancy.py": "e8a7bf623ac55ca733f3de194eb615a1e7e55a46fb77f4bb8cfba4a56331d99d",
+    "scene_core.py": "7b1bf547329b33045c070c8d597ba68cd1d60db27d9af095354d473a2c2de477",
+    "scene_geometry.py": "c2ed7ddd5da7e63b82507938a13868d5520663314c868db18b876deae15b49bf",
+    "speed_control.py": "94005bb307cdcac3a6eecf6279d0b7cbf5825cf213b8767b7471bb4e96f0b83b",
+    "startup.py": "bfdf16cb7c89676029fd1d4d5c8a3eaa57a9812607e122ce5c523bfd1e900cf7",
+    "reference_surface.py": "ffbe0347cd16f17a78b862d39e7651521cf24d74517b2276171fc30f59e7bd05"
+  },
+  "new_implementation": [
+    "probe_layout.py",
+    "run_physics.py",
+    "calibration_rules.py",
+    "placement_guard.py"
+  ],
+  "physical_startup": "One spawn-commit tick + 40 settling ticks; no neural inference",
+  "method_versions_modified": false
+}

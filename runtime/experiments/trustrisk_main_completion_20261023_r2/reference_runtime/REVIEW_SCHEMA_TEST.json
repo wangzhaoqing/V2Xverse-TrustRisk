@@ -1,0 +1,75 @@
+{
+  "scope": "Synthetic reference commands/surface stubs over real old scene records test evaluator contracts, NOT new physical runs",
+  "results": [
+    {
+      "candidate_id": "GHO_Q02",
+      "condition": "C0",
+      "errors": [],
+      "contact_not_silently_passed": true,
+      "tamper_rejected": true
+    },
+    {
+      "candidate_id": "GHO_Q02",
+      "condition": "C1",
+      "errors": [],
+      "contact_not_silently_passed": true,
+      "tamper_rejected": true
+    },
+    {
+      "candidate_id": "ULT_Q07",
+      "condition": "C0",
+      "errors": [],
+      "contact_not_silently_passed": true,
+      "tamper_rejected": true
+    },
+    {
+      "candidate_id": "ULT_Q07",
+      "condition": "C1",
+      "errors": [],
+      "contact_not_silently_passed": true,
+      "tamper_rejected": true
+    },
+    {
+      "candidate_id": "IVI_Q01",
+      "condition": "C0",
+      "errors": [],
+      "contact_not_silently_passed": true,
+      "tamper_rejected": true
+    },
+    {
+      "candidate_id": "IVI_Q01",
+      "condition": "C1",
+      "errors": [],
+      "contact_not_silently_passed": true,
+      "tamper_rejected": true
+    },
+    {
+      "candidate_id": "CUT_Q01",
+      "condition": "C0",
+      "errors": [],
+      "contact_not_silently_passed": true,
+      "tamper_rejected": true
+    },
+    {
+      "candidate_id": "CUT_Q01",
+      "condition": "C1",
+      "errors": [],
+      "contact_not_silently_passed": true,
+      "tamper_rejected": true
+    },
+    {
+      "candidate_id": "RTV_Q04",
+      "condition": "C0",
+      "errors": [],
+      "contact_not_silently_passed": true,
+      "tamper_rejected": true
+    },
+    {
+      "candidate_id": "RTV_Q04",
+      "condition": "C1",
+      "errors": [],
+      "contact_not_silently_passed": true,
+      "tamper_rejected": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "revision": "p5",
+  "reason": "Native R3A_F01/C0 collision-free but blocked at 30.38%; two-second progress cost chose straight geometry into a known full-path obstruction. New policy adds soft complete corridor preference and explicit L2 execution.",
+  "comparison": "trials/p5/R3A_F01/C0/comparison.json"
+}

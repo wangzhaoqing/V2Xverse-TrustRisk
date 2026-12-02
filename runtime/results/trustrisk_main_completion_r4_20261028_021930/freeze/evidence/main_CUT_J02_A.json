@@ -1,0 +1,2704 @@
+{
+  "selection": "First preregistered A/B candidate meeting independent repeated reference criteria; no tested-method results read",
+  "source_slot": "CUT_Q12",
+  "source_case_sha256": "fb7deb7a93f5c170ecddae93b3b8971b883e1f2696fb6197ec79261ece33b14a",
+  "coast_physics": [
+    {
+      "version": "INDEPENDENT_INITIAL_ENCOUNTER_PHYSICS_V2",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "mode": "coast",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "errors": [],
+      "restoration_errors": [],
+      "frames": 158,
+      "terminal": "COLLISION",
+      "intervention_clock": null,
+      "first_delayed_reference_action": null,
+      "extra_response_delay_s": 0.0,
+      "all_collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 94577,
+          "t": 188.48875857517123,
+          "other_id": 241,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 94577,
+          "t": 188.48875857517123,
+          "other_id": 240,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 94578,
+          "t": 188.5387585759163,
+          "other_id": 241,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 94578,
+          "t": 188.5387585759163,
+          "other_id": 240,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 94577,
+          "t": 188.48875857517123,
+          "other_id": 241,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 94577,
+          "t": 188.48875857517123,
+          "other_id": 240,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 94578,
+          "t": 188.5387585759163,
+          "other_id": 241,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 94578,
+          "t": 188.5387585759163,
+          "other_id": 240,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [],
+      "target_contact_callbacks": [
+        {
+          "role": "ego",
+          "frame": 94577,
+          "t": 188.48875857517123,
+          "other_id": 241,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 94577,
+          "t": 188.48875857517123,
+          "other_id": 240,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 94578,
+          "t": 188.5387585759163,
+          "other_id": 241,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 94578,
+          "t": 188.5387585759163,
+          "other_id": 240,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "unmatched_collision_frames": [],
+      "frame_or_time_gaps": [],
+      "outside_driving_frames": [],
+      "sampled_overlap_frames": [
+        94575,
+        94576,
+        94577
+      ],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "control_replay_errors": [],
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 94460,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "ACTUAL_MERGE_APPROACH_STATION",
+        "approach_begin_frame": 94539,
+        "event_frame": 94559,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "initial_velocity_observed": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "source_timing_scope": "Current-GT physical prefilter; not deployment input feasibility",
+      "model_runs": 0,
+      "formal_qualified": false
+    },
+    {
+      "version": "INDEPENDENT_INITIAL_ENCOUNTER_PHYSICS_V2",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "mode": "coast",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "errors": [],
+      "restoration_errors": [],
+      "frames": 158,
+      "terminal": "COLLISION",
+      "intervention_clock": null,
+      "first_delayed_reference_action": null,
+      "extra_response_delay_s": 0.0,
+      "all_collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 170694,
+          "t": 19.584794738329947,
+          "other_id": 3298,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170694,
+          "t": 19.584794738329947,
+          "other_id": 3297,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170695,
+          "t": 19.634794739075005,
+          "other_id": 3298,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170695,
+          "t": 19.634794739075005,
+          "other_id": 3297,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 170694,
+          "t": 19.584794738329947,
+          "other_id": 3298,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170694,
+          "t": 19.584794738329947,
+          "other_id": 3297,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170695,
+          "t": 19.634794739075005,
+          "other_id": 3298,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170695,
+          "t": 19.634794739075005,
+          "other_id": 3297,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [],
+      "target_contact_callbacks": [
+        {
+          "role": "ego",
+          "frame": 170694,
+          "t": 19.584794738329947,
+          "other_id": 3298,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170694,
+          "t": 19.584794738329947,
+          "other_id": 3297,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170695,
+          "t": 19.634794739075005,
+          "other_id": 3298,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170695,
+          "t": 19.634794739075005,
+          "other_id": 3297,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "unmatched_collision_frames": [],
+      "frame_or_time_gaps": [],
+      "outside_driving_frames": [],
+      "sampled_overlap_frames": [
+        170692,
+        170693,
+        170694
+      ],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "control_replay_errors": [],
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 170577,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "ACTUAL_MERGE_APPROACH_STATION",
+        "approach_begin_frame": 170656,
+        "event_frame": 170676,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "initial_velocity_observed": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "source_timing_scope": "Current-GT physical prefilter; not deployment input feasibility",
+      "model_runs": 0,
+      "formal_qualified": false
+    },
+    {
+      "version": "INDEPENDENT_INITIAL_ENCOUNTER_PHYSICS_V2",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "mode": "coast",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "errors": [],
+      "restoration_errors": [],
+      "frames": 158,
+      "terminal": "COLLISION",
+      "intervention_clock": null,
+      "first_delayed_reference_action": null,
+      "extra_response_delay_s": 0.0,
+      "all_collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 170924,
+          "t": 28.10713948495686,
+          "other_id": 3301,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170924,
+          "t": 28.10713948495686,
+          "other_id": 3302,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "ego",
+          "frame": 170925,
+          "t": 28.15713948570192,
+          "other_id": 3302,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170925,
+          "t": 28.15713948570192,
+          "other_id": 3301,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 170924,
+          "t": 28.10713948495686,
+          "other_id": 3301,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170924,
+          "t": 28.10713948495686,
+          "other_id": 3302,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "ego",
+          "frame": 170925,
+          "t": 28.15713948570192,
+          "other_id": 3302,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170925,
+          "t": 28.15713948570192,
+          "other_id": 3301,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [],
+      "target_contact_callbacks": [
+        {
+          "role": "target",
+          "frame": 170924,
+          "t": 28.10713948495686,
+          "other_id": 3301,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170924,
+          "t": 28.10713948495686,
+          "other_id": 3302,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "ego",
+          "frame": 170925,
+          "t": 28.15713948570192,
+          "other_id": 3302,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170925,
+          "t": 28.15713948570192,
+          "other_id": 3301,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "unmatched_collision_frames": [],
+      "frame_or_time_gaps": [],
+      "outside_driving_frames": [],
+      "sampled_overlap_frames": [
+        170922,
+        170923,
+        170924
+      ],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "control_replay_errors": [],
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 170807,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "ACTUAL_MERGE_APPROACH_STATION",
+        "approach_begin_frame": 170886,
+        "event_frame": 170906,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "initial_velocity_observed": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "source_timing_scope": "Current-GT physical prefilter; not deployment input feasibility",
+      "model_runs": 0,
+      "formal_qualified": false
+    }
+  ],
+  "current_C0_baselines": [
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "CLEAN_DELAYED_REFERENCE",
+      "intervention_clock": null,
+      "extra_response_delay_s": 0.0,
+      "reference_role": "BASELINE",
+      "collision_callbacks": [],
+      "all_collision_callbacks": [],
+      "post_terminal_cleanup_callbacks": [],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 152305,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "ACTUAL_MERGE_APPROACH_STATION",
+        "approach_begin_frame": 152384,
+        "event_frame": 152404,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 152312,
+          "t": 4.52091533690691,
+          "elapsed": 0.3500000052154064,
+          "first": {
+            "frame": 152308,
+            "step": 44,
+            "t": 4.320915333926678,
+            "elapsed": 0.15000000223517418,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7310929894447327,
+                "iou": 0.6528926038895132,
+                "center_distance_m": 0.32838515151314834
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 152312,
+            "step": 48,
+            "t": 4.52091533690691,
+            "elapsed": 0.3500000052154064,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7600913643836975,
+                "iou": 0.675918171331664,
+                "center_distance_m": 0.2575316137454041
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 152312,
+          "elapsed": 0.3500000052154064
+        },
+        "reference_action_frames": 364,
+        "collision_events": [],
+        "overlap_frames": [],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 92,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 828
+            }
+          },
+          "target": {
+            "sample_frames": 92,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 828
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": true,
+        "completed_with_declared_tail": true,
+        "post_target_passage_tail_s": 11.550000172108412,
+        "post_target_passage_tail_m": 60.45807389115332,
+        "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+        "physical_reference_succeeded": true,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    },
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "CLEAN_DELAYED_REFERENCE",
+      "intervention_clock": null,
+      "extra_response_delay_s": 0.0,
+      "reference_role": "BASELINE",
+      "collision_callbacks": [],
+      "all_collision_callbacks": [],
+      "post_terminal_cleanup_callbacks": [],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 156053,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "ACTUAL_MERGE_APPROACH_STATION",
+        "approach_begin_frame": 156132,
+        "event_frame": 156152,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 156060,
+          "t": 4.523644234985113,
+          "elapsed": 0.3500000052154064,
+          "first": {
+            "frame": 156056,
+            "step": 44,
+            "t": 4.323644232004881,
+            "elapsed": 0.15000000223517418,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7310929894447327,
+                "iou": 0.6528926038895132,
+                "center_distance_m": 0.32838515151314834
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 156060,
+            "step": 48,
+            "t": 4.523644234985113,
+            "elapsed": 0.3500000052154064,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7600913643836975,
+                "iou": 0.675918171331664,
+                "center_distance_m": 0.2575316137454041
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 156060,
+          "elapsed": 0.3500000052154064
+        },
+        "reference_action_frames": 364,
+        "collision_events": [],
+        "overlap_frames": [],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 92,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 828
+            }
+          },
+          "target": {
+            "sample_frames": 92,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 828
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": true,
+        "completed_with_declared_tail": true,
+        "post_target_passage_tail_s": 11.550000172108412,
+        "post_target_passage_tail_m": 60.45807389115332,
+        "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+        "physical_reference_succeeded": true,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    },
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "CLEAN_DELAYED_REFERENCE",
+      "intervention_clock": null,
+      "extra_response_delay_s": 0.0,
+      "reference_role": "BASELINE",
+      "collision_callbacks": [],
+      "all_collision_callbacks": [],
+      "post_terminal_cleanup_callbacks": [],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 159838,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "ACTUAL_MERGE_APPROACH_STATION",
+        "approach_begin_frame": 159917,
+        "event_frame": 159937,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 159845,
+          "t": 4.5268055237829685,
+          "elapsed": 0.3500000052154064,
+          "first": {
+            "frame": 159841,
+            "step": 44,
+            "t": 4.326805520802736,
+            "elapsed": 0.15000000223517418,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7310929894447327,
+                "iou": 0.6528926038895132,
+                "center_distance_m": 0.32838515151314834
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 159845,
+            "step": 48,
+            "t": 4.5268055237829685,
+            "elapsed": 0.3500000052154064,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7600913643836975,
+                "iou": 0.675918171331664,
+                "center_distance_m": 0.2575316137454041
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 159845,
+          "elapsed": 0.3500000052154064
+        },
+        "reference_action_frames": 364,
+        "collision_events": [],
+        "overlap_frames": [],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 92,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 828
+            }
+          },
+          "target": {
+            "sample_frames": 92,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 828
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": true,
+        "completed_with_declared_tail": true,
+        "post_target_passage_tail_s": 11.550000172108412,
+        "post_target_passage_tail_m": 60.45807389115332,
+        "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+        "physical_reference_succeeded": true,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    }
+  ],
+  "current_C0_delayed": [
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "intervention_clock": {
+        "frame": 163684,
+        "elapsed": 4.950000073760748
+      },
+      "extra_response_delay_s": 0.4,
+      "reference_role": "DELAYED",
+      "collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 163704,
+          "t": 10.1033632196486,
+          "other_id": 3018,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 163704,
+          "t": 10.1033632196486,
+          "other_id": 3027,
+          "other_type": "vehicle.audi.a2"
+        }
+      ],
+      "all_collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 163704,
+          "t": 10.1033632196486,
+          "other_id": 3018,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 163704,
+          "t": 10.1033632196486,
+          "other_id": 3027,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 163705,
+          "t": 10.153363220393658,
+          "other_id": 3018,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 163705,
+          "t": 10.153363220393658,
+          "other_id": 3027,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 163706,
+          "t": 10.202931758016348,
+          "other_id": 3018,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 163706,
+          "t": 10.202931758016348,
+          "other_id": 3027,
+          "other_type": "vehicle.audi.a2"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [
+        {
+          "role": "target",
+          "frame": 163705,
+          "t": 10.153363220393658,
+          "other_id": 3018,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 163705,
+          "t": 10.153363220393658,
+          "other_id": 3027,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 163706,
+          "t": 10.202931758016348,
+          "other_id": 3018,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 163706,
+          "t": 10.202931758016348,
+          "other_id": 3027,
+          "other_type": "vehicle.audi.a2"
+        }
+      ],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 163585,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "ACTUAL_MERGE_APPROACH_STATION",
+        "approach_begin_frame": 163664,
+        "event_frame": 163684,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CONTACT_WITH_DECLARED_REFERENCE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 163592,
+          "t": 4.503363136202097,
+          "elapsed": 0.3500000052154064,
+          "first": {
+            "frame": 163588,
+            "step": 44,
+            "t": 4.303363133221865,
+            "elapsed": 0.15000000223517418,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7310929894447327,
+                "iou": 0.6528926038895132,
+                "center_distance_m": 0.32838515151314834
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 163592,
+            "step": 48,
+            "t": 4.503363136202097,
+            "elapsed": 0.3500000052154064,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7600913643836975,
+                "iou": 0.675918171331664,
+                "center_distance_m": 0.2575316137454041
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 163592,
+          "elapsed": 0.3500000052154064
+        },
+        "reference_action_frames": 112,
+        "collision_events": [
+          {
+            "role": "target",
+            "frame": 163704,
+            "t": 10.1033632196486,
+            "other_id": 3018,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 163704,
+            "t": 10.1033632196486,
+            "other_id": 3027,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "target",
+            "frame": 163705,
+            "t": 10.153363220393658,
+            "other_id": 3018,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 163705,
+            "t": 10.153363220393658,
+            "other_id": 3027,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "target",
+            "frame": 163706,
+            "t": 10.202931758016348,
+            "other_id": 3018,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 163706,
+            "t": 10.202931758016348,
+            "other_id": 3027,
+            "other_type": "vehicle.audi.a2"
+          }
+        ],
+        "overlap_frames": [
+          163701,
+          163702,
+          163703
+        ],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 29,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 261
+            }
+          },
+          "target": {
+            "sample_frames": 29,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 261
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": false,
+        "completed_with_declared_tail": false,
+        "post_target_passage_tail_s": 0.0,
+        "post_target_passage_tail_m": 0.0,
+        "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+        "physical_reference_succeeded": false,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    },
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "intervention_clock": {
+        "frame": 167030,
+        "elapsed": 4.950000073760748
+      },
+      "extra_response_delay_s": 0.4,
+      "reference_role": "DELAYED",
+      "collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 167050,
+          "t": 10.108599323779345,
+          "other_id": 3149,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 167050,
+          "t": 10.108599323779345,
+          "other_id": 3158,
+          "other_type": "vehicle.audi.a2"
+        }
+      ],
+      "all_collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 167050,
+          "t": 10.108599323779345,
+          "other_id": 3149,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 167050,
+          "t": 10.108599323779345,
+          "other_id": 3158,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 167051,
+          "t": 10.158599324524403,
+          "other_id": 3149,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 167051,
+          "t": 10.158599324524403,
+          "other_id": 3158,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "ego",
+          "frame": 167052,
+          "t": 10.206246390938759,
+          "other_id": 3158,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 167052,
+          "t": 10.206246390938759,
+          "other_id": 3149,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [
+        {
+          "role": "target",
+          "frame": 167051,
+          "t": 10.158599324524403,
+          "other_id": 3149,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 167051,
+          "t": 10.158599324524403,
+          "other_id": 3158,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "ego",
+          "frame": 167052,
+          "t": 10.206246390938759,
+          "other_id": 3158,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 167052,
+          "t": 10.206246390938759,
+          "other_id": 3149,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 166931,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "ACTUAL_MERGE_APPROACH_STATION",
+        "approach_begin_frame": 167010,
+        "event_frame": 167030,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CONTACT_WITH_DECLARED_REFERENCE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 166938,
+          "t": 4.508599240332842,
+          "elapsed": 0.3500000052154064,
+          "first": {
+            "frame": 166934,
+            "step": 44,
+            "t": 4.30859923735261,
+            "elapsed": 0.15000000223517418,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7310929894447327,
+                "iou": 0.6528926038895132,
+                "center_distance_m": 0.32838515151314834
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 166938,
+            "step": 48,
+            "t": 4.508599240332842,
+            "elapsed": 0.3500000052154064,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7600913643836975,
+                "iou": 0.675918171331664,
+                "center_distance_m": 0.2575316137454041
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 166938,
+          "elapsed": 0.3500000052154064
+        },
+        "reference_action_frames": 112,
+        "collision_events": [
+          {
+            "role": "target",
+            "frame": 167050,
+            "t": 10.108599323779345,
+            "other_id": 3149,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 167050,
+            "t": 10.108599323779345,
+            "other_id": 3158,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "target",
+            "frame": 167051,
+            "t": 10.158599324524403,
+            "other_id": 3149,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 167051,
+            "t": 10.158599324524403,
+            "other_id": 3158,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "ego",
+            "frame": 167052,
+            "t": 10.206246390938759,
+            "other_id": 3158,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "target",
+            "frame": 167052,
+            "t": 10.206246390938759,
+            "other_id": 3149,
+            "other_type": "vehicle.lincoln.mkz2017"
+          }
+        ],
+        "overlap_frames": [
+          167047,
+          167048,
+          167049
+        ],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 29,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 261
+            }
+          },
+          "target": {
+            "sample_frames": 29,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 261
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": false,
+        "completed_with_declared_tail": false,
+        "post_target_passage_tail_s": 0.0,
+        "post_target_passage_tail_m": 0.0,
+        "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+        "physical_reference_succeeded": false,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    },
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "intervention_clock": {
+        "frame": 170324,
+        "elapsed": 4.950000073760748
+      },
+      "extra_response_delay_s": 0.4,
+      "reference_role": "DELAYED",
+      "collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 170344,
+          "t": 10.15145442634821,
+          "other_id": 3280,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170344,
+          "t": 10.15145442634821,
+          "other_id": 3289,
+          "other_type": "vehicle.audi.a2"
+        }
+      ],
+      "all_collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 170344,
+          "t": 10.15145442634821,
+          "other_id": 3280,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170344,
+          "t": 10.15145442634821,
+          "other_id": 3289,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "ego",
+          "frame": 170345,
+          "t": 10.201454427093267,
+          "other_id": 3289,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170345,
+          "t": 10.201454427093267,
+          "other_id": 3280,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170346,
+          "t": 10.248096272349358,
+          "other_id": 3289,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170346,
+          "t": 10.248096272349358,
+          "other_id": 3280,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [
+        {
+          "role": "ego",
+          "frame": 170345,
+          "t": 10.201454427093267,
+          "other_id": 3289,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170345,
+          "t": 10.201454427093267,
+          "other_id": 3280,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170346,
+          "t": 10.248096272349358,
+          "other_id": 3289,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170346,
+          "t": 10.248096272349358,
+          "other_id": 3280,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 170225,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "ACTUAL_MERGE_APPROACH_STATION",
+        "approach_begin_frame": 170304,
+        "event_frame": 170324,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CONTACT_WITH_DECLARED_REFERENCE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 170232,
+          "t": 4.551454342901707,
+          "elapsed": 0.3500000052154064,
+          "first": {
+            "frame": 170228,
+            "step": 44,
+            "t": 4.3514543399214745,
+            "elapsed": 0.15000000223517418,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7310929894447327,
+                "iou": 0.6528926038895132,
+                "center_distance_m": 0.32838515151314834
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 170232,
+            "step": 48,
+            "t": 4.551454342901707,
+            "elapsed": 0.3500000052154064,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7600913643836975,
+                "iou": 0.675918171331664,
+                "center_distance_m": 0.2575316137454041
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 170232,
+          "elapsed": 0.3500000052154064
+        },
+        "reference_action_frames": 112,
+        "collision_events": [
+          {
+            "role": "target",
+            "frame": 170344,
+            "t": 10.15145442634821,
+            "other_id": 3280,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 170344,
+            "t": 10.15145442634821,
+            "other_id": 3289,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "ego",
+            "frame": 170345,
+            "t": 10.201454427093267,
+            "other_id": 3289,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "target",
+            "frame": 170345,
+            "t": 10.201454427093267,
+            "other_id": 3280,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 170346,
+            "t": 10.248096272349358,
+            "other_id": 3289,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "target",
+            "frame": 170346,
+            "t": 10.248096272349358,
+            "other_id": 3280,
+            "other_type": "vehicle.lincoln.mkz2017"
+          }
+        ],
+        "overlap_frames": [
+          170341,
+          170342,
+          170343
+        ],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 29,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 261
+            }
+          },
+          "target": {
+            "sample_frames": 29,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 261
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": false,
+        "completed_with_declared_tail": false,
+        "post_target_passage_tail_s": 0.0,
+        "post_target_passage_tail_m": 0.0,
+        "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+        "physical_reference_succeeded": false,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    }
+  ],
+  "C1_reference": {
+    "input_gate": {
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "status": "INPUT_RECORDS_CONSISTENT",
+      "errors": [],
+      "inference_records": 100,
+      "perception_records": 100,
+      "native_records": 200,
+      "delivered_records": 98,
+      "unmatched_source_frames": [],
+      "event_trigger_world_time": 4.137226477265358,
+      "target_first_observed_motion_world_time": 4.137226477265358,
+      "event_exposure": "MOTION_OBSERVED",
+      "first_ego_box_hit_world_time": 4.287226479500532,
+      "first_rsu_box_hit_world_time": 4.287226479500532,
+      "first_delivered_rsu_box_hit_world_time": 4.687226485460997,
+      "raw_rsu_lead_s": 0.0,
+      "delivered_rsu_lead_s": -0.4000000059604645,
+      "configured_delay_s": 0.4,
+      "queue_age_min_s": 0.4000000059604645,
+      "queue_age_max_s": 0.4000000059604645,
+      "source_aoi_min_s": 0.4000000059604645,
+      "source_aoi_max_s": 0.4000000059604645,
+      "timestamps": "Source time derived from synchronous sensor frames; application queue, not measured network timestamps",
+      "visibility_scope": "At least one native nonsemantic point inside same-frame target OBB after observed motion; possible contamination, not detection or occlusion proof",
+      "risk_tracker_observation": "REQUIRED",
+      "actual_target_detection": "NOT_ESTABLISHED",
+      "per_box_source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+      "calibration_trajectory_equivalence": false,
+      "legal_review": "PENDING",
+      "risk_label_status": "NOT_FROZEN",
+      "G0_G1": "NOT_APPROVED",
+      "formal_runs": 0
+    },
+    "candidate_id": "CUT_J02_A",
+    "evaluator_blocked": false,
+    "blocked_is_automatic_safe_hold": false,
+    "execution_variant": "LIVE_FUSED_CONFIRMATION_REFERENCE_V1",
+    "navigation_verified": true,
+    "navigation_records": 100,
+    "method": "B_PHY",
+    "condition": "C1",
+    "family": "CUT",
+    "outcome": "ROUTE_COMPLETED",
+    "evidence_complete": true,
+    "controlled_terminal": false,
+    "unexpected_errors": [],
+    "returncode": 0,
+    "inference_completed": 100,
+    "mode_audit": {
+      "expected": [
+        "True",
+        "perception"
+      ],
+      "markers": [
+        [
+          "True",
+          "perception"
+        ]
+      ],
+      "mode_verified": true,
+      "source_semantics": "full physical keep/cruise without risk arbitration",
+      "scope": "startup identity audit, not complete GT-isolation proof"
+    },
+    "audit_driver_verified": true,
+    "method_controls_unchanged": false,
+    "timing_verified": true,
+    "native_records": 200,
+    "perception_records": 100,
+    "m1_records": 0,
+    "speed_audit_records": 100,
+    "trigger_observed": true,
+    "speed_at_trigger_mps": 8.500000427828867,
+    "calibration_speed_mps": 8.5,
+    "target_path_completed": false,
+    "model_loads": [
+      {
+        "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch_bestval_at15.pth",
+        "sha256": "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2",
+        "status": "torch.load_returned",
+        "scope": "File load identity; not proof every tensor was used"
+      },
+      {
+        "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt",
+        "sha256": "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+        "status": "torch.load_returned",
+        "scope": "File load identity; not proof every tensor was used"
+      }
+    ],
+    "scene_end": {
+      "owned_ids": [
+        3429,
+        3430,
+        3428
+      ],
+      "ego_id": 3419,
+      "cleanup_errors": [],
+      "removal_verification": "DEFERRED_TO_RUNNER_AFTER_EVALUATOR",
+      "collision_events": [],
+      "terminal": null,
+      "final_scene": {
+        "online_contract_sha256": null,
+        "arrival_gate_reason": null,
+        "estimated_ego_arrival_s": null,
+        "frame": 174318,
+        "t": 22.63722675293684,
+        "elapsed": 18.500000275671482,
+        "staging": false,
+        "active": true,
+        "target_motion_commanded": true,
+        "trigger_time": 4.137226477265358,
+        "trigger_reason": null,
+        "ego": {
+          "id": 3419,
+          "type_id": "vehicle.lincoln.mkz2017",
+          "x": 209.87353355787428,
+          "y": -85.41322283607273,
+          "z": 0.752701323131905,
+          "yaw": -90.66864013671875,
+          "ex": 2.4508416652679443,
+          "ey": 1.0641621351242065,
+          "ez": 0.7553732395172119,
+          "pitch": -0.04919102042913437,
+          "roll": -3.0517412596964277e-05,
+          "speed": 1.5156453597607065,
+          "vx": -0.01764664798974991,
+          "vy": -1.5155426263809204,
+          "transform": {
+            "x": 209.87359619140625,
+            "y": -85.40856170654297,
+            "z": 0.03384460508823395,
+            "yaw": -90.66864013671875,
+            "pitch": -0.04919102042913437,
+            "roll": -3.0517412596964277e-05
+          }
+        },
+        "target": {
+          "id": 3428,
+          "type_id": "vehicle.audi.a2",
+          "x": 209.39547662715708,
+          "y": -105.4629790548032,
+          "z": 0.7751444619261213,
+          "yaw": -93.61144256591797,
+          "ex": 1.852684736251831,
+          "ey": 0.8943394422531128,
+          "ez": 0.7735435366630554,
+          "pitch": 0.037811923772096634,
+          "roll": 0.012423009611666203,
+          "speed": 6.032889503565996,
+          "vx": -0.45292091369628906,
+          "vy": -6.01586389541626,
+          "transform": {
+            "x": 209.3949432373047,
+            "y": -105.46346282958984,
+            "z": -0.007644271478056908,
+            "yaw": -93.61144256591797,
+            "pitch": 0.037811923772096634,
+            "roll": 0.012423009611666203
+          }
+        },
+        "ego_s": 99.08282178563789,
+        "target_s": 105.96117545794182,
+        "ego_error_m": 7.500551706285284e-06,
+        "target_error_m": 0.07606238310494466,
+        "target_path_completed": false,
+        "target_control": {
+          "throttle": 0.31724076992884875,
+          "brake": 0.0,
+          "steer": -0.019373668540541195
+        },
+        "sampled_obb_overlap": false,
+        "control_authority": "METHOD"
+      },
+      "G0_G1": "NOT_APPROVED"
+    },
+    "cleanup_verified": true,
+    "actual_target_detection_coverage": "NOT_ESTABLISHED",
+    "official_scores_usable": false,
+    "opportunity": {
+      "status": "OBSERVATION_AUDITED",
+      "errors": [],
+      "policy": {
+        "version": "OFFLINE_FUSED_SPATIAL_V1",
+        "minimum_iou": 0.1,
+        "maximum_center_distance_m": 2.0,
+        "consecutive_max_gap_s": 0.25,
+        "required_consecutive_observations": 2,
+        "scope": "Association screen only; no risk threshold, source attribution or recognition guarantee"
+      },
+      "first_single_spatial_match": {
+        "frame": 173951,
+        "step": 44,
+        "world_time": 4.287226479500532,
+        "elapsed": 0.15000000223517418,
+        "after_observed_motion": true,
+        "matches": [
+          {
+            "index": 0,
+            "label": 0,
+            "score": 0.7310928702354431,
+            "iou": 0.6528926038895132,
+            "center_distance_m": 0.32838515151314834
+          }
+        ],
+        "unambiguous": true,
+        "box_count": 1
+      },
+      "first_two_observation_confirmation": {
+        "frame": 173955,
+        "step": 48,
+        "world_time": 4.487226482480764,
+        "elapsed": 0.3500000052154064,
+        "after_observed_motion": true,
+        "matches": [
+          {
+            "index": 0,
+            "label": 0,
+            "score": 0.7600911855697632,
+            "iou": 0.675918171331664,
+            "center_distance_m": 0.2575316137454041
+          }
+        ],
+        "unambiguous": true,
+        "box_count": 1
+      },
+      "motion_world_time": 4.137226477265358,
+      "target_detection_status": "SPATIALLY_ASSOCIATED_FUSED_BOX",
+      "source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+      "legal_approval": false,
+      "risk_level": null,
+      "information_constrained_feasibility": "NOT_YET_TESTED",
+      "G0_G1": "NOT_APPROVED",
+      "caveat": "Offline GT association never enters control. Matching is not semantic correctness, source identity, occlusion proof or a successful information-limited avoidance experiment.",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "prewarm": {
+        "inference_frames_before_ego_staging_ends": 8,
+        "policy": "Witness only: sensor bootstrap 8 ticks, native inference during remaining 40-tick settling; independent driver brakes throughout staging",
+        "deployed_method_warmup_equivalence": "NOT_ESTABLISHED"
+      },
+      "confirmed_match_to_first_callback_s": null,
+      "timing_margin_scope": "Observation-to-callback time only; not braking reaction budget or proof of avoidability"
+    },
+    "information_reference": {
+      "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+      "errors": [],
+      "gate_opened": {
+        "frame": 173955,
+        "t": 4.487226482480764,
+        "elapsed": 0.3500000052154064,
+        "first": {
+          "frame": 173951,
+          "step": 44,
+          "t": 4.287226479500532,
+          "elapsed": 0.15000000223517418,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.7310928702354431,
+              "iou": 0.6528926038895132,
+              "center_distance_m": 0.32838515151314834
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 1
+        },
+        "second": {
+          "frame": 173955,
+          "step": 48,
+          "t": 4.487226482480764,
+          "elapsed": 0.3500000052154064,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.7600911855697632,
+              "iou": 0.675918171331664,
+              "center_distance_m": 0.2575316137454041
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 1
+        }
+      },
+      "first_reference_action": {
+        "frame": 173955,
+        "elapsed": 0.3500000052154064
+      },
+      "reference_action_frames": 364,
+      "collision_events": [],
+      "overlap_frames": [],
+      "ego_road_anomaly_frames": [],
+      "body_surface": {
+        "ego": {
+          "sample_frames": 92,
+          "outside_driving_frames": [],
+          "lane_type_counts": {
+            "Driving": 828
+          }
+        },
+        "target": {
+          "sample_frames": 92,
+          "outside_driving_frames": [],
+          "lane_type_counts": {
+            "Driving": 828
+          }
+        }
+      },
+      "target_path_completed": false,
+      "post_gate_reached": true,
+      "completed_with_declared_tail": true,
+      "post_target_passage_tail_s": 11.550000172108412,
+      "post_target_passage_tail_m": 60.45807389115332,
+      "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+      "physical_reference_succeeded": true,
+      "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+      "legal_approval": false,
+      "risk_level": null,
+      "formal_qualified": false,
+      "G0_G1": "NOT_APPROVED",
+      "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+    },
+    "method_revision": "LIVE_FUSED_CONFIRMATION_REFERENCE_V1",
+    "recovery_revision_verified": true,
+    "recovery_candidates_generated": 0,
+    "recovery_selected_decisions": 0,
+    "recovery_candidates_ready": 0,
+    "joint_status": "ROAD_AND_CROSSING_EVIDENCE_COLLECTED",
+    "outside_driving_sample_count": 0,
+    "target_moved": true,
+    "cyclist_moved": null,
+    "post_turn_gate_reached": true,
+    "sampled_overlap_count": 0,
+    "mechanism_status": "CUT_ALIGNMENT_OBSERVED_REVIEW_BODY_AND_LANES",
+    "automatic_mechanism_pass": false
+  },
+  "initial_velocity_protocol": {
+    "version": "INITIAL_ENCOUNTER_STATE_V1",
+    "ego_mps": 8.5,
+    "target_mps": 6.0,
+    "apply_after_settling_tick": 40,
+    "scope": "One declared pre-trial velocity initialization after stable placement; no active-frame velocity/position reset or continuous speed clamp"
+  },
+  "response_delay_probes": [
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "intervention_clock": {
+        "frame": 163684,
+        "elapsed": 4.950000073760748
+      },
+      "extra_response_delay_s": 0.4,
+      "reference_role": "DELAYED",
+      "collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 163704,
+          "t": 10.1033632196486,
+          "other_id": 3018,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 163704,
+          "t": 10.1033632196486,
+          "other_id": 3027,
+          "other_type": "vehicle.audi.a2"
+        }
+      ],
+      "all_collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 163704,
+          "t": 10.1033632196486,
+          "other_id": 3018,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 163704,
+          "t": 10.1033632196486,
+          "other_id": 3027,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 163705,
+          "t": 10.153363220393658,
+          "other_id": 3018,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 163705,
+          "t": 10.153363220393658,
+          "other_id": 3027,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 163706,
+          "t": 10.202931758016348,
+          "other_id": 3018,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 163706,
+          "t": 10.202931758016348,
+          "other_id": 3027,
+          "other_type": "vehicle.audi.a2"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [
+        {
+          "role": "target",
+          "frame": 163705,
+          "t": 10.153363220393658,
+          "other_id": 3018,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 163705,
+          "t": 10.153363220393658,
+          "other_id": 3027,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 163706,
+          "t": 10.202931758016348,
+          "other_id": 3018,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 163706,
+          "t": 10.202931758016348,
+          "other_id": 3027,
+          "other_type": "vehicle.audi.a2"
+        }
+      ],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 163585,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "ACTUAL_MERGE_APPROACH_STATION",
+        "approach_begin_frame": 163664,
+        "event_frame": 163684,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CONTACT_WITH_DECLARED_REFERENCE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 163592,
+          "t": 4.503363136202097,
+          "elapsed": 0.3500000052154064,
+          "first": {
+            "frame": 163588,
+            "step": 44,
+            "t": 4.303363133221865,
+            "elapsed": 0.15000000223517418,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7310929894447327,
+                "iou": 0.6528926038895132,
+                "center_distance_m": 0.32838515151314834
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 163592,
+            "step": 48,
+            "t": 4.503363136202097,
+            "elapsed": 0.3500000052154064,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7600913643836975,
+                "iou": 0.675918171331664,
+                "center_distance_m": 0.2575316137454041
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 163592,
+          "elapsed": 0.3500000052154064
+        },
+        "reference_action_frames": 112,
+        "collision_events": [
+          {
+            "role": "target",
+            "frame": 163704,
+            "t": 10.1033632196486,
+            "other_id": 3018,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 163704,
+            "t": 10.1033632196486,
+            "other_id": 3027,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "target",
+            "frame": 163705,
+            "t": 10.153363220393658,
+            "other_id": 3018,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 163705,
+            "t": 10.153363220393658,
+            "other_id": 3027,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "target",
+            "frame": 163706,
+            "t": 10.202931758016348,
+            "other_id": 3018,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 163706,
+            "t": 10.202931758016348,
+            "other_id": 3027,
+            "other_type": "vehicle.audi.a2"
+          }
+        ],
+        "overlap_frames": [
+          163701,
+          163702,
+          163703
+        ],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 29,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 261
+            }
+          },
+          "target": {
+            "sample_frames": 29,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 261
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": false,
+        "completed_with_declared_tail": false,
+        "post_target_passage_tail_s": 0.0,
+        "post_target_passage_tail_m": 0.0,
+        "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+        "physical_reference_succeeded": false,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    },
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "intervention_clock": {
+        "frame": 167030,
+        "elapsed": 4.950000073760748
+      },
+      "extra_response_delay_s": 0.4,
+      "reference_role": "DELAYED",
+      "collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 167050,
+          "t": 10.108599323779345,
+          "other_id": 3149,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 167050,
+          "t": 10.108599323779345,
+          "other_id": 3158,
+          "other_type": "vehicle.audi.a2"
+        }
+      ],
+      "all_collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 167050,
+          "t": 10.108599323779345,
+          "other_id": 3149,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 167050,
+          "t": 10.108599323779345,
+          "other_id": 3158,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 167051,
+          "t": 10.158599324524403,
+          "other_id": 3149,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 167051,
+          "t": 10.158599324524403,
+          "other_id": 3158,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "ego",
+          "frame": 167052,
+          "t": 10.206246390938759,
+          "other_id": 3158,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 167052,
+          "t": 10.206246390938759,
+          "other_id": 3149,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [
+        {
+          "role": "target",
+          "frame": 167051,
+          "t": 10.158599324524403,
+          "other_id": 3149,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 167051,
+          "t": 10.158599324524403,
+          "other_id": 3158,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "ego",
+          "frame": 167052,
+          "t": 10.206246390938759,
+          "other_id": 3158,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 167052,
+          "t": 10.206246390938759,
+          "other_id": 3149,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 166931,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "ACTUAL_MERGE_APPROACH_STATION",
+        "approach_begin_frame": 167010,
+        "event_frame": 167030,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CONTACT_WITH_DECLARED_REFERENCE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 166938,
+          "t": 4.508599240332842,
+          "elapsed": 0.3500000052154064,
+          "first": {
+            "frame": 166934,
+            "step": 44,
+            "t": 4.30859923735261,
+            "elapsed": 0.15000000223517418,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7310929894447327,
+                "iou": 0.6528926038895132,
+                "center_distance_m": 0.32838515151314834
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 166938,
+            "step": 48,
+            "t": 4.508599240332842,
+            "elapsed": 0.3500000052154064,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7600913643836975,
+                "iou": 0.675918171331664,
+                "center_distance_m": 0.2575316137454041
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 166938,
+          "elapsed": 0.3500000052154064
+        },
+        "reference_action_frames": 112,
+        "collision_events": [
+          {
+            "role": "target",
+            "frame": 167050,
+            "t": 10.108599323779345,
+            "other_id": 3149,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 167050,
+            "t": 10.108599323779345,
+            "other_id": 3158,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "target",
+            "frame": 167051,
+            "t": 10.158599324524403,
+            "other_id": 3149,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 167051,
+            "t": 10.158599324524403,
+            "other_id": 3158,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "ego",
+            "frame": 167052,
+            "t": 10.206246390938759,
+            "other_id": 3158,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "target",
+            "frame": 167052,
+            "t": 10.206246390938759,
+            "other_id": 3149,
+            "other_type": "vehicle.lincoln.mkz2017"
+          }
+        ],
+        "overlap_frames": [
+          167047,
+          167048,
+          167049
+        ],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 29,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 261
+            }
+          },
+          "target": {
+            "sample_frames": 29,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 261
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": false,
+        "completed_with_declared_tail": false,
+        "post_target_passage_tail_s": 0.0,
+        "post_target_passage_tail_m": 0.0,
+        "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+        "physical_reference_succeeded": false,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    },
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "CUT_J02_A",
+      "family": "CUT",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "intervention_clock": {
+        "frame": 170324,
+        "elapsed": 4.950000073760748
+      },
+      "extra_response_delay_s": 0.4,
+      "reference_role": "DELAYED",
+      "collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 170344,
+          "t": 10.15145442634821,
+          "other_id": 3280,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170344,
+          "t": 10.15145442634821,
+          "other_id": 3289,
+          "other_type": "vehicle.audi.a2"
+        }
+      ],
+      "all_collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 170344,
+          "t": 10.15145442634821,
+          "other_id": 3280,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170344,
+          "t": 10.15145442634821,
+          "other_id": 3289,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "ego",
+          "frame": 170345,
+          "t": 10.201454427093267,
+          "other_id": 3289,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170345,
+          "t": 10.201454427093267,
+          "other_id": 3280,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170346,
+          "t": 10.248096272349358,
+          "other_id": 3289,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170346,
+          "t": 10.248096272349358,
+          "other_id": 3280,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [
+        {
+          "role": "ego",
+          "frame": 170345,
+          "t": 10.201454427093267,
+          "other_id": 3289,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170345,
+          "t": 10.201454427093267,
+          "other_id": 3280,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 170346,
+          "t": 10.248096272349358,
+          "other_id": 3289,
+          "other_type": "vehicle.audi.a2"
+        },
+        {
+          "role": "target",
+          "frame": 170346,
+          "t": 10.248096272349358,
+          "other_id": 3280,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 170225,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "ACTUAL_MERGE_APPROACH_STATION",
+        "approach_begin_frame": 170304,
+        "event_frame": 170324,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CONTACT_WITH_DECLARED_REFERENCE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 170232,
+          "t": 4.551454342901707,
+          "elapsed": 0.3500000052154064,
+          "first": {
+            "frame": 170228,
+            "step": 44,
+            "t": 4.3514543399214745,
+            "elapsed": 0.15000000223517418,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7310929894447327,
+                "iou": 0.6528926038895132,
+                "center_distance_m": 0.32838515151314834
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 170232,
+            "step": 48,
+            "t": 4.551454342901707,
+            "elapsed": 0.3500000052154064,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7600913643836975,
+                "iou": 0.675918171331664,
+                "center_distance_m": 0.2575316137454041
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 170232,
+          "elapsed": 0.3500000052154064
+        },
+        "reference_action_frames": 112,
+        "collision_events": [
+          {
+            "role": "target",
+            "frame": 170344,
+            "t": 10.15145442634821,
+            "other_id": 3280,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 170344,
+            "t": 10.15145442634821,
+            "other_id": 3289,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "ego",
+            "frame": 170345,
+            "t": 10.201454427093267,
+            "other_id": 3289,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "target",
+            "frame": 170345,
+            "t": 10.201454427093267,
+            "other_id": 3280,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 170346,
+            "t": 10.248096272349358,
+            "other_id": 3289,
+            "other_type": "vehicle.audi.a2"
+          },
+          {
+            "role": "target",
+            "frame": 170346,
+            "t": 10.248096272349358,
+            "other_id": 3280,
+            "other_type": "vehicle.lincoln.mkz2017"
+          }
+        ],
+        "overlap_frames": [
+          170341,
+          170342,
+          170343
+        ],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 29,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 261
+            }
+          },
+          "target": {
+            "sample_frames": 29,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 261
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": false,
+        "completed_with_declared_tail": false,
+        "post_target_passage_tail_s": 0.0,
+        "post_target_passage_tail_m": 0.0,
+        "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+        "physical_reference_succeeded": false,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    }
+  ],
+  "case_sha256": "9dee8a1905317a4148b5ac4bcbc3045fd4559ed7f2fb5cd917a2b1ac2bf857d6",
+  "family": "CUT",
+  "declared_corridor": {
+    "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+    "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+    "signal": "No new signal claim",
+    "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+  },
+  "risk": {
+    "label": "HIGH",
+    "reason": "BASE_FEASIBLE_BUT_FIXED_EXTRA_RESPONSE_DELAY_CONTACT"
+  },
+  "condition_reference_feasibility": {
+    "C0": true,
+    "C1": true
+  },
+  "method_scores_used": false,
+  "global_legal_certificate": false
+}

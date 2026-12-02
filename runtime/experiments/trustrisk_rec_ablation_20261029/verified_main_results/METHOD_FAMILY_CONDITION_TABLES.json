@@ -1,0 +1,1874 @@
+[
+  {
+    "family": "ALL",
+    "condition": "ALL",
+    "method": "M0",
+    "planned": 100,
+    "valid": 99,
+    "unresolved": 1,
+    "collision": 42,
+    "safe_event_completion": 42,
+    "route_completed": 57,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.42424242424242425,
+    "safe_completion_rate_valid": 0.42424242424242425,
+    "planned_collision_fraction_bounds": [
+      0.42,
+      0.43
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.42,
+      0.43
+    ],
+    "mean_total_stopped_s": 1.186363654041832,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ALL",
+    "condition": "ALL",
+    "method": "M1",
+    "planned": 100,
+    "valid": 100,
+    "unresolved": 0,
+    "collision": 1,
+    "safe_event_completion": 94,
+    "route_completed": 94,
+    "blocked": 5,
+    "timeout": 0,
+    "collision_rate_valid": 0.01,
+    "safe_completion_rate_valid": 0.94,
+    "planned_collision_fraction_bounds": [
+      0.01,
+      0.01
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.94,
+      0.94
+    ],
+    "mean_total_stopped_s": 4.041000060215592,
+    "median_total_stopped_s": 1.8500000275671482,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ALL",
+    "condition": "ALL",
+    "method": "M2",
+    "planned": 100,
+    "valid": 100,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 99,
+    "route_completed": 99,
+    "blocked": 1,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 0.99,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.99,
+      0.99
+    ],
+    "mean_total_stopped_s": 7.417500110529363,
+    "median_total_stopped_s": 1.9000000283122063,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ALL",
+    "condition": "ALL",
+    "method": "O_CV",
+    "planned": 100,
+    "valid": 100,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 100,
+    "route_completed": 100,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 3.8585000574961303,
+    "median_total_stopped_s": 1.750000026077032,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ALL",
+    "condition": "C0",
+    "method": "M0",
+    "planned": 50,
+    "valid": 49,
+    "unresolved": 1,
+    "collision": 19,
+    "safe_event_completion": 22,
+    "route_completed": 30,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.3877551020408163,
+    "safe_completion_rate_valid": 0.4489795918367347,
+    "planned_collision_fraction_bounds": [
+      0.38,
+      0.4
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.44,
+      0.46
+    ],
+    "mean_total_stopped_s": 1.2061224669522168,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ALL",
+    "condition": "C0",
+    "method": "M1",
+    "planned": 50,
+    "valid": 50,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 48,
+    "route_completed": 48,
+    "blocked": 2,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 0.96,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.96,
+      0.96
+    ],
+    "mean_total_stopped_s": 3.518000052422285,
+    "median_total_stopped_s": 1.8500000275671482,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ALL",
+    "condition": "C0",
+    "method": "M2",
+    "planned": 50,
+    "valid": 50,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 49,
+    "route_completed": 49,
+    "blocked": 1,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 0.98,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.98,
+      0.98
+    ],
+    "mean_total_stopped_s": 7.200000107288361,
+    "median_total_stopped_s": 1.8750000279396772,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ALL",
+    "condition": "C0",
+    "method": "O_CV",
+    "planned": 50,
+    "valid": 50,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 50,
+    "route_completed": 50,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 3.678000054806471,
+    "median_total_stopped_s": 1.700000025331974,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ALL",
+    "condition": "C1",
+    "method": "M0",
+    "planned": 50,
+    "valid": 50,
+    "unresolved": 0,
+    "collision": 23,
+    "safe_event_completion": 20,
+    "route_completed": 27,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.46,
+    "safe_completion_rate_valid": 0.4,
+    "planned_collision_fraction_bounds": [
+      0.46,
+      0.46
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.4,
+      0.4
+    ],
+    "mean_total_stopped_s": 1.167000017389655,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ALL",
+    "condition": "C1",
+    "method": "M1",
+    "planned": 50,
+    "valid": 50,
+    "unresolved": 0,
+    "collision": 1,
+    "safe_event_completion": 46,
+    "route_completed": 46,
+    "blocked": 3,
+    "timeout": 0,
+    "collision_rate_valid": 0.02,
+    "safe_completion_rate_valid": 0.92,
+    "planned_collision_fraction_bounds": [
+      0.02,
+      0.02
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.92,
+      0.92
+    ],
+    "mean_total_stopped_s": 4.5640000680089,
+    "median_total_stopped_s": 1.8750000279396772,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ALL",
+    "condition": "C1",
+    "method": "M2",
+    "planned": 50,
+    "valid": 50,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 50,
+    "route_completed": 50,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 7.635000113770365,
+    "median_total_stopped_s": 1.9750000294297934,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ALL",
+    "condition": "C1",
+    "method": "O_CV",
+    "planned": 50,
+    "valid": 50,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 50,
+    "route_completed": 50,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 4.03900006018579,
+    "median_total_stopped_s": 1.750000026077032,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "GHO",
+    "condition": "ALL",
+    "method": "M0",
+    "planned": 20,
+    "valid": 19,
+    "unresolved": 1,
+    "collision": 6,
+    "safe_event_completion": 7,
+    "route_completed": 13,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.3157894736842105,
+    "safe_completion_rate_valid": 0.3684210526315789,
+    "planned_collision_fraction_bounds": [
+      0.3,
+      0.35
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.35,
+      0.4
+    ],
+    "mean_total_stopped_s": 1.692105288372228,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "GHO",
+    "condition": "ALL",
+    "method": "M1",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 1,
+    "safe_event_completion": 14,
+    "route_completed": 14,
+    "blocked": 5,
+    "timeout": 0,
+    "collision_rate_valid": 0.05,
+    "safe_completion_rate_valid": 0.7,
+    "planned_collision_fraction_bounds": [
+      0.05,
+      0.05
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.7,
+      0.7
+    ],
+    "mean_total_stopped_s": 10.620000158250331,
+    "median_total_stopped_s": 3.525000052526593,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "GHO",
+    "condition": "ALL",
+    "method": "M2",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 25.307500377111136,
+    "median_total_stopped_s": 26.57500039599836,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "GHO",
+    "condition": "ALL",
+    "method": "O_CV",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 12.725000189617276,
+    "median_total_stopped_s": 13.275000197812915,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "GHO",
+    "condition": "C0",
+    "method": "M0",
+    "planned": 10,
+    "valid": 9,
+    "unresolved": 1,
+    "collision": 2,
+    "safe_event_completion": 3,
+    "route_completed": 7,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.2222222222222222,
+    "safe_completion_rate_valid": 0.3333333333333333,
+    "planned_collision_fraction_bounds": [
+      0.2,
+      0.3
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.3,
+      0.4
+    ],
+    "mean_total_stopped_s": 1.672222247140275,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "GHO",
+    "condition": "C0",
+    "method": "M1",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 8,
+    "route_completed": 8,
+    "blocked": 2,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 0.8,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.8,
+      0.8
+    ],
+    "mean_total_stopped_s": 9.535000142082572,
+    "median_total_stopped_s": 4.775000071153045,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "GHO",
+    "condition": "C0",
+    "method": "M2",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 24.09500035904348,
+    "median_total_stopped_s": 22.95000034198165,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "GHO",
+    "condition": "C0",
+    "method": "O_CV",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 11.78000017553568,
+    "median_total_stopped_s": 12.975000193342566,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "GHO",
+    "condition": "C1",
+    "method": "M0",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 4,
+    "safe_event_completion": 4,
+    "route_completed": 6,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.4,
+    "safe_completion_rate_valid": 0.4,
+    "planned_collision_fraction_bounds": [
+      0.4,
+      0.4
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.4,
+      0.4
+    ],
+    "mean_total_stopped_s": 1.7100000254809857,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "GHO",
+    "condition": "C1",
+    "method": "M1",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 1,
+    "safe_event_completion": 6,
+    "route_completed": 6,
+    "blocked": 3,
+    "timeout": 0,
+    "collision_rate_valid": 0.1,
+    "safe_completion_rate_valid": 0.6,
+    "planned_collision_fraction_bounds": [
+      0.1,
+      0.1
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.6,
+      0.6
+    ],
+    "mean_total_stopped_s": 11.705000174418092,
+    "median_total_stopped_s": 2.8250000420957804,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "GHO",
+    "condition": "C1",
+    "method": "M2",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 26.520000395178794,
+    "median_total_stopped_s": 27.950000416487455,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "GHO",
+    "condition": "C1",
+    "method": "O_CV",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 13.670000203698873,
+    "median_total_stopped_s": 14.600000217556953,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ULT",
+    "condition": "ALL",
+    "method": "M0",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 12,
+    "safe_event_completion": 7,
+    "route_completed": 8,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.6,
+    "safe_completion_rate_valid": 0.35,
+    "planned_collision_fraction_bounds": [
+      0.6,
+      0.6
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.35,
+      0.35
+    ],
+    "mean_total_stopped_s": 1.002500014938414,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ULT",
+    "condition": "ALL",
+    "method": "M1",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.4550000216811896,
+    "median_total_stopped_s": 1.625000024214387,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ULT",
+    "condition": "ALL",
+    "method": "M2",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.5425000229850412,
+    "median_total_stopped_s": 1.725000025704503,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ULT",
+    "condition": "ALL",
+    "method": "O_CV",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.3975000208243729,
+    "median_total_stopped_s": 1.700000025331974,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ULT",
+    "condition": "C0",
+    "method": "M0",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 6,
+    "safe_event_completion": 4,
+    "route_completed": 4,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.6,
+    "safe_completion_rate_valid": 0.4,
+    "planned_collision_fraction_bounds": [
+      0.6,
+      0.6
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.4,
+      0.4
+    ],
+    "mean_total_stopped_s": 0.9950000148266553,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ULT",
+    "condition": "C0",
+    "method": "M1",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.3850000206381083,
+    "median_total_stopped_s": 1.625000024214387,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ULT",
+    "condition": "C0",
+    "method": "M2",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.440000021457672,
+    "median_total_stopped_s": 1.750000026077032,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ULT",
+    "condition": "C0",
+    "method": "O_CV",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.4250000212341547,
+    "median_total_stopped_s": 1.700000025331974,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ULT",
+    "condition": "C1",
+    "method": "M0",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 6,
+    "safe_event_completion": 3,
+    "route_completed": 4,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.6,
+    "safe_completion_rate_valid": 0.3,
+    "planned_collision_fraction_bounds": [
+      0.6,
+      0.6
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.3,
+      0.3
+    ],
+    "mean_total_stopped_s": 1.010000015050173,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ULT",
+    "condition": "C1",
+    "method": "M1",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.5250000227242708,
+    "median_total_stopped_s": 1.675000024959445,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ULT",
+    "condition": "C1",
+    "method": "M2",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.6450000245124101,
+    "median_total_stopped_s": 1.725000025704503,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "ULT",
+    "condition": "C1",
+    "method": "O_CV",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.3700000204145908,
+    "median_total_stopped_s": 1.675000024959445,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "IVI",
+    "condition": "ALL",
+    "method": "M0",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 5,
+    "safe_event_completion": 9,
+    "route_completed": 15,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.25,
+    "safe_completion_rate_valid": 0.45,
+    "planned_collision_fraction_bounds": [
+      0.25,
+      0.25
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.45,
+      0.45
+    ],
+    "mean_total_stopped_s": 0.9700000144541263,
+    "median_total_stopped_s": 1.3000000193715096,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "IVI",
+    "condition": "ALL",
+    "method": "M1",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.2300000183284283,
+    "median_total_stopped_s": 1.3750000204890966,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "IVI",
+    "condition": "ALL",
+    "method": "M2",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.2775000190362333,
+    "median_total_stopped_s": 1.3750000204890966,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "IVI",
+    "condition": "ALL",
+    "method": "O_CV",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.185000017657876,
+    "median_total_stopped_s": 1.3750000204890966,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "IVI",
+    "condition": "C0",
+    "method": "M0",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 2,
+    "safe_event_completion": 5,
+    "route_completed": 8,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.2,
+    "safe_completion_rate_valid": 0.5,
+    "planned_collision_fraction_bounds": [
+      0.2,
+      0.2
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.5,
+      0.5
+    ],
+    "mean_total_stopped_s": 0.9900000147521496,
+    "median_total_stopped_s": 1.3000000193715096,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "IVI",
+    "condition": "C0",
+    "method": "M1",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.2400000184774398,
+    "median_total_stopped_s": 1.5250000227242708,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "IVI",
+    "condition": "C0",
+    "method": "M2",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.2200000181794166,
+    "median_total_stopped_s": 1.5250000227242708,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "IVI",
+    "condition": "C0",
+    "method": "O_CV",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.2100000180304051,
+    "median_total_stopped_s": 1.5250000227242708,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "IVI",
+    "condition": "C1",
+    "method": "M0",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 3,
+    "safe_event_completion": 4,
+    "route_completed": 7,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.3,
+    "safe_completion_rate_valid": 0.4,
+    "planned_collision_fraction_bounds": [
+      0.3,
+      0.3
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.4,
+      0.4
+    ],
+    "mean_total_stopped_s": 0.9500000141561031,
+    "median_total_stopped_s": 1.3000000193715096,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "IVI",
+    "condition": "C1",
+    "method": "M1",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.2200000181794166,
+    "median_total_stopped_s": 1.3000000193715096,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "IVI",
+    "condition": "C1",
+    "method": "M2",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.3350000198930503,
+    "median_total_stopped_s": 1.3000000193715096,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "IVI",
+    "condition": "C1",
+    "method": "O_CV",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.160000017285347,
+    "median_total_stopped_s": 1.3000000193715096,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "CUT",
+    "condition": "ALL",
+    "method": "M0",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 1,
+    "safe_event_completion": 19,
+    "route_completed": 19,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.05,
+    "safe_completion_rate_valid": 0.95,
+    "planned_collision_fraction_bounds": [
+      0.05,
+      0.05
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.95,
+      0.95
+    ],
+    "mean_total_stopped_s": 1.212500018067658,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "CUT",
+    "condition": "ALL",
+    "method": "M1",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 0.9825000146403908,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "CUT",
+    "condition": "ALL",
+    "method": "M2",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 0.9725000144913792,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "CUT",
+    "condition": "ALL",
+    "method": "O_CV",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 0.9825000146403908,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "CUT",
+    "condition": "C0",
+    "method": "M0",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 1.340000019967556,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "CUT",
+    "condition": "C0",
+    "method": "M1",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 0.9700000144541263,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "CUT",
+    "condition": "C0",
+    "method": "M2",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 0.9700000144541263,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "CUT",
+    "condition": "C0",
+    "method": "O_CV",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 0.9700000144541263,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "CUT",
+    "condition": "C1",
+    "method": "M0",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 1,
+    "safe_event_completion": 9,
+    "route_completed": 9,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.1,
+    "safe_completion_rate_valid": 0.9,
+    "planned_collision_fraction_bounds": [
+      0.1,
+      0.1
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.9,
+      0.9
+    ],
+    "mean_total_stopped_s": 1.08500001616776,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "CUT",
+    "condition": "C1",
+    "method": "M1",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 0.9950000148266553,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "CUT",
+    "condition": "C1",
+    "method": "M2",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 0.9750000145286322,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "CUT",
+    "condition": "C1",
+    "method": "O_CV",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 0.9950000148266553,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "RTV",
+    "condition": "ALL",
+    "method": "M0",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 18,
+    "safe_event_completion": 0,
+    "route_completed": 2,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.9,
+    "safe_completion_rate_valid": 0.0,
+    "planned_collision_fraction_bounds": [
+      0.9,
+      0.9
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "mean_total_stopped_s": 1.0800000160932541,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "RTV",
+    "condition": "ALL",
+    "method": "M1",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 5.917500088177621,
+    "median_total_stopped_s": 5.800000086426735,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "RTV",
+    "condition": "ALL",
+    "method": "M2",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 19,
+    "route_completed": 19,
+    "blocked": 1,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 0.95,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.95,
+      0.95
+    ],
+    "mean_total_stopped_s": 7.987500119023025,
+    "median_total_stopped_s": 6.2750000935047865,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "RTV",
+    "condition": "ALL",
+    "method": "O_CV",
+    "planned": 20,
+    "valid": 20,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 20,
+    "route_completed": 20,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 3.0025000447407364,
+    "median_total_stopped_s": 3.0250000450760126,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "RTV",
+    "condition": "C0",
+    "method": "M0",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 9,
+    "safe_event_completion": 0,
+    "route_completed": 1,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.9,
+    "safe_completion_rate_valid": 0.0,
+    "planned_collision_fraction_bounds": [
+      0.9,
+      0.9
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "mean_total_stopped_s": 1.0800000160932541,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "RTV",
+    "condition": "C0",
+    "method": "M1",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 4.460000066459179,
+    "median_total_stopped_s": 4.5750000681728125,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "RTV",
+    "condition": "C0",
+    "method": "M2",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 9,
+    "route_completed": 9,
+    "blocked": 1,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 0.9,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.9,
+      0.9
+    ],
+    "mean_total_stopped_s": 8.275000123307109,
+    "median_total_stopped_s": 5.775000086054206,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "RTV",
+    "condition": "C0",
+    "method": "O_CV",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 3.005000044777989,
+    "median_total_stopped_s": 3.0250000450760126,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "RTV",
+    "condition": "C1",
+    "method": "M0",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 9,
+    "safe_event_completion": 0,
+    "route_completed": 1,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.9,
+    "safe_completion_rate_valid": 0.0,
+    "planned_collision_fraction_bounds": [
+      0.9,
+      0.9
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "mean_total_stopped_s": 1.0800000160932541,
+    "median_total_stopped_s": 1.3500000201165676,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "RTV",
+    "condition": "C1",
+    "method": "M1",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 7.375000109896064,
+    "median_total_stopped_s": 6.70000009983778,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "RTV",
+    "condition": "C1",
+    "method": "M2",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 7.700000114738941,
+    "median_total_stopped_s": 7.1500001065433025,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  },
+  {
+    "family": "RTV",
+    "condition": "C1",
+    "method": "O_CV",
+    "planned": 10,
+    "valid": 10,
+    "unresolved": 0,
+    "collision": 0,
+    "safe_event_completion": 10,
+    "route_completed": 10,
+    "blocked": 0,
+    "timeout": 0,
+    "collision_rate_valid": 0.0,
+    "safe_completion_rate_valid": 1.0,
+    "planned_collision_fraction_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s": 3.0000000447034836,
+    "median_total_stopped_s": 3.0000000447034836,
+    "stop_time_scope": "Valid runs including failures, total stopping, not needless stopping; outcomes remain separate"
+  }
+]

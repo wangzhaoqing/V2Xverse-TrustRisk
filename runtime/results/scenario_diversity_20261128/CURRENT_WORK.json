@@ -1,0 +1,111 @@
+{
+  "priority": "Complete actual interactions and smooth L0 speed tracking, then all21 paired types",
+  "service": "v2xverse-complete-interaction-20261128",
+  "port": 31200,
+  "state": "/home/wangzhaoqing/V2Xverse/runtime/results/scenario_diversity_20261128/complete_interaction/state.json",
+  "report": "/home/wangzhaoqing/V2Xverse/runtime/results/scenario_diversity_20261128/complete_interaction/report.json",
+  "coverage_audit": "/home/wangzhaoqing/V2Xverse/runtime/results/scenario_diversity_20261128/complete_interaction/coverage_audit.json",
+  "native_adapter": "Integrated and first M2/P26 pair completed, not only preflight",
+  "video_policy": "Previous 8-family exported videos removed; no automatic regeneration; new videos retain HUD and field state",
+  "first_pair_video_qc": "M2 502 + P26 508 frames, zero black/white frames, both full decoded",
+  "remaining": "Continue full fixed denominator. Weak interactions remain visible and require harder activation follow-up. Do not claim field benefit from all-L0 cases.",
+  "last_issue": "Actual route-complete clips did not ensure interactions resolved; revised strict completion protocol and L0 speed candidate under native pilot.",
+  "video_repair_service": "v2xverse-diversity-video-repairs-20261128",
+  "video_repair_scope": "New paired videos only; native recorder + full saved decision/scene telemetry; strict all-frame replay ego pose validation; wait 6 GiB memory.",
+  "performance_diagnosis": "Actual L2 plan_ms approx 10000 to 15000 ms per decision, sensor_ms approx 40 to 70 ms. CPU certificate search, not GPU inference, dominates complex scenes.",
+  "cache_candidate": "33 offline full certificates exactly equal; original 2.264s cached 1.890s. Not installed natively; no frozen policy changed.",
+  "final_video_quality": "HIGH_720P_V1: project dedicated 41880 High rendering, camera postprocessing ON, RGB1280x720 plus BEV720x720, H264 CRF16, 2000x720 at20fps.",
+  "final_video_acceptance": "Final index only links fully decoded high-quality clips covering all known-level native driving decision frames with no internal gaps, no black/white frames and <=6mm ego XY replay discrepancy; native low-quality live previews are not final deliverables.",
+  "first_high_quality_delivery": "paired/Scenario3_ConstructionSetupCrossing/P26/attempt_1/P26_CARLA和BEV.mp4:477/477 drive frames, max XY discrepancy 0.00001526m; one startup frame without decision excluded.",
+  "video_repair_fix": "Encoder failure cleanup now closes stdin and bounds terminate waits; prior replay stuck34min in encoder wait after EOF pose error. Final EOF physics extrapolation replaced with actual saved native terminal actor snapshot, then rendered/validated. All other frames replay directly.",
+  "video_repair_status": "v2xverse-diversity-video-repairs-20261128 active; all new paired previews automatically re-rendered high-quality. Old8-family reconstruction remains disabled.",
+  "historical_server": "41000 historical46 finished; idle project server stopped to release resources. Restart project service only for authorized further historical diagnosis. External port2000 untouched.",
+  "new_safety_failure": "Construction P26 collision with static.prop.dirtdebris02 at23.8s then blocked67.38%; fieldactiveL2 atcollision, nativeoriginalL3 replanselected. Fixed42 denominator retains this collision. Evidence complete_interaction/Scenario3_ConstructionSetupCrossing/P26/attempt_1/static_collision_diagnosis.json.",
+  "active_campaign": "/home/wangzhaoqing/V2Xverse/runtime/results/scenario_diversity_20261128/complete_interaction",
+  "protocol": "COMPLETE_INTERACTION_V2",
+  "previous_protocol": "paired/ preserved,19 completed trials and1 protocol-interrupted trial; route-only completion cannot demonstrate complete interaction.",
+  "completeness_root_cause": "Some actors lie beyond cropped route endpoints: Construction start_distance40m but post-event route36.999994m; ChangeLane slow_vehicle_distance100m outside previous window. All21 complete_routes now publish required actual post-event support plus exit runway.",
+  "end_contract": "Actual scenario behavior SUCCESS plus3s observed post-completion; route success blocked while interaction incomplete. Collision, blocked, route timeout remain failures.",
+  "smooth_candidate": "nominal_servo.py opt-in. L0 only, preferred-safe, mild speed error, low curvature. Does not raise target speed or throttle; preserves L1/L2/L3 commands exactly. Unit checks4passed. Stock vs smooth native M2/P26 pilots first; full21 paired follows selected safe variant automatically.",
+  "video_notice": "Native frame coverage and interaction closure are distinct. Final video includes true termination label; never describe blocked/timeout/route-only unknown as completed interaction.",
+  "pilot_revision": "Plan-hash keyed flow_pilot stock_<hash>/smooth_<hash>, inspect complete_interaction/state.json for current path. Old stock/smooth/projected_trigger attempts marked superseded; do not resume them.",
+  "crossing_fixture_diagnosis": "Original Scenario3/r4 walker got 3m/s command but only0.25-0.58m travel, physically blocked near kiosk. Moving kiosk upstream2.5m increased motion to2.06m but crossing corridor still blocked. Preserve these failed-activation runs. Current complete plan uses another original Scenario3 annotation (r20), with identical DynamicObjectCrossing behavior, speed and trigger parameters for all arms.",
+  "source_routes": "complete_routes_open_crossing/ shared21 config planhash9304a217. Previous badr4 actor fixture attempts preserved. Newr20 Dynamic crossing currently being verified.",
+  "unit_validation": "8 tests passed including rejecting other-project server reset.",
+  "performance_claim": "No native smoothness improvement claimed yet. Native stock/smooth pilots pending; full21 paired continues only with the selected tested controller.",
+  "last_verified_at": "2026-11-28T21:30:00+08:00",
+  "live_status": "All21 nativepaired continues:5/42 measured, ChangeLane P26 running, servicehealthy. Final HQ repair exports now succeeding after41880 recycle.",
+  "startup_failure": "Several preserved infrastructure attempts: CUDA eager-loading memory pressure and project31200 load_world hang. Restarted only project31200 (matching client/server784d9b9f); external2000 untouched. Native simulation now resumes with approx2.5GiB service memory.",
+  "cuda_adapter": "Process-local LD_PRELOAD vendor/cuda_lazy_runtime/11.8.89/nvidia/cuda_runtime/lib/libcudart.so.11.0 plus CUDA_MODULE_LOADING=LAZY; installed conda/runtime libraries unchanged. Same Torch1.10/model checkpoints. Seeded representative conv/matmul bitwise-equivalence passed; full-model/native validation ongoing. CPU checkpoint loading avoids device roundtrip, malloc_trim releases transient host allocations.",
+  "pilot_gate": "If neither stock nor smooth verifies complete actual interaction, full21 will not launch blindly; stage PILOT_INTERACTION_NOT_VERIFIED must be diagnosed. All42 denominators retained.",
+  "video_index": "trustrisk_trial_videos/录像目录.md now shows complete-interaction state and pilot subsection; only high-quality fully checked files linked.",
+  "heartbeat_20261128_1024UTC": {
+    "service": "active",
+    "native_observation": {
+      "frame": 3847,
+      "time": 28.955824114382267,
+      "speed": 0.2033200723897475,
+      "level": 0,
+      "actors": {
+        "315": [
+          -130.62672424316406,
+          122.96105194091797
+        ],
+        "316": [
+          -136.84970092773438,
+          126.0167236328125
+        ]
+      }
+    },
+    "stage": "stock M2 pilot in progress; no new validated result"
+  },
+  "latest_failure": "Stock M2 reached real20.36m actor movement and L2/L3 but return139/no native terminal at40.16s; P26 load_world OOM before simulation. Both raw attempts preserved. Recycle dedicated31200 between trials, remove recurring asynchronous stack dumps; do not claim cause proven until rerun.",
+  "server_recycle": "run_pairs.reset_project_server only allows31200 and its named projectunit; restart before everytrial; bounded readiness with matchingversions; never stops external2000.",
+  "pilot_results": "Smooth M2/P26 both zero-collision complete actual interaction. Stock M2 complete,stockP26 zero-collisionblocked. P26 L0 fullbrakes28->10, stopped42.75->6.7s, observed55.65->43.9s (baseline failed so not completion-time benefit). M2 fullbrakes29->20, stop23.05->19.65s. Single-condition evidence only.",
+  "full_failure": "Construction M2 native Failed - Agent timed out at81.05 observedseconds,0collisions,route41.555%,56.2sstopped,interaction notcomplete; remains fixed42denominator. P26samecase running.",
+  "video_repair_issue": "Final HQ repair repeated41880RPCtimeouts; process markedactive but unresponsive. Added scopedreplayservice recycle before each export,5second stopbound,keep existing logs. Livepreviews notfinal.",
+  "next_optimization": "Static sensor occupancy from actual ego/RSU lidar must cover low-height construction debris absent dedicated semantic tracking, apply body swept collision certificate. Do not add simulator groundtruth to planner. Separate newcandidate after firstcoverage, frozenresults unchanged. Scenario trigger1.5m radius may be skipped during lateralavoidance: diagnose trigger independently; do not classify untriggered as validinteraction.",
+  "level_persistence_task": {
+    "service": "v2xverse-level-persistence-20261128",
+    "root": "/home/wangzhaoqing/V2Xverse/runtime/results/scenario_diversity_20261128/level_persistence_20261128",
+    "port": 41000,
+    "planned_trials": 2,
+    "stage": "Both native V1 trials finished: Dynamic complete zero collision; ChangeLane blocked zero collision. No reduction in L3 entries (4/21) or stopped time (6.7/45.95s), not promoted.",
+    "implementation": "Final state commit hysteresis3s, stationary certified safe L3 wait confirmation0.6s, actualL2 search resumes, urgentL3 preserved",
+    "unit_tests": "17 passed, including full physical brake equivalence for stationary L2 hold",
+    "safety_limitation": "Does not repair static debris sensing failure; static-occupancy candidate remains separate required work",
+    "audit": "/home/wangzhaoqing/V2Xverse/runtime/results/scenario_diversity_20261128/level_persistence_20261128/comparison.json",
+    "native_observation": "Active trace proves rawL0 stays executedL2 duringclearance observation, e.g.15.45s clear0.2/3s; native complete outcome still pending",
+    "video": "Extra MP4 index section added; High exporter reload scheduled after current export completes, never interrupts native worlds.",
+    "first_native_result": "Dynamic crossing zero-collision complete;3second exit hysteresis verified (0earlyexits), L3still4entries/4.4seconds andstop6.7s unchanged; no generalL3 reduction established. ChangeLane remains running.",
+    "next_root_cause": "ChangeLane rear fusedtrack9 causes all472 candidate contactreject at55.85s; offline diagnostic finds measuredcenter1.46m jump/0.2s whilematched actualrearvehicle nearlystationary. Audit robust motion estimation and geometricanchor consistency, no dropping rear actor or loosening collisionchecks. Evidence rear_forecast_diagnosis.json; groundtruth diagnostic only.",
+    "motion_optimization": "audit_motion_stability.py implemented causal median pairwise-slope prototype. Fixed7point estimator reduces static jitter but worsens moving-car MAE0.443->0.584; rejected uniform deployment. Adaptive3point when consistent motion /7point otherwise offline MAE improves rear216samples0.286->0.239, movingcar26samples0.443->0.222, movingVRU18samples0.367->0.201. GT only diagnostic; no native integration or L3 benefit claim. Need freeze separate velocity candidate, preserve instant hazard response and uncertainty; genuine acceleration/rear approach/cut-in validation mandatory before promotion.",
+    "next_evidence": "motion_stability_audit_track*_adaptive.json alongside same underlying trial folders; nearest GT associations diagnostic/imperfect; never use as online input."
+  },
+  "failure_retest": {
+    "first_pass": "complete_interaction",
+    "independent_follow_pilot": "follow_route_retest",
+    "revised_all_types": "fixture_regression_v3",
+    "ports": {
+      "original": 31200,
+      "follow_pilot_then_revised_all_types": 41000,
+      "hq_video": 41880
+    },
+    "service": "v2xverse-fixture-regression-v3",
+    "plan": "21 types x M2/P26; fresh runs; starts after independent follow pilot. Retain both denominators and failures.",
+    "findings": [
+      "FollowLeadingVehicle route ended 82.48 m before native stop intersection, lead stop threshold 20 m. Extended route by 114.48 m.",
+      "CutIn matched actor never reached 5 m catch gate; original throttle-only catch drives tangent off curved adjacent lane, right-spawn tree selected rightward lane change. Candidate corrects actor lateral control + side and route support, preserving thresholds. Needs native confirmation.",
+      "Construction collision while field active and ChangeLane blocked remain unresolved.",
+      "Native follow P26 steps 876/880 required 54.4/47.9 wall seconds for 496/406 candidates; new full queue enables per-candidate geometry cache in staged P26 only, prior offline 33 complete certificate results identical. Native end-to-end speedup unknown.",
+      "Additional confirmed map geometry defect: native intersection gate binds 500m-below-road staged actor. At measured lead spawn, projected hidden location selects road 1897, wrong junction (-115,-146), while visible spawn road 37 leads to (20,-187). Route-only pilot remains separate. Full 42 run installs on-road gate with original threshold and logs native and repaired target for each follow trial."
+    ],
+    "obstacle_follow_retest": {
+      "folder": "obstacle_follow_retest",
+      "service": "v2xverse-obstacle-follow-retest",
+      "port": 31200,
+      "after": "Original full queue releases port",
+      "diagnosis": "Both original arms cleared bike but reached old route endpoint before the next intersection, 270.84m downstream. On-road and hidden projections give the same junction here. Revised separate route extends 300.84m; native benefit unverified."
+    }
+  }
+}

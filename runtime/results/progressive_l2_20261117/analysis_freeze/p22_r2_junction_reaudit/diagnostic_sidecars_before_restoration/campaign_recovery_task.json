@@ -1,0 +1,22 @@
+{
+  "version": "RECOVERY_PRESCRIBED_ENDPOINT_V1",
+  "state": "R2A",
+  "target_semantic": "MOTOR_VEHICLE",
+  "task": "SAFE_HOLD",
+  "prescribed_task_completed": true,
+  "safe_hold_completed": true,
+  "safe_progress_completed": false,
+  "corridor_verified": true,
+  "raw_query_anomaly_frames": [],
+  "exact_corridor_audit": null,
+  "dangerous_release_observed": false,
+  "post_availability_tail_s": null,
+  "post_availability_tail_m": null,
+  "tail_rule": "20m OR10s",
+  "recovery_delay_s": null,
+  "recovery_right_censored": false,
+  "corridor_scope": "Recorded Driving samples and frozen declared path permissions",
+  "global_no_path_claim": false,
+  "total_stopped_s": 30.95000046119094,
+  "event_duration_s": 40.20000059902668
+}

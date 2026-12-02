@@ -1,0 +1,64 @@
+{
+  "development": [
+    "GHO_Q09",
+    "CUT_Q01",
+    "IVI_Q01",
+    "ULT_Q01",
+    "RTV_Q01",
+    "R1A_F01",
+    "R2A_F01",
+    "R3A_F01"
+  ],
+  "validation": [
+    "GHO_Q12",
+    "CUT_Q06",
+    "IVI_Q09",
+    "ULT_Q08",
+    "RTV_Q08"
+  ],
+  "conditions": [
+    "C0",
+    "C1"
+  ],
+  "map": "Town05",
+  "case_manifest_sha256": "5633421f492acb124c2fc22ceda4b2e1beeacd1bc1dcf539e84747d589ec6d48",
+  "scope": "Parameter variants within five scene families; not independent maps/seeds.",
+  "effective_validation": [
+    "GHO_Q12",
+    "CUT_Q06",
+    "IVI_Q09",
+    "ULT_Q08",
+    "RTV_Q08",
+    "GHO_HOLDOUT_01"
+  ],
+  "amendments": [
+    {
+      "date": "2026-11-06",
+      "before_any_validation_run": true,
+      "added": "GHO_HOLDOUT_01 C0/C1, both P1 and selected candidate",
+      "reason": "Independent reverse-direction ghost route, beyond parameter changes on the original GHO lane"
+    },
+    {
+      "date_utc": "2026-11-06T05:25:16.437913",
+      "before_any_validation_run": true,
+      "kind": "stricter_absolute_safety_gate",
+      "reason": "Relative no-increase alone can accept a pair that both collides",
+      "requirement": "Candidate zero native collision, zero sampled overlap, zero safety infractions; vehicle_blocked/route_timeout remain functional failures and no-increase checks apply."
+    },
+    {
+      "date_utc": "2026-11-06T06:08:52.690144",
+      "before_any_validation_run": true,
+      "kind": "p5_development_probe",
+      "reason": "P4 repeats both R3 blocked routes. Test earlier stationary-route obstruction evidence while retaining all native safety gates.",
+      "protocol": "One R3A_F01/C0 P5 probe. Only promote after safe complete route and full 16-cell development gate; otherwise retain failed probe and P4 candidate.",
+      "additional_runs": "1 probe; if promoted, 16 additional development runs. Planned native count 64 or 80, plus two archived preflight failures."
+    },
+    {
+      "date_utc": "2026-11-06T06:20:43.078872",
+      "kind": "consistent_old_regression_safety",
+      "before_any_validation_run": true,
+      "reason": "Apply the same absolute no-infraction/no-overlap and new-close-pass rejection to all four old regression cells, in addition to existing strict M2 time improvement.",
+      "before_first_old_regression_endpoint": true
+    }
+  ]
+}

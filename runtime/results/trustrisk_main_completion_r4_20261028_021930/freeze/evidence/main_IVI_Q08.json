@@ -1,0 +1,384 @@
+{
+  "original": {
+    "candidate_id": "IVI_Q08",
+    "family": "IVI",
+    "case_file": "cases/IVI_Q08.json",
+    "case_sha256": "b8ff9c82aa9e014f2b3efe5f47e75e406c3e74f8dbf1a511d61663c8988202f2",
+    "operative_identity": "3d943a17601a64dfad6a92a3dcfd49a4151d6bf4b1f6b63886d9958fff8be49a",
+    "geometry_identity": "482c6659790b92e16f93b488d6ae4ca092764a934ad6199b8dad2bb79b377717",
+    "physical_class": "NONCONTACT_CONTROL",
+    "engineering_evidence_reusable": true,
+    "inputs": [
+      {
+        "condition": "C0",
+        "file": "reused_inputs/IVI_Q08_C0.json",
+        "sha256": "e933ec56dc5e7de8f8cad509b8bfb76b73d7b5eeb69ec62cb8716c0a005a2bf2"
+      },
+      {
+        "condition": "C1",
+        "file": "reused_inputs/IVI_Q08_C1.json",
+        "sha256": "de45c64c923991f153ca277c6218f824b4a81cb2c16be8814abc9d60d2398b12"
+      }
+    ],
+    "references": [],
+    "physical_repeats": "Three original physical coast/reference pairs",
+    "original_physical_evidence": {
+      "candidate_id": "IVI_Q08",
+      "family": "IVI",
+      "case_sha256": "b8ff9c82aa9e014f2b3efe5f47e75e406c3e74f8dbf1a511d61663c8988202f2",
+      "operative_identity": "3d943a17601a64dfad6a92a3dcfd49a4151d6bf4b1f6b63886d9958fff8be49a",
+      "geometry_identity": "482c6659790b92e16f93b488d6ae4ca092764a934ad6199b8dad2bb79b377717",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q08_r0_coast",
+          "reference_key": "IVI_Q08_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q08_r1_coast",
+          "reference_key": "IVI_Q08_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q08_r2_coast",
+          "reference_key": "IVI_Q08_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 2.8603810043214493,
+        "nearest_frame": 107698998,
+        "nearest_elapsed": 15.850000236183405,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.99999556149129,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 11.768022919452465,
+        "nearest_frame": 107699857,
+        "nearest_elapsed": 16.850000251084566,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.99999556149129,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    "live_reference_both_conditions": "NOT_REQUIRED_FOR_RETAINED_NONCONTACT_CONTROL",
+    "legal_approval": false,
+    "formal_risk_level": null,
+    "formal_qualified": false,
+    "local_action": "REUSE_EXISTING_EVIDENCE_NO_CARLA_RERUN",
+    "new_layout": false
+  },
+  "information": [
+    {
+      "condition": "C0",
+      "source_summary": "D:\\项目\\丰田\\4090\\five_qualification_complete_review_20261019\\evidence\\IVI_Q08_C0_a1\\smoke_summary.json",
+      "source_summary_sha256": "b5e39ff1ebac1dc42f7c7129b9666b9f451e4e89aea23a1f72caadbcb1cbaaac",
+      "site_sha256": "b8ff9c82aa9e014f2b3efe5f47e75e406c3e74f8dbf1a511d61663c8988202f2",
+      "evidence_complete": true,
+      "input_gate": {
+        "candidate_id": "IVI_Q08",
+        "family": "IVI",
+        "status": "INPUT_RECORDS_CONSISTENT",
+        "errors": [],
+        "inference_records": 113,
+        "perception_records": 113,
+        "native_records": 226,
+        "delivered_records": 113,
+        "unmatched_source_frames": [],
+        "event_trigger_world_time": 4.102876905351877,
+        "target_first_observed_motion_world_time": 8.15287696570158,
+        "event_exposure": "MOTION_OBSERVED",
+        "first_ego_box_hit_world_time": 15.452877074480057,
+        "first_rsu_box_hit_world_time": 8.252876967191696,
+        "first_delivered_rsu_box_hit_world_time": 8.252876967191696,
+        "raw_rsu_lead_s": 7.200000107288361,
+        "delivered_rsu_lead_s": 7.200000107288361,
+        "configured_delay_s": 0.0,
+        "queue_age_min_s": 0.0,
+        "queue_age_max_s": 0.0,
+        "source_aoi_min_s": 0.0,
+        "source_aoi_max_s": 0.0,
+        "timestamps": "Source time derived from synchronous sensor frames; application queue, not measured network timestamps",
+        "visibility_scope": "At least one native nonsemantic point inside same-frame target OBB after observed motion; possible contamination, not detection or occlusion proof",
+        "risk_tracker_observation": "REQUIRED",
+        "actual_target_detection": "NOT_ESTABLISHED",
+        "per_box_source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+        "calibration_trajectory_equivalence": false,
+        "legal_review": "PENDING",
+        "risk_label_status": "NOT_FROZEN",
+        "G0_G1": "NOT_APPROVED",
+        "formal_runs": 0
+      },
+      "opportunity": {
+        "status": "OBSERVATION_AUDITED",
+        "errors": [],
+        "policy": {
+          "version": "OFFLINE_FUSED_SPATIAL_V1",
+          "minimum_iou": 0.1,
+          "maximum_center_distance_m": 2.0,
+          "consecutive_max_gap_s": 0.25,
+          "required_consecutive_observations": 2,
+          "scope": "Association screen only; no risk threshold, source attribution or recognition guarantee"
+        },
+        "first_single_spatial_match": {
+          "frame": 119016965,
+          "step": 344,
+          "world_time": 19.25287713110447,
+          "elapsed": 15.150000225752592,
+          "after_observed_motion": true,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.8223611116409302,
+              "iou": 0.8912131082201871,
+              "center_distance_m": 0.10206359258936638
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 3
+        },
+        "first_two_observation_confirmation": {
+          "frame": 119016969,
+          "step": 348,
+          "world_time": 19.4528771340847,
+          "elapsed": 15.350000228732824,
+          "after_observed_motion": true,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.8243407607078552,
+              "iou": 0.9629029490029583,
+              "center_distance_m": 0.03036700871239923
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 1
+        },
+        "motion_world_time": 8.15287696570158,
+        "target_detection_status": "SPATIALLY_ASSOCIATED_FUSED_BOX",
+        "source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+        "legal_approval": false,
+        "risk_level": null,
+        "information_constrained_feasibility": "NOT_YET_TESTED",
+        "G0_G1": "NOT_APPROVED",
+        "caveat": "Offline GT association never enters control. Matching is not semantic correctness, source identity, occlusion proof or a successful information-limited avoidance experiment.",
+        "candidate_id": "IVI_Q08",
+        "family": "IVI",
+        "prewarm": {
+          "inference_frames_before_ego_staging_ends": 42,
+          "policy": "Witness only: sensor bootstrap 8 ticks, native inference during remaining 40-tick settling; independent driver brakes throughout staging",
+          "deployed_method_warmup_equivalence": "NOT_ESTABLISHED"
+        },
+        "confirmed_match_to_first_callback_s": null,
+        "timing_margin_scope": "Observation-to-callback time only; not braking reaction budget or proof of avoidability"
+      },
+      "actual_model_loads": [
+        {
+          "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch_bestval_at15.pth",
+          "sha256": "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2",
+          "status": "torch.load_returned",
+          "scope": "File load identity; not proof every tensor was used"
+        },
+        {
+          "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt",
+          "sha256": "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "status": "torch.load_returned",
+          "scope": "File load identity; not proof every tensor was used"
+        }
+      ],
+      "calibration_driver": "INPUT_WITNESS_FIXED_COAST_V1",
+      "mode_audit": {
+        "expected": [
+          "True",
+          "perception"
+        ],
+        "markers": [
+          [
+            "True",
+            "perception"
+          ]
+        ],
+        "mode_verified": true,
+        "source_semantics": "full physical keep/cruise without risk arbitration",
+        "scope": "startup identity audit, not complete GT-isolation proof"
+      },
+      "not_deployed_method": true,
+      "formal_run": false
+    },
+    {
+      "condition": "C1",
+      "source_summary": "D:\\项目\\丰田\\4090\\five_qualification_complete_review_20261019\\evidence\\IVI_Q08_C1_a1\\smoke_summary.json",
+      "source_summary_sha256": "c3904cbce35d936e83815ce0bc9e9001b0e5aa96f386995744ffad32f4b8885e",
+      "site_sha256": "b8ff9c82aa9e014f2b3efe5f47e75e406c3e74f8dbf1a511d61663c8988202f2",
+      "evidence_complete": true,
+      "input_gate": {
+        "candidate_id": "IVI_Q08",
+        "family": "IVI",
+        "status": "INPUT_RECORDS_CONSISTENT",
+        "errors": [],
+        "inference_records": 113,
+        "perception_records": 113,
+        "native_records": 226,
+        "delivered_records": 111,
+        "unmatched_source_frames": [],
+        "event_trigger_world_time": 4.10187017172575,
+        "target_first_observed_motion_world_time": 8.151870232075453,
+        "event_exposure": "MOTION_OBSERVED",
+        "first_ego_box_hit_world_time": 15.45187034085393,
+        "first_rsu_box_hit_world_time": 8.251870233565569,
+        "first_delivered_rsu_box_hit_world_time": 8.651870239526033,
+        "raw_rsu_lead_s": 7.200000107288361,
+        "delivered_rsu_lead_s": 6.800000101327896,
+        "configured_delay_s": 0.4,
+        "queue_age_min_s": 0.4000000059604645,
+        "queue_age_max_s": 0.4000000059604645,
+        "source_aoi_min_s": 0.4000000059604645,
+        "source_aoi_max_s": 0.4000000059604645,
+        "timestamps": "Source time derived from synchronous sensor frames; application queue, not measured network timestamps",
+        "visibility_scope": "At least one native nonsemantic point inside same-frame target OBB after observed motion; possible contamination, not detection or occlusion proof",
+        "risk_tracker_observation": "REQUIRED",
+        "actual_target_detection": "NOT_ESTABLISHED",
+        "per_box_source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+        "calibration_trajectory_equivalence": false,
+        "legal_review": "PENDING",
+        "risk_label_status": "NOT_FROZEN",
+        "G0_G1": "NOT_APPROVED",
+        "formal_runs": 0
+      },
+      "opportunity": {
+        "status": "OBSERVATION_AUDITED",
+        "errors": [],
+        "policy": {
+          "version": "OFFLINE_FUSED_SPATIAL_V1",
+          "minimum_iou": 0.1,
+          "maximum_center_distance_m": 2.0,
+          "consecutive_max_gap_s": 0.25,
+          "required_consecutive_observations": 2,
+          "scope": "Association screen only; no risk threshold, source attribution or recognition guarantee"
+        },
+        "first_single_spatial_match": {
+          "frame": 119019349,
+          "step": 344,
+          "world_time": 19.251870397478342,
+          "elapsed": 15.150000225752592,
+          "after_observed_motion": true,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.804341197013855,
+              "iou": 0.8964070897162862,
+              "center_distance_m": 0.10744188833471299
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 4
+        },
+        "first_two_observation_confirmation": {
+          "frame": 119019353,
+          "step": 348,
+          "world_time": 19.451870400458574,
+          "elapsed": 15.350000228732824,
+          "after_observed_motion": true,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.8586178421974182,
+              "iou": 0.9373231299737678,
+              "center_distance_m": 0.013672779548937827
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 2
+        },
+        "motion_world_time": 8.151870232075453,
+        "target_detection_status": "SPATIALLY_ASSOCIATED_FUSED_BOX",
+        "source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+        "legal_approval": false,
+        "risk_level": null,
+        "information_constrained_feasibility": "NOT_YET_TESTED",
+        "G0_G1": "NOT_APPROVED",
+        "caveat": "Offline GT association never enters control. Matching is not semantic correctness, source identity, occlusion proof or a successful information-limited avoidance experiment.",
+        "candidate_id": "IVI_Q08",
+        "family": "IVI",
+        "prewarm": {
+          "inference_frames_before_ego_staging_ends": 42,
+          "policy": "Witness only: sensor bootstrap 8 ticks, native inference during remaining 40-tick settling; independent driver brakes throughout staging",
+          "deployed_method_warmup_equivalence": "NOT_ESTABLISHED"
+        },
+        "confirmed_match_to_first_callback_s": null,
+        "timing_margin_scope": "Observation-to-callback time only; not braking reaction budget or proof of avoidability"
+      },
+      "actual_model_loads": [
+        {
+          "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch_bestval_at15.pth",
+          "sha256": "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2",
+          "status": "torch.load_returned",
+          "scope": "File load identity; not proof every tensor was used"
+        },
+        {
+          "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt",
+          "sha256": "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "status": "torch.load_returned",
+          "scope": "File load identity; not proof every tensor was used"
+        }
+      ],
+      "calibration_driver": "INPUT_WITNESS_FIXED_COAST_V1",
+      "mode_audit": {
+        "expected": [
+          "True",
+          "perception"
+        ],
+        "markers": [
+          [
+            "True",
+            "perception"
+          ]
+        ],
+        "mode_verified": true,
+        "source_semantics": "full physical keep/cruise without risk arbitration",
+        "scope": "startup identity audit, not complete GT-isolation proof"
+      },
+      "not_deployed_method": true,
+      "formal_run": false
+    }
+  ],
+  "references": [],
+  "case_sha256": "b8ff9c82aa9e014f2b3efe5f47e75e406c3e74f8dbf1a511d61663c8988202f2",
+  "family": "IVI",
+  "declared_corridor": {
+    "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+    "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+    "signal": "All-green isolated intrusion; not called red-light running",
+    "surface": "Driving union and declared junction crossing"
+  },
+  "risk": {
+    "label": "LOW",
+    "reason": "REPEATED_NONCONTACT_CONTROL_WITH_POSITIVE_SAMPLED_CLEARANCE"
+  },
+  "condition_reference_feasibility": {
+    "C0": false,
+    "C1": false
+  },
+  "method_scores_used": false,
+  "global_legal_certificate": false
+}

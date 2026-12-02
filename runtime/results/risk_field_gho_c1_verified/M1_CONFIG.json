@@ -1,0 +1,8 @@
+{
+  "ttc_s": 1.0,
+  "clearance_m": 0.0,
+  "release_s": 0.5,
+  "search_id": "T0",
+  "status": "CROSS_FAMILY_DEVELOPMENT_CANDIDATE",
+  "freeze_scope": "Development only; not selected on formal test"
+}

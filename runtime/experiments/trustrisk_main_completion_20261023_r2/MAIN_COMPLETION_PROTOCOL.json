@@ -1,0 +1,146 @@
+{
+  "version": "JOINT_MAIN_COMPLETION_R2",
+  "parent_receipt": {
+    "pins": {
+      "state.json": "915b9c86c54cfbd038b39d16b6cd61b55bd49be666c1fabcfe8b2f854941e51b",
+      "EVIDENCE.sha256.json": "a0c574d6bc076cdf0c2317439f4523bf432d0f978c5de3dede63ced4129b6100",
+      "formal_recovery/summary.json": "d3f8664e2f3c75691c1770718adc1d94a19c5977f7de92076825b9c082ff15da",
+      "FINAL_SOURCE_MODEL_RECEIPT.json": "6b2362b989fac54262b0c988ad6ba1e085ee8db8a30161df09b38f970e6d52b1",
+      "selected_reserved.json": "b80e7bbe1447739f72e4f777802835d401013e5b0e407e95e28f8507d78a7645",
+      "heldout_history.json": "1bdf9ba5de2280f866c371cd3d01fc7edf6634712695e78721b28f277655776e",
+      "RESERVED_SELECTION.json": "c5227cba7dd5aeb5ac20279106ed9209fb158658aa84935d01007545ebfbcfea"
+    },
+    "archive_sha256": "cdb616adca86f47171f9d1ff009f051b18636a0c00c1631b9f0953b7cf8d6951",
+    "recovery_reused": 90,
+    "Q05_repeats_reused": 3
+  },
+  "scope": "Independent main-development qualification, then registered main400 only if all gates pass. Recovery90 is sealed under its accepted preceding actor version.",
+  "fixed_slots": {
+    "ULT": [
+      "ULT_Q11",
+      "ULT_Q12",
+      "ULT_Q13"
+    ],
+    "IVI": [
+      "IVI_Q03",
+      "IVI_Q04",
+      "IVI_M20_C"
+    ],
+    "CUT": [
+      "CUT_Q11",
+      "CUT_Q12",
+      "CUT_Q13"
+    ],
+    "RTV": [
+      "RTV_Q11",
+      "RTV_Q12"
+    ]
+  },
+  "finite_bank": {
+    "candidates": 22,
+    "alternatives_per_slot": [
+      "A",
+      "B"
+    ],
+    "selection": "First in fixed A/B order satisfying independent references; no tested-method outcomes or ranking read",
+    "bank_sha256": "bc5132cc81fa52f9934b924424bb3fba0f03bf7c1781cd48b992a748a9e7f00e"
+  },
+  "initial_condition": "One declared ego moving velocity at the last fixed settling tick40. CUT target also starts moving; other targets remain stopped until latched release and accelerate under normal vehicle control. No active-frame position/velocity reset, speed clamp or method action replacement.",
+  "approach": "Full ULT/IVI/RTV ego approaches and full turns retained. CUT starts1.5–2.4m ahead on the existing long ego path, target keeps entire adjacent-lane approach and merge. Calibration requires20 consecutive pre-release/pre-merge20Hz samples with speed>=0.8 reference goal, speed range<=1m/s and path error<=1m. Actual tested-method proactive slowing remains an outcome, not an exclusion.",
+  "static_warmup_disclosed": true,
+  "nominal_reference_speeds": {
+    "ULT": [
+      7.0,
+      7.2,
+      7.4
+    ],
+    "IVI": [
+      8.5
+    ],
+    "CUT": [
+      8.5
+    ],
+    "RTV": [
+      5.5,
+      5.7
+    ]
+  },
+  "speed_scope": "These are independently calibrated reference goals and declared pre-trial initial states; deployment/method longitudinal controls remain unchanged. Higher turn goals than the initial3m/s proposal must pass measured road/body and control checks.",
+  "candidate_criteria": [
+    "Physical coast r0 genuine target contact, clean instantaneous reference r0",
+    "Three clean actual current-input C0 reference repeats",
+    "Three actual current-input C0 fixed extra0.4s delayed reference target-contact repeats",
+    "Two further genuine physical coast contacts",
+    "Actual C1 reference evidence complete; failure of avoidability is retained as pressure annotation"
+  ],
+  "current_input_reference": "Current fused output two-observation confirmation with privileged target association, then GT geometry reference. Not a deployment perception method, not a per-box source-attribution proof.",
+  "risk_definition": "Operational fixed extra0.4s response-delay challenge, not latest-safe-action margin or global legal certificate. Previously accepted historical-prefix physical probes retain their own provenance; current-run replay is not historical cross-run equivalence.",
+  "q05": {
+    "all_three_repeats_reused": true,
+    "new_runs": 0
+  },
+  "reserved": {
+    "reuse_pre_first_probe_selection": true,
+    "backup_after_observed_outcome": false,
+    "physical_maximum": 8,
+    "live_conditions": 4,
+    "delayed_repeats": 3
+  },
+  "budgets": {
+    "candidate_maximum": 242,
+    "candidate_physical_reused": 4,
+    "new_candidate_maximum": 238,
+    "new_reserved_maximum": 15,
+    "new_qualification_maximum_cells": 253,
+    "new_outer_jobs_maximum": 246,
+    "new_model_cells_maximum": 161,
+    "new_physical_cells_maximum": 92,
+    "main_if_qualified": 400,
+    "new_recovery_runs": 0
+  },
+  "gate": {
+    "main_instances": 50,
+    "per_family": {
+      "LOW": 3,
+      "BOUNDARY": 4,
+      "HIGH": 3
+    },
+    "reserved_layout": 1,
+    "automatic_risk_assignment": false,
+    "qualification_relaxed": false
+  },
+  "methods": {
+    "M1": "T0",
+    "M2": "REC_CAND_V5",
+    "O_CV": "GT+CV/V5; not guaranteed upper bound",
+    "M0": "Shared NAV_PP_V1 with TrustRisk disabled"
+  },
+  "no_method_retuning": true,
+  "no_automatic_retries": true,
+  "completed_recovery_rerun": false,
+  "carla_runtime_validation": "PENDING_SERVER",
+  "actual_parent_result": {
+    "outer_attempts": 35,
+    "physical_cells": 34,
+    "model_cells": 2,
+    "Q05_completed": true,
+    "high_slots_replaced": 0,
+    "main_runs": 0,
+    "new_recovery_runs": 0
+  },
+  "bank_sha256": "bc5132cc81fa52f9934b924424bb3fba0f03bf7c1781cd48b992a748a9e7f00e",
+  "revisions": {
+    "ULT": "Fixed release progress derived from prior ego and target coast crossing times; target arrives0.10/0.30s after the predicted ego centre crossing. Full turns retained.",
+    "IVI": "Fixed10m predecessor-lane warm approach, target begins4.2/4.3/4.4m before centre conflict, releases16–17.4m of ego approach before conflict. No reference hold-rule change.",
+    "CUT": "Ego start0.0–1.0m along original path, increasing gap compared with failed1.5–2.4m starts; full target approach and merge unchanged.",
+    "RTV": "A exactly reuses old B physical motion, independently re-evaluated with exact crosswalk support. B uses bicycle4m/s and fixed release distance9.5/9.7m.",
+    "reserved": "Same selected road34 station150, no new search or actor relocation. Raw query misses remain; exact lane-4 shoulder certificate supplies independent map support."
+  },
+  "reference_action_rule_changed": false,
+  "risk_threshold_changed": false,
+  "initial_velocity_protocol_changed": false,
+  "map_query_gaps": "Raw Any/Driving results are retained. Additional certificates require exact pinned crosswalk object2847 or exact roads12/34 shoulder lane-4 and matching height, with zero boundary padding. Not a universal legal/mesh certificate.",
+  "surface_control_replay": "Physical execution and offline reanalysis share one independent reviewer. Both still reject all OBB overlaps and unrelated primary collisions.",
+  "qualification_relaxed": false,
+  "methods_retuned": false
+}

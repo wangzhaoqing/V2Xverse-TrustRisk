@@ -1,0 +1,47 @@
+{
+  "status": "DECLARED",
+  "baseline": "r19",
+  "secondary_baseline": "r20a",
+  "contract": "field_continuous_collision_v1",
+  "development": [
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "R3A_F01",
+      "C0"
+    ]
+  ],
+  "regressions": [
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ]
+  ],
+  "requirements": [
+    "Joint lateral/longitudinal planning at L2 including native holds",
+    "No fixed 1/1.5/3 mps or .85m lateral cap when map and execution permit",
+    "Geometric continuous whole-body collision is hard constraint across fused and single-view forecasts",
+    "Gaussian tails are ranking costs, not extra stopping thresholds",
+    "Do not fake native admissible_safe; preserve old diagnostics and audit new proof independently",
+    "Map driving surface, feasible dynamics, valid prediction horizon and safe fallback remain hard",
+    "Ego-up live BEV from actual selected plan with final level and measured speed"
+  ]
+}

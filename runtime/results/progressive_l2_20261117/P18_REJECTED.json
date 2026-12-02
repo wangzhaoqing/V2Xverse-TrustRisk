@@ -1,0 +1,69 @@
+{
+  "status": "DEVELOPMENT_ABORTED_PARTIAL_REJECTED",
+  "revision": "p18",
+  "reason": "The actual-command guard prevented observed body-road violations, but repeated braking/restart did not provide efficient passage. Native route remained incomplete after graceful development SIGINT. Neither permanent deadlock nor a completed efficiency comparison is claimed.",
+  "native": {
+    "native_status": "Failed",
+    "route_pct": 58.457083837684095,
+    "game_s": 28.8500004298985,
+    "wall_s": 1144.8134474754333,
+    "stationary_after_staging_s": 9.4,
+    "longest_stop_s": 2.0,
+    "field_selected": 47,
+    "task_complete": false,
+    "safe": true,
+    "evidence_ok": true
+  },
+  "checks": {
+    "execution_exit": false,
+    "evidence": true,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "physical_offroad": [],
+  "observed_full_body": {
+    "complete": true,
+    "ok": true,
+    "frames_checked": 576,
+    "points_checked": 679856,
+    "invalid_frames": 0
+  },
+  "prior_execution_prefix": {
+    "checked_ticks": 240,
+    "certificates": 61,
+    "maximum_outside_m": 0.00018826732878007846,
+    "numeric_allowance_m": 0.001,
+    "violations": []
+  },
+  "source_files": [
+    {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p18/RTV_Q08/C0/comparison.json",
+      "sha256": "f6ce23e939ea0785843e767e3cbb9d649851d6c32da7f7a50979871a774e1ab8"
+    },
+    {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p18/RTV_Q08/C0/run/measurement.json",
+      "sha256": "0a65d6802a8364e2e2604c53f6ebeadfa81e9f16e3fd1e1d32f7a2c7ec6c801d"
+    },
+    {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p18/RTV_Q08/C0/DEVELOPMENT_ABORT.json",
+      "sha256": "852570fb03782287e7978e4f2c05152173ecd3e400b5ee474a9c375e16540831"
+    },
+    {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/progress_p18_stopped.json",
+      "sha256": "28222c7285c7dd9ad782c0483b7f0a968a6435fa74c6744e429d2f1b46db23b5"
+    },
+    {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/policies/p18/identity.json",
+      "sha256": "ccd2d9bef235e9f113ae74acb88ef135f0447021a78d721df0b5b82657781a0b"
+    }
+  ],
+  "default_changed": false,
+  "counted_as_success": false
+}

@@ -1,0 +1,25 @@
+{
+  "footprint_local": [
+    [
+      -5.738892383600175,
+      1.8647938502742114
+    ],
+    [
+      -1.2584555816907668,
+      1.86479683330544
+    ],
+    [
+      -1.258456959420701,
+      3.934112028388585
+    ],
+    [
+      -5.738893761330109,
+      3.9341090453573564
+    ]
+  ],
+  "within_audited_shoulder": true,
+  "conservative_path_gap_m": 0.7776181240164322,
+  "placement_screen": true,
+  "legal_parking_review": "PENDING",
+  "G0_G1": "NOT_APPROVED"
+}

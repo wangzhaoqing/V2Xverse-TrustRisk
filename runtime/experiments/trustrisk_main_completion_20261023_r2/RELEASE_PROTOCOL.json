@@ -1,0 +1,94 @@
+{
+  "version": "JOINT_MAIN_COMPLETION_R2",
+  "families": [
+    "GHO",
+    "ULT",
+    "IVI",
+    "CUT",
+    "RTV"
+  ],
+  "risk_delay_s": 0.4,
+  "risk_repeats": 3,
+  "risk_clock": "63 accepted historical-prefix physical probes reused; 13 failed-prefix cases and reserved case use actual current C0 fusion confirmation and a freshly latched hazard-intervention clock. Both use fixed extra0.4s; protocol versions retained separately.",
+  "prefix_position_tolerance_m": 0.25,
+  "prefix_speed_tolerance_mps": 0.2,
+  "high": "Baseline clean; three fixed-added-response-delay probes all have target contact before any surface anomaly",
+  "boundary": "Baseline clean; three fixed-added-response-delay probes all complete cleanly with tail",
+  "low": "Three existing noncontact coast/reference pairs and positive sampled clearance",
+  "ambiguous": "Mixed contact/safe, tracking/surface/prefix or missing evidence remains unresolved",
+  "strict_allocation": {
+    "LOW": 3,
+    "BOUNDARY": 4,
+    "HIGH": 3
+  },
+  "forced_quantiles": false,
+  "heldout_replaces": "GHO_Q11",
+  "heldout_new_id": "GHO_HOLDOUT_01",
+  "heldout_slots": 1,
+  "new_cyclist_recovery": [
+    {
+      "candidate_id": "R1A_F04",
+      "old_sha256": "247b0ddf65ae05ac960c278d19adf112d00c3470040d8284d810cbe45743b6d3",
+      "new_sha256": "2f2ff9886af05550db3403c9debfece2d70d0ba01f9a2fa769a218b16aeb7a07",
+      "repeat_count": 3
+    },
+    {
+      "candidate_id": "R1A_F05",
+      "old_sha256": "57116cb568a5556b840768aa3a38abaaa4b6229c38ede6ed531f643bfe66eee7",
+      "new_sha256": "adb40ae18fee039c1d4c28f3e96b36a111c7a25ac24b3310b58eb21870bcf66c",
+      "repeat_count": 3
+    },
+    {
+      "candidate_id": "R1B_F04",
+      "old_sha256": "9b0efd28cd99ac266c9a8a369574815f0d41531e2ab42a1ba192358d678b5735",
+      "new_sha256": "d6d70a2fb93e464cf63627f03b6ec009382dd38cf67d8a20dbd5b3df921ec5b3",
+      "repeat_count": 3
+    },
+    {
+      "candidate_id": "R1B_F05",
+      "old_sha256": "a198276baa05b6289522146f53fd45a815b9c4e40e08ec6eb268a2e7f92749ba",
+      "new_sha256": "af197ef94380ca554532457737616b69785062c67a397de37d618fb67a969086",
+      "repeat_count": 3
+    }
+  ],
+  "new_recovery_physical_launches": 12,
+  "maximal_risk_physical_launches": 105,
+  "maximal_heldout_physical_launches": 8,
+  "maximal_heldout_live_input_launches": 4,
+  "maximal_new_qualification_launches": 129,
+  "old_terminal_reruns": 0,
+  "old_physical_30_reruns": 0,
+  "formal_main_budget": 400,
+  "formal_recovery_budget": 90,
+  "automatic_retries": 0,
+  "methods": "M0/M1 T0/M2 V5/O_CV; original control modules and generated method agent unchanged",
+  "heldout_rsu_camera": {
+    "x": 214.73828040813945,
+    "y": -4.215100773109683,
+    "z": 7.0
+  },
+  "heldout_rsu_pose_rule": "Fixed before new observations: path station conflict+18m, right offset3.9m, height7m; native sensor orientations; no pose search",
+  "historical_prefix_tolerances_unchanged": true,
+  "new_live_references_are_not_historical_prefix_equivalence": true,
+  "high_requires_observed_repeats_not_quota": true,
+  "reused_qualification_jobs": 75,
+  "reused_formal_cells": 39,
+  "maximum_new_live_latency_cells": 135,
+  "maximum_new_reserved_physics_cells": 8,
+  "maximum_new_reserved_information_cells": 4,
+  "maximum_new_qualification_launches": 253,
+  "remaining_registered_recovery_cells": 51,
+  "scenario_retuning_by_method_outcomes": false,
+  "decision_methods_retuned": false,
+  "public_route_policy": "Reuse79 accepted public-route screens; screen only selected prospective cases and one new reserved layout. Same declared public route goes to all methods and native criteria.",
+  "native_route_protocol": "SCREENED_PUBLIC_ROUTE_V1: declared adapter, not unmodified native planning",
+  "reserved_revision": "Same previously selected reserved layout; precise pinned map shoulder check, no replacement search",
+  "qualification_relaxed": false,
+  "main_completion_protocol": "MAIN_COMPLETION_PROTOCOL.json",
+  "recovery_completed_sealed": 90,
+  "registered_recovery_cells_to_run": 0,
+  "maximum_new_candidate_physics_cells": 84,
+  "known_unresolved": "New measured bank and current-input references pending;0/400 main. Recovery90 and Q05 three repeats remain sealed.",
+  "Q05_new_runs": 0,
+  "reused_RTV_physical": 4
+}

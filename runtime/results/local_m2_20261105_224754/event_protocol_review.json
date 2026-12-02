@@ -1,0 +1,11 @@
+{
+  "revision": "GHO_DISTANCE_OR_DEADLINE_V1",
+  "trigger_observed": true,
+  "trigger_reason": "COMMON_DEADLINE",
+  "trigger_elapsed": 40.00000059604645,
+  "target_motion_observed": true,
+  "target_max_progress": 12.825902192730123,
+  "target_endpoint_completed": true,
+  "scope": "Event exposure diagnostics, not collision risk or safety approval",
+  "automatic_safety_pass": false
+}

@@ -1,0 +1,50 @@
+{
+  "scope": "TEN_CELL_DECISION_TIMING_ENGINEERING",
+  "planned": 10,
+  "imported_cells": 5,
+  "new_attempts": 5,
+  "new_completed": 5,
+  "total_completed": 10,
+  "pending_unattempted": 0,
+  "error": null,
+  "aggregate": [
+    {
+      "method": "M1",
+      "completed_cells": 5,
+      "pooled_calls": {
+        "status": "OBSERVED_WALL_CLOCK",
+        "samples": 726,
+        "failed_calls": 0,
+        "p50_ms": 85.22089617326856,
+        "p95_ms": 90.99883341696113,
+        "p99_ms": 95.9174633026123,
+        "budget_ms": 200.0,
+        "deadline_miss_rate": 0.0,
+        "synchronization": "HOST_WALL_NO_ACCELERATOR_COMPLETION_GUARANTEE"
+      },
+      "scope": "Call-weighted observed subset of planned ten-cell engineering profile; not whole-stack latency or50-instance population guarantee"
+    },
+    {
+      "method": "M2",
+      "completed_cells": 5,
+      "pooled_calls": {
+        "status": "OBSERVED_WALL_CLOCK",
+        "samples": 940,
+        "failed_calls": 0,
+        "p50_ms": 287.69662347622216,
+        "p95_ms": 387.4092196812853,
+        "p99_ms": 451.1177976988256,
+        "budget_ms": 200.0,
+        "deadline_miss_rate": 1.0,
+        "synchronization": "HOST_WALL_NO_ACCELERATOR_COMPLETION_GUARANTEE"
+      },
+      "scope": "Call-weighted observed subset of planned ten-cell engineering profile; not whole-stack latency or50-instance population guarantee"
+    }
+  ],
+  "automatic_retries": 0,
+  "old_completed_cells_rerun": 0,
+  "original_formal_outcomes_modified": false,
+  "original_raw_timing_modified": false,
+  "full_stack_latency_measured": false,
+  "phase_basis": "Actual same-frame scene/control phases; fixed40-tick context is not the phase gate"
+}

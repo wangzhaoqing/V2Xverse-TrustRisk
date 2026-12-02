@@ -1,0 +1,19 @@
+# Local execution artifacts. Frozen results code/reports are explicitly tracked.
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+*.jsonl
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.git-credentials
+.venv/
+node_modules/
+runtime/dataset/
+runtime/birdview_v2_cache/
+runtime/carla/CarlaUE4/
+runtime/opencood/logs/**/*.pth
+runtime/opencood/logs/**/*.ckpt

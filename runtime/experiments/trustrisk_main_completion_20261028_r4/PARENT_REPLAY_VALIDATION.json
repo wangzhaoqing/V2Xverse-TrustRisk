@@ -1,0 +1,10 @@
+{
+  "current_input_references_recomputed": 37,
+  "all_replay_with_original_tolerances": true,
+  "q05_primary_target_contact": true,
+  "q05_post_terminal_callbacks_kept": 8,
+  "recovery90_summary_exact_copy": true,
+  "recovery90_summary_sha256": "d3f8664e2f3c75691c1770718adc1d94a19c5977f7de92076825b9c082ff15da",
+  "raw_point_files_read": false,
+  "new_carla_runs": 0
+}

@@ -1,0 +1,219 @@
+{
+  "owned_ids": [
+    21146,
+    21147,
+    21144,
+    21145
+  ],
+  "ego_id": 21135,
+  "cleanup_errors": [],
+  "removal_verification": "DEFERRED_TO_RUNNER_AFTER_EVALUATOR",
+  "collision_events": [
+    {
+      "role": "target",
+      "frame": 1475199,
+      "t": 18.622439019382,
+      "other_id": 0,
+      "other_type": "static.road"
+    },
+    {
+      "role": "target",
+      "frame": 1475200,
+      "t": 18.672439020127058,
+      "other_id": 0,
+      "other_type": "static.road"
+    },
+    {
+      "role": "target",
+      "frame": 1475201,
+      "t": 18.722224440425634,
+      "other_id": 0,
+      "other_type": "static.road"
+    },
+    {
+      "role": "target",
+      "frame": 1475202,
+      "t": 18.77486276999116,
+      "other_id": 0,
+      "other_type": "static.road"
+    },
+    {
+      "role": "target",
+      "frame": 1475203,
+      "t": 18.82657488808036,
+      "other_id": 0,
+      "other_type": "static.road"
+    },
+    {
+      "role": "target",
+      "frame": 1475203,
+      "t": 18.82657488808036,
+      "other_id": 0,
+      "other_type": "static.road"
+    },
+    {
+      "role": "target",
+      "frame": 1475204,
+      "t": 18.87364922836423,
+      "other_id": 0,
+      "other_type": "static.road"
+    },
+    {
+      "role": "target",
+      "frame": 1475205,
+      "t": 18.91723583638668,
+      "other_id": 0,
+      "other_type": "static.road"
+    },
+    {
+      "role": "target",
+      "frame": 1475206,
+      "t": 18.935433806851506,
+      "other_id": 0,
+      "other_type": "static.road"
+    }
+  ],
+  "terminal": {
+    "reason": "INVALID_TARGET_COLLISION",
+    "frame": 1475199,
+    "time": 18.622439019382,
+    "events": [
+      {
+        "role": "target",
+        "frame": 1475199,
+        "t": 18.622439019382,
+        "other_id": 0,
+        "other_type": "static.road"
+      }
+    ],
+    "target_path_completed": false,
+    "event_triggered": true,
+    "scope": "Diagnostic controlled terminal; evaluator may mark AgentError; not official score",
+    "snapshot": {
+      "ego": {
+        "id": 21135,
+        "type_id": "vehicle.lincoln.mkz2017",
+        "x": 210.1136586977872,
+        "y": -64.847854622478,
+        "z": 0.7524120105029539,
+        "yaw": -90.66768646240234,
+        "ex": 2.4508416652679443,
+        "ey": 1.0641621351242065,
+        "ez": 0.7553732395172119,
+        "pitch": 0.04311215132474899,
+        "roll": -9.155390580417588e-05,
+        "speed": 7.76155570599262,
+        "vx": -0.09035849571228027,
+        "vy": -7.7610297203063965,
+        "transform": {
+          "x": 210.11370849609375,
+          "y": -64.84435272216797,
+          "z": 0.033548735082149506,
+          "yaw": -90.66768646240234,
+          "pitch": 0.04311215132474899,
+          "roll": -9.155390580417588e-05
+        }
+      },
+      "target": {
+        "id": 21144,
+        "type_id": "walker.pedestrian.0001",
+        "x": 210.82760620117188,
+        "y": -59.27644729614258,
+        "z": 0.16749995946884155,
+        "yaw": 179.3323974609375,
+        "ex": 0.3400000035762787,
+        "ey": 0.3400000035762787,
+        "ez": 0.9300000071525574,
+        "pitch": 0.0,
+        "roll": 0.0,
+        "speed": 4.162499069488289,
+        "vx": -1.3999041318893433,
+        "vy": 0.016376692801713943,
+        "transform": {
+          "x": 210.82760620117188,
+          "y": -59.27644729614258,
+          "z": 0.16749995946884155,
+          "yaw": 179.3323974609375,
+          "pitch": 0.0,
+          "roll": 0.0
+        }
+      }
+    }
+  },
+  "final_scene": {
+    "online_contract_sha256": null,
+    "arrival_gate_reason": null,
+    "estimated_ego_arrival_s": null,
+    "frame": 1475198,
+    "t": 18.572439018636942,
+    "elapsed": 14.350000213831663,
+    "staging": false,
+    "active": true,
+    "target_motion_commanded": true,
+    "trigger_time": 16.222438983619213,
+    "trigger_reason": "DISTANCE",
+    "ego": {
+      "id": 21135,
+      "type_id": "vehicle.lincoln.mkz2017",
+      "x": 210.1181749670121,
+      "y": -64.46100899905782,
+      "z": 0.7524087592342531,
+      "yaw": -90.66777801513672,
+      "ex": 2.4508416652679443,
+      "ey": 1.0641621351242065,
+      "ez": 0.7553732395172119,
+      "pitch": 0.04349464178085327,
+      "roll": -0.00012206965038785711,
+      "speed": 7.68909076723848,
+      "vx": -0.08952746540307999,
+      "vy": -7.68856954574585,
+      "transform": {
+        "x": 210.11822509765625,
+        "y": -64.45751190185547,
+        "z": 0.03354545682668686,
+        "yaw": -90.66777801513672,
+        "pitch": 0.04349464178085327,
+        "roll": -0.00012206965038785711
+      }
+    },
+    "target": {
+      "id": 21144,
+      "type_id": "walker.pedestrian.0001",
+      "x": 210.89761352539062,
+      "y": -59.27726745605469,
+      "z": 0.35124996304512024,
+      "yaw": 179.3323974609375,
+      "ex": 0.3400000035762787,
+      "ey": 0.3400000035762787,
+      "ez": 0.9300000071525574,
+      "pitch": 0.0,
+      "roll": 0.0,
+      "speed": 3.704713026220966,
+      "vx": -1.3999041318893433,
+      "vy": 0.01637698896229267,
+      "transform": {
+        "x": 210.89761352539062,
+        "y": -59.27726745605469,
+        "z": 0.35124996304512024,
+        "yaw": 179.3323974609375,
+        "pitch": 0.0,
+        "roll": 0.0
+      }
+    },
+    "ego_s": 85.39712481997772,
+    "target_s": 2.7811958604637526,
+    "ego_error_m": 5.28398884440959e-05,
+    "target_error_m": 3.2097723145207745e-05,
+    "target_path_completed": false,
+    "target_control": {
+      "direction": [
+        -0.9999323338507432,
+        0.01163304430515895
+      ],
+      "speed": 1.4
+    },
+    "sampled_obb_overlap": false,
+    "control_authority": "METHOD"
+  },
+  "G0_G1": "NOT_APPROVED"
+}

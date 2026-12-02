@@ -1,0 +1,18 @@
+{
+  "reason": "Recovery scene uses its frozen published-route preflight, not ordinary RTV crosswalk contract",
+  "runner_sha256": "23f0a5a2bd0b09891ea76381151d8c60b0972e09a8c149876a0f6d8199db557c",
+  "records": [
+    {
+      "case": "R2A_F01",
+      "condition": "C0",
+      "failed_attempt": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/preflight_failures/R2A_F01_C0",
+      "retry": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/R2A_F01_C0"
+    },
+    {
+      "case": "R2A_F01",
+      "condition": "C1",
+      "failed_attempt": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/preflight_failures/R2A_F01_C1",
+      "retry": "/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/R2A_F01_C1"
+    }
+  ]
+}

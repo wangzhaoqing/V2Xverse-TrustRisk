@@ -1,0 +1,14 @@
+{
+  "scope": "Representative conv2d and matrix multiply only, seeded inputs; not complete-model equivalence",
+  "results": {
+    "conv": {
+      "bitwise_equal": true,
+      "max_abs_error": 0.0
+    },
+    "matmul": {
+      "bitwise_equal": true,
+      "max_abs_error": 0.0
+    }
+  },
+  "reference": "https://docs.nvidia.com/cuda/cuda-programming-guide/04-special-topics/lazy-loading.html"
+}

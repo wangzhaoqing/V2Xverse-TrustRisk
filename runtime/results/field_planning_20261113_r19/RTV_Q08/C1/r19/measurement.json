@@ -1,0 +1,91 @@
+{
+  "variant": "M2+L2CooperativeField",
+  "case": "RTV_Q08",
+  "condition": "C1",
+  "site_sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+  "route_sha256": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+  "model_hashes": [
+    "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+    "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+  ],
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "game_s": 35.150000523775816,
+  "wall_s": 163.77652716636658,
+  "stationary_after_staging_s": 10.0,
+  "overlap_frames": 0,
+  "decisions": 173,
+  "control_frames": 703,
+  "checks": {
+    "evaluator_exit": true,
+    "method_inputs_and_controls": true,
+    "native_route_record": true,
+    "decision_frames": true,
+    "gate": true,
+    "staged_identity": true,
+    "dual_input": true,
+    "rsu_clock": true,
+    "controls": true,
+    "overlap_free": true,
+    "exact_fused_forecasts": true,
+    "requested_delay": true,
+    "loads_observed": true,
+    "field_emergency_brake": true,
+    "selected_control_chain": true
+  },
+  "field": {
+    "levels": {
+      "0": 114,
+      "3": 25,
+      "2": 34
+    },
+    "built": 34,
+    "searched": 2,
+    "applied": 0,
+    "applied_steps": [],
+    "nonzero_offset_applied": 0,
+    "cooperative_forecast_frames": 34,
+    "gates": {
+      "inactive": 139,
+      "retain_native": 2,
+      "protected_hold": 7,
+      "protected_protocol": 17,
+      "hold_corridor_blocked": 8
+    },
+    "plan_p50_p95_ms": [
+      1.0633700294420123,
+      17.724495520815154
+    ],
+    "plan_max_ms": 50.132803968153894,
+    "source_inference_p95_ms": 57.42286662571132,
+    "sensor_to_control_p50_p95_ms": [
+      461.7074489942752,
+      643.377199000679
+    ]
+  },
+  "physical_offroad": [],
+  "task": null,
+  "formal": null,
+  "scene_valid": true,
+  "evidence_ok": true,
+  "safe": true,
+  "task_complete": true,
+  "longest_stop_s": 3.85,
+  "field_selected": 0,
+  "field_searched": 2,
+  "field_reasons": {
+    "protected_hold": 7,
+    "hold_corridor_blocked": 8,
+    "protected_protocol": 17,
+    "inactive": 139,
+    "retain_native": 2
+  },
+  "revision": "r19",
+  "split": "development",
+  "returncode": 0
+}

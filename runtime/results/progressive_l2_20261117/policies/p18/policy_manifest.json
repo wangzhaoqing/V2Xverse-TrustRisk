@@ -1,0 +1,23 @@
+{
+  "contract": "field_continuous_collision_v1",
+  "braking_source": "executed_steer_hold_v1",
+  "execution_tube_model": "empirical_whole_body_tracking_v1",
+  "staging": "l2_field/progressive_staging.py",
+  "extra_modules": [
+    "contact.py",
+    "lattice.py",
+    "backup.py",
+    "tracking.py",
+    "progressive_staging.py",
+    "execution_control.py",
+    "public_map_reference.py",
+    "road_horizon.py",
+    "junction_road.py",
+    "driving_surface.py",
+    "execution_prefix.py",
+    "prefix_contact.py"
+  ],
+  "execution_controller": "L2_GEOMETRIC_ACCEL_V1",
+  "driving_surface_contract": "sampled_physical_body_with_initial_tracking_margin_recovery_v2",
+  "execution_prefix_contract": "causal_rear_axle_execution_prefix_v1"
+}

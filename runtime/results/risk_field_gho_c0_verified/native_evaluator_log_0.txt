@@ -1,0 +1,306 @@
+2026-11-05 23:48:06  RouteScenario_0 (repetition 0) Log file initialized!  
+2026-11-05 23:48:06  [1m> Loading the world[0m  
+2026-11-05 23:48:08  crazy traffic lights  
+2026-11-05 23:48:14  load scenarios for ego0  
+2026-11-05 23:48:14  gps distance:2026-11-05 23:48:14   2026-11-05 23:48:14  10  
+2026-11-05 23:48:14  ego id:0  
+2026-11-05 23:48:14  transform:Transform(Location(x=210.955368, y=21.104740, z=0.500000), Rotation(pitch=0.000000, yaw=-89.335365, roll=0.000000))  
+2026-11-05 23:48:15  route_scenarios:2026-11-05 23:48:15   2026-11-05 23:48:15  {}  
+2026-11-05 23:48:15  set ip sensor for ego vehicle 0  
+2026-11-05 23:48:15  [1m> Running the route[0m  
+2026-11-05 23:48:15  Set BEV producers  
+2026-11-05 23:48:18  [REC_CAND_V5] enabled: risk-evaluated candidate; not original method  
+2026-11-05 23:48:18  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:48:45  [TrustRisk][perception] step=100 detections=0 classes={0: 0, 1: 0, 3: 0}  
+2026-11-05 23:49:09  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:10  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:11  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:13  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:14  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:16  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:17  [TrustRisk][perception] step=200 detections=0 classes={0: 0, 1: 0, 3: 0}  
+2026-11-05 23:49:17  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:19  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:20  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:21  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:22  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:24  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:25  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:26  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:27  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:29  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:30  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:31  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:32  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:34  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:35  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:36  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:37  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:39  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:40  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:41  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:43  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:44  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:45  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:47  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:48  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:50  [TrustRisk][perception] step=300 detections=2 classes={0: 1, 1: 1, 3: 0}  
+2026-11-05 23:49:50  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:51  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:52  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:54  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:55  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:56  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:58  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:49:59  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:00  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:01  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:03  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:04  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:06  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:08  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:09  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:10  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:11  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:13  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:14  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.94,12.65) reason=l2_safe_replan  
+2026-11-05 23:50:16  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.96,11.92) reason=l2_safe_replan  
+2026-11-05 23:50:18  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:19  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:22  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:23  [TrustRisk][perception] step=400 detections=2 classes={0: 1, 1: 1, 3: 0}  
+2026-11-05 23:50:24  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:26  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:27  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.94,9.60) reason=l2_safe_replan  
+2026-11-05 23:50:28  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:33  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.96,9.00) reason=l2_safe_replan  
+2026-11-05 23:50:34  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.40 actor=3/vehicle pos=(2.94,8.60) reason=l2_safe_replan  
+2026-11-05 23:50:37  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.97,8.38) reason=l2_safe_replan  
+2026-11-05 23:50:40  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.40 actor=3/vehicle pos=(2.94,8.21) reason=l2_safe_replan  
+2026-11-05 23:50:43  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:44  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.95,7.86) reason=l2_safe_replan  
+2026-11-05 23:50:45  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.92,7.66) reason=no_admissible_candidate_l3  
+2026-11-05 23:50:47  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.95,7.35) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:50:49  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.95,7.35) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:50:50  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l3_release_to_l0_planner  
+2026-11-05 23:50:51  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:50:53  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.40 actor=3/vehicle pos=(2.96,7.35) reason=l2_safe_replan  
+2026-11-05 23:50:54  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.93,7.22) reason=no_admissible_candidate_l3  
+2026-11-05 23:50:55  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.93,7.18) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:50:57  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:50:58  [TrustRisk][perception] step=500 detections=2 classes={0: 1, 1: 1, 3: 0}  
+2026-11-05 23:50:58  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l3_release_to_l0_planner  
+2026-11-05 23:50:59  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:51:01  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.93,7.18) reason=no_admissible_candidate_l3  
+2026-11-05 23:51:02  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.93,7.17) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:04  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:05  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l3_release_to_l0_planner  
+2026-11-05 23:51:06  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:51:08  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.93,7.14) reason=no_admissible_candidate_l3  
+2026-11-05 23:51:09  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.94,7.12) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:10  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:11  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l3_release_to_l0_planner  
+2026-11-05 23:51:13  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:51:14  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.94,7.16) reason=no_admissible_candidate_l3  
+2026-11-05 23:51:15  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.94,7.13) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:16  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:17  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l3_release_to_l0_planner  
+2026-11-05 23:51:19  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:51:20  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,7.01) reason=no_admissible_candidate_l3  
+2026-11-05 23:51:21  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.97,7.01) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:23  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:24  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l3_release_to_l0_planner  
+2026-11-05 23:51:25  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:51:26  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.97,7.01) reason=no_admissible_candidate_l3  
+2026-11-05 23:51:28  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.97,6.99) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:29  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:30  [TrustRisk][perception] step=600 detections=3 classes={0: 1, 1: 2, 3: 0}  
+2026-11-05 23:51:30  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l3_release_to_l0_planner  
+2026-11-05 23:51:31  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:51:33  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.97,7.00) reason=no_admissible_candidate_l3  
+2026-11-05 23:51:34  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,6.94) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:35  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:36  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l3_release_to_l0_planner  
+2026-11-05 23:51:37  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:51:39  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,6.94) reason=no_admissible_candidate_l3  
+2026-11-05 23:51:40  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,6.90) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:41  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:42  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l3_release_to_l0_planner  
+2026-11-05 23:51:43  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:51:45  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:51:47  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.94,6.86) reason=no_admissible_candidate_l3  
+2026-11-05 23:51:49  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:50  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:51  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:52  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:54  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:51:55  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l3_release_to_l0_planner  
+2026-11-05 23:51:56  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:52:00  [TrustRisk][perception] step=700 detections=3 classes={0: 1, 1: 2, 3: 0}  
+2026-11-05 23:52:04  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep_recovery+recovery_0p8 reason=REC_CAND_V5_confirmed_nominal_stall_recovery  
+2026-11-05 23:52:06  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep_recovery+recovery_0p8 reason=REC_CAND_V5_confirmed_nominal_stall_recovery  
+2026-11-05 23:52:07  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep_recovery+recovery_0p8 actor=3/vehicle pos=(2.95,6.86) reason=l2_safe_replan  
+2026-11-05 23:52:08  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep_recovery+recovery_0p8 actor=3/vehicle pos=(2.91,6.68) reason=l2_safe_replan  
+2026-11-05 23:52:09  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.91,6.62) reason=no_admissible_candidate_l3  
+2026-11-05 23:52:11  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.94,6.35) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:12  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.93,6.34) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:13  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:19  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:20  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:25  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:26  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:29  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:30  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:31  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep_recovery+recovery_0p8 reason=l3_safe_moving_trajectory_confirmed  
+2026-11-05 23:52:32  [TrustRisk][perception] step=800 detections=3 classes={0: 1, 1: 2, 3: 0}  
+2026-11-05 23:52:32  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep_recovery+recovery_0p8 reason=REC_CAND_V5_confirmed_nominal_stall_recovery  
+2026-11-05 23:52:34  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep_recovery+recovery_0p8 actor=3/vehicle pos=(2.92,6.33) reason=l2_safe_replan  
+2026-11-05 23:52:35  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.91,6.24) reason=l2_safe_replan  
+2026-11-05 23:52:36  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.97,6.01) reason=l2_safe_replan  
+2026-11-05 23:52:38  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.40 actor=3/vehicle pos=(2.94,5.92) reason=l2_safe_replan  
+2026-11-05 23:52:40  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.94,5.89) reason=l2_safe_replan  
+2026-11-05 23:52:41  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.91,5.70) reason=l2_safe_replan  
+2026-11-05 23:52:42  [TrustRisk][ego=0] L2 state=REPLAN mode=hold action=keep+controlled_stop actor=3/vehicle pos=(2.90,5.68) reason=risk_field_hold  
+2026-11-05 23:52:43  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.90,5.68) reason=no_admissible_candidate_l3  
+2026-11-05 23:52:45  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.90,5.68) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:46  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.90,5.68) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:47  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.90,5.68) reason=l3_safe_moving_trajectory_confirmed  
+2026-11-05 23:52:50  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.90,5.68) reason=l2_safe_replan  
+2026-11-05 23:52:51  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.89,5.68) reason=ghost_vru_no_l2_emergency_reserve  
+2026-11-05 23:52:52  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.89,5.67) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:54  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.89,5.67) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:52:55  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.89,5.67) reason=l3_safe_moving_trajectory_confirmed  
+2026-11-05 23:52:56  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.89,5.67) reason=ghost_vru_in_corridor_l2  
+2026-11-05 23:52:58  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.89,5.67) reason=ghost_vru_l2_deadline_l3  
+2026-11-05 23:53:01  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.89,5.68) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:02  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.89,5.68) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:03  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.89,5.68) reason=l3_safe_moving_trajectory_confirmed  
+2026-11-05 23:53:04  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.89,5.68) reason=ghost_vru_in_corridor_l2  
+2026-11-05 23:53:05  [TrustRisk][perception] step=900 detections=3 classes={0: 1, 1: 2, 3: 0}  
+2026-11-05 23:53:06  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.90,5.68) reason=ghost_vru_continuity_l2  
+2026-11-05 23:53:12  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.43) reason=ghost_vru_no_l2_emergency_reserve  
+2026-11-05 23:53:13  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.42) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:14  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.42) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:15  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.41) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:18  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.42) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:19  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.42) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:21  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.42) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:22  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.42) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:24  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.42) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:26  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.42) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:27  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.42) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:28  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.42) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:30  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.96,5.42) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:31  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep_recovery+recovery_0p8 actor=3/vehicle pos=(2.96,5.42) reason=l3_safe_moving_trajectory_confirmed  
+2026-11-05 23:53:32  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep_recovery+recovery_0p8 actor=3/vehicle pos=(2.96,5.42) reason=l2_safe_replan  
+2026-11-05 23:53:33  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.96,5.41) reason=l2_safe_replan  
+2026-11-05 23:53:34  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.96,5.39) reason=l2_safe_replan  
+2026-11-05 23:53:35  [TrustRisk][perception] step=1000 detections=2 classes={0: 1, 1: 1, 3: 0}  
+2026-11-05 23:53:36  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.89,5.21) reason=no_admissible_candidate_l3  
+2026-11-05 23:53:37  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.94,4.93) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:38  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.91,4.90) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:39  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.90,4.91) reason=l3_safe_moving_trajectory_confirmed  
+2026-11-05 23:53:40  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.90,4.90) reason=no_admissible_candidate_l3  
+2026-11-05 23:53:42  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.90,4.90) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:55  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.88,4.91) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:56  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.88,4.90) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:53:57  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep_recovery+recovery_0p8 actor=3/vehicle pos=(2.88,4.91) reason=l3_safe_moving_trajectory_confirmed  
+2026-11-05 23:53:58  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep_recovery+recovery_0p8 actor=3/vehicle pos=(2.88,4.90) reason=l2_safe_replan  
+2026-11-05 23:54:00  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.90,4.89) reason=l2_safe_replan  
+2026-11-05 23:54:01  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.84,4.68) reason=no_admissible_candidate_l3  
+2026-11-05 23:54:02  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.89,4.68) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:54:03  [TrustRisk][ego=0] L3 state=TAKEOVER mode=emergency_brake action=keep+emergency_stop actor=3/vehicle pos=(2.89,4.68) reason=l3_shadow_planning_waits_for_safe_moving_trajectory  
+2026-11-05 23:54:05  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.90,4.68) reason=l3_safe_moving_trajectory_confirmed  
+2026-11-05 23:54:06  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.89,4.68) reason=l2_safe_replan  
+2026-11-05 23:54:07  [TrustRisk][perception] step=1100 detections=2 classes={0: 1, 1: 1, 3: 0}  
+2026-11-05 23:54:07  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.88,4.67) reason=l2_safe_replan  
+2026-11-05 23:54:11  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.86,4.21) reason=l2_safe_replan  
+2026-11-05 23:54:13  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.87,3.64) reason=l2_safe_replan  
+2026-11-05 23:54:17  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.89,3.19) reason=l2_safe_replan  
+2026-11-05 23:54:19  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.88,2.43) reason=l2_safe_replan  
+2026-11-05 23:54:20  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.88,2.18) reason=l2_safe_replan  
+2026-11-05 23:54:24  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.92,1.70) reason=l2_safe_replan  
+2026-11-05 23:54:26  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.92,1.21) reason=l2_safe_replan  
+2026-11-05 23:54:29  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=keep+decel_0.70 actor=3/vehicle pos=(2.91,0.45) reason=l2_safe_replan  
+2026-11-05 23:54:30  [TrustRisk][ego=0] L1 state=WARNING mode=warning_only action=keep+cruise reason=risk_field_nominal_warning  
+2026-11-05 23:54:32  [TrustRisk][ego=0] L1 state=WARNING mode=warning_only action=keep+cruise reason=risk_field_nominal_warning  
+2026-11-05 23:54:33  [TrustRisk][ego=0] L1 state=WARNING mode=warning_only action=keep+cruise reason=risk_field_nominal_warning  
+2026-11-05 23:54:34  [TrustRisk][ego=0] L1 state=WARNING mode=warning_only action=keep+cruise reason=risk_field_nominal_warning  
+2026-11-05 23:54:36  [TrustRisk][perception] step=1200 detections=2 classes={0: 1, 1: 1, 3: 0}  
+2026-11-05 23:54:39  [TrustRisk][ego=0] L1 state=WARNING mode=warning_only action=keep+cruise reason=risk_field_nominal_warning  
+2026-11-05 23:54:40  [TrustRisk][ego=0] L1 state=WARNING mode=warning_only action=keep+cruise reason=risk_field_nominal_warning  
+2026-11-05 23:54:41  [TrustRisk][ego=0] L1 state=WARNING mode=warning_only action=keep+cruise reason=risk_field_nominal_warning  
+2026-11-05 23:54:43  [TrustRisk][ego=0] L1 state=WARNING mode=warning_only action=keep+cruise reason=risk_field_nominal_warning  
+2026-11-05 23:54:44  [TrustRisk][ego=0] L1 state=WARNING mode=warning_only action=keep+cruise reason=risk_field_nominal_warning  
+2026-11-05 23:54:45  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:54:46  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:54:47  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:54:49  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:54:51  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:54:52  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:54:53  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:54:54  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:54:55  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:54:56  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:54:58  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:54:59  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:00  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:01  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:03  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:04  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:05  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:06  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:07  [TrustRisk][perception] step=1300 detections=2 classes={0: 1, 1: 1, 3: 0}  
+2026-11-05 23:55:07  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:09  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:10  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:11  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:12  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:13  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:15  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:16  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:17  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:18  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:20  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:21  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-05 23:55:22  destroy ego type 3 0  
+2026-11-05 23:55:22  flag1:2026-11-05 23:55:22   2026-11-05 23:55:22  True  
+2026-11-05 23:55:22  flag2:2026-11-05 23:55:22   2026-11-05 23:55:22  False  
+2026-11-05 23:55:22  [1m> Stopping the route[0m  
+2026-11-05 23:55:22  
+[1m========= Results of RouteScenario_0 (repetition 0) ------ [92mSUCCESS[0m [1m=========[0m
+
+╒═════════════════════════════════╤═════════════════════╕
+│ Start Time                      │ 2026-11-05 23:48:15 │
+├─────────────────────────────────┼─────────────────────┤
+│ End Time                        │ 2026-11-05 23:55:22 │
+├─────────────────────────────────┼─────────────────────┤
+│ Duration (System Time)          │ 427.17s             │
+├─────────────────────────────────┼─────────────────────┤
+│ Duration (Game Time)            │ 67.55s              │
+├─────────────────────────────────┼─────────────────────┤
+│ Ratio (System Time / Game Time) │ 0.158               │
+╘═════════════════════════════════╧═════════════════════╛
+
+╒═══════════════════════╤═════════╤═════════╕
+│ Criterion             │ Result  │ Value   │
+├───────────────────────┼─────────┼─────────┤
+│ RouteCompletionTest   │ [92mSUCCESS[0m │ 100 %   │
+├───────────────────────┼─────────┼─────────┤
+│ OutsideRouteLanesTest │ [92mSUCCESS[0m │ 0 %     │
+├───────────────────────┼─────────┼─────────┤
+│ CollisionTest         │ [92mSUCCESS[0m │ 0 times │
+├───────────────────────┼─────────┼─────────┤
+│ RunningRedLightTest   │ [92mSUCCESS[0m │ 0 times │
+├───────────────────────┼─────────┼─────────┤
+│ RunningStopTest       │ [92mSUCCESS[0m │ 0 times │
+├───────────────────────┼─────────┼─────────┤
+│ InRouteTest           │ [92mSUCCESS[0m │         │
+├───────────────────────┼─────────┼─────────┤
+│ AgentBlockedTest      │ [92mSUCCESS[0m │         │
+├───────────────────────┼─────────┼─────────┤
+│ Timeout               │ [92mSUCCESS[0m │         │
+╘═══════════════════════╧═════════╧═════════╛
+  
+2026-11-05 23:55:22  [1m> Registering the route statistics[0m  
+2026-11-05 23:55:22  [1m> Registering the global statistics[0m  

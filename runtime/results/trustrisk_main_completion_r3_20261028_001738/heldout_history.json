@@ -1,0 +1,14 @@
+{
+  "candidate_id": "GHO_LAYOUT_01",
+  "conflict_xy": [
+    189.02834992612114,
+    -162.26421497683822
+  ],
+  "executed_case_files_checked": 2569,
+  "near_executed_layouts": [],
+  "unlocated_executed_cases": [],
+  "errors": [],
+  "eligible_for_reserved_probe": true,
+  "scope": "Project results directory only; histories outside this tree are not certified unseen",
+  "new_geometry_inserted_into_formal_50": false
+}

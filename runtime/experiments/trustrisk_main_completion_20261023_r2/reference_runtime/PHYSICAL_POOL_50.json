@@ -1,0 +1,2768 @@
+{
+  "status": "PHYSICAL_POOL_50_COMPLETE_FORMAL_QUALIFICATION_PENDING",
+  "source_archive_sha256": "c70471872433532c5154970e4d49d7610330b72530570a5513aee98b048cb0cf",
+  "source_state_sha256": "1b6ac0c752493494331892354c9f6c6d07012d33d256b5258a847a0e65842eb2",
+  "retained_records_unchanged": 328,
+  "new_raw_reports_recomputed": 6,
+  "new_raw_files_checked": 33,
+  "previous_raw_reports_reused": 294,
+  "selected_pair_runs": 300,
+  "clean_privileged_references": 150,
+  "record_file_hash_links_checked": 8800,
+  "errors": [],
+  "G0_G1": "NOT_APPROVED",
+  "formal_main_runs": 0,
+  "formal_recovery_runs": 0,
+  "candidates": [
+    {
+      "candidate_id": "GHO_Q09",
+      "family": "GHO",
+      "case_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+      "operative_identity": "f20bfc6152525845e90fed70bb2d9574e8e61514d39c2a6f03fde76f492ed14d",
+      "geometry_identity": "021303bf18cdece2f8a10cee9178d03c7562bd3393f6d6339429e7d9aefbd394",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q09_r0_coast",
+          "reference_key": "GHO_Q09_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q09_r1_coast",
+          "reference_key": "GHO_Q09_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q09_r2_coast",
+          "reference_key": "GHO_Q09_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 1.6614427059449048,
+        "nearest_frame": 107703700,
+        "nearest_elapsed": 24.45000036433339,
+        "ego_speed_at_release_mps": 3.3999811145850654,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.6651566474426964,
+        "nearest_frame": 107704716,
+        "nearest_elapsed": 25.700000382959843,
+        "ego_speed_at_release_mps": 3.3999811145850654,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q10",
+      "family": "GHO",
+      "case_sha256": "5f805139e0041ac634db5297cbf31cdcb93d62228440343ca0792ac18e5cee63",
+      "operative_identity": "ea4fb02525d8d8e6c0aa45eb81d7d745af77e61256712f72838b026f42e9e9c2",
+      "geometry_identity": "021303bf18cdece2f8a10cee9178d03c7562bd3393f6d6339429e7d9aefbd394",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q10_r0_coast",
+          "reference_key": "GHO_Q10_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q10_r1_coast",
+          "reference_key": "GHO_Q10_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q10_r2_coast",
+          "reference_key": "GHO_Q10_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 4.7037521322958185,
+        "nearest_frame": 107712109,
+        "nearest_elapsed": 24.100000359117985,
+        "ego_speed_at_release_mps": 3.399932075293063,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 4.7037521322958185,
+        "nearest_frame": 107713100,
+        "nearest_elapsed": 24.100000359117985,
+        "ego_speed_at_release_mps": 3.399932075293063,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q12",
+      "family": "GHO",
+      "case_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+      "operative_identity": "9d1521020acd0bdf55c24cae9ffd8881cfb2d175a6e084dc04fd9749acc23372",
+      "geometry_identity": "021303bf18cdece2f8a10cee9178d03c7562bd3393f6d6339429e7d9aefbd394",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q12_r0_coast",
+          "reference_key": "GHO_Q12_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q12_r1_coast",
+          "reference_key": "GHO_Q12_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q12_r2_coast",
+          "reference_key": "GHO_Q12_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 6.256637288380045,
+        "nearest_frame": 115472309,
+        "nearest_elapsed": 23.95000035688281,
+        "ego_speed_at_release_mps": 3.399848943292155,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 6.256637288380045,
+        "nearest_frame": 115473302,
+        "nearest_elapsed": 23.95000035688281,
+        "ego_speed_at_release_mps": 3.399848943292155,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q02",
+      "family": "GHO",
+      "case_sha256": "f0a38e7aa33ee0bc658a538f8a2789a4781fc1b8bdb9792bfa85c2dfafdd5e35",
+      "operative_identity": "ca430076cf4bb696abd8e4d18aa62792858a14f32b8ae0cdaacac7deb6d5ebbc",
+      "geometry_identity": "021303bf18cdece2f8a10cee9178d03c7562bd3393f6d6339429e7d9aefbd394",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q02_r0_coast",
+          "reference_key": "GHO_Q02_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q02_r1_coast",
+          "reference_key": "GHO_Q02_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q02_r2_coast",
+          "reference_key": "GHO_Q02_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107649912,
+        "nearest_elapsed": 25.80000038444996,
+        "ego_speed_at_release_mps": 3.4000003262940206,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.67908102648502,
+        "nearest_frame": 107650925,
+        "nearest_elapsed": 46.20000068843365,
+        "ego_speed_at_release_mps": 1.9072672177004412e-07,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q03",
+      "family": "GHO",
+      "case_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+      "operative_identity": "abf0f3c762a6d2b2a0751bd847463a1b3ecb43ca75a1d0c790b64f6e59fdcffb",
+      "geometry_identity": "021303bf18cdece2f8a10cee9178d03c7562bd3393f6d6339429e7d9aefbd394",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q03_r0_coast",
+          "reference_key": "GHO_Q03_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q03_r1_coast",
+          "reference_key": "GHO_Q03_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q03_r2_coast",
+          "reference_key": "GHO_Q03_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107657736,
+        "nearest_elapsed": 25.50000037997961,
+        "ego_speed_at_release_mps": 3.3999961969998416,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.67908102648502,
+        "nearest_frame": 107658758,
+        "nearest_elapsed": 46.20000068843365,
+        "ego_speed_at_release_mps": 1.9072672177004412e-07,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q05",
+      "family": "GHO",
+      "case_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+      "operative_identity": "46c18ec64e5d13ca898aade6e800a233772eabcf174f26007bef3cd92ac075f4",
+      "geometry_identity": "021303bf18cdece2f8a10cee9178d03c7562bd3393f6d6339429e7d9aefbd394",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q05_r0_coast",
+          "reference_key": "GHO_Q05_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q05_r1_coast",
+          "reference_key": "GHO_Q05_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q05_r2_coast",
+          "reference_key": "GHO_Q05_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107673142,
+        "nearest_elapsed": 24.75000036880374,
+        "ego_speed_at_release_mps": 3.400001250272705,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.689406009450182,
+        "nearest_frame": 107673816,
+        "nearest_elapsed": 29.050000432878733,
+        "ego_speed_at_release_mps": 3.400001250272705,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q06",
+      "family": "GHO",
+      "case_sha256": "21ba336ebf697c4767d5fefcdad50f7cbbeefb915c26a63f06ee91939b07c4c5",
+      "operative_identity": "cea817d93f122065ec95b6cdd0c325275ab66a82732f86caf544cda4ded28560",
+      "geometry_identity": "021303bf18cdece2f8a10cee9178d03c7562bd3393f6d6339429e7d9aefbd394",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q06_r0_coast",
+          "reference_key": "GHO_Q06_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q06_r1_coast",
+          "reference_key": "GHO_Q06_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q06_r2_coast",
+          "reference_key": "GHO_Q06_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107680674,
+        "nearest_elapsed": 24.650000367313623,
+        "ego_speed_at_release_mps": 3.3999999540028103,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.6880242564797237,
+        "nearest_frame": 107681343,
+        "nearest_elapsed": 28.750000428408384,
+        "ego_speed_at_release_mps": 3.3999999540028103,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q07",
+      "family": "GHO",
+      "case_sha256": "0ce8fbf30e007a69b08c5cf24b3f593a9c29161225a89d65978439ecc3f82500",
+      "operative_identity": "34d10c614b2a37060304d0478c58eef125045d95d3d148b2e6316d31352c2832",
+      "geometry_identity": "021303bf18cdece2f8a10cee9178d03c7562bd3393f6d6339429e7d9aefbd394",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q07_r0_coast",
+          "reference_key": "GHO_Q07_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q07_r1_coast",
+          "reference_key": "GHO_Q07_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q07_r2_coast",
+          "reference_key": "GHO_Q07_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107688638,
+        "nearest_elapsed": 24.650000367313623,
+        "ego_speed_at_release_mps": 3.3999939859991892,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.6897521302525864,
+        "nearest_frame": 107689299,
+        "nearest_elapsed": 28.35000042244792,
+        "ego_speed_at_release_mps": 3.3999939859991892,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q08",
+      "family": "GHO",
+      "case_sha256": "796034709f5358b05d78e4ff40b231125382290d0568b03c49988edac20c020a",
+      "operative_identity": "b5cc5ac57916e49f2347f4423f95a76aff4b633892faba2d87f8c6c063a4edca",
+      "geometry_identity": "021303bf18cdece2f8a10cee9178d03c7562bd3393f6d6339429e7d9aefbd394",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q08_r0_coast",
+          "reference_key": "GHO_Q08_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q08_r1_coast",
+          "reference_key": "GHO_Q08_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q08_r2_coast",
+          "reference_key": "GHO_Q08_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107696167,
+        "nearest_elapsed": 24.650000367313623,
+        "ego_speed_at_release_mps": 3.399990848861261,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.6716562039467515,
+        "nearest_frame": 107696809,
+        "nearest_elapsed": 27.450000409036875,
+        "ego_speed_at_release_mps": 3.399990848861261,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "GHO_Q11",
+      "family": "GHO",
+      "case_sha256": "5d0023b7c7b94684d65a77c75f7bf6f636183a15efb88bf50a5e17433e8ab0ae",
+      "operative_identity": "b32299e121448a61a8488bdefd2c62b6c3e73148db9f890006baa28b7f2ef3ef",
+      "geometry_identity": "021303bf18cdece2f8a10cee9178d03c7562bd3393f6d6339429e7d9aefbd394",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q11_r0_coast",
+          "reference_key": "GHO_Q11_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q11_r1_coast",
+          "reference_key": "GHO_Q11_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "GHO_Q11_r2_coast",
+          "reference_key": "GHO_Q11_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115465838,
+        "nearest_elapsed": 24.650000367313623,
+        "ego_speed_at_release_mps": 3.3999968451618283,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.6772322411781015,
+        "nearest_frame": 115466496,
+        "nearest_elapsed": 28.05000041797757,
+        "ego_speed_at_release_mps": 3.3999968451618283,
+        "target_max_speed_mps": 1.4000972509622363,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q01",
+      "family": "ULT",
+      "case_sha256": "ab51d8227f43d7291ec6df9edd7f794e3ec071899d77bcc9231a72000b7709c7",
+      "operative_identity": "e8d62b58afe6b8876ef64e19d6c27689f1bd0a9fd2732ff010145fcebaa567ce",
+      "geometry_identity": "34c3bdd24f02ff6eccc56b6349773bf38f1c86b6f3bef867a4c76b4ab4f83e75",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q01_r0_coast",
+          "reference_key": "ULT_Q01_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q01_r1_coast",
+          "reference_key": "ULT_Q01_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q01_r2_coast",
+          "reference_key": "ULT_Q01_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 4.407508127640492,
+        "nearest_frame": 107643857,
+        "nearest_elapsed": 13.15000019595027,
+        "ego_speed_at_release_mps": 4.894095176067419,
+        "target_max_speed_mps": 7.950708333785111,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 4.407508127640492,
+        "nearest_frame": 107644720,
+        "nearest_elapsed": 13.15000019595027,
+        "ego_speed_at_release_mps": 4.894095176067419,
+        "target_max_speed_mps": 7.950708333785111,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q02",
+      "family": "ULT",
+      "case_sha256": "abec5c1533b6d9ccf01624582bf6fb18144ef5c47d16e9d117c3bbaefbcfc5f2",
+      "operative_identity": "7ff2edb36e72649497089e2d45e0c06a61eb5e327d9d8bb9049f133c5a5f0b59",
+      "geometry_identity": "34c3bdd24f02ff6eccc56b6349773bf38f1c86b6f3bef867a4c76b4ab4f83e75",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q02_r0_coast",
+          "reference_key": "ULT_Q02_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q02_r1_coast",
+          "reference_key": "ULT_Q02_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q02_r2_coast",
+          "reference_key": "ULT_Q02_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 4.071957500856162,
+        "nearest_frame": 107651709,
+        "nearest_elapsed": 13.500000201165676,
+        "ego_speed_at_release_mps": 4.918731965961613,
+        "target_max_speed_mps": 7.950694481600246,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 4.071957500856162,
+        "nearest_frame": 107652574,
+        "nearest_elapsed": 13.500000201165676,
+        "ego_speed_at_release_mps": 4.918731965961613,
+        "target_max_speed_mps": 7.950694481600246,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q03",
+      "family": "ULT",
+      "case_sha256": "cb5d62313ee9bd9f2a72e463ee9dac6d518ad5c8d4d2acd6c42e80336e57d67e",
+      "operative_identity": "9c08c07daee3397e49aeb612c3e7625fa20594c8511f17d8c3856fd324070788",
+      "geometry_identity": "34c3bdd24f02ff6eccc56b6349773bf38f1c86b6f3bef867a4c76b4ab4f83e75",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q03_r0_coast",
+          "reference_key": "ULT_Q03_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q03_r1_coast",
+          "reference_key": "ULT_Q03_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q03_r2_coast",
+          "reference_key": "ULT_Q03_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.121793858867285,
+        "nearest_frame": 107659557,
+        "nearest_elapsed": 14.200000211596489,
+        "ego_speed_at_release_mps": 4.953680803273414,
+        "target_max_speed_mps": 7.953184994987878,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.121793858867285,
+        "nearest_frame": 107660428,
+        "nearest_elapsed": 14.200000211596489,
+        "ego_speed_at_release_mps": 4.953680803273414,
+        "target_max_speed_mps": 7.953184994987878,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q07",
+      "family": "ULT",
+      "case_sha256": "9fc05a8b35d51d6b9b0e9e3ee85094f7d20ab4b05e4c8fd652a5bff4930ad924",
+      "operative_identity": "c7532666e93c2fa0aeeff4772417b10e9c08879cf200d29b5eca6b4c8930257e",
+      "geometry_identity": "34c3bdd24f02ff6eccc56b6349773bf38f1c86b6f3bef867a4c76b4ab4f83e75",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q07_r0_coast",
+          "reference_key": "ULT_Q07_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q07_r1_coast",
+          "reference_key": "ULT_Q07_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q07_r2_coast",
+          "reference_key": "ULT_Q07_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107690133,
+        "nearest_elapsed": 15.900000236928463,
+        "ego_speed_at_release_mps": 4.99062233906807,
+        "target_max_speed_mps": 7.647501248846521,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 1.8346538757436028,
+        "nearest_frame": 107690556,
+        "nearest_elapsed": 16.50000024586916,
+        "ego_speed_at_release_mps": 4.99062233906807,
+        "target_max_speed_mps": 7.950656810623251,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q08",
+      "family": "ULT",
+      "case_sha256": "a3c68e5a23cd4b6716533e4d3bb58fc72ecf0227847ee5e4783496d5d004e5dd",
+      "operative_identity": "c4fa2e816cb69b48f94b90141e328155e719020dfcbb1ef1f5e67bd754d5176e",
+      "geometry_identity": "34c3bdd24f02ff6eccc56b6349773bf38f1c86b6f3bef867a4c76b4ab4f83e75",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q08_r0_coast",
+          "reference_key": "ULT_Q08_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q08_r1_coast",
+          "reference_key": "ULT_Q08_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q08_r2_coast",
+          "reference_key": "ULT_Q08_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107697646,
+        "nearest_elapsed": 16.050000239163637,
+        "ego_speed_at_release_mps": 4.991912616238832,
+        "target_max_speed_mps": 7.617156370655262,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 1.8346161476135852,
+        "nearest_frame": 107698076,
+        "nearest_elapsed": 16.75000024959445,
+        "ego_speed_at_release_mps": 4.991912616238832,
+        "target_max_speed_mps": 7.950628219002647,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q11",
+      "family": "ULT",
+      "case_sha256": "2627b6a99ee20ba5714222f805a9fdec717ff13be6ea766e5753b7103b481e9b",
+      "operative_identity": "2ba35991bbc0e4c335857236db9065e02d5ee43384f38e7f05ba30e29d2002c3",
+      "geometry_identity": "34c3bdd24f02ff6eccc56b6349773bf38f1c86b6f3bef867a4c76b4ab4f83e75",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q11_r0_coast",
+          "reference_key": "ULT_Q11_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q11_r1_coast",
+          "reference_key": "ULT_Q11_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q11_r2_coast",
+          "reference_key": "ULT_Q11_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115467327,
+        "nearest_elapsed": 15.800000235438347,
+        "ego_speed_at_release_mps": 4.988116973852696,
+        "target_max_speed_mps": 7.714214851618598,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 1.8346521868258197,
+        "nearest_frame": 115467743,
+        "nearest_elapsed": 16.100000239908695,
+        "ego_speed_at_release_mps": 4.988116973852696,
+        "target_max_speed_mps": 7.950674461405803,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q12",
+      "family": "ULT",
+      "case_sha256": "28a57d93bfde31383c0dec24436f9ae76724db1eb53fc7555bc59bdf6011d993",
+      "operative_identity": "40c49d0854c5f53fe3cc09ac0fb71ac427af542b6be7b041834377e24dfcdb75",
+      "geometry_identity": "34c3bdd24f02ff6eccc56b6349773bf38f1c86b6f3bef867a4c76b4ab4f83e75",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q12_r0_coast",
+          "reference_key": "ULT_Q12_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q12_r1_coast",
+          "reference_key": "ULT_Q12_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q12_r2_coast",
+          "reference_key": "ULT_Q12_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115474130,
+        "nearest_elapsed": 15.800000235438347,
+        "ego_speed_at_release_mps": 4.989443153189934,
+        "target_max_speed_mps": 7.685155838977869,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 1.8346814710853947,
+        "nearest_frame": 115474547,
+        "nearest_elapsed": 16.300000242888927,
+        "ego_speed_at_release_mps": 4.989443153189934,
+        "target_max_speed_mps": 7.953197883297661,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q13",
+      "family": "ULT",
+      "case_sha256": "e14c57d8335b50f89c0fd3297bb4d8cc2e1fae6e855a515ff97dad620d46df2b",
+      "operative_identity": "3a5393451d53074a292b3f1c95817d9aac6680951e39b8a6462a8bca6a2ea0c1",
+      "geometry_identity": "34c3bdd24f02ff6eccc56b6349773bf38f1c86b6f3bef867a4c76b4ab4f83e75",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q13_r0_coast",
+          "reference_key": "ULT_Q13_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q13_r1_coast",
+          "reference_key": "ULT_Q13_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q13_r2_coast",
+          "reference_key": "ULT_Q13_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115478940,
+        "nearest_elapsed": 15.800000235438347,
+        "ego_speed_at_release_mps": 4.989750725566451,
+        "target_max_speed_mps": 7.659989117101172,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 1.834642184122745,
+        "nearest_frame": 115479362,
+        "nearest_elapsed": 16.350000243633986,
+        "ego_speed_at_release_mps": 4.989750725566451,
+        "target_max_speed_mps": 7.9506911466589365,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q14",
+      "family": "ULT",
+      "case_sha256": "2641cce872c5c3f323d3c4f648609731e754ff7f791359344b15fd3fc98690db",
+      "operative_identity": "94b8d2f96e05597df91c1befe4828811904d561835c9e1bbfc55e1bf8abe0236",
+      "geometry_identity": "34c3bdd24f02ff6eccc56b6349773bf38f1c86b6f3bef867a4c76b4ab4f83e75",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q14_r0_coast",
+          "reference_key": "ULT_Q14_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q14_r1_coast",
+          "reference_key": "ULT_Q14_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q14_r2_coast",
+          "reference_key": "ULT_Q14_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115482851,
+        "nearest_elapsed": 15.950000237673521,
+        "ego_speed_at_release_mps": 4.991161588066026,
+        "target_max_speed_mps": 7.626073386002883,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 1.8346214670933614,
+        "nearest_frame": 115483276,
+        "nearest_elapsed": 16.600000247359276,
+        "ego_speed_at_release_mps": 4.991161588066026,
+        "target_max_speed_mps": 7.950641565560708,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "ULT_Q16",
+      "family": "ULT",
+      "case_sha256": "93e1417537208a2537d5fae59280ec0197e4c2aacfc6ffe61796124937d69700",
+      "operative_identity": "8cd82821cbf890189e7030eee3bc4893ceb6aeb3d9eb47900d1ae4c78bae789d",
+      "geometry_identity": "34c3bdd24f02ff6eccc56b6349773bf38f1c86b6f3bef867a4c76b4ab4f83e75",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q16_r0_coast",
+          "reference_key": "ULT_Q16_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q16_r1_coast",
+          "reference_key": "ULT_Q16_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "ULT_Q16_r2_coast",
+          "reference_key": "ULT_Q16_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115947146,
+        "nearest_elapsed": 15.800000235438347,
+        "ego_speed_at_release_mps": 4.988799310292525,
+        "target_max_speed_mps": 7.703493080526859,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 1.8346127233008567,
+        "nearest_frame": 115947569,
+        "nearest_elapsed": 16.20000024139881,
+        "ego_speed_at_release_mps": 4.988799310292525,
+        "target_max_speed_mps": 7.950597703692518,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q07",
+      "family": "IVI",
+      "case_sha256": "791f6be38791783143817589a9e75588896fdd68f73b9ee082e80b0bc78c5dc8",
+      "operative_identity": "91b4b92205538d2764e72649ed5294b65d28f3fe48703acab982af898f1e97ff",
+      "geometry_identity": "482c6659790b92e16f93b488d6ae4ca092764a934ad6199b8dad2bb79b377717",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q07_r0_coast",
+          "reference_key": "IVI_Q07_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q07_r1_coast",
+          "reference_key": "IVI_Q07_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q07_r2_coast",
+          "reference_key": "IVI_Q07_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 1.3326700277312022,
+        "nearest_frame": 107691477,
+        "nearest_elapsed": 15.750000234693289,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 5.0000626738883,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 11.768023120913318,
+        "nearest_frame": 107692319,
+        "nearest_elapsed": 16.400000244379044,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 5.0000626738883,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q08",
+      "family": "IVI",
+      "case_sha256": "b8ff9c82aa9e014f2b3efe5f47e75e406c3e74f8dbf1a511d61663c8988202f2",
+      "operative_identity": "3d943a17601a64dfad6a92a3dcfd49a4151d6bf4b1f6b63886d9958fff8be49a",
+      "geometry_identity": "482c6659790b92e16f93b488d6ae4ca092764a934ad6199b8dad2bb79b377717",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q08_r0_coast",
+          "reference_key": "IVI_Q08_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q08_r1_coast",
+          "reference_key": "IVI_Q08_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q08_r2_coast",
+          "reference_key": "IVI_Q08_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 2.8603810043214493,
+        "nearest_frame": 107698998,
+        "nearest_elapsed": 15.850000236183405,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.99999556149129,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 11.768022919452465,
+        "nearest_frame": 107699857,
+        "nearest_elapsed": 16.850000251084566,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.99999556149129,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q09",
+      "family": "IVI",
+      "case_sha256": "c92c75fed5604656c3a0d0f4c38e48a4a76b309a16f80c4f0ba6375847da92d1",
+      "operative_identity": "e1dc72dafc57128ae51df049e2f0085ef93805dbb4e24ab5752c914ed35e94c0",
+      "geometry_identity": "482c6659790b92e16f93b488d6ae4ca092764a934ad6199b8dad2bb79b377717",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q09_r0_coast",
+          "reference_key": "IVI_Q09_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q09_r1_coast",
+          "reference_key": "IVI_Q09_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q09_r2_coast",
+          "reference_key": "IVI_Q09_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 4.570314717398591,
+        "nearest_frame": 107707417,
+        "nearest_elapsed": 16.00000023841858,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 5.000210806710482,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 11.76802239624836,
+        "nearest_frame": 107708291,
+        "nearest_elapsed": 17.50000026077032,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 5.000210806710482,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q01",
+      "family": "IVI",
+      "case_sha256": "8e35af9b1f1d28d5a8e19cd0f9dc6fd3a83c0c4b1fceeaf254756682aa918c58",
+      "operative_identity": "43ad981a45c7cd162b6783119de28c64b5120c5fe644a8233c2515f8ebfeb183",
+      "geometry_identity": "482c6659790b92e16f93b488d6ae4ca092764a934ad6199b8dad2bb79b377717",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q01_r0_coast",
+          "reference_key": "IVI_Q01_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q01_r1_coast",
+          "reference_key": "IVI_Q01_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q01_r2_coast",
+          "reference_key": "IVI_Q01_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107645615,
+        "nearest_elapsed": 14.800000220537186,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.999688574770118,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 11.767601458459954,
+        "nearest_frame": 107645985,
+        "nearest_elapsed": 13.950000207871199,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.999993627333589,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q02",
+      "family": "IVI",
+      "case_sha256": "a2aee121bc75b337efe659cc4bcbc0460761bc6fc5b3e17640b551121c488308",
+      "operative_identity": "a0c06329f80dbb52a070e6e1880c26a9c9707917adbb4a03a02d90d7e3dc7eaa",
+      "geometry_identity": "482c6659790b92e16f93b488d6ae4ca092764a934ad6199b8dad2bb79b377717",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q02_r0_coast",
+          "reference_key": "IVI_Q02_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q02_r1_coast",
+          "reference_key": "IVI_Q02_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q02_r2_coast",
+          "reference_key": "IVI_Q02_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.29365810142139914,
+        "nearest_frame": 107653465,
+        "nearest_elapsed": 14.750000219792128,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.9996118824240945,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 11.76794887652168,
+        "nearest_frame": 107653843,
+        "nearest_elapsed": 14.250000212341547,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.999996343908066,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q03",
+      "family": "IVI",
+      "case_sha256": "16c328d13bc5d5e9a8d06b955360fb2a04ad66c61c11f1a3bfa7734d3df03213",
+      "operative_identity": "3a0f83a7b8fb8280bbe60c777185052fdabcafad2c1dfaf75daab46656b42f5a",
+      "geometry_identity": "482c6659790b92e16f93b488d6ae4ca092764a934ad6199b8dad2bb79b377717",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q03_r0_coast",
+          "reference_key": "IVI_Q03_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q03_r1_coast",
+          "reference_key": "IVI_Q03_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q03_r2_coast",
+          "reference_key": "IVI_Q03_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107661305,
+        "nearest_elapsed": 14.800000220537186,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.99953933767469,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 11.768022228875394,
+        "nearest_frame": 107661694,
+        "nearest_elapsed": 14.95000022277236,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.999996888701412,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q04",
+      "family": "IVI",
+      "case_sha256": "34a4e4d5456429487d7605f012cce1fde58a64e46a1a7e4ff7805600a7a93a94",
+      "operative_identity": "7f9da0474b93caa29f9d072a4352cdc62bcb0a4f607d0ed934add0a5b671f961",
+      "geometry_identity": "482c6659790b92e16f93b488d6ae4ca092764a934ad6199b8dad2bb79b377717",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q04_r0_coast",
+          "reference_key": "IVI_Q04_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q04_r1_coast",
+          "reference_key": "IVI_Q04_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q04_r2_coast",
+          "reference_key": "IVI_Q04_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107668837,
+        "nearest_elapsed": 14.850000221282244,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.999478074727588,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 11.76802487939413,
+        "nearest_frame": 107669236,
+        "nearest_elapsed": 15.150000225752592,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.99999583758211,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q05",
+      "family": "IVI",
+      "case_sha256": "787db353471170b3ff2e101ca96c82d8a44c3e20b1879608918af1c196cec9c3",
+      "operative_identity": "85461f7a1ddabb5125d43fc6246415fd2fd8e5b2a58d9fcff6c1f9c7bbdc4d64",
+      "geometry_identity": "482c6659790b92e16f93b488d6ae4ca092764a934ad6199b8dad2bb79b377717",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q05_r0_coast",
+          "reference_key": "IVI_Q05_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q05_r1_coast",
+          "reference_key": "IVI_Q05_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q05_r2_coast",
+          "reference_key": "IVI_Q05_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107676405,
+        "nearest_elapsed": 15.150000225752592,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.999461639187778,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 11.76802308006088,
+        "nearest_frame": 107676808,
+        "nearest_elapsed": 15.600000232458115,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 5.000099952034477,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q11",
+      "family": "IVI",
+      "case_sha256": "30afd0e5402d76dc368341da39ef0999901eb20e9121172a39fe33d0f5c2b222",
+      "operative_identity": "5fa9c0e4031dd62262e7fcf6411fd4d26469353ed16145eb34d6341658ba67fa",
+      "geometry_identity": "482c6659790b92e16f93b488d6ae4ca092764a934ad6199b8dad2bb79b377717",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q11_r0_coast",
+          "reference_key": "IVI_Q11_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q11_r1_coast",
+          "reference_key": "IVI_Q11_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q11_r2_coast",
+          "reference_key": "IVI_Q11_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115468645,
+        "nearest_elapsed": 14.800000220537186,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.999656410703958,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 11.767836621171503,
+        "nearest_frame": 115469021,
+        "nearest_elapsed": 14.100000210106373,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.999993574743815,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "IVI_Q12",
+      "family": "IVI",
+      "case_sha256": "b7cae455e43598cbfb3bc85d37cba0260826305e9195ef156e1fc5fa6717d201",
+      "operative_identity": "b0b8c5a9c413f415685ee83a48235a67a914a3a6bcc2179d9710e202ce7d15e9",
+      "geometry_identity": "482c6659790b92e16f93b488d6ae4ca092764a934ad6199b8dad2bb79b377717",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q12_r0_coast",
+          "reference_key": "IVI_Q12_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q12_r1_coast",
+          "reference_key": "IVI_Q12_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "IVI_Q12_r2_coast",
+          "reference_key": "IVI_Q12_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.2936576112719667,
+        "nearest_frame": 115475446,
+        "nearest_elapsed": 14.750000219792128,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.999568895172475,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 11.7680185225213,
+        "nearest_frame": 115475829,
+        "nearest_elapsed": 14.400000214576721,
+        "ego_speed_at_release_mps": 1.6782525453038769e-06,
+        "target_max_speed_mps": 4.999995761101478,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q04",
+      "family": "CUT",
+      "case_sha256": "eb814c961e5cde11fd7436f1afcae92ac42d779fc579a278d0cefeafaae0a1c5",
+      "operative_identity": "748c48f41134053242248837530883d9f199d7256268d957ab8ea9e7ecd0808f",
+      "geometry_identity": "198526166bdca8cf373583e0106c50e9947d2aa420aecdb0c8c719e58bab054c",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q04_r0_coast",
+          "reference_key": "CUT_Q04_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q04_r1_coast",
+          "reference_key": "CUT_Q04_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q04_r2_coast",
+          "reference_key": "CUT_Q04_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 2.638119705616697,
+        "nearest_frame": 107670054,
+        "nearest_elapsed": 14.000000208616257,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 6.614826540795379,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 8.297257755741425,
+        "nearest_frame": 115460929,
+        "nearest_elapsed": 14.95000022277236,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 6.614826540795379,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q05",
+      "family": "CUT",
+      "case_sha256": "73b48054c56945178f6fa0c175927c61eb24d281cb0febcd14b862c366205da6",
+      "operative_identity": "4bc78e53cc001304dd8927d7989177f02713ce75f03e2ba1b6d5168e6d0ea487",
+      "geometry_identity": "198526166bdca8cf373583e0106c50e9947d2aa420aecdb0c8c719e58bab054c",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q05_r0_coast",
+          "reference_key": "CUT_Q05_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q05_r1_coast",
+          "reference_key": "CUT_Q05_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q05_r2_coast",
+          "reference_key": "CUT_Q05_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 8.27368389878555,
+        "nearest_frame": 107677611,
+        "nearest_elapsed": 13.500000201165676,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 7.126313783254733,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 8.919549971231504,
+        "nearest_frame": 115461631,
+        "nearest_elapsed": 13.800000205636024,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 7.126313783254733,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q06",
+      "family": "CUT",
+      "case_sha256": "ce407b7e5ef416fb4caefa559e44b5a06289112067cf3f994992ef3ed2fe63ed",
+      "operative_identity": "5788b85a4e1b122d5f5f72c7d74655e8c272fb8282d7a17818e646810df92115",
+      "geometry_identity": "198526166bdca8cf373583e0106c50e9947d2aa420aecdb0c8c719e58bab054c",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q06_r0_coast",
+          "reference_key": "CUT_Q06_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q06_r1_coast",
+          "reference_key": "CUT_Q06_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q06_r2_coast",
+          "reference_key": "CUT_Q06_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 9.877961728097373,
+        "nearest_frame": 107685315,
+        "nearest_elapsed": 0.0,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 7.599636079438253,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 9.877961728097373,
+        "nearest_frame": 115462057,
+        "nearest_elapsed": 0.0,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 7.599636079438253,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q01",
+      "family": "CUT",
+      "case_sha256": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+      "operative_identity": "57107a18d47ab91c7ab328a77041d2ba9d5af195d08d689f5b446f92ed1254b3",
+      "geometry_identity": "198526166bdca8cf373583e0106c50e9947d2aa420aecdb0c8c719e58bab054c",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q01_r0_coast",
+          "reference_key": "CUT_Q01_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q01_r1_coast",
+          "reference_key": "CUT_Q01_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q01_r2_coast",
+          "reference_key": "CUT_Q01_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107646685,
+        "nearest_elapsed": 8.00000011920929,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 4.500393762159773,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 1.7710550744746487,
+        "nearest_frame": 115458297,
+        "nearest_elapsed": 7.550000112503767,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 4.503866243144711,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q02",
+      "family": "CUT",
+      "case_sha256": "ec377607fa7174daf425d995aa326ec0dc628d4e9fbe9dd643369f677001d3c1",
+      "operative_identity": "98e120da0ec0c42072cd24d7bf3c7c5387d8eaa1a214b39313eea8e3c13d5bda",
+      "geometry_identity": "198526166bdca8cf373583e0106c50e9947d2aa420aecdb0c8c719e58bab054c",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q02_r0_coast",
+          "reference_key": "CUT_Q02_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q02_r1_coast",
+          "reference_key": "CUT_Q02_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q02_r2_coast",
+          "reference_key": "CUT_Q02_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107654556,
+        "nearest_elapsed": 8.50000012665987,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 4.999967890389645,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 4.5714010497184505,
+        "nearest_frame": 115459169,
+        "nearest_elapsed": 7.450000111013651,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 5.00111352014659,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q03",
+      "family": "CUT",
+      "case_sha256": "91a5010ee2c6bc67aff7775b0f561fc5fa1aeadc69558885c79f5b32762294df",
+      "operative_identity": "5d40e9f4c31bb2f4af3d892fd2feb73f059841d6556824130ca8105336785f2e",
+      "geometry_identity": "198526166bdca8cf373583e0106c50e9947d2aa420aecdb0c8c719e58bab054c",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q03_r0_coast",
+          "reference_key": "CUT_Q03_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q03_r1_coast",
+          "reference_key": "CUT_Q03_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q03_r2_coast",
+          "reference_key": "CUT_Q03_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107662429,
+        "nearest_elapsed": 10.000000149011612,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 5.673775853820969,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 8.015142115485128,
+        "nearest_frame": 115460202,
+        "nearest_elapsed": 17.75000026449561,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 5.673775853820969,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q11",
+      "family": "CUT",
+      "case_sha256": "718ad1feeddaedc4d95c3fbaad8ae3acc8b3cd817fd95cdab5dfe8c67d268fc5",
+      "operative_identity": "a127e0af9906f27e9f09183b608c5790fed6c2e2ef5fb926b652e5b99ed5294c",
+      "geometry_identity": "198526166bdca8cf373583e0106c50e9947d2aa420aecdb0c8c719e58bab054c",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q11_r0_coast",
+          "reference_key": "CUT_Q11_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q11_r1_coast",
+          "reference_key": "CUT_Q11_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q11_r2_coast",
+          "reference_key": "CUT_Q11_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115469727,
+        "nearest_elapsed": 8.00000011920929,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 4.607727757945439,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 2.7105310691281654,
+        "nearest_frame": 115469972,
+        "nearest_elapsed": 7.350000109523535,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 4.607727757945439,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q12",
+      "family": "CUT",
+      "case_sha256": "fb7deb7a93f5c170ecddae93b3b8971b883e1f2696fb6197ec79261ece33b14a",
+      "operative_identity": "2cd536cf2e8af50249a67755c085c7d2a6b68847166ec1eaad297e6c5986d614",
+      "geometry_identity": "198526166bdca8cf373583e0106c50e9947d2aa420aecdb0c8c719e58bab054c",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q12_r0_coast",
+          "reference_key": "CUT_Q12_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q12_r1_coast",
+          "reference_key": "CUT_Q12_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q12_r2_coast",
+          "reference_key": "CUT_Q12_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115476540,
+        "nearest_elapsed": 8.100000120699406,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 4.800138424197399,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.5435841357428965,
+        "nearest_frame": 115476782,
+        "nearest_elapsed": 7.350000109523535,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 4.802675617952187,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q13",
+      "family": "CUT",
+      "case_sha256": "7fa3f371fd109410b901dcdb88ab72d064a812dfb9da47769d6551aa82b48291",
+      "operative_identity": "de88c71101d5722d4caca9b6ec37f1f4a62ce5d1154095ed19068dbc19bf06a1",
+      "geometry_identity": "198526166bdca8cf373583e0106c50e9947d2aa420aecdb0c8c719e58bab054c",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q13_r0_coast",
+          "reference_key": "CUT_Q13_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q13_r1_coast",
+          "reference_key": "CUT_Q13_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q13_r2_coast",
+          "reference_key": "CUT_Q13_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115480150,
+        "nearest_elapsed": 9.100000135600567,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 5.3691654111052225,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 6.113504086193966,
+        "nearest_frame": 115480396,
+        "nearest_elapsed": 7.250000108033419,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 5.3691654111052225,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "CUT_Q14",
+      "family": "CUT",
+      "case_sha256": "632e7c54f2321f6acf4ee15500f248a4364d2ee651b99f8e0f0f2a01d4188dee",
+      "operative_identity": "5863d49d008cc9e6fc8774fd0106b5d19105096f006cba558d13f0613f2b0f52",
+      "geometry_identity": "198526166bdca8cf373583e0106c50e9947d2aa420aecdb0c8c719e58bab054c",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q14_r0_coast",
+          "reference_key": "CUT_Q14_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q14_r1_coast",
+          "reference_key": "CUT_Q14_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "CUT_Q14_r2_coast",
+          "reference_key": "CUT_Q14_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115484075,
+        "nearest_elapsed": 9.650000143796206,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 5.601464608504453,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 7.631571704326607,
+        "nearest_frame": 115484306,
+        "nearest_elapsed": 7.050000105053186,
+        "ego_speed_at_release_mps": 5.645601824907002e-06,
+        "target_max_speed_mps": 5.601464608504453,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q01",
+      "family": "RTV",
+      "case_sha256": "66645dd4765a30b0e4ec8731fd6d9ad3f460041716df9ff727f2f7a6110a3b15",
+      "operative_identity": "797877f2927abee7740f72227e6aff4968347c8c7407d169b59aaf0537438dc3",
+      "geometry_identity": "cee28867dad1556fe0b78cedf25cac9dca3bbc984bb2da6d05921fc25e806b9e",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q01_r0_coast",
+          "reference_key": "RTV_Q01_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q01_r1_coast",
+          "reference_key": "RTV_Q01_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q01_r2_coast",
+          "reference_key": "RTV_Q01_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.9152804827458076,
+        "nearest_frame": 107648159,
+        "nearest_elapsed": 11.900000177323818,
+        "ego_speed_at_release_mps": 4.944597411842829,
+        "target_max_speed_mps": 3.0101639622631873,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.1975026961745967,
+        "nearest_frame": 107648831,
+        "nearest_elapsed": 10.600000157952309,
+        "ego_speed_at_release_mps": 4.944597411842829,
+        "target_max_speed_mps": 3.0101639622631873,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q02",
+      "family": "RTV",
+      "case_sha256": "1564ae78440fd64eb3b1b54bf6ffbb0bf91dc5352a530bebcf754f3fe3cf8d22",
+      "operative_identity": "1c8447f89477b2ca544fc7f7a68506c9b89bb0fe9afb60b41e7194b5a275f9a5",
+      "geometry_identity": "cee28867dad1556fe0b78cedf25cac9dca3bbc984bb2da6d05921fc25e806b9e",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q02_r0_coast",
+          "reference_key": "RTV_Q02_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q02_r1_coast",
+          "reference_key": "RTV_Q02_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q02_r2_coast",
+          "reference_key": "RTV_Q02_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.47431519166034936,
+        "nearest_frame": 107655990,
+        "nearest_elapsed": 11.950000178068876,
+        "ego_speed_at_release_mps": 4.950786019605866,
+        "target_max_speed_mps": 3.0119408316845977,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.0643651130289538,
+        "nearest_frame": 107656658,
+        "nearest_elapsed": 10.600000157952309,
+        "ego_speed_at_release_mps": 4.950786019605866,
+        "target_max_speed_mps": 3.0119408316845977,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q13",
+      "family": "RTV",
+      "case_sha256": "934850e45fbecdac637cb26f548c681c7168cd26dbd303c6699b9349dc3246e1",
+      "operative_identity": "a35a811b89886b679646f0fa481d216986834423afcb5625ce06af47badf8c56",
+      "geometry_identity": "cee28867dad1556fe0b78cedf25cac9dca3bbc984bb2da6d05921fc25e806b9e",
+      "exact_geometry_matches_development": true,
+      "physical_label": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q13_r0_coast",
+          "reference_key": "RTV_Q13_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q13_r1_coast",
+          "reference_key": "RTV_Q13_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "NONCONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q13_r2_coast",
+          "reference_key": "RTV_Q13_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 1.7762400140505215,
+        "nearest_frame": 115481293,
+        "nearest_elapsed": 11.85000017657876,
+        "ego_speed_at_release_mps": 4.929792209024891,
+        "target_max_speed_mps": 3.0100667857659484,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 3.5700770805424007,
+        "nearest_frame": 115481968,
+        "nearest_elapsed": 10.55000015720725,
+        "ego_speed_at_release_mps": 4.929792209024891,
+        "target_max_speed_mps": 3.0100667857659484,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q04",
+      "family": "RTV",
+      "case_sha256": "2a969f024b2fa71b0ab190556bd5580374de2a12291769eea3a984b9fb453e76",
+      "operative_identity": "12a3550614ab6d84b23df894c184161bbb0959cae2276e7fb82e805319b1e2c3",
+      "geometry_identity": "cee28867dad1556fe0b78cedf25cac9dca3bbc984bb2da6d05921fc25e806b9e",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q04_r0_coast",
+          "reference_key": "RTV_Q04_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q04_r1_coast",
+          "reference_key": "RTV_Q04_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q04_r2_coast",
+          "reference_key": "RTV_Q04_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107671753,
+        "nearest_elapsed": 11.700000174343586,
+        "ego_speed_at_release_mps": 4.967474328530996,
+        "target_max_speed_mps": 1.9186531413957657,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 2.880404131815932,
+        "nearest_frame": 107672062,
+        "nearest_elapsed": 10.650000158697367,
+        "ego_speed_at_release_mps": 4.967474328530996,
+        "target_max_speed_mps": 3.0103314556004954,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q05",
+      "family": "RTV",
+      "case_sha256": "78121b8c974871d8e8951f87c7490876d744f18c6d9c7eab5d8329d21d372512",
+      "operative_identity": "93da3a78b0024015c2d471558d1443ec216c60d1dfd8e42eff3cc7164fb86e60",
+      "geometry_identity": "cee28867dad1556fe0b78cedf25cac9dca3bbc984bb2da6d05921fc25e806b9e",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q05_r0_coast",
+          "reference_key": "RTV_Q05_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q05_r1_coast",
+          "reference_key": "RTV_Q05_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q05_r2_coast",
+          "reference_key": "RTV_Q05_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107679285,
+        "nearest_elapsed": 11.60000017285347,
+        "ego_speed_at_release_mps": 4.971945462763819,
+        "target_max_speed_mps": 1.7678106533369506,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 2.877092029821677,
+        "nearest_frame": 107679594,
+        "nearest_elapsed": 10.750000160187483,
+        "ego_speed_at_release_mps": 4.971945462763819,
+        "target_max_speed_mps": 3.012240749251561,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q06",
+      "family": "RTV",
+      "case_sha256": "924039525d96c96612dffebe71ce823d419a120369932ef6a5e7bf523378f113",
+      "operative_identity": "6e269a6dade0ab0bee5bd48f04dae8900801af0c05f23ffbbb69c8ac8b743adc",
+      "geometry_identity": "cee28867dad1556fe0b78cedf25cac9dca3bbc984bb2da6d05921fc25e806b9e",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q06_r0_coast",
+          "reference_key": "RTV_Q06_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q06_r1_coast",
+          "reference_key": "RTV_Q06_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q06_r2_coast",
+          "reference_key": "RTV_Q06_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107687238,
+        "nearest_elapsed": 11.60000017285347,
+        "ego_speed_at_release_mps": 4.977854544016876,
+        "target_max_speed_mps": 1.4846554265396403,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 2.8794049879231114,
+        "nearest_frame": 107687549,
+        "nearest_elapsed": 10.700000159442425,
+        "ego_speed_at_release_mps": 4.977854544016876,
+        "target_max_speed_mps": 3.010193359706388,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q07",
+      "family": "RTV",
+      "case_sha256": "d4aec4eb32013f2272fc9cd4e65f2376073014e4bab1a22c5b8f7d1bb926e725",
+      "operative_identity": "5367735204970b9d7aab6c4f8c9872e2f6487289f86727fcc0d7fafb914726a3",
+      "geometry_identity": "cee28867dad1556fe0b78cedf25cac9dca3bbc984bb2da6d05921fc25e806b9e",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q07_r0_coast",
+          "reference_key": "RTV_Q07_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q07_r1_coast",
+          "reference_key": "RTV_Q07_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q07_r2_coast",
+          "reference_key": "RTV_Q07_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107694763,
+        "nearest_elapsed": 11.60000017285347,
+        "ego_speed_at_release_mps": 4.980324982465149,
+        "target_max_speed_mps": 1.39818020456984,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 2.87905504230571,
+        "nearest_frame": 107695070,
+        "nearest_elapsed": 10.700000159442425,
+        "ego_speed_at_release_mps": 4.980324982465149,
+        "target_max_speed_mps": 3.010304712677922,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q08",
+      "family": "RTV",
+      "case_sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+      "operative_identity": "6aaf9537d0ea04785aad5790190eea7261b939b4cc463d9c3a120ee3e2d0b954",
+      "geometry_identity": "cee28867dad1556fe0b78cedf25cac9dca3bbc984bb2da6d05921fc25e806b9e",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q08_r0_coast",
+          "reference_key": "RTV_Q08_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q08_r1_coast",
+          "reference_key": "RTV_Q08_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q08_r2_coast",
+          "reference_key": "RTV_Q08_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 107702286,
+        "nearest_elapsed": 11.60000017285347,
+        "ego_speed_at_release_mps": 4.982348405624942,
+        "target_max_speed_mps": 1.3080271942089907,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 2.8792269559818178,
+        "nearest_frame": 107702597,
+        "nearest_elapsed": 10.700000159442425,
+        "ego_speed_at_release_mps": 4.982348405624942,
+        "target_max_speed_mps": 3.010336953507572,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q11",
+      "family": "RTV",
+      "case_sha256": "4437fc8637d59c51f7d6e993c63e525eecbfd3f52ceb6bb28fbfeeb6c713fbc3",
+      "operative_identity": "e1b10075319aa747f8767830c4ecf6a6a6938aadc70c663addc8a9d6f521992d",
+      "geometry_identity": "cee28867dad1556fe0b78cedf25cac9dca3bbc984bb2da6d05921fc25e806b9e",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q11_r0_coast",
+          "reference_key": "RTV_Q11_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q11_r1_coast",
+          "reference_key": "RTV_Q11_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q11_r2_coast",
+          "reference_key": "RTV_Q11_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115470925,
+        "nearest_elapsed": 11.60000017285347,
+        "ego_speed_at_release_mps": 4.973557818050106,
+        "target_max_speed_mps": 1.70613245727903,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 2.881455508714975,
+        "nearest_frame": 115471236,
+        "nearest_elapsed": 10.750000160187483,
+        "ego_speed_at_release_mps": 4.973557818050106,
+        "target_max_speed_mps": 3.0123483819477435,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    },
+    {
+      "candidate_id": "RTV_Q12",
+      "family": "RTV",
+      "case_sha256": "87c3468707695a54ba1e757e44cd57ffd4ab61e6729363fcb8c07606c4da69f3",
+      "operative_identity": "9b1e4888a7c81be8f9d6c0959aa40ed4e83f797c609c67990f4adf169a0f2cc4",
+      "geometry_identity": "cee28867dad1556fe0b78cedf25cac9dca3bbc984bb2da6d05921fc25e806b9e",
+      "exact_geometry_matches_development": true,
+      "physical_label": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+      "three_pair_consistent": true,
+      "paired_evidence": [
+        {
+          "repeat": 0,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q12_r0_coast",
+          "reference_key": "RTV_Q12_r0_reference"
+        },
+        {
+          "repeat": 1,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q12_r1_coast",
+          "reference_key": "RTV_Q12_r1_reference"
+        },
+        {
+          "repeat": 2,
+          "classification": "CALLBACK_CONTACT_WITH_PRIVILEGED_REFERENCE",
+          "coast_key": "RTV_Q12_r2_coast",
+          "reference_key": "RTV_Q12_r2_reference"
+        }
+      ],
+      "first_coast_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 0.0,
+        "nearest_frame": 115477715,
+        "nearest_elapsed": 11.60000017285347,
+        "ego_speed_at_release_mps": 4.976505633836181,
+        "target_max_speed_mps": 1.5807285393148893,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "first_reference_geometry": {
+        "minimum_sampled_planar_body_clearance_m": 2.8799726210754755,
+        "nearest_frame": 115478029,
+        "nearest_elapsed": 10.700000159442425,
+        "ego_speed_at_release_mps": 4.976505633836181,
+        "target_max_speed_mps": 3.0106277782675654,
+        "scope": "First repeat only, sampled yaw-plane rectangles; not swept 3D mesh, available reaction time, or risk level."
+      },
+      "validated_risk": null,
+      "formal_qualified": false,
+      "pending": [
+        "actual input opportunity C0/C1",
+        "independent risk strata",
+        "legal target surface and priority",
+        "holdout-layout accounting",
+        "formal method/environment and evaluator freeze"
+      ]
+    }
+  ]
+}

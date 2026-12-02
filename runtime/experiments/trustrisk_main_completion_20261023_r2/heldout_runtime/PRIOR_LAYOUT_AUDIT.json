@@ -1,0 +1,187 @@
+{
+  "archive": "D:\\项目\\丰田\\4090\\高风险\\trustrisk_joint_qualification_20261020_223524.tar.gz",
+  "sha256": "3db18e7bb1e666b7926b88bd1347eaa7fe51029e4ddfd416ac4f86cdf8a6c05c",
+  "bytes": 96860,
+  "files": 33,
+  "manifest_entries": 32,
+  "gzip_crc_ok": true,
+  "errors": [],
+  "recomputed_paths": [
+    {
+      "candidate_id": "GHO_LAYOUT_01",
+      "family": "GHO",
+      "gap_m": 50.20243663193504,
+      "ego_approach_m": 40.0009965973565,
+      "ego_exit_m": 35.20369230671613,
+      "target_approach_m": 1.999999999999997,
+      "target_exit_m": 9.000000000000012,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "GHO_LAYOUT_02",
+      "family": "GHO",
+      "gap_m": 58.72105128061211,
+      "ego_approach_m": 39.803123930514424,
+      "ego_exit_m": 34.99999947997616,
+      "target_approach_m": 3.9999999999999942,
+      "target_exit_m": 7.5,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "GHO_LAYOUT_03",
+      "family": "GHO",
+      "gap_m": 106.39042096440954,
+      "ego_approach_m": 40.000001575451414,
+      "ego_exit_m": 34.986033652658314,
+      "target_approach_m": 3.9999999999999942,
+      "target_exit_m": 7.5,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "ULT_LAYOUT_01",
+      "family": "ULT",
+      "gap_m": 151.33685509870344,
+      "ego_approach_m": 46.572679978378346,
+      "ego_exit_m": 44.7356419787904,
+      "target_approach_m": 51.39816746776529,
+      "target_exit_m": 39.91482751651873,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "ULT_LAYOUT_02",
+      "family": "ULT",
+      "gap_m": 75.89922199492943,
+      "ego_approach_m": 45.62189001253072,
+      "ego_exit_m": 43.157898133846935,
+      "target_approach_m": 52.559371590198595,
+      "target_exit_m": 39.78221725728896,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "ULT_LAYOUT_03",
+      "family": "ULT",
+      "gap_m": 183.77360064813806,
+      "ego_approach_m": 50.328097383074635,
+      "ego_exit_m": 41.996963578424726,
+      "target_approach_m": 54.57008183032299,
+      "target_exit_m": 44.43210337352964,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "IVI_LAYOUT_01",
+      "family": "IVI",
+      "gap_m": 151.35895562455332,
+      "ego_approach_m": 53.21878644676087,
+      "ego_exit_m": 38.094208537523144,
+      "target_approach_m": 48.293045492380735,
+      "target_exit_m": 46.97854696815643,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "IVI_LAYOUT_02",
+      "family": "IVI",
+      "gap_m": 84.21857419474907,
+      "ego_approach_m": 44.20730212315981,
+      "ego_exit_m": 48.134286724327744,
+      "target_approach_m": 52.080407568136934,
+      "target_exit_m": 39.5812043284691,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "IVI_LAYOUT_03",
+      "family": "IVI",
+      "gap_m": 184.6074367857323,
+      "ego_approach_m": 52.808898015712494,
+      "ego_exit_m": 41.04301730650747,
+      "target_approach_m": 49.89614600178415,
+      "target_exit_m": 43.05665842705543,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "CUT_LAYOUT_01",
+      "family": "CUT",
+      "gap_m": 104.97604921969328,
+      "ego_approach_m": 54.00099726450936,
+      "ego_exit_m": 40.56108722420674,
+      "target_approach_m": 40.52902004087988,
+      "target_exit_m": 40.56108722420675,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "CUT_LAYOUT_02",
+      "family": "CUT",
+      "gap_m": 133.8704971804887,
+      "ego_approach_m": 53.95122694927715,
+      "ego_exit_m": 41.0000059586127,
+      "target_approach_m": 40.50385526617893,
+      "target_exit_m": 41.00000595861276,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "CUT_LAYOUT_03",
+      "family": "CUT",
+      "gap_m": 169.75446940689238,
+      "ego_approach_m": 54.00000229805804,
+      "ego_exit_m": 41.0000059586127,
+      "target_approach_m": 40.52902658215566,
+      "target_exit_m": 41.00000595861277,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "RTV_LAYOUT_01",
+      "family": "RTV",
+      "gap_m": 147.99605303402234,
+      "ego_approach_m": 47.46388771388274,
+      "ego_exit_m": 30.23843284099742,
+      "target_approach_m": 15.044598367766628,
+      "target_exit_m": 4.41107519331981,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "RTV_LAYOUT_02",
+      "family": "RTV",
+      "gap_m": 68.11714969109693,
+      "ego_approach_m": 51.22599283919135,
+      "ego_exit_m": 31.49599133661718,
+      "target_approach_m": 1.610015555924161,
+      "target_exit_m": 12.341814169848497,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    },
+    {
+      "candidate_id": "RTV_LAYOUT_03",
+      "family": "RTV",
+      "gap_m": 191.28730480596786,
+      "ego_approach_m": 52.65250603113298,
+      "ego_exit_m": 32.735979043285745,
+      "target_approach_m": 13.056945994761294,
+      "target_exit_m": 2.072208613241882,
+      "centre_surface_verified": true,
+      "physical_verified": false
+    }
+  ],
+  "selected_first_layouts": [
+    "GHO_LAYOUT_01",
+    "ULT_LAYOUT_01",
+    "IVI_LAYOUT_01",
+    "CUT_LAYOUT_01",
+    "RTV_LAYOUT_01"
+  ],
+  "selection_rule": "First published layout ID per family before physical or method outcomes; no automatic backup substitution",
+  "CARLA_runs": 0,
+  "GPU_runs": 0,
+  "formal_qualified": 0
+}

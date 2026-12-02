@@ -1,0 +1,16 @@
+{
+  "trials": [
+    {
+      "rank": 1,
+      "eligible": true,
+      "conflict_xy": [
+        189.02834992612114,
+        -162.26421497683822
+      ],
+      "near_count": 0
+    }
+  ],
+  "selected_rank": 1,
+  "dynamic_outcomes_used": false,
+  "backup_after_dynamic_failure": false
+}

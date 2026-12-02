@@ -1,0 +1,36 @@
+{
+  "reason": "Replay the actual collision counterexample before the remaining original declared cells",
+  "order": [
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ]
+  ],
+  "case_set_unchanged": true,
+  "tracking_bound": "max(.05m, maximum actual-corner tracking error over preceding2simulationseconds+.01m)",
+  "brake_source": "executed_steer_hold_v1"
+}

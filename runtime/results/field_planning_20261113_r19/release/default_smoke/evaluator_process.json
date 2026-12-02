@@ -1,0 +1,18 @@
+{
+  "command": [
+    "bash",
+    "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/release/default_smoke/eval_research.sh",
+    "0",
+    "41000",
+    "risk_field_GHO_Q09_C0_f1cd89af3a",
+    "0",
+    "codriving_local_8_10",
+    ""
+  ],
+  "cwd": "/home/wangzhaoqing/V2Xverse/runtime",
+  "result_root": "/home/wangzhaoqing/V2Xverse/runtime/results/results_driving_risk_field_GHO_Q09_C0_f1cd89af3a",
+  "python_unbuffered": true,
+  "status": "EXITED",
+  "returncode": 0,
+  "stdout_sha256": "54bed4d831c52d75715a1915a55842ee5794f452e7ba6bc11377263eecc37a83"
+}

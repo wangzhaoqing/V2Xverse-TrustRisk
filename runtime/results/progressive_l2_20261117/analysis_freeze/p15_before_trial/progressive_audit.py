@@ -1,0 +1,1753 @@
+"""Independent evidence joins for the opt-in continuous-contact planner.
+
+Old native safety metrics remain observations. Acceptance here reconstructs
+the declared two-second contact model from the executed run's hashed source,
+and joins that proposal to the actual navigation/controller/vehicle records.
+No simulator connection, state mutation, or simulation tick is performed.
+"""
+from collections import Counter
+import ast
+import hashlib
+import inspect
+import json
+import math
+from pathlib import Path
+import sys
+from types import ModuleType, SimpleNamespace
+
+import numpy as np
+
+
+CONTRACT = 'field_continuous_collision_v1'
+EXECUTION_CONTROLLER = 'L2_GEOMETRIC_ACCEL_V1'
+NOMINAL_EXECUTION_SOURCE = 'NAV_PP_V1_held_nominal_steer_v1'
+NATIVE_ADAPTER_CONTRACT_V1 = 'pinned_native_road_adapter_v1'
+NATIVE_ADAPTER_CONTRACT = 'pinned_native_road_adapter_v2'
+NATIVE_ROAD_SOURCE_SHA256 = '97bf5ce23e444591bfa1e30768328cb8e59c7cef9481c2b6619dc8a0f31f4957'
+ADAPTIVE_ROAD_WRAPPER_SHA256 = '2c36a3d683d51ef9d6b3e4a2d60cd0135f0f34cb6854ae397b360104f0a34a5b'
+LANE_FOOTPRINT_MAP_SHA256 = '75e6dce717f3334650f9729af180a75a284047af144a434178b3be9837fc4aaa'
+ROOT = Path(__file__).resolve().parents[2]
+LEGACY = '/media/ubuntu/D0DA6771DA6752B0/V2Xverse/'
+CHECKS = (
+    'progressive_records_valid', 'decision_frames', 'gate', 'staged_identity',
+    'native_dependency_identity', 'loads_observed', 'actual_agent_script',
+    'dual_input', 'rsu_clock', 'requested_delay', 'forecast_clock', 'controls',
+    'exact_fused_forecasts', 'selected_control_chain', 'handoff_control_chain', 'continuous_contact_rebuilt',
+    'brake_contact_rebuilt', 'backup_control_record', 'selected_road_checks', 'progressive_kinematics',
+    'field_emergency_brake', 'emergency_contact_rebuilt', 'tracking_envelope',
+    'tracking_samples_rebuilt', 'execution_control_rebuilt', 'immediate_brake_bound_rebuilt',
+    'prior_execution_tube', 'public_reference_provenance', 'overlap_free',
+    'road_horizon_rebuilt',
+    'junction_road_rebuilt',
+)
+
+
+def _require(value, detail):
+    if not value:
+        raise ValueError(detail)
+
+
+def _number(value):
+    _require(isinstance(value, (int, float)) and not isinstance(value, bool)
+             and math.isfinite(value), 'nonfinite or invalid scalar')
+    return float(value)
+
+
+def _digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _rows(folder, pattern):
+    files = list(folder.glob(pattern))
+    _require(len(files) == 1, 'expected exactly one ' + pattern)
+    with files[0].open(encoding='utf-8') as source:
+        return [json.loads(line) for line in source if line.strip()]
+
+
+def _indexed(rows, key='step'):
+    values = [row[key] for row in rows]
+    _require(all(isinstance(value, int) and not isinstance(value, bool) for value in values),
+             'invalid observation step')
+    _require(len(values) == len(set(values)), 'duplicate observation steps')
+    return dict(zip(values, rows))
+
+
+def _points(value, count=None):
+    points = np.asarray(value, dtype=float)
+    _require(points.ndim == 2 and points.shape[1] == 2 and len(points) >= 2
+             and np.isfinite(points).all(), 'invalid finite Nx2 path')
+    _require(count is None or len(points) == count, 'wrong trajectory horizon')
+    return points
+
+
+def _same(left, right, tolerance=1e-6):
+    a, b = np.asarray(left, dtype=float), np.asarray(right, dtype=float)
+    return bool(a.shape == b.shape and np.isfinite(a).all() and np.isfinite(b).all()
+                and np.allclose(a, b, rtol=0., atol=tolerance))
+
+
+def _proof_equal(recorded, rebuilt):
+    """All deterministic reconstructed proof fields must agree, not just ok."""
+    if isinstance(rebuilt, dict):
+        return isinstance(recorded, dict) and all(
+            key in recorded and _proof_equal(recorded[key], value)
+            for key, value in rebuilt.items())
+    if isinstance(rebuilt, list):
+        return isinstance(recorded, list) and len(recorded) == len(rebuilt) and all(
+            _proof_equal(a, b) for a, b in zip(recorded, rebuilt))
+    if isinstance(rebuilt, bool) or rebuilt is None or isinstance(rebuilt, str):
+        return type(recorded) is type(rebuilt) and recorded == rebuilt
+    try:
+        return abs(_number(recorded)-_number(rebuilt)) <= 1e-9 * max(1., abs(rebuilt))
+    except (TypeError, ValueError):
+        return False
+
+
+def _verified_module(path, expected, name):
+    # Execute the exact verified bytes rather than a potentially stale pyc.
+    source = path.read_bytes()
+    _require(hashlib.sha256(source).hexdigest() == expected, 'dynamic module changed: ' + str(path))
+    module = ModuleType(name)
+    module.__file__ = str(path)
+    exec(compile(source, str(path), 'exec'), module.__dict__)
+    return module
+
+
+def _load_contact(folder, identity):
+    geometry_path = ROOT/'simulation/leaderboard/team_code/trustrisk/physical_geometry.py'
+    geometry = _verified_module(geometry_path, identity['native_geometry_sha256'],
+                                'progressive_audited_native_geometry')
+    qualified = 'team_code.trustrisk.physical_geometry'
+    previous = sys.modules.get(qualified)
+    sys.modules[qualified] = geometry
+    try:
+        contact = _verified_module(folder/'l2_field/contact.py',
+            identity['sha256']['l2_field/contact.py'], 'progressive_audited_contact')
+    finally:
+        if previous is None:
+            sys.modules.pop(qualified, None)
+        else:
+            sys.modules[qualified] = previous
+    field = _verified_module(folder/'l2_field/field.py',
+        identity['sha256']['l2_field/field.py'], 'progressive_audited_field')
+    _require(contact.CONTRACT == CONTRACT, 'wrong contact implementation contract')
+    return contact.continuous_contact, field.OccupancyField
+
+
+def _candidate(record):
+    points = _points(record['xy'], 10)
+    geometry = _points(record['geometry'])
+    bounds = record['execution_bounds']
+    _require(isinstance(bounds, list) and len(bounds) == 2, 'missing slow/fast execution bounds')
+    return SimpleNamespace(waypoints=points, path=SimpleNamespace(points=geometry),
+                           execution_bounds=[_points(bound, 10) for bound in bounds])
+
+
+def _road(record, enforce=True):
+    bounds = record['execution_bounds_road']
+    _require(isinstance(bounds,list) and len(bounds)==2
+             and all(isinstance(road,dict) and type(road.get('ok')) is bool
+                     for road in [record['road'],record['nominal_road']]+bounds),
+             'incomplete geometry/nominal/slow/fast road observations')
+    return not enforce or all(road['ok'] for road in [record['road'],record['nominal_road']]+bounds)
+
+
+def _advisory(record):
+    value=record.get('backup_advisory',False)
+    _require(type(value) is bool, 'invalid backup advisory marker')
+    return value
+
+
+def _kinematics(record, brake=False):
+    proof = record['kinematic_proof']
+    _require(proof.get('ok') is True and proof.get('horizon_steps') == 10
+             and abs(_number(proof['horizon_s'])-2.) < 1e-6
+             and proof.get('endpoint_overrun') is False, 'invalid kinematic horizon')
+    lateral = _number(proof['maximum_lateral_acceleration_mps2'])
+    limit = _number(proof['lateral_limit_mps2'])
+    support = _number(proof['geometry_support_m'])
+    steering = _number(proof['maximum_steering_ratio'])
+    _require(lateral >= 0. and limit > 0. and lateral <= limit+1e-5
+             and support > 0. and steering >= 0., 'invalid physical feasibility record')
+    _require(type(proof['steering_physics_available']) is bool, 'invalid steering availability')
+    if proof['steering_physics_available']:
+        _require(steering <= 1.+1e-5, 'steering capacity exceeded')
+    if brake:
+        _require(proof.get('stop_complete_within_horizon') is True
+                 and 0. <= _number(proof['maximum_stop_time_s']) <= 2.+1e-6,
+                 'backup cannot stop within the forecast horizon')
+    return True
+
+
+def _stop_distance(speed,times,deceleration,latency):
+    """Independent closed-form stop; do not call the planner's rollout helper."""
+    _require(speed>=0. and deceleration>0. and latency>=0., 'invalid stopping parameters')
+    ramp=np.minimum(np.maximum(times-latency,0.),speed/deceleration)
+    return speed*np.minimum(times,latency)+speed*ramp-.5*deceleration*ramp*ramp
+
+
+def _rebuild_immediate_brake(row,record,raw_speed,native_parameters):
+    """Rebuild native geometry/nominal/fast and the separately widened slow.
+
+    The recorded original slow is independently checked as well. A proof bit
+    or even a newly self-consistent contact proof cannot authorize replacing
+    the native nominal/fast trajectories or changing steering geometry.
+    """
+    origin=record['kinematic_proof'];override=origin['slow_execution_override']
+    _require(origin.get('source')=='executed_steer_hold_v1'
+             and origin.get('native_method')=='manager._emergency_stop_candidate'
+             and origin.get('native_match_diagnostic_scope')=='before_explicit_immediate_slow_override'
+             and type(origin.get('native_diagnostic_ok')) is bool
+             and isinstance(origin.get('native_diagnostic_reason'),str),
+             'immediate slow is not an explicit override of the preserved native diagnostic')
+    _require(override.get('ok') is True, 'immediate braking lower boundary is unproven')
+    speed=max(0.,_number(raw_speed));dt=_number(row['dt']);times=np.arange(1,11)*dt
+    _require(abs(dt-.2)<1e-9, 'immediate braking has a different forecast clock')
+    curvature=_number(origin['curvature'])
+    distance=max(2.,raw_speed*10.*dt)
+    stations=np.linspace(distance/10.,distance,10)
+    if abs(curvature)<1e-6:
+        geometry=np.column_stack((np.zeros(10),stations))
+    else:
+        geometry=np.column_stack(((1.-np.cos(curvature*stations))/curvature,
+                                  np.sin(curvature*stations)/curvature))
+    # Native PathCandidate and TrajectoryCandidate explicitly store float32.
+    geometry=geometry.astype(np.float32).astype(float)
+    _require(_same(_points(record['geometry'],10),geometry,tolerance=0.),
+             'immediate-brake geometry differs from native actual held-steer geometry')
+    source=np.vstack(([0.,0.],geometry))
+    arc=np.r_[0.,np.cumsum(np.linalg.norm(np.diff(source,axis=0),axis=1))]
+    _require(np.min(np.diff(arc))>0., 'degenerate native braking geometry')
+    def along(progress,native_float32=False):
+        result=np.column_stack([np.interp(progress,arc,column) for column in source.T])
+        tangent=source[-1]-source[-2];tangent/=max(float(np.linalg.norm(tangent)),1e-6)
+        result+=np.maximum(0.,progress-arc[-1])[:,None]*tangent
+        return result.astype(np.float32).astype(float) if native_float32 else result
+    deceleration=_number(native_parameters['emergency_deceleration_mps2'])
+    latency=_number(native_parameters['response_latency_s'])
+    nominal=along(_stop_distance(speed,times,deceleration,latency),True)
+    original_slow=along(_stop_distance(speed,times,13.,.2))
+    fast=along(_stop_distance(speed,times,deceleration,0. if raw_speed<=0. else .3))
+    immediate_progress=_stop_distance(speed,times,13.,0.)
+    _require(speed/13.<=2.+1e-8 and np.max(immediate_progress)<=arc[-1]+1e-8,
+             'immediate stop exceeds native geometry or forecast support')
+    immediate=along(immediate_progress)
+    _require(_same(_points(record['xy'],10),nominal,tolerance=1e-7),
+             'native nominal braking trajectory changed during slow-bound replacement')
+    bounds=record['execution_bounds']
+    _require(isinstance(bounds,list) and len(bounds)==2
+             and _same(_points(bounds[1],10),fast,tolerance=1e-7),
+             'native fast braking boundary changed during slow-bound replacement')
+    _require(_same(_points(bounds[0],10),immediate,tolerance=1e-7),
+             'immediate braking boundary does not stop from t=0 at 13 m/s2')
+    expected=dict(ok=True,contract='immediate_full_braking_lower_bound_v1',
+        source='same_native_executed_steer_geometry',ego_speed_mps=speed,
+        target_speed_mps=0.,deceleration_mps2=13.,latency_s=0.,trajectory_dt=dt,
+        horizon_steps=10,horizon_s=float(times[-1]),stop_time_s=speed/13.,
+        geometry_support_m=float(arc[-1]),progress_m=immediate_progress.tolist(),
+        native_slow_xy=original_slow.tolist(),
+        maximum_change_from_native_slow_m=float(np.max(np.abs(original_slow-immediate))),
+        geometry_unchanged=True,nominal_unchanged=True,fast_unchanged=True,
+        native_metrics_unchanged=True,native_metrics_recomputed=False,
+        model_scope='immediate_13mps2_braking_lower_bound_not_a_dynamics_guarantee')
+    _require(_proof_equal(override,expected), 'independent immediate braking override proof differs')
+    return dict(step=row['step'],contract=expected['contract'],horizon_s=2.,
+                source=origin['source'],native_geometry_nominal_fast_rebuilt=True,
+                maximum_change_from_native_slow_m=expected['maximum_change_from_native_slow_m'])
+
+
+def _rebuild_nominal_handoff(row,item,nav,speed_record,actual,folder,identity):
+    """Bind a separate NAV execution model to real NAV control and raw inputs."""
+    handoff=row['handoff'];proof=handoff['nominal_execution'];origin=item['kinematic_proof']
+    _require('l2_field/handoff.py' in identity['sha256'] and 'agent.yaml' in identity['sha256'],
+             'nominal handoff model or actual native configuration is not pinned')
+    _require(handoff.get('execution_source')==NOMINAL_EXECUTION_SOURCE
+             and proof.get('execution_source')==NOMINAL_EXECUTION_SOURCE
+             and origin.get('execution_source')==NOMINAL_EXECUTION_SOURCE,
+             'unrecognised actual nominal execution source')
+    _require(row['final']=='keep+cruise' and row['native']==row['final']
+             and proof['native_selected_name']==row['final']
+             and item['path']=='nav_nominal_execution+cruise'
+             and type(item['native_admissible']) is bool,
+             'nominal execution model replaced or relabelled the native command')
+    _require(proof.get('controller_input_xy_is_execution_rollout') is False
+             and proof.get('native_diagnostics_preserved') is True
+             and _same(_points(proof['raw_native_xy'],10),_points(row['xy'],10),0.)
+             and _same(proof['raw_native_xy'],row['native_xy'],0.)
+             and _same(_points(proof['raw_native_geometry']),_points(row['native_geometry']),0.),
+             'raw native diagnostic/input arrays were changed or replaced by execution rollout')
+    bounds=proof['raw_native_bounds'];raw=row['native_execution_bounds']
+    _require(isinstance(bounds,list) and isinstance(raw,list) and len(bounds)==len(raw)==2
+             and all(_same(_points(a,10),_points(b,10),0.) for a,b in zip(bounds,raw))
+             and len(handoff['actual_selected_execution_bounds'])==2
+             and all(_same(a,b,0.) for a,b in zip(bounds,handoff['actual_selected_execution_bounds'])),
+             'raw native execution-bound diagnostics changed during nominal handoff')
+    _require(nav['authority']=='NAV_PP_V1' and nav.get('longitudinal_unchanged') is True
+             and nav.get('execution_controller') is None and actual.get('reverse') is False,
+             'nominal handoff did not restore the actual forward NAV_PP controller')
+    raw_speed=_number(speed_record['ego_speed']);speed=max(0.,raw_speed)
+    target=_number(row['speed']);steer=_number(nav['nominal_steer'])
+    curvature=_number(nav['executable_nominal_curvature'])
+    _require(-1.<=steer<=1. and abs(_number(nav['ego_speed'])-raw_speed)<1e-6
+             and abs(_number(actual['steer'])-steer)<1e-6
+             and abs(_number(nav['applied_steer'])-steer)<1e-6
+             and abs(_number(speed_record['returned_control']['steer'])-steer)<1e-6,
+             'certified nominal steering was not the actual same-frame returned steering')
+    identity_files=list(folder.glob('*_navigation_control.identity.json'))
+    _require(len(identity_files)==1, 'missing installed NAV physics identity for handoff')
+    installed=json.loads(identity_files[0].read_text());own=installed['physics']
+    _require(installed.get('version')=='NAV_PP_V1' and len(own)==3, 'invalid NAV physics identity')
+    physics=dict(wheelbase_m=_number(own[0]),maximum_steer_angle_rad=_number(own[1]),
+                 steering_curve_kmh=own[2])
+    _require(_proof_equal(proof['own_physics'],physics), 'nominal handoff physics changed from actual NAV identity')
+    curve=physics['steering_curve_kmh']
+    scale=float(np.interp(speed*3.6,[p[0] for p in curve],[p[1] for p in curve])) if curve else 1.
+    mapped=math.tan(steer*physics['maximum_steer_angle_rad']*scale)/physics['wheelbase_m']
+    _require(abs(mapped-curvature)<=1e-12, 'actual NAV steer and executable curvature mapping differ')
+    for key in ('speed','exact_native_target_speed_mps','native_command_speed'):
+        value=item['speed'] if key=='speed' else proof[key]
+        _require(abs(_number(value)-target)<1e-9, 'nominal execution model changed the exact native target speed')
+    _require(abs(_number(speed_record['command_speed_mps'])-target)<1e-9,
+             'actual native controller target differs from nominal certificate')
+    import yaml
+    config_path=folder/'agent.yaml'
+    _require(_digest(config_path)==identity['sha256']['agent.yaml'], 'native handoff configuration changed')
+    native=yaml.safe_load(config_path.read_text()).get('trust_risk',{}).get('multilevel',{})
+    # This is the pinned native manager's default, not bounded_progress's
+    # standalone default (3.0). The manager actually supplies 2.5 explicitly.
+    deceleration=_number(native.get('comfortable_deceleration',2.5))
+    latency=_number(native.get('response_latency',.2));dt=_number(row['dt'])
+    _require(abs(dt-.2)<1e-9, 'nominal handoff forecast clock differs')
+    support=max(1.,2.*max(speed,target+8.*dt)+.25)
+    stations=np.unique(np.r_[.01,.02,np.arange(.1,support,.1),support])
+    if abs(curvature)<1e-6:geometry=np.column_stack((np.zeros(len(stations)),stations))
+    else:geometry=np.column_stack(((1.-np.cos(curvature*stations))/curvature,np.sin(curvature*stations)/curvature))
+    _require(_same(_points(item['geometry']),geometry.astype(np.float32).astype(float),0.),
+             'nominal certificate is not the dense analytic actual NAV curvature')
+    source=np.vstack(([0.,0.],geometry));arc=np.r_[0.,np.cumsum(np.linalg.norm(np.diff(source,axis=0),axis=1))]
+    times=np.arange(1,11)*dt
+    def travel(goal,accel,brake,delay):
+        sign=1. if goal>=speed else -1.;rate=accel if sign>0 else brake
+        ramp=np.minimum(np.maximum(times-delay,0.),abs(goal-speed)/rate)
+        distance=(speed*np.minimum(times,delay)+speed*ramp+.5*sign*rate*ramp*ramp+
+                  goal*np.maximum(times-delay-abs(goal-speed)/rate,0.))
+        _require(np.max(distance)<=arc[-1]+1e-6, 'nominal execution leaves analytic curve support')
+        return np.column_stack([np.interp(distance,arc,column) for column in source.T])
+    nominal=travel(target,1.5,deceleration,latency).astype(np.float32).astype(float)
+    slow=travel(0.,1.,13.,0.);fast_target=target+8.*dt
+    fast_delay=0. if fast_target>=speed else .3
+    fast=travel(fast_target,8.,deceleration,fast_delay)
+    _require(_same(_points(item['xy'],10),nominal,1e-7)
+             and len(item['execution_bounds'])==2
+             and _same(_points(item['execution_bounds'][0],10),slow,1e-7)
+             and _same(_points(item['execution_bounds'][1],10),fast,1e-7),
+             'nominal/slow/fast execution curves differ from the actual NAV model')
+    expected=dict(execution_source=NOMINAL_EXECUTION_SOURCE,nominal_steer=steer,
+        nominal_curvature=curvature,mapped_curvature_inv_m=mapped,
+        curvature_mapping_error_inv_m=abs(mapped-curvature),initial_speed_mps=speed,
+        raw_initial_speed_mps=raw_speed,exact_native_target_speed_mps=target,own_physics=physics,
+        support_distance_m=support,geometry_spacing_m=.1,near_origin_stations_m=[.01,.02],
+        geometry_model='analytic_constant_executed_nominal_curvature',horizon_steps=10,horizon_s=2.,dt=dt,
+        nominal_acceleration_mps2=1.5,nominal_deceleration_mps2=deceleration,nominal_response_latency_s=latency,
+        fast_target_speed_mps=fast_target,fast_acceleration_mps2=8.,fast_deceleration_mps2=deceleration,
+        fast_response_latency_s=fast_delay,slow_target_speed_mps=0.,slow_deceleration_mps2=13.,slow_response_latency_s=0.,
+        controller_input_xy_is_execution_rollout=False,native_selected_name=row['final'],native_command_speed=target,
+        native_diagnostics_preserved=True,
+        execution_scope='actual_first_NAV_steer_with_two_second_held_curvature_model')
+    _require(_proof_equal(proof,expected) and _proof_equal(origin,expected),
+             'independent nominal execution model metadata differs')
+    return True
+
+
+def _road_array_hash(value):
+    array=np.asarray(value,dtype='<f8',order='C')
+    shape=json.dumps(list(array.shape),separators=(',',':')).encode('ascii')
+    return hashlib.sha256(shape+b'\0'+array.tobytes(order='C')).hexdigest()
+
+
+def _rebuild_road_horizon(record,dt):
+    """Independent projection of every execution knot onto the entire curve."""
+    _require(abs(_number(dt)-.2)<1e-9,'wrong actual two-second road clock')
+    geometry_input=_points(record['geometry'])
+    paths=[_points(record['xy'],10)]+[_points(path,10) for path in record['execution_bounds']]
+    _require(len(paths)==3,'road horizon lacks both physical execution bounds')
+    geometry=np.vstack(([0.,0.],geometry_input))
+    geometry=geometry[np.r_[True,np.linalg.norm(np.diff(geometry,axis=0),axis=1)>1e-8]]
+    arc=np.r_[0.,np.cumsum(np.linalg.norm(np.diff(geometry,axis=0),axis=1))]
+    progress={};residuals={}
+    for name,path in zip(('nominal','slow','fast'),paths):
+        nodes=np.vstack(([0.,0.],path))
+        if len(geometry)==1:
+            residual=float(np.max(np.linalg.norm(nodes-geometry[0],axis=1)))
+            stations=np.zeros(len(nodes))
+        else:
+            delta=np.diff(geometry,axis=0);lengths=np.diff(arc)
+            relative=nodes[:,None,:]-geometry[:-1]
+            fraction=np.clip(np.sum(relative*delta,axis=-1)/lengths**2,0.,1.)
+            errors=np.linalg.norm(relative-fraction[:,:,None]*delta,axis=-1)
+            nearest=np.argmin(errors,axis=1)
+            residual=float(np.max(errors[np.arange(len(nodes)),nearest]))
+            stations=arc[nearest]+fraction[np.arange(len(nodes)),nearest]*lengths[nearest]
+        _require(residual<=.002 and np.min(np.diff(stations))>=-.002,
+                 'road horizon execution is unsupported, reversing or ambiguously projected')
+        progress[name]=stations.tolist();residuals[name]=residual
+    maximum=max(max(stations) for stations in progress.values())
+    endpoint=np.array([np.interp(maximum,arc,geometry[:,axis]) for axis in (0,1)])
+    prefix=np.vstack((geometry[arc<maximum],endpoint))
+    expected=dict(contract='progressive_execution_road_horizon_v1',
+        scope='complete_geometric_arc_within_declared_execution_horizon',horizon_s=2.,dt=float(dt),horizon_steps=10,
+        input_sha256=dict(geometry=_road_array_hash(geometry_input),nominal=_road_array_hash(paths[0]),
+                          slow=_road_array_hash(paths[1]),fast=_road_array_hash(paths[2])),
+        array_hash_format='shape_json_NUL_C_little_endian_float64',
+        profile_progress_m=progress,maximum_progress_m=float(maximum),
+        complete_geometry_support_m=float(arc[-1]),remote_support_m=float(arc[-1]-maximum),
+        projection_tolerance_m=.002,projection_residual_m=residuals,
+        road_points=prefix.tolist(),road_points_sha256=_road_array_hash(prefix),
+        includes_origin=True,includes_all_intermediate_geometry_vertices=True,
+        exact_interpolated_endpoint=True,requires_separate_clocked_path_road_checks=True,
+        remote_geometry_is_not_execution_hard_veto=True,native_candidate_arrays_unchanged=True)
+    _require(_proof_equal(record['road_horizon'],expected),
+             'independent full two-second geometric-road prefix reconstruction differs')
+    return prefix,expected
+
+
+def _road_world(points,pose):
+    """Offline replica of the native float32 local-to-world transform."""
+    import carla
+    rotation=carla.Rotation(yaw=_number(pose['yaw']),pitch=_number(pose.get('pitch',0.)),
+                            roll=_number(pose.get('roll',0.)))
+    forward=rotation.get_forward_vector();right=rotation.get_right_vector()
+    world=[]
+    for x,y in np.asarray(points,dtype=np.float32):
+        world.append([float(pose['x'])+float(right.x)*float(x)+float(forward.x)*float(y),
+                      float(pose['y'])+float(right.y)*float(x)+float(forward.y)*float(y)])
+    return np.asarray(world,dtype=np.float32),np.array([forward.x,forward.y],dtype=float)
+
+
+def _road_samples(points,pose):
+    world,initial_heading=_road_world(np.vstack(([0.,0.],points)),pose)
+    world=world.astype(float)
+    arc=np.r_[0.,np.cumsum(np.linalg.norm(np.diff(world,axis=0),axis=1))]
+    valid=np.r_[True,np.diff(arc)>1e-6]
+    if arc[-1]<1e-5:samples=world[:1]
+    else:
+        distances=np.linspace(0.,arc[-1],int(math.ceil(arc[-1]/.4))+1)
+        samples=np.column_stack([np.interp(distances,arc[valid],world[valid,axis]) for axis in (0,1)])
+    last=initial_heading;headings=[]
+    for index,center in enumerate(samples):
+        delta=samples[min(index+1,len(samples)-1)]-center
+        heading=delta/np.linalg.norm(delta) if np.linalg.norm(delta)>1e-4 else last
+        headings.append(heading/np.linalg.norm(heading));last=heading
+    return samples,headings
+
+
+def _public_support_projection(points,position):
+    points=np.asarray(points,dtype=float);delta=np.diff(points,axis=0)
+    lengths=np.linalg.norm(delta,axis=1)
+    _require(len(lengths)>0 and np.min(lengths)>1e-6,'recovered public support is degenerate')
+    raw=np.sum((position-points[:-1])*delta,axis=1)/lengths**2
+    clipped=np.clip(raw,0.,1.);projected=points[:-1]+clipped[:,None]*delta
+    index=int(np.argmin(np.linalg.norm(projected-position,axis=1)))
+    arc=np.r_[0.,np.cumsum(lengths)]
+    return dict(segment_index=index,unclamped_u=float(raw[index]),clipped_u=float(clipped[index]),
+        station_m=float(arc[index]+clipped[index]*lengths[index]),
+        closest_world_xy=projected[index].tolist(),distance_m=float(np.linalg.norm(projected[index]-position))),arc
+
+
+def _rebuild_exhausted_navigation(row,route,folder,identity):
+    """Join the exhausted bound NAV state to its installed public GPS route.
+
+    NAV uses its GPS-plane coordinates, not CARLA world x/y. The current
+    route-planner conversion is fixed; only the actual bound object's pose
+    and rotation are runtime observations, not independently replayed GNSS.
+    """
+    proof=row['terminal_reference_navigation'];step=row['step']
+    _require(isinstance(proof,dict) and proof.get('contract')=='same_frame_exhausted_public_navigation_v1'
+             and proof.get('source')=='bound Navigation object + installed route_planner conversion'
+             and proof.get('scope')=='runtime_current_NAV_state; not_independent_raw_GNSS_remeasurement'
+             and proof.get('provider_bound') is True
+             and type(proof.get('requested_step')) is int and proof['requested_step']==step
+             and type(proof.get('observed_step')) is int and proof['observed_step']==step,
+             'terminal recovery lacks a fresh same-frame bound public Navigation observation')
+    _require('navigation_control.py' in identity['sha256'] and 'navigation_route.json' in identity['sha256']
+             and route.get('accepted') is True and route.get('gps_scope')=='native_interpolation_public_route',
+             'terminal navigation source or original installed public route is unverified')
+    route_hash=_digest(folder/'navigation_route.json')
+    _require(proof.get('published_route_file_sha256')==route_hash
+             and identity['sha256']['navigation_route.json']==route_hash,
+             'terminal Navigation refers to another public route receipt')
+    installed=list(folder.glob('*_navigation_control.identity.json'))
+    _require(len(installed)==1,'terminal recovery lacks one installed Navigation identity')
+    installed=json.loads(installed[0].read_text())
+    gps=np.asarray([[point['lat'],point['lon']] for point in route['gps_route']],dtype=float)
+    _require(gps.ndim==2 and gps.shape[1]==2 and len(gps)>=2 and np.isfinite(gps).all()
+             and installed.get('version')=='NAV_PP_V1' and installed.get('route_sha256')==route_hash
+             and type(installed.get('points')) is int and installed['points']==len(gps),
+             'terminal GPS points differ from the installed Navigation route identity')
+    mean=np.asarray(proof['gps_conversion_mean'],dtype=float)
+    scale=np.asarray(proof['gps_conversion_scale'],dtype=float)
+    _require(_same(mean,[0.,0.],0.) and _same(scale,[111324.60662786,111319.490945],0.),
+             'terminal Navigation changed the current fixed public GPS conversion')
+    raw=(gps-mean)*scale;keep=[0]
+    for index in range(1,len(raw)):
+        if np.linalg.norm(raw[index]-raw[keep[-1]])>1e-4:keep.append(index)
+    points=raw[keep]
+    _require(len(points)>=2 and _same(proof['points_navigation_xy'],points,0.)
+             and proof.get('points_sha256')==_road_array_hash(points),
+             'terminal Navigation points are not the original installed GPS polyline')
+    position=np.asarray(proof['position_navigation_xy'],dtype=float)
+    rotation=np.asarray(proof['rotation_navigation_local_to_navigation_xy'],dtype=float)
+    _require(position.shape==(2,) and rotation.shape==(2,2)
+             and np.isfinite(position).all() and np.isfinite(rotation).all()
+             and np.allclose(rotation.T.dot(rotation),np.eye(2),atol=1e-6,rtol=0.)
+             and abs(float(np.linalg.det(rotation))-1.)<=1e-6,
+             'terminal bound Navigation has an invalid measured pose or rotation')
+    projection,arc=_public_support_projection(points,position)
+    remaining=float(arc[-1]-projection['station_m'])
+    _require(abs(_number(proof['maximum_exhausted_support_m'])-.1)<1e-12
+             and abs(_number(proof['remaining_m'])-remaining)<1e-9 and 0.<=remaining<.1,
+             'terminal recovery ran before the actual front-point Navigation support was exhausted')
+    return dict(navigation_exhaustion_verified=True,navigation_front_remaining_m=remaining,
+                navigation_route_identity_verified=True,independent_gnss_replay=False)
+
+
+def _rebuild_terminal_recovery(row,world,position,forward,local_transform):
+    """Reconstruct the bounded route suffix and interpolation, never a new goal.
+
+    The returned virtual prefix/extension is only for checking the existing
+    map-extension proof. The actual planning reference is separately checked
+    against the forward samples; no exhausted native prefix is invented.
+    """
+    proof=row['terminal_reference_recovery']
+    _require(isinstance(proof,dict) and type(proof.get('recovered')) is bool
+             and row.get('published_reference')==[],
+             'terminal recovery masquerades as an available current navigation reference')
+    direction=world[-1,:2]-world[-2,:2];direction=direction/np.linalg.norm(direction)
+    forward=np.asarray([float(forward.x),float(forward.y)],dtype=float)
+    norm=float(np.linalg.norm(forward))
+    _require(np.isfinite(forward).all() and norm>=.9,'invalid own recovery heading')
+    forward/=norm
+    route_projection,route_arc=_public_support_projection(world[:,:2],position)
+    distance=float(np.linalg.norm(position-world[-1,:2]))
+    remaining=float(route_arc[-1]-route_projection['station_m'])
+    heading=float(np.dot(forward,direction));minimum=math.cos(math.radians(20.))
+    expected=dict(method='terminal_published_route_recovery_v1',attempted=True,
+        inputs='fixed_published_world_route_own_transform_public_map_only',
+        scope='bounded_spatial_map_support_not_navigation_goal_or_prediction_extension',
+        published_route_sha256=_road_array_hash(world),published_route_points=len(world),
+        published_endpoint_world=world[-1].tolist(),endpoint_distance_m=distance,
+        maximum_endpoint_distance_m=2.,route_projection=route_projection,projected_remaining_m=remaining,
+        trigger_remaining_m=16.,own_heading_dot=heading,minimum_heading_dot=minimum,
+        reference_distance_limit_m=28.,minimum_support_m=.1,step_m=.25,first_tangent_minimum_forward=.2)
+    _require(_proof_equal(proof,expected),'terminal recovery changed original route identity, own-pose projection or near-end gates')
+    def finish(reason,base=None,virtual=None):
+        recovered=reason=='terminal_public_map_reference_recovered'
+        _require(proof['recovered'] is recovered and proof.get('reason')==reason,
+                 'terminal recovery acceptance differs from its independently rebuilt eligibility')
+        if not recovered:
+            _require(row.get('field_built') is False and row.get('reference') in (None,[]),
+                     'failed recovery nevertheless supplies a planning reference')
+        extension=proof.get('map_extension')
+        _require(row.get('terminal_map_support')==extension,
+                 'terminal recovery and its separately recorded map extension differ')
+        return base,virtual,extension,dict(recovered=recovered,recovery_reason=reason,
+            actual_reference_points=len(row['reference']) if recovered else 0,
+            source='fixed_published_route_suffix_and_unique_map_support',
+            original_navigation_prefix_available=False)
+    if distance>2.:
+        _require(proof.get('map_extension') is None,'ineligible recovery queried map support')
+        return finish('own_pose_not_near_published_endpoint')
+    if remaining>=16.:
+        _require(proof.get('map_extension') is None,'nonterminal recovery queried map support')
+        return finish('published_route_not_terminal')
+    if heading<minimum:
+        _require(proof.get('map_extension') is None,'wrong-heading recovery queried map support')
+        return finish('own_heading_not_forward_on_terminal_route')
+    base_index=max(0,int(np.searchsorted(route_arc,route_arc[-1]-16.,side='left'))-1)
+    base=world[base_index:].copy();base_local=np.asarray(local_transform(base[:,:2]),dtype=float)
+    _require(_proof_equal(proof,dict(base_start_index=base_index,base_world_xyz=base.tolist(),
+        base_world_sha256=_road_array_hash(base),base_local=base_local.tolist(),
+        base_local_sha256=_road_array_hash(base_local))),
+        'terminal recovery suffix or shared original-route transform differs')
+    extension=proof.get('map_extension')
+    _require(isinstance(extension,dict) and type(extension.get('extended')) is bool,
+             'eligible terminal recovery lacks the original map-extension proof')
+    appended=np.asarray(extension.get('appended_world'),dtype=float)
+    virtual=(np.vstack((base_local,np.asarray(local_transform(appended),dtype=float)))
+             if len(appended) else base_local.copy())
+    if not extension['extended'] or extension.get('reason') not in ('maximum_extension_reached','public_lane_ended'):
+        return finish('terminal_map_extension_unavailable_or_ambiguous',base_local,virtual)
+    _require(appended.ndim==2 and appended.shape[1]==2 and len(appended)>0 and np.isfinite(appended).all(),
+             'terminal recovery has no finite unique public-map support')
+    support=np.vstack((base[:,:2],appended))
+    projection,arc=_public_support_projection(support,position)
+    available=float(arc[-1]-projection['station_m']);supported=min(28.,available)
+    _require(_proof_equal(proof,dict(support_world_xy=support.tolist(),support_world_sha256=_road_array_hash(support),
+        support_projection=projection,support_arc_m=float(arc[-1]),available_ahead_m=available,sampled_support_m=supported)),
+        'terminal recovery projected or sampled support differs from the actual fixed route/map polyline')
+    if supported<.1:return finish('insufficient_forward_terminal_map_support',base_local,virtual)
+    offset=min(.25,supported/3.);count=max(3,int(math.ceil(supported/.25)))
+    stations=projection['station_m']+np.linspace(offset,supported,count)
+    sampled=np.column_stack([np.interp(stations,arc,support[:,axis]) for axis in range(2)])
+    local=np.asarray(local_transform(sampled),dtype=float)
+    first=local[1]-local[0];length=float(np.linalg.norm(first))
+    tangent=float(first[1]/length) if length>1e-6 else 0.
+    _require(_proof_equal(proof,dict(sample_start_offset_m=offset,sample_count=count,
+        sample_stations_m=stations.tolist(),sampled_world_xy=sampled.tolist(),
+        sampled_world_sha256=_road_array_hash(sampled),reference_sha256=_road_array_hash(local),
+        first_tangent_forward=tangent,first_local_forward_m=float(local[0,1]),
+        sample_rule='projection_s_plus_linspace_min_step_or_support_over_3_to_support',
+        behind_source_is_provenance_only=True,original_navigation_goal_unchanged=True,
+        original_prediction_horizon_unchanged=True)),
+        'terminal recovery changed forward sampling, source geometry, local transform or goal/horizon distinction')
+    if tangent<=.2:return finish('terminal_reference_first_tangent_not_forward',base_local,virtual)
+    _require(_same(row.get('reference'),local,0.),
+             'actual planning reference differs from reconstructed causal terminal forward samples')
+    return finish('terminal_public_map_reference_recovered',base_local,virtual)
+
+
+def _definition_sha256(source,names):
+    """Hash a pinned source definition without importing its policy module.
+
+    inspect.getblock preserves the same indentation and trailing newline as
+    inspect.getsource, including on the project's Python 3.7 runtime.
+    """
+    scope=ast.parse(source)
+    for name in names:
+        matches=[node for node in scope.body if isinstance(node,(ast.FunctionDef,ast.ClassDef))
+                 and node.name==name]
+        _require(len(matches)==1,'native road adapter source definition is not unique: '+name)
+        scope=matches[0]
+    block=''.join(inspect.getblock(source.splitlines(keepends=True)[scope.lineno-1:]))
+    return hashlib.sha256(block.encode()).hexdigest()
+
+
+def _native_adapter_capability(folder,identity):
+    """Detect the declared frozen-source feature, never the presence of a row key."""
+    source=(folder/'l2_field/junction_road.py').read_text()
+    constants={}
+    for node in ast.parse(source).body:
+        if isinstance(node,ast.Assign):
+            for target in node.targets:
+                if isinstance(target,ast.Name) and target.id in (
+                        'NATIVE_ADAPTER_CONTRACT','NATIVE_SOURCE_SHA256',
+                        'KNOWN_WRAPPER_SOURCE_SHA256','LANE_FOOTPRINT_MAP_SOURCE_SHA256'):
+                    _require(target.id not in constants,'duplicate native adapter identity constant')
+                    constants[target.id]=ast.literal_eval(node.value)
+    if 'NATIVE_ADAPTER_CONTRACT' not in constants:return False
+    contract=constants['NATIVE_ADAPTER_CONTRACT']
+    _require(contract in (NATIVE_ADAPTER_CONTRACT_V1,NATIVE_ADAPTER_CONTRACT),
+             'unknown frozen native road adapter contract')
+    _require(constants==dict(NATIVE_ADAPTER_CONTRACT=contract,
+        NATIVE_SOURCE_SHA256=NATIVE_ROAD_SOURCE_SHA256,
+        KNOWN_WRAPPER_SOURCE_SHA256=ADAPTIVE_ROAD_WRAPPER_SHA256,
+        LANE_FOOTPRINT_MAP_SOURCE_SHA256=LANE_FOOTPRINT_MAP_SHA256),
+        'frozen native road adapter contract or source identities differ')
+    _require('l2_field/junction_road.py' in identity['sha256'],
+             'native road adapter implementation is not pinned')
+    return contract
+
+
+def _rebuild_native_adapter(road,folder,identity,required,source_cache):
+    """Check runtime adapter declarations against independently read frozen source.
+
+    Closed-over function and shared-map object identities are runtime checks
+    performed by that pinned implementation, not offline map/RPC observations.
+    """
+    _require(required is False or required in (NATIVE_ADAPTER_CONTRACT_V1,NATIVE_ADAPTER_CONTRACT),
+             'native adapter capability is not a verified frozen contract')
+    adapter=road.get('native_adapter')
+    if adapter is None:
+        _require(not required or 'junction_union' not in road,
+                 'new native road adapter result omits its identity/context evidence')
+        return None
+    _require(isinstance(adapter,dict),'invalid native road adapter record')
+    _require(required is not False,'archived source does not declare native adapter identity evidence')
+    kind=adapter.get('kind')
+    allowed=(('raw_native','adaptive_bypass_lane_footprint') if required==NATIVE_ADAPTER_CONTRACT_V1
+             else ('progressive_lane_footprint','adaptive_bypass_lane_footprint'))
+    _require(kind in allowed,
+             'unknown native road adapter kind')
+    wrapped=kind=='adaptive_bypass_lane_footprint'
+    uses_map=kind in ('progressive_lane_footprint','adaptive_bypass_lane_footprint')
+    available='junction_union' in road
+    _require(type(adapter.get('guard_map_is_validator_map')) is bool
+             and type(adapter.get('context_restored')) is bool,
+             'native road adapter shared-context flags are not Boolean')
+    expected=dict(contract=required,kind=kind,
+        native_source_sha256=NATIVE_ROAD_SOURCE_SHA256,
+        wrapper_source_sha256=ADAPTIVE_ROAD_WRAPPER_SHA256 if wrapped else None,
+        lane_footprint_map_source_sha256=LANE_FOOTPRINT_MAP_SHA256 if uses_map else None,
+        runtime_code_identity_checked=True,wrapper_closed_over_native=True if wrapped else None,
+        guard_map_is_validator_map=True if available else adapter['guard_map_is_validator_map'],
+        map_context_kind='LaneFootprintMap' if uses_map else 'raw_map',
+        context_restored=True if available else adapter['context_restored'])
+    _require(set(adapter)==set(expected) and _proof_equal(adapter,expected),
+             'native road adapter source, closure or shared-context declaration differs')
+    if uses_map:
+        name='l2_field/bypass.py'
+        _require(name in identity['sha256'],'adaptive road map/wrapper source is not pinned')
+        if name not in source_cache:
+            path=folder/name
+            _require(path.is_file() and _digest(path)==identity['sha256'][name],
+                     'adaptive road map/wrapper source changed')
+            source=path.read_text()
+            source_cache[name]=(_definition_sha256(source,('install','check_road')),
+                                _definition_sha256(source,('LaneFootprintMap',)))
+        _require(source_cache[name][1]==LANE_FOOTPRINT_MAP_SHA256
+                 and (not wrapped or source_cache[name][0]==ADAPTIVE_ROAD_WRAPPER_SHA256),
+                 'adaptive road wrapper or permission-preserving map class differs from the known source')
+    return dict(contract=required,kind=kind,source_identity_rebuilt=True,
+                guard_map_is_validator_map=adapter['guard_map_is_validator_map'],
+                context_restored=adapter['context_restored'],
+                runtime_shared_context_declaration_checked=True,independent_map_query=False)
+
+
+def _reconcile_native_road(road,original,rebuilt,adapter):
+    """Keep a raw failure distinct from either narrowly verified mechanism.
+
+    The pinned resolver changes only null waypoint lookups. Thus its first
+    raw failure must be one of the mother's two surface-lookup failures,
+    never a direction, explicit boundary, permission or unavailable-map gate.
+    The derived mother's complete successful sample count is rebuilt too.
+    """
+    if not road['ok'] or original['ok']:return 'native_result_unchanged'
+    if rebuilt['accepted_overrides']>0:return 'sampled_junction_exception'
+    allowed=(isinstance(adapter,dict)
+        and adapter.get('contract')==NATIVE_ADAPTER_CONTRACT
+        and adapter.get('kind')=='progressive_lane_footprint'
+        and adapter.get('source_identity_rebuilt') is True
+        and adapter.get('guard_map_is_validator_map') is True
+        and adapter.get('context_restored') is True
+        and rebuilt.get('available') is True
+        and original.get('ok') is False and road.get('ok') is True
+        and original.get('reason') in ('outside_driving_lane','body_leaves_driving_surface')
+        and type(original.get('sample')) is int
+        and 0<=original['sample']<rebuilt['path_samples']
+        and 'boundary' not in original
+        and road.get('reason')=='sampled_driving_and_boundaries'
+        and type(road.get('samples')) is int and road['samples']==rebuilt['path_samples']
+        and road['samples']>0)
+    _require(allowed,'a native road rejection became a pass without a checked junction exception or pinned null-lookup resolution')
+    return 'pinned_progressive_null_lookup_resolution'
+
+
+def _rebuild_junction_road(road,points,reference,pose,effective_extent):
+    """Rebuild sampled geometry and corridor conditions, without map queries.
+
+    Driving/marking/junction lookups remain recorded runtime observations.
+    Their complete counts and conditions are checked; this does not relabel
+    those observations as independently queried public-map topology.
+    """
+    _require(road.get('contract')=='junction_connector_road_samples_v1', 'wrong junction road contract')
+    if 'junction_union' not in road:
+        _require(road.get('ok') is False and road.get('reason')=='junction_road_validation_unavailable',
+                 'successful junction road output lacks its complete model evidence')
+        return dict(available=False,body_checks=0,accepted_overrides=0,accepted_grid_points=0,
+                    independent_map_query=False)
+    _require(road.get('input_points_sha256')==_road_array_hash(points),
+             'junction road evidence was computed for a different hard validation path')
+    proof=road['junction_union']
+    native=(ROOT/'simulation/leaderboard/team_code/trustrisk/road_policy.py').read_text()
+    function=native[native.index('def validate_road('):]
+    _require(proof['native_source_sha256']==hashlib.sha256(function.encode()).hexdigest()
+             and abs(_number(proof['grid_spacing_m'])-.1)<1e-12
+             and abs(_number(proof['native_boundary_allowance_m'])-.05)<1e-12
+             and abs(_number(proof['maximum_road_z_error_allowed_m'])-.5)<1e-12
+             and proof['reference_sha256']==_road_array_hash(reference),
+             'junction road model changed native source, sampling bounds or public reference')
+    _require(road.get('original_native_metrics_unchanged') is True
+             and road.get('native_diagnostic_must_be_recorded_separately') is True,
+             'junction derivation hides its native diagnostic distinction')
+    samples,headings=_road_samples(points,pose)
+    world_reference,_=_road_world(reference,pose);world_reference=world_reference.astype(float)
+    world_reference=world_reference[np.r_[True,np.linalg.norm(np.diff(world_reference,axis=0),axis=1)>1e-8]]
+    _require(len(world_reference)>=2,'junction public route lacks spatial support')
+    delta=np.diff(world_reference,axis=0);lengths=np.linalg.norm(delta,axis=1)
+    arc=np.r_[0.,np.cumsum(lengths)]
+    bodies=proof['body_checks'];overrides=proof['overrides'];denials=proof['denials']
+    _require(isinstance(bodies,list) and isinstance(overrides,list) and isinstance(denials,list)
+             and type(proof['accepted_boundary_overrides']) is int
+             and proof['accepted_boundary_overrides']==len(overrides), 'invalid junction override counters')
+    references={index:[] for index in range(len(bodies))}
+    for accepted,attempts in ((True,overrides),(False,denials)):
+        for attempt in attempts:
+            _require(type(attempt['sample']) is int and 0<=attempt['sample']<len(samples)
+                     and attempt['cause'] in ('centre_lane_transition','body_boundary')
+                     and attempt['side'] in ('left','right'), 'junction attempt is not a native boundary check')
+            if 'body_check_index' not in attempt:
+                _require(not accepted,'junction override has no sampled body evidence')
+                continue
+            index=attempt['body_check_index']
+            _require(type(index) is int and 0<=index<len(bodies)
+                     and attempt['boundary_type']=='none'
+                     and attempt['junction_id']==bodies[index]['junction_id']
+                     and bodies[index]['accepted'] is accepted,
+                     'junction override does not reference a complete matching body check')
+            references[index].append(attempt['sample'])
+    accepted_points=0
+    for index,body in enumerate(bodies):
+        _require(type(body.get('accepted')) is bool and references[index], 'orphan or invalid junction body evidence')
+        body_pose=body['body_pose'];center=np.asarray(body_pose['center'],dtype=float)
+        heading=np.asarray(body_pose['heading'],dtype=float)
+        _require(center.shape==heading.shape==(2,) and np.isfinite(center).all()
+                 and np.isfinite(heading).all() and abs(float(np.linalg.norm(heading))-1.)<1e-9,
+                 'invalid junction body centre or heading')
+        for sample in references[index]:
+            _require(_same(center,samples[sample],1e-10) and _same(heading,headings[sample],1e-10),
+                     'junction body was tested at a different point or heading from the actual hard road path')
+        route=body['public_route']
+        relative=center-world_reference[:-1]
+        u=np.sum(relative*delta,axis=1)/lengths**2
+        projected=world_reference[:-1]+np.clip(u,0.,1.)[:,None]*delta
+        segment=int(np.argmin(np.linalg.norm(projected-center,axis=1)))
+        tangent=delta[segment]/lengths[segment];normal=np.array([-tangent[1],tangent[0]])
+        station=float(arc[segment]+u[segment]*lengths[segment])
+        lateral=abs(float(np.dot(center-world_reference[segment],normal)))
+        heading_dot=float(np.dot(heading,tangent));half_width=_number(route['allowed_half_lane_width_m'])
+        route_ok=(-1.<=station<=arc[-1]+1e-6 and lateral<=half_width and heading_dot>=.25)
+        expected_route=dict(reference_sha256=_road_array_hash(reference),segment_index=segment,
+            unclamped_u=float(u[segment]),projection_s_m=station,lateral_error_m=lateral,
+            heading_dot_public=heading_dot,minimum_forward_dot=.25,start_back_allowance_m=1.,
+            route_support_m=float(arc[-1]),ok=bool(route_ok))
+        _require(half_width>0. and _proof_equal(route,expected_route),
+                 'junction body public-route projection/corridor proof differs')
+        _require(type(body['junction_id']) is int and body['junction_id']>=0
+                 and isinstance(route['reference_lane'],list) and len(route['reference_lane'])==3
+                 and all(type(k) is int for k in route['reference_lane']) and route['reference_lane'][2]!=0,
+                 'junction body has no valid public corridor identity')
+        if body['accepted']:
+            _require(route_ok and .25<=_number(route['heading_dot_lane'])<=1.+1e-9,
+                     'junction override has no valid same-direction public corridor support')
+        if 'grid_points' not in body:
+            _require(not body['accepted'],'accepted junction body has no complete grid')
+            continue
+        length=_number(body_pose['half_length_m']);width=_number(body_pose['half_width_m'])
+        _require(length+1e-9>=effective_extent[0] and width+1e-9>=effective_extent[1],
+                 'junction grid shrinks the declared tracking-expanded body')
+        used=np.asarray(road['execution_extent_used'],dtype=float)
+        _require(_same([length,width],[used[0],used[1]+.05],1e-10),
+                 'junction body extents differ from the actual road validation extents')
+        nx=max(1,int(math.ceil(2.*length/.1)));ny=max(1,int(math.ceil(2.*width/.1)))
+        along=np.linspace(-length,length,nx+1);across=np.linspace(-width,width,ny+1)
+        right=np.array([-heading[1],heading[0]])
+        grid=(center+along[:,None,None]*heading+across[None,:,None]*right).reshape(-1,2)
+        _require(body['grid_shape']==[nx+1,ny+1] and body['grid_points']==len(grid)
+                 and body['grid_sha256']==_road_array_hash(grid)
+                 and abs(_number(body['grid_spacing_max_m'])-max(2.*length/nx,2.*width/ny))<1e-12
+                 and _number(body['grid_spacing_max_m'])<=.1+1e-12,
+                 'junction recorded grid geometry or hash differs')
+        _require(type(body['driving_points']) is int and type(body['same_junction_points']) is int
+                 and 0<=body['same_junction_points']<=body['driving_points']<=len(grid)
+                 and type(body['explicit_boundary_marking_points']) is int
+                 and 0<=body['explicit_boundary_marking_points']<=len(grid)
+                 and _number(body['maximum_road_z_error_m'])>=0.,
+                 'junction failed or successful map lookup counts are inconsistent')
+        if body['accepted']:
+            _require(body['driving_points']==body['same_junction_points']==len(grid)
+                     and body['explicit_boundary_marking_points']==0
+                     and _number(body['maximum_road_z_error_m'])<=.5,
+                     'junction override does not cover the complete declared sampled body')
+        lanes=body['lane_counts']
+        _require(isinstance(lanes,list) and (lanes or not body['accepted'])
+                 and all(type(lane.get('count')) is int and lane['count']>0
+                 and lane.get('junction_id')==body['junction_id']
+                 and all(type(lane.get(key)) is int for key in ('road_id','section_id','lane_id'))
+                 and lane['lane_id']!=0 for lane in lanes)
+                 and sum(lane['count'] for lane in lanes)<=body['same_junction_points']
+                 and (not body['accepted'] or sum(lane['count'] for lane in lanes)==len(grid)),
+                 'junction body map lookup counts or identities are incomplete')
+        if body['accepted']:accepted_points+=len(grid)
+    _require(proof['declared_grid_points']==sum(body.get('grid_points',0) for body in bodies),
+             'junction declared grid count differs from its body records')
+    return dict(available=True,path_samples=len(samples),body_checks=len(bodies),accepted_overrides=len(overrides),
+                accepted_grid_points=accepted_points,independent_map_query=False)
+
+
+def _model_identity(result, folder):
+    loads = _rows(folder, '*_model_loads.jsonl')
+    _require(len(loads) == 2 and all(row.get('status') == 'torch.load_returned' for row in loads),
+             'expected two actual model file loads')
+    _require(len({row['path'] for row in loads}) == 2, 'duplicated model paths')
+    _require(sorted(row['sha256'] for row in loads) == result['model_hashes'],
+             'model load report mismatch')
+    for row in loads:
+        path = Path(row['path'])
+        if not path.is_file() and str(path).startswith(LEGACY):
+            path = ROOT/str(path)[len(LEGACY):]
+        _require(path.is_file() and _digest(path) == row['sha256'],
+                 'loaded model file is unavailable or changed: ' + str(path))
+    return True
+
+
+def verify(result, folder, identity, done, timing, controls, speed):
+    """Return a fail-closed report without rewriting native safety observations."""
+    folder = Path(folder).resolve()
+    checks = result['checks']
+    checks.update({name:False for name in CHECKS})
+    errors = {}
+    def check(name, function):
+        try:
+            checks[name] = bool(function())
+            if not checks[name]:
+                errors[name] = 'evidence condition failed'
+        except Exception as error:
+            checks[name] = False
+            errors[name] = type(error).__name__ + ': ' + str(error)
+        return checks[name]
+
+    result['progressive'] = dict(contract=CONTRACT, errors=errors,
+                                  native_metrics_rewritten=False)
+    try:
+        frames = _rows(folder, 'field_frames.jsonl')
+        frame_map = _indexed(frames)
+        navigation = _indexed(_rows(folder, '*_navigation_control.jsonl'))
+        audits = _indexed(speed)
+        applied = _indexed(controls)
+        inference = _indexed(done)
+        delivered = _indexed([row for row in timing if row['state'] == 'DELIVERED'])
+        perception_rows = _rows(folder, '*_perception.jsonl')
+        predictions = _indexed([dict(step=row['context']['step'], values=row['predictions'])
+                                for row in perception_rows])
+        prediction_contexts={row['context']['step']:row['context'] for row in perception_rows}
+        scenes=_indexed(_rows(folder,'*_scene.jsonl'),'frame')
+        field = [row for row in frames if row['field_built']]
+        selected = [row for row in frames if row['gate'] == 'selected']
+        handoffs = [row for row in frames if row['gate'] == 'handoff']
+        executed_mode=identity.get('braking_source')=='executed_steer_hold_v1'
+        execution_controller=identity.get('execution_controller')
+        _require(execution_controller in (None,EXECUTION_CONTROLLER),
+                 'unknown progressive execution controller')
+        _require(frames and identity.get('contract') == CONTRACT, 'missing progressive contract')
+        for row in frames:
+            _require(type(row['level']) is int and row['level'] in (0,1,2,3), 'invalid final TrustRisk level')
+            _require(_number(row['speed']) >= 0., 'negative command speed')
+            _number(row['now'])
+            _require(_number(row['plan_ms']) >= 0. and _number(row['sensor_ms']) >= 0.,
+                     'negative measured processing time')
+            if 'sensor_to_control_ms' in row:
+                _require(_number(row['sensor_to_control_ms']) >= 0., 'invalid end-to-end processing time')
+            _points(row['xy'], 10)
+            _require(row['contributors'] in (1,2), 'invalid model contributor count')
+            _require(isinstance(row['tracks'], list) and isinstance(row['candidates'], list),
+                     'invalid field/candidate collection')
+        checks['progressive_records_valid'] = True
+    except Exception as error:
+        errors['progressive_records_valid'] = type(error).__name__ + ': ' + str(error)
+        return result
+
+    check('decision_frames', lambda: list(frame_map) == list(inference))
+    def identity_valid():
+        hashes = identity['sha256']
+        _require(isinstance(hashes, dict) and hashes, 'missing source identity')
+        for required in ('l2_field/contact.py','l2_field/field.py','risk_field_agent.py','eval_research.sh'):
+            _require(required in hashes, 'unhashed required source: ' + required)
+        if execution_controller is not None:
+            for required in ('l2_field/execution_control.py','navigation_control.py'):
+                _require(required in hashes, 'unhashed execution source: ' + required)
+        for name, expected in hashes.items():
+            path = (folder/name).resolve()
+            _require(folder in path.parents and path.is_file() and _digest(path) == expected,
+                     'staged source changed: ' + name)
+        return True
+    check('staged_identity', identity_valid)
+    check('native_dependency_identity', lambda: (
+        _digest(ROOT/'simulation/leaderboard/team_code/trustrisk/physical_geometry.py')
+        == identity['native_geometry_sha256']
+        and _digest(ROOT/'simulation/leaderboard/team_code/trustrisk/multilevel_decision.py')
+        == identity['native_parent_sha256']))
+    check('loads_observed', lambda: _model_identity(result, folder))
+    def actual_script():
+        process = json.loads((folder/'evaluator_process.json').read_text())
+        return (process.get('status') == 'EXITED' and process.get('returncode') == 0
+                and process['command'][0] == 'bash'
+                and Path(process['command'][1]).resolve() == folder/'eval_research.sh')
+    check('actual_agent_script', actual_script)
+
+    def gates():
+        owned = False
+        for row in frames:
+            if row['field_built'] or row['gate']=='field_emergency':
+                _require(row['gate'] in ('selected','handoff','field_emergency'),
+                         'uncertified progressive output gate')
+                _require(row['contract'] == CONTRACT and row['trigger_level'] == 2
+                         and (row['level'] in (2,3) or row['gate']=='handoff'), 'invalid progressive activation')
+                original = row['original_level']
+                active = row['active_owned']
+                _require(type(active) is bool and type(original) is int and original in (0,1,2,3), 'invalid ownership record')
+                _require(original == 2 or (active and owned and original in (0,1,3)),
+                         'non-L2 activation without previously established ownership')
+                extent = np.asarray(row['ego_extent'],dtype=float)
+                _require(extent.shape == (2,) and np.isfinite(extent).all() and np.min(extent)>0.,
+                         'invalid own-vehicle footprint')
+            else:
+                _require(row['trigger_level'] == row['level'] and row['gate'] == 'inactive',
+                         'unexpected inactive gate')
+                _require(row.get('original_level',row['level']) != 2
+                         and row.get('active_owned',False) is False,
+                         'an L2 or owned attempt fell back to uncertified native movement')
+            if row['gate'] == 'selected':
+                _require(row['field_built'] and row['origin'] == 'progressive_joint' and row['level']==2,
+                         'selection lacks a progressive field')
+                owned = True
+            if row['gate'] == 'handoff':
+                _require(row['field_built'] and row['active_owned'] is True
+                         and row['level'] in (0,1) and row['level']==row['original_level']
+                         and row['handoff']['alignment'].get('ok') is True,
+                         'invalid nominal handoff')
+                owned=False
+        return True
+    check('gate', gates)
+    check('dual_input', lambda: any(row['contributors'] == 2 for row in frames))
+    delay = .4 if result['condition'] == 'C1' else 0.
+    def clocks(requested=False):
+        for row in frames:
+            stamp = row['stamps']
+            now = _number(row['now'])
+            _require(abs(_number(stamp['ego'])-now) < 1e-5, 'ego capture clock mismatch')
+            has_rsu = 'rsu' in stamp
+            _require(has_rsu == (row['step'] in delivered)
+                     and row['contributors'] == (2 if has_rsu else 1), 'delivery/contributor mismatch')
+            if not has_rsu:
+                continue
+            packet = delivered[row['step']]
+            _require(len(packet['sensors']) == 1, 'unexpected RSU sensor packet')
+            sensor = packet['sensors'][0]
+            source = _number(stamp['rsu'])
+            age = now-source
+            _require(age >= -1e-5 and abs(source-_number(sensor['source_time'])) < 1e-5
+                     and abs(now-_number(packet['consume_time'])) < 1e-5
+                     and abs(age-_number(sensor['aoi_s'])) < 1e-5,
+                     'actual RSU source/consumer clock mismatch')
+            if requested:
+                _require(abs(_number(packet['configured_delay'])-delay) < 1e-5
+                         and age >= delay-1e-5
+                         and now+1e-5 >= _number(packet['scheduled_release_time']),
+                         'requested delay was not actually delivered')
+        return True
+    check('rsu_clock', clocks)
+    check('requested_delay', lambda: clocks(True))
+    def forecast_clocks():
+        for row in frames:
+            if row['field_built'] or row['gate']=='field_emergency':
+                actual=_number(audits[row['step']]['decision']['planner_dt'])
+                context=prediction_contexts[row['step']]
+                _require(abs(actual-_number(row['dt']))<1e-6
+                         and abs(actual-_number(context['future_dt']))<1e-6
+                         and context['horizon_steps']==10 and abs(actual*10.-2.)<1e-6,
+                         'proof clock differs from actual planner/predictor clock')
+        return True
+    check('forecast_clock',forecast_clocks)
+
+    def final_controls():
+        for row in frames:
+            audit = audits[row['step']]
+            _require(audit['decision']['level'] == row['level']
+                     and abs(_number(audit['command_speed_mps'])-row['speed']) < 1e-5,
+                     'final decision level or speed mismatch')
+            local = _points(row['xy'],10).copy();local[:,1] *= -1.
+            _require(_same(local,audit['input_waypoints']), 'controller waypoint input differs')
+        previous = None
+        for control in controls:
+            if control['provider'] == 'METHOD':
+                nav = navigation[control['step']]
+                returned = control['returned_controls']
+                dedicated=(execution_controller is not None
+                           and control['step'] in frame_map
+                           and frame_map[control['step']]['gate']=='selected')
+                _require(len(returned)==1 and (nav.get('longitudinal_unchanged') is False
+                         if dedicated else nav.get('longitudinal_unchanged') is True),
+                         'invalid actual navigation longitudinal authority')
+                _require(nav.get('execution_controller') == (EXECUTION_CONTROLLER if dedicated else None),
+                         'undeclared or incorrectly activated execution controller')
+                _require(dedicated or nav.get('progressive_control') is None,
+                         'dedicated controller request outside selected L2 authority')
+                _require(all(abs(_number(returned[0][key])-_number(nav[field])) < 1e-6
+                             for key,field in (('steer','applied_steer'),('throttle','throttle'),('brake','brake'))),
+                         'navigation returned control differs from vehicle application')
+                previous = returned
+            elif control['provider'] == 'HELD_PREVIOUS' and previous is not None:
+                _require(control['returned_controls'] == previous, 'held actual control changed')
+            elif control['provider'] == 'STAGING':
+                previous = None
+        return True
+    check('controls', final_controls)
+
+    def forecasts():
+        for row in field:
+            original = {item['track_id']:item for item in predictions[row['step']]['values']}
+            _require(len(original) == len(predictions[row['step']]['values']), 'duplicate fused forecast ids')
+            fused = [track for track in row['tracks'] if track['source']=='fused']
+            actual = {track['id']:track for track in fused}
+            _require(len(actual)==len(fused) and set(original)==set(actual), 'fused forecast id set changed')
+            age = row['now']-row['stamps']['rsu'] if row['contributors']==2 else 0.
+            for key,track in actual.items():
+                prior = original[key]
+                expected_sigma = np.r_[prior['sigma'][0],prior['sigma']]
+                expected_sigma = np.hypot(expected_sigma,age*float(prior.get('metadata',{}).get('speed',0.)))
+                _require(track['predictor']==prior['source'] and track['label']==prior['label']
+                         and _same(_points(track['xy'])[1:],prior['positions'])
+                         and _same(track['sigma'],expected_sigma)
+                         and abs(_number(track['confidence'])-_number(prior['confidence'])) < 1e-6,
+                         'fused original forecast sequence or uncertainty changed')
+        return True
+    check('exact_fused_forecasts', forecasts)
+
+    reference_provenance=[]
+    def public_reference_provenance():
+        name='l2_field/public_map_reference.py'
+        if name in identity['sha256']:
+            source=ast.parse((folder/name).read_text())
+            recovery_capable=any(isinstance(node,ast.FunctionDef) and node.name=='recover_terminal_reference'
+                                 for node in source.body)
+            if recovery_capable:
+                for row in frames:
+                    if not row.get('field_built'):continue
+                    _require('published_reference' in row and 'terminal_map_support' in row
+                             and (row['published_reference']!=[] or 'terminal_reference_recovery' in row),
+                             'new policy omits the source of its actual public planning reference')
+        records=[row for row in frames if 'terminal_map_support' in row or 'terminal_reference_recovery' in row]
+        if not records:return True
+        _require(checks['staged_identity'] and checks['native_dependency_identity']
+                 and 'l2_field/public_map_reference.py' in identity['sha256'],
+                 'terminal public-map extension source is not pinned')
+        route_document=json.loads((folder/'navigation_route.json').read_text())
+        route=route_document['route']
+        world=np.asarray([[p['x'],p['y'],p.get('z',0.)] for p in route] if isinstance(route[0],dict)
+                         else route,dtype=float)
+        _require(world.ndim==2 and world.shape[1]==3 and len(world)>=2 and np.isfinite(world).all(),
+                 'invalid unchanged published world route')
+        world=world[np.r_[True,np.linalg.norm(np.diff(world[:,:2],axis=0),axis=1)>1e-6]]
+        _require(len(world)>=2,'published route has no forward support')
+        for row in records:
+            pose=prediction_contexts[row['step']]['ego_pose']
+            position=np.array([_number(pose['x']),_number(pose['y'])])
+            # Offline rotation math only: no Client/world/map is created.
+            # Native _world_to_local uses CARLA's full pitch/roll axes and
+            # float32 arithmetic, rather than a planar double-precision yaw.
+            import carla
+            rotation=carla.Rotation(yaw=_number(pose['yaw']),pitch=_number(pose.get('pitch',0.)),
+                                    roll=_number(pose.get('roll',0.)))
+            forward=rotation.get_forward_vector();right=rotation.get_right_vector()
+            def local_transform(points):
+                points=np.asarray(points,dtype=np.float32)
+                dx=points[:,0]-float(position[0]);dy=points[:,1]-float(position[1])
+                return np.column_stack((dx*float(right.x)+dy*float(right.y),
+                    dx*float(forward.x)+dy*float(forward.y))).astype(np.float32)
+            recovery={}
+            if 'terminal_reference_recovery' in row:
+                navigation_rebuild=_rebuild_exhausted_navigation(row,route_document,folder,identity)
+                published,local,proof,recovery=_rebuild_terminal_recovery(row,world,position,forward,local_transform)
+                recovery.update(navigation_rebuild)
+                if proof is None:
+                    reference_provenance.append(dict(step=row['step'],extended=False,prefix_points=0,
+                        appended_points=0,extension_arc_m=0.,published_goal_unchanged=True,
+                        shared_world_to_local_verified=False,independent_map_successor_query=False,**recovery))
+                    continue
+            else:
+                proof=row['terminal_map_support'];published=_points(row['published_reference'])
+                local=_points(row['reference'])
+            _require(proof.get('method')=='unique_nonjunction_public_lane_endpoint_continuation_v1'
+                     and proof.get('inputs')=='published_world_route_own_transform_public_map_only'
+                     and proof.get('scope')=='spatial_map_support_not_new_navigation_or_prediction_horizon'
+                     and type(proof.get('extended')) is bool
+                     and _same(proof['published_endpoint_world'],world[-1],0.)
+                     and len(local)>=len(published) and _same(local[:len(published)],published,0.),
+                     'published goal or original reference prefix changed during map support extension')
+            delta=np.diff(world[:,:2],axis=0);lengths=np.linalg.norm(delta,axis=1)
+            u=np.clip(np.sum((position-world[:-1,:2])*delta,axis=1)/lengths**2,0.,1.)
+            nearest=world[:-1,:2]+u[:,None]*delta
+            index=int(np.argmin(np.linalg.norm(nearest-position,axis=1)))
+            remaining=float(lengths[index:].sum()-u[index]*lengths[index])
+            _require(abs(_number(proof['projected_remaining_m'])-remaining)<1e-5
+                     and _number(proof['remaining_m'])>=0.
+                     and abs(_number(proof['trigger_remaining_m'])-16.)<1e-9
+                     and 0.<_number(proof['maximum_extension_m'])<=15.
+                     and abs(_number(proof['step_m'])-.25)<1e-9,
+                     'terminal eligibility, coordinate clock or support budget differs')
+            appended=np.asarray(proof['appended_world'],dtype=float)
+            keys=proof['waypoint_lane_keys']
+            if not proof['extended']:
+                _require(not len(appended) and not keys and len(local)==len(published)
+                         and _number(proof['extension_arc_m'])==0.,
+                         'unextended public reference silently appended support')
+            else:
+                _require(max(remaining,_number(proof['remaining_m']))<16.
+                         and appended.ndim==2 and appended.shape[1]==2 and len(appended)>0
+                         and np.isfinite(appended).all() and len(keys)==len(appended)
+                         and len(local)==len(published)+len(appended)
+                         and all(isinstance(k,list) and len(k)==3
+                                 and all(type(v) is int for v in k) and k[2]!=0 for k in keys),
+                         'terminal extension lacks one valid lane record per actual world point')
+                _require(_same(local[len(published):],local_transform(appended),1e-6),
+                         'appended map points use a different ego coordinate transform')
+                # extend_terminal_reference explicitly promotes the native
+                # float32 transform result to float64 before its angle proof.
+                endpoint_local=np.asarray(local_transform(world[-2:,:2]),dtype=float)
+                endpoint=endpoint_local[-1]
+                error=float(np.linalg.norm(published[-1]-endpoint))
+                tangent=published[-1]-published[-2]
+                route_tangent=endpoint_local[-1]-endpoint_local[-2]
+                denominator=float(np.linalg.norm(tangent)*np.linalg.norm(route_tangent))
+                _require(denominator>1e-6,'public endpoint has no valid direction')
+                direction=float(np.dot(tangent,route_tangent)/denominator)
+                _require(error<=.5 and abs(_number(proof['reference_endpoint_error_m'])-error)<1e-6
+                         and .9396926207859084<=direction<=1.+1e-9
+                         and abs(_number(proof['reference_endpoint_direction_dot'])-direction)<1e-6
+                         and 0.<=_number(proof['anchor_error_m'])<=.5
+                         and .9396926207859084<=_number(proof['anchor_direction_dot'])<=1.+1e-9,
+                         'map continuation is not anchored and forward-aligned to the published goal')
+                key=proof['anchor_lane_key']
+                _require(isinstance(key,list) and len(key)==3 and all(type(v) is int for v in key) and key[2]!=0,
+                         'terminal map anchor lacks its actual lane record')
+                chords=np.linalg.norm(np.diff(np.vstack((world[-1,:2],appended)),axis=0),axis=1)
+                _require(np.min(chords)>1e-6 and np.max(chords[1:],initial=0.)<=.5+1e-6
+                         and float(chords.sum())<=_number(proof['maximum_extension_m'])+1e-7
+                         and abs(float(chords.sum())-_number(proof['extension_arc_m']))<1e-6
+                         and len({tuple(np.round(p,6)) for p in appended})==len(appended),
+                         'terminal support has a loop, unsupported jump or a different distance budget')
+            reference_provenance.append(dict(step=row['step'],extended=proof['extended'],
+                prefix_points=len(published),appended_points=len(appended),
+                extension_arc_m=proof['extension_arc_m'],published_goal_unchanged=True,
+                shared_world_to_local_verified=True,independent_map_successor_query=False,**recovery))
+        return True
+    check('public_reference_provenance',public_reference_provenance)
+
+    executed=[];chosen=[];proof_records=[]
+    def selections():
+        for row in selected:
+            accepted = [item for item in row['candidates'] if item.get('gate')=='accepted'
+                        and item['path']==row['final'] and _same(item['xy'],row['xy'])]
+            _require(len(accepted)==1, 'missing or ambiguous accepted candidate')
+            item=accepted[0]
+            _require(type(item['native_admissible']) is bool, 'native admissibility was not preserved')
+            _require(abs(_number(item['speed'])-row['speed']) < 1e-5, 'selected speed differs')
+            control=applied[row['step']]
+            _require(control['provider']=='METHOD'
+                     and navigation[row['step']]['authority']=='SELECTED_LATERAL',
+                     'selected lateral plan did not own the actual vehicle controller')
+            chosen.append((row,item))
+            proof_records.append((row,item))
+            executed.append(row['step'])
+        return True
+    check('selected_control_chain', selections)
+    def handoff_controls():
+        for row in handoffs:
+            item=row['handoff']['candidate']
+            control=applied[row['step']]
+            _require(control['provider']=='METHOD'
+                     and navigation[row['step']]['authority']=='NAV_PP_V1',
+                     'handoff did not actually restore nominal navigation authority')
+            source=row['handoff'].get('execution_source')
+            if source==NOMINAL_EXECUTION_SOURCE:
+                _require(checks['staged_identity'] and checks['native_dependency_identity'],
+                         'actual nominal handoff source is unverified')
+                _rebuild_nominal_handoff(row,item,navigation[row['step']],audits[row['step']],
+                    control['returned_controls'][0],folder,identity)
+            else:
+                _require(source is None, 'unknown handoff execution model')
+                _require(row['final']=='keep+cruise' and item['path']==row['final']
+                         and type(item['native_admissible']) is bool and _same(item['xy'],row['xy'])
+                         and abs(_number(item['speed'])-row['speed'])<1e-5,
+                         'handoff certificate differs from the actual nominal command')
+                actual_bounds=row['handoff']['actual_selected_execution_bounds']
+                _require(isinstance(actual_bounds,list) and len(actual_bounds)==2
+                         and len(item['execution_bounds'])==2
+                         and all(_same(_points(actual,10),_points(recorded,10))
+                                 for actual,recorded in zip(actual_bounds,item['execution_bounds'])),
+                         'handoff certificate differs from the original selected execution bounds')
+            proof_records.append((row,item))
+        return True
+    check('handoff_control_chain', handoff_controls)
+
+    execution_rebuilds=[]
+    def execution_controls():
+        if execution_controller is None:
+            return True
+        _require(checks['staged_identity'] and checks['native_dependency_identity']
+                 and checks['selected_control_chain'] and checks['controls'] and executed_mode,
+                 'execution source or actual selected-control evidence is not verified')
+        module=_verified_module(folder/'l2_field/execution_control.py',
+            identity['sha256']['l2_field/execution_control.py'],'progressive_audited_execution_control')
+        _require(module.VERSION==EXECUTION_CONTROLLER, 'wrong execution implementation contract')
+        identity_files=list(folder.glob('*_navigation_control.identity.json'))
+        _require(len(identity_files)==1, 'expected one actual navigation physics identity')
+        own_identity=json.loads(identity_files[0].read_text())
+        _require(own_identity.get('version')=='NAV_PP_V1', 'wrong native navigation identity')
+        own=own_identity['physics']
+        _require(isinstance(own,list) and len(own)==3, 'missing installed own-vehicle steering physics')
+        physics=dict(wheelbase_m=_number(own[0]),maximum_steer_angle_rad=_number(own[1]),
+                     steering_curve_kmh=own[2])
+        _require(physics['wheelbase_m']>1. and 0.<physics['maximum_steer_angle_rad']<math.pi/2.,
+                 'invalid installed own-vehicle steering geometry')
+        curve=physics['steering_curve_kmh']
+        _require(isinstance(curve,list) and all(isinstance(p,list) and len(p)==2
+                 and _number(p[0])>=0. and _number(p[1])>0. for p in curve)
+                 and all(b[0]>a[0] for a,b in zip(curve,curve[1:])), 'invalid installed steering curve')
+        for row,item in chosen:
+            step=row['step'];nav=navigation[step];speed_record=audits[step]
+            evidence=nav['progressive_control'];request=evidence['request']
+            _require(isinstance(request,dict) and request.get('version')==EXECUTION_CONTROLLER
+                     and set(request)=={'version','step','selected_step','geometry','ego_speed_mps',
+                         'target_speed_mps','hold_s','lookahead_seconds','physics','limits'}
+                     and type(request.get('step')) is int and request['step']==step
+                     and type(request.get('selected_step')) is int and request['selected_step']==step
+                     and nav['step']==step and applied[step]['step']==step,
+                     'execution request does not belong to the current selected simulation step')
+            _require(_same(_points(request['geometry']),_points(item['geometry']),tolerance=0.),
+                     'execution geometry differs from the collision-certified selected candidate')
+            actual_speed=_number(speed_record['ego_speed'])
+            _require(abs(_number(request['ego_speed_mps'])-actual_speed)<1e-6
+                     and abs(_number(nav['ego_speed'])-actual_speed)<1e-6,
+                     'execution request speed differs from same-frame measured controller speed')
+            target=_number(request['target_speed_mps'])
+            _require(abs(target-_number(item['speed']))<1e-6
+                     and abs(target-_number(row['speed']))<1e-6
+                     and abs(target-_number(speed_record['command_speed_mps']))<1e-6,
+                     'execution target speed differs from the selected actual command')
+            _require(set(request['physics'])==set(physics) and _proof_equal(request['physics'],physics)
+                     and _proof_equal(nav['own_physics'],physics),
+                     'execution physics differs from actual installed own-vehicle identity')
+            emergency=row.get('emergency_candidate',item['brake'])
+            mapping=emergency['kinematic_proof']['steering_mapping']
+            _require(all(_proof_equal(mapping[key],physics[key]) for key in physics),
+                     'execution physics differs from same-frame held-steer rollout mapping')
+            _require(abs(_number(mapping['ego_speed_mps'])-max(0.,actual_speed))<1e-6,
+                     'execution speed differs from same-frame physical rollout input')
+            _require(_proof_equal(request['limits'],module.DEFAULT_LIMITS)
+                     and abs(_number(request['hold_s'])-.2)<1e-9
+                     and abs(_number(request['hold_s'])-_number(row['dt']))<1e-9
+                     and abs(_number(request['lookahead_seconds'])-.6)<1e-9,
+                     'execution control limits or clock differ from the hashed controller contract')
+            rebuilt=module.compute_control(request)
+            _require(_proof_equal(evidence['result'],rebuilt),
+                     'independently recomputed execution control/proof differs')
+            actual=applied[step]['returned_controls'][0]
+            _require(actual.get('reverse') is False,
+                     'forward-only geometric planner applied an actual reverse command')
+            for key,nav_key in (('steer','applied_steer'),('throttle','throttle'),('brake','brake')):
+                value=_number(rebuilt[key])
+                _require(abs(value-_number(actual[key]))<1e-6
+                         and abs(value-_number(nav[nav_key]))<1e-6
+                         and abs(value-_number(speed_record['returned_control'][key]))<1e-6,
+                         'recomputed execution action differs from actual vehicle/controller application')
+            execution_rebuilds.append(dict(step=step,version=EXECUTION_CONTROLLER,
+                steer=rebuilt['steer'],throttle=rebuilt['throttle'],brake=rebuilt['brake'],
+                geometry_sha256=rebuilt['proof']['geometry_sha256']))
+        return True
+    check('execution_control_rebuilt',execution_controls)
+
+    rebuilds=[];backup_rebuilds=[]
+    def reconstruct(brake=False):
+        _require(checks['staged_identity'] and checks['native_dependency_identity']
+                 and checks['selected_control_chain'] and checks['handoff_control_chain'],
+                 'unverified source or selected/handoff control evidence')
+        continuous_contact, Field = _load_contact(folder,identity)
+        for row,item in proof_records:
+            record = item['brake'] if brake else item
+            model = _candidate(record)
+            field_model = Field(row['tracks'],_number(row['dt']))
+            proof = continuous_contact(field_model,model,row['dt'],row['ego_extent'])
+            advisory=bool(brake and _advisory(item))
+            _require(proof.get('contract')==CONTRACT and type(proof.get('ok')) is bool
+                     and (advisory or proof['ok'] is True)
+                     and _proof_equal(record['contact'],proof),
+                     'independent '+('brake' if brake else 'candidate')+' contact proof failed at step '+str(row['step']))
+            if not brake:
+                rebuilds.append(dict(step=row['step'],gate=row['gate'],native_admissible=item['native_admissible'],
+                                     contact=proof))
+            else:
+                backup_rebuilds.append(dict(step=row['step'],advisory=advisory,contact=proof))
+        return True
+    check('continuous_contact_rebuilt', reconstruct)
+    check('brake_contact_rebuilt', lambda: reconstruct(True))
+    def braking_control(row,record):
+        origin=record['kinematic_proof']
+        _require(origin.get('contract')=='native_braking_rollout_v1'
+                 and origin.get('diagnostic_only') is True
+                 and record['path']=='keep+emergency_stop' and _number(record['speed'])==0.,
+                 'backup is not a declared native-model emergency action')
+        backup=record['backup_control']
+        _require(_number(backup['throttle'])==0. and _number(backup['brake'])==1.,
+                 'backup does not request full brake with zero throttle')
+        step=row['step']
+        if origin.get('source')=='executed_steer_hold_v1':
+            prior=applied[step-1]
+            _require(len(prior['returned_controls'])==1 and applied[step]['frame']-prior['frame']==1,
+                     'no immediately preceding actual control frame')
+            steer=_number(prior['returned_controls'][0]['steer'])
+            _require(origin.get('native_method')=='manager._emergency_stop_candidate'
+                     and origin.get('steering_source')=='actor.get_control().steer'
+                     and origin.get('steer_source')=='actor.get_control().steer'
+                     and abs(_number(origin['prior_applied_steer'])-steer)<1e-6
+                     and abs(_number(backup['steer'])-steer)<1e-6,
+                     'held-steer braking did not use the immediately preceding actual vehicle control')
+            for name,expected in (('prior_control_step',step-1),('prior_control_frame',prior['frame'])):
+                if name in origin:_require(origin[name]==expected,'incorrect prior-control provenance')
+            mapping=origin['steering_mapping']
+            expected_source='NAV_PP_V1/v2x_controller.preview_nominal'
+            _require(origin['mapping_source']==expected_source and mapping['source']==expected_source,
+                     'unrecognised executed-steering curvature conversion')
+            wheelbase=_number(mapping['wheelbase_m']);maximum=_number(mapping['maximum_steer_angle_rad'])
+            speed=_number(mapping['ego_speed_mps']);curve=mapping['steering_curve_kmh']
+            actual_speed=_number(audits[step]['ego_speed'])
+            if 'raw_ego_speed_mps' in mapping or 'speed_mapping' in mapping:
+                raw_speed=_number(mapping['raw_ego_speed_mps'])
+                _require(mapping['speed_mapping']=='max(0, raw_ego_speed_mps)'
+                         and abs(raw_speed-actual_speed)<1e-6
+                         and abs(speed-max(0.,raw_speed))<1e-6,
+                         'signed raw speed or max-zero steering-speed mapping differs from actual controller input')
+            _require(wheelbase>1. and 0.<maximum<math.pi/2. and speed>=0.
+                     and abs(speed-max(0.,actual_speed))<1e-5
+                     and abs(_number(mapping['curve_query_kmh'])-3.6*speed)<1e-6
+                     and abs(_number(mapping['normalized_steer'])-steer)<1e-6,
+                     'invalid steering physics or current-speed mapping record')
+            _require(isinstance(curve,list) and all(isinstance(p,list) and len(p)==2
+                     and _number(p[0])>=0. and _number(p[1])>0. for p in curve)
+                     and all(b[0]>a[0] for a,b in zip(curve,curve[1:])), 'invalid recorded steering curve')
+            scale=float(np.interp(3.6*speed,[p[0] for p in curve],[p[1] for p in curve])) if curve else 1.
+            angle=steer*maximum*scale
+            _require(abs(angle)<math.pi/2. and abs(_number(mapping['steering_scale'])-scale)<1e-6,
+                     'steering-curve scale was not reconstructed correctly')
+            curvature=math.tan(angle)/wheelbase
+            _require(abs(_number(origin['curvature'])-curvature)<1e-6
+                     and abs(_number(mapping['curvature_inv_m'])-curvature)<1e-6,
+                     'held-steer curvature differs from reconstructed physical mapping')
+        else:
+            _require(not executed_mode and origin.get('source')=='manager._emergency_stop_candidate'
+                     and origin.get('steering_source')=='manager._nominal_steer'
+                     and abs(_number(backup['steer'])-_number(navigation[step]['nominal_steer']))<1e-6,
+                     'legacy native braking control does not use current nominal steering')
+        return True
+    def backup_controls():
+        for row,item in proof_records:
+            if _advisory(item):
+                braking_control(row,item['brake'])
+        return True
+    check('backup_control_record',backup_controls)
+    check('selected_road_checks', lambda: checks['selected_control_chain'] and checks['handoff_control_chain']
+          and all(_road(item) and _road(item['brake'],not _advisory(item)) for _,item in proof_records))
+    check('progressive_kinematics', lambda: checks['selected_control_chain'] and checks['handoff_control_chain']
+          and all(_kinematics(item) and (_advisory(item) or _kinematics(item['brake'],True))
+                  for _,item in proof_records))
+    emergency_records=[]
+    def emergency_brakes():
+        for row in frames:
+            if row['gate']=='field_emergency':
+                control=applied[row['step']]
+                _require(row['level']==3 and control['provider']=='METHOD' and row['speed']==0.
+                         and control['returned_controls'][0]['brake']>=.99
+                         and control['returned_controls'][0]['throttle']==0.,
+                         'L3 did not apply an actual emergency stop')
+                record=row.get('emergency_candidate')
+                if record is not None:
+                    braking_control(row,record)
+                    _require(record['path']==row['final'] and _same(record['xy'],row['xy'])
+                             and abs(_number(control['returned_controls'][0]['steer'])-
+                                     _number(record['backup_control']['steer']))<1e-6,
+                             'actual emergency trajectory or brake steering differs from its certificate')
+                    emergency_records.append((row,record))
+                else:
+                    _require(not executed_mode and abs(_number(control['returned_controls'][0]['steer'])-
+                            _number(navigation[row['step']]['nominal_steer']))<1e-6,
+                            'executed-steer emergency is missing its complete candidate certificate')
+        return True
+    check('field_emergency_brake',emergency_brakes)
+    emergency_rebuilt=[]
+    def emergency_contacts():
+        _require(checks['field_emergency_brake'] and checks['staged_identity']
+                 and checks['native_dependency_identity'],'emergency source/control evidence is not verified')
+        continuous_contact,Field=_load_contact(folder,identity)
+        for row,record in emergency_records:
+            proof=continuous_contact(Field(row['tracks'],_number(row['dt'])),_candidate(record),
+                                     row['dt'],row['ego_extent'])
+            _require(proof.get('contract')==CONTRACT and type(proof.get('ok')) is bool
+                     and _proof_equal(record['contact'],proof),'emergency contact diagnostic was not faithfully rebuilt')
+            emergency_rebuilt.append(dict(step=row['step'],forecast_available=row['field_built'],contact=proof))
+        return True
+    check('emergency_contact_rebuilt',emergency_contacts)
+    immediate_rebuilt=[]
+    def immediate_brake_bounds():
+        records=[(row,item['brake']) for row,item in proof_records]
+        records.extend((row,row['emergency_candidate']) for row in frames
+                       if isinstance(row.get('emergency_candidate'),dict))
+        records=[(row,record) for row,record in records
+                 if 'slow_execution_override' in record.get('kinematic_proof',{})]
+        if not records:return True
+        _require(checks['staged_identity'] and checks['native_dependency_identity']
+                 and checks['backup_control_record'] and checks['field_emergency_brake'],
+                 'immediate braking native source or held-control evidence is unverified')
+        # Native cfg() also permits environment overrides. This pinned policy
+        # accepts the recorded YAML/default configuration; differing effective
+        # parameters require an explicit identity before they can be accepted.
+        _require('agent.yaml' in identity['sha256'],
+                 'immediate braking requires the actual agent configuration identity')
+        config_path=folder/'agent.yaml'
+        _require(_digest(config_path)==identity['sha256']['agent.yaml'],
+                 'actual agent braking configuration changed')
+        import yaml
+        config=yaml.safe_load(config_path.read_text())
+        native=config.get('trust_risk',{}).get('multilevel',{})
+        parameters=dict(emergency_deceleration_mps2=_number(native.get('emergency_deceleration',5.)),
+                        response_latency_s=_number(native.get('response_latency',.2)))
+        seen=set()
+        for row,record in records:
+            origin=record['kinematic_proof'];override=origin['slow_execution_override']
+            if 'native_parameters' in override:
+                _require(_proof_equal(override['native_parameters'],dict(parameters,planner_dt=row['dt'])),
+                         'effective native braking parameters differ from the pinned configuration')
+            key=(row['step'],json.dumps(record,sort_keys=True,separators=(',',':')))
+            if key in seen:continue
+            seen.add(key)
+            immediate_rebuilt.append(_rebuild_immediate_brake(
+                row,record,_number(audits[row['step']]['ego_speed']),parameters))
+        return True
+    check('immediate_brake_bound_rebuilt',immediate_brake_bounds)
+    road_horizon_rebuilds=[]
+    def road_horizons():
+        records=[(row,item) for row,item in proof_records]
+        records.extend((row,item['brake']) for row,item in proof_records)
+        records.extend((row,row['emergency_candidate']) for row in frames
+                       if isinstance(row.get('emergency_candidate'),dict))
+        records=[(row,record) for row,record in records if 'road_horizon' in record]
+        if not records:return True
+        _require(checks['staged_identity'] and checks['native_dependency_identity']
+                 and 'l2_field/road_horizon.py' in identity['sha256'],
+                 'execution-horizon road policy is not pinned')
+        seen=set()
+        for row,record in records:
+            key=(row['step'],json.dumps(record,sort_keys=True,separators=(',',':')))
+            if key in seen:continue
+            seen.add(key)
+            prefix,proof=_rebuild_road_horizon(record,_number(row['dt']))
+            road_points=np.asarray(record['road_points'],dtype=float)
+            _require(road_points.ndim==2 and road_points.shape[1]==2 and len(road_points)>0
+                     and _same(road_points,prefix,0.),
+                     'hard road validation points differ from the complete reachable geometric arc')
+            _require(record['road'].get('scope')==proof['scope']
+                     and record['road'].get('road_points_sha256')==proof['road_points_sha256'],
+                     'hard road observation is not bound to its actual complete two-second prefix')
+            original=record['full_geometry_road']
+            _require(isinstance(original,dict) and type(original.get('ok')) is bool
+                     and isinstance(original.get('reason'),str),
+                     'original complete-geometry road diagnostic was not retained')
+            _road(record,False)
+            road_horizon_rebuilds.append(dict(step=row['step'],path=record['path'],
+                maximum_progress_m=proof['maximum_progress_m'],remote_support_m=proof['remote_support_m'],
+                complete_geometry_support_m=proof['complete_geometry_support_m'],
+                road_points=len(prefix),full_geometry_road_ok=original['ok'],
+                road_points_sha256=proof['road_points_sha256']))
+        return True
+    check('road_horizon_rebuilt',road_horizons)
+    junction_rebuilds=[]
+    def junction_roads():
+        adapter_required=None;adapter_sources={}
+        records=[(row,item) for row,item in proof_records]
+        records.extend((row,item['brake']) for row,item in proof_records)
+        records.extend((row,row['emergency_candidate']) for row in frames
+                       if isinstance(row.get('emergency_candidate'),dict))
+        seen=set()
+        for row,record in records:
+            roads=[('road',record['road'],record.get('road_points',record['geometry']),record.get('native_road')),
+                   ('nominal',record['nominal_road'],record['xy'],record.get('native_nominal_road'))]
+            originals=record.get('native_execution_bounds_road',[None,None])
+            _require(isinstance(originals,list) and len(originals)==2,'invalid native road-bound diagnostic list')
+            roads.extend((name,road,path,original) for name,road,path,original in zip(('slow','fast'),
+                record['execution_bounds_road'],record['execution_bounds'],originals))
+            if 'full_geometry_road' in record:
+                roads.append(('full_geometry',record['full_geometry_road'],record['geometry'],
+                              record.get('native_full_geometry_road')))
+            for purpose,road,points,original in roads:
+                if road.get('contract')!='junction_connector_road_samples_v1':continue
+                _require(checks['staged_identity'] and checks['native_dependency_identity']
+                         and 'l2_field/junction_road.py' in identity['sha256'],
+                         'derived junction road policy is not pinned')
+                _require(isinstance(original,dict) and type(original.get('ok')) is bool
+                         and isinstance(original.get('reason'),str)
+                         and isinstance(record.get('native_full_geometry_road'),dict)
+                         and type(record['native_full_geometry_road'].get('ok')) is bool,
+                         'derived junction result discarded the original native road diagnostics')
+                if adapter_required is None:
+                    adapter_required=_native_adapter_capability(folder,identity)
+                key=(row['step'],purpose,json.dumps(road,sort_keys=True),_road_array_hash(points))
+                if key in seen:continue
+                seen.add(key)
+                adapter=_rebuild_native_adapter(road,folder,identity,adapter_required,adapter_sources)
+                rebuilt=_rebuild_junction_road(road,np.asarray(points,dtype=float),
+                    row.get('reference'),prediction_contexts[row['step']]['ego_pose'],
+                    np.asarray(row['ego_extent'],dtype=float))
+                reconciliation=_reconcile_native_road(road,original,rebuilt,adapter)
+                junction_rebuilds.append(dict(step=row['step'],path=record['path'],purpose=purpose,
+                    native_adapter=adapter,native_reconciliation=reconciliation,**rebuilt))
+        return True
+    check('junction_road_rebuilt',junction_roads)
+    tracking_bounds=[]
+    def tracking_envelopes():
+        for row in frames:
+            if not (row['field_built'] or row['gate']=='field_emergency'):continue
+            new_source=any(record.get('kinematic_proof',{}).get('source')=='executed_steer_hold_v1'
+                for frame,record in [(r,item['brake']) for r,item in proof_records]+emergency_records
+                if frame['step']==row['step'])
+            if not (executed_mode or new_source or 'physical_ego_extent' in row or 'tracking' in row):continue
+            physical=np.asarray(row['physical_ego_extent'],dtype=float)
+            effective=np.asarray(row['ego_extent'],dtype=float)
+            bound=_number(row['tracking']['bound_m'])
+            _require(physical.shape==effective.shape==(2,) and np.isfinite(physical).all()
+                     and np.min(physical)>0. and bound>=.05 and _same(effective,physical+bound),
+                     'effective footprint is not the physical body plus the declared tracking tube')
+            frame=applied[row['step']]['frame']
+            if frame in scenes:
+                scene=scenes[frame]['ego']
+                _require(physical[0]+1e-6>=_number(scene['ex']) and physical[1]+1e-6>=_number(scene['ey']),
+                         'declared physical body shrinks the observed actual bounding box')
+            else:
+                _require(row is frames[0],'physical body observation missing after bootstrap')
+            tracking_bounds.append(bound)
+        return True
+    check('tracking_envelope',tracking_envelopes)
+    tracking_replay=dict(required=False,frames=0,sample_instances=0,unobserved_bootstrap_steps=[])
+    def replay_tracking():
+        required=executed_mode or any(isinstance(row.get('tracking'),dict)
+            and row['tracking'].get('contract')=='measured_progressive_tracking_v1' for row in frames)
+        tracking_replay['required']=required
+        if not required:return True
+        _require(checks['staged_identity'],'tracking source identity was not verified')
+        module=_verified_module(folder/'l2_field/tracking.py',
+            identity['sha256']['l2_field/tracking.py'],'progressive_audited_tracking')
+        envelope=None;previous=None
+        certified_by_step={row['step']:item for row,item in proof_records+emergency_records}
+        for index,row in enumerate(frames):
+            step=row['step'];frame=applied[step]['frame'];context=prediction_contexts[step]
+            _require(context['frame']==frame,'tracking observation and actual control world frame differ')
+            pose={name:_number(context['ego_pose'][name]) for name in ('x','y','yaw')}
+            if frame in scenes:
+                observed=scenes[frame]['ego']['transform']
+                _require(all(abs(pose[name]-_number(observed[name]))<1e-5 for name in pose),
+                         'tracking pose differs from the independently observed same-frame ego pose')
+            else:
+                _require(index==0,'tracking ego pose is missing after the bootstrap frame')
+                tracking_replay['unobserved_bootstrap_steps'].append(step)
+            physical=np.asarray(row['physical_ego_extent'],dtype=float)
+            if envelope is None:envelope=module.TrackingEnvelope(physical)
+            _require(_same(physical,envelope.physical_extent),'physical vehicle footprint changed between observations')
+            envelope.observe(previous,pose,row['now'])
+            previous=None
+            certificate=envelope.certificate(row['now'])
+            _require(_proof_equal(row['tracking'],certificate),
+                     'independent tracking history/corner/tube/bound reconstruction differs at step '+str(step))
+            _require(_same(row['ego_extent'],certificate['effective_extent']),
+                     'proof used a different footprint from independently rebuilt tracking tube')
+            tracking_replay['frames']+=1
+            tracking_replay['sample_instances']+=len(certificate['samples'])
+            nominal_handoff=(row['gate']=='handoff' and
+                row['handoff'].get('execution_source')==NOMINAL_EXECUTION_SOURCE)
+            if row['gate'] in ('selected','field_emergency') or nominal_handoff:
+                _require(applied[step]['provider']=='METHOD' and step in certified_by_step,
+                         'tracking history references an unapplied or uncertified selected/emergency object')
+                selected_record=certified_by_step[step]
+                previous=dict(now=row['now'],pose=pose,xy=selected_record['xy'],
+                    execution_bounds=selected_record['execution_bounds'],geometry=selected_record['geometry'],
+                    physical_extent=physical.tolist(),dt=row['dt'],step=step,frame=frame,
+                    source='executed_progressive_'+row['gate'],contract=CONTRACT)
+        return True
+    check('tracking_samples_rebuilt',replay_tracking)
+    prospective=dict(required=execution_controller is not None,
+        numeric_allowance_m=.001,sampling_clock_s=.05,checked_ticks=0,certificates=0,
+        maximum_outside_m=0.,violations=[],intervals=[],
+        extent_source='the_previous_decision_effective_extent_before_any_future_residual',
+        scope='actual_50ms_body_samples_inside_the_previously_certified_tube; not_between_tick_proof')
+    def prior_execution_tubes():
+        # Old archived policies did not claim this separate acceptance test.
+        # New execution policies must pass it in addition to the retrospective
+        # tracking calibration replay above.
+        if not prospective['required']:return True
+        _require(checks['staged_identity'] and checks['tracking_samples_rebuilt']
+                 and checks['selected_control_chain'] and checks['field_emergency_brake'],
+                 'prior-tube source, ego observations or executed plan are unverified')
+        module=_verified_module(folder/'l2_field/tracking.py',
+            identity['sha256']['l2_field/tracking.py'],'progressive_audited_prior_tube')
+        records=[(row,item) for row,item in proof_records if row['gate']=='selected' or
+                 row['gate']=='handoff' and row['handoff'].get('execution_source')==NOMINAL_EXECUTION_SOURCE]
+        records+=emergency_records
+        method_frames=sorted(control['frame'] for control in controls if control['provider']=='METHOD')
+        last_frame=max(scenes) if scenes else -1
+        for row,record in records:
+            step=row['step'];frame=applied[step]['frame']
+            _require(frame in scenes and prediction_contexts[step]['frame']==frame,
+                     'prior tube lacks its actual decision-frame pose')
+            before={key:_number(prediction_contexts[step]['ego_pose'][key]) for key in ('x','y','yaw')}
+            theta=math.radians(before['yaw'])
+            basis=np.array([[-math.sin(theta),math.cos(theta)],[math.cos(theta),math.sin(theta)]])
+            start_time=_number(scenes[frame]['t'])
+            next_methods=[value for value in method_frames if value>frame]
+            next_method=next_methods[0] if next_methods else frame+4
+            end=min(frame+4,next_method,last_frame)
+            previous=dict(xy=record['xy'],execution_bounds=record['execution_bounds'],
+                          geometry=record['geometry'])
+            effective=np.asarray(row['ego_extent'],dtype=float)
+            interval=dict(step=step,decision_frame=frame,end_frame=end,
+                bound_at_decision_m=_number(row['tracking']['bound_m']),
+                effective_extent=effective.tolist(),checked_ticks=0,maximum_outside_m=0.)
+            for observed_frame in range(frame+1,end+1):
+                _require(observed_frame in scenes, 'missing actual 50ms scene sample inside a held control')
+                scene=scenes[observed_frame];elapsed=_number(scene['t'])-start_time
+                _require(abs(elapsed-.05*(observed_frame-frame))<1e-5
+                         and 0.<elapsed<=.2+1e-5, 'actual held-control sampling clock differs')
+                elapsed=min(elapsed,.2)
+                hull=module._tube(previous,elapsed,effective)
+                ego=scene['ego']
+                center=(np.array([_number(ego['x']),_number(ego['y'])])-
+                        np.array([before['x'],before['y']])).dot(basis)
+                yaw=math.radians((_number(ego['yaw'])-before['yaw']+180.)%360.-180.)
+                physical=np.array([_number(ego['ex']),_number(ego['ey'])])
+                _require(np.min(physical)>0., 'invalid actual body in prior-tube test')
+                corners=module._corners(center,yaw,physical)
+                outside=max(module._outside_distance(point,hull) for point in corners)
+                interval['checked_ticks']+=1
+                interval['maximum_outside_m']=max(interval['maximum_outside_m'],outside)
+                prospective['checked_ticks']+=1
+                prospective['maximum_outside_m']=max(prospective['maximum_outside_m'],outside)
+                if outside>prospective['numeric_allowance_m']:
+                    prospective['violations'].append(dict(step=step,decision_frame=frame,
+                        actual_frame=observed_frame,elapsed_s=elapsed,outside_m=outside,
+                        bound_at_decision_m=interval['bound_at_decision_m'],
+                        effective_extent=effective.tolist(),actual_corners_local=corners.tolist()))
+            prospective['intervals'].append(interval);prospective['certificates']+=1
+        return not prospective['violations']
+    check('prior_execution_tube',prior_execution_tubes)
+    check('overlap_free', lambda: result['overlap_frames']==0)
+
+    ms=[row['plan_ms'] for row in field]
+    result['field']=dict(levels=dict(Counter(row['level'] for row in frames)),built=len(field),
+        searched=sum(bool(row['candidates']) for row in field),applied=len(executed),applied_steps=executed,
+        nonzero_offset_applied=sum(abs(row.get('shift',0.))>.01 for row in selected if row['step'] in executed),
+        cooperative_forecast_frames=sum(row['contributors']==2 and any(t['source']=='fused' for t in row['tracks']) for row in field),
+        gates=dict(Counter(row['gate'] for row in frames)),
+        plan_p50_p95_ms=np.percentile(ms,[50,95]).tolist() if ms else [],
+        plan_max_ms=max(ms,default=0.),
+        source_inference_p95_ms=float(np.percentile([row['sensor_ms'] for row in frames],95)))
+    cycle=[row['sensor_to_control_ms'] for row in frames if 'sensor_to_control_ms' in row]
+    if cycle:
+        result['field']['sensor_to_control_p50_p95_ms']=np.percentile(cycle,[50,95]).tolist()
+    result['progressive'].update(selected=len(selected),handoffs=len(handoffs),rebuilt=rebuilds,
+        execution_controller=execution_controller,execution_control_rebuilt=execution_rebuilds,
+        immediate_brake_bounds=immediate_rebuilt,
+        road_horizon_rebuilt=road_horizon_rebuilds,
+        junction_road_rebuilt=junction_rebuilds,
+        prior_execution_tube=prospective,
+        public_reference_provenance=reference_provenance,
+        backup_rebuilt=backup_rebuilds,
+        emergency_rebuilt=emergency_rebuilt,
+        emergency_contact_false=sum(row['contact']['ok'] is False for row in emergency_rebuilt),
+        tracking_bound_max_m=max(tracking_bounds,default=None),
+        tracking_replay=tracking_replay,
+        tracking_samples_independently_rebuilt=checks['tracking_samples_rebuilt'] and tracking_replay['required'],
+        tracking_calibration_independently_rebuilt=False,
+        advisory_backups=sum(row['advisory'] for row in backup_rebuilds),
+        advisory_backup_contact_false=sum(row['advisory'] and row['contact']['ok'] is False for row in backup_rebuilds),
+        selected_native_admissible_false=sum(item['native_admissible'] is False for _,item in chosen),
+        certified_native_admissible_false=sum(item['native_admissible'] is False for _,item in proof_records),
+        evaluated_candidate_native_admissible_false=sum(
+            item.get('native_admissible') is False for row in field for item in row['candidates']),
+        old_native_metrics_are_diagnostic=True)
+    return result

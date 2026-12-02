@@ -1,0 +1,15 @@
+Background:
+  CRAZY_LEVEL: 3
+  CRAZY_PROPORTION: 50
+  pedestrian_amount: 100
+  turn_off_light: true
+  vehicle_amount: 70
+Scenario2:
+  FollowLeadingVehicleWithObstacle:
+    first_actor_location: 25
+    first_actor_speed: 10
+    other_actor_max_brake: 1.0
+    proportion: 1.0
+    second_actor_location: 66
+    second_actor_speed: 1.5
+    second_head_distance: 41

@@ -1,0 +1,383 @@
+{
+  "scope": "All scenario classes registered in this checkout; each class requires a native activation receipt.",
+  "classes": 23,
+  "scenarios": [
+    {
+      "scenario_class": "ChangeLane",
+      "source": "simulation/scenario_runner/srunner/scenarios/change_lane.py",
+      "configured_slots": [
+        "Scenario2"
+      ],
+      "required_parameters": [
+        "change_lane_velocity",
+        "fast_vehicle_distance",
+        "fast_vehicle_velocity",
+        "max_brake",
+        "slow_vehicle_distance",
+        "slow_vehicle_velocity",
+        "trigger_distance"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "ConstructionSetupCrossing",
+      "source": "simulation/scenario_runner/srunner/scenarios/construction_crash_vehicle.py",
+      "configured_slots": [
+        "Scenario3"
+      ],
+      "required_parameters": [
+        "start_distance"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "ControlLoss",
+      "source": "simulation/scenario_runner/srunner/scenarios/control_loss.py",
+      "configured_slots": [
+        "Scenario1"
+      ],
+      "required_parameters": [
+        "abort_distance_to_intersection",
+        "distance",
+        "dynamic_mean_for_steer",
+        "dynamic_mean_for_throttle",
+        "ego_vehicle_max_steer",
+        "ego_vehicle_max_throttle",
+        "ego_vehicle_target_velocity",
+        "end_distance",
+        "no_of_jitter",
+        "noise_mean",
+        "noise_std",
+        "start_distance",
+        "trigger_dist"
+      ],
+      "role": "robustness",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "CutIn",
+      "source": "simulation/scenario_runner/srunner/scenarios/cut_in.py",
+      "configured_slots": [
+        "Scenario1",
+        "Scenario2",
+        "Scenario5"
+      ],
+      "required_parameters": [
+        "catch_distance",
+        "delta_velocity",
+        "trigger_distance",
+        "velocity"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "FollowLeadingVehicle",
+      "source": "simulation/scenario_runner/srunner/scenarios/follow_leading_vehicle.py",
+      "configured_slots": [
+        "Scenario2"
+      ],
+      "required_parameters": [
+        "first_vehicle_location",
+        "first_vehicle_speed",
+        "other_actor_max_brake",
+        "other_actor_stop_in_front_intersection",
+        "trigger_distance"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "FollowLeadingVehicleWithObstacle",
+      "source": "simulation/scenario_runner/srunner/scenarios/follow_leading_vehicle.py",
+      "configured_slots": [
+        "Scenario2"
+      ],
+      "required_parameters": [
+        "first_actor_location",
+        "first_actor_speed",
+        "other_actor_max_brake",
+        "second_actor_location",
+        "second_actor_speed"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "FreeRide",
+      "source": "simulation/scenario_runner/srunner/scenarios/freeride.py",
+      "configured_slots": [
+        "Scenario1",
+        "Scenario2",
+        "Scenario3",
+        "Scenario4",
+        "Scenario5",
+        "Scenario6",
+        "Scenario7",
+        "Scenario8",
+        "Scenario9",
+        "Scenario10"
+      ],
+      "required_parameters": [],
+      "role": "control",
+      "status": "CONTROL_RUN_PENDING",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "HighRiskUnprotectedLeftTurn",
+      "source": "simulation/scenario_runner/srunner/scenarios/highrisk_scenarios.py",
+      "configured_slots": [],
+      "required_parameters": [],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "HighRiskIllegalJunctionIntrusion",
+      "source": "simulation/scenario_runner/srunner/scenarios/highrisk_scenarios.py",
+      "configured_slots": [],
+      "required_parameters": [],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "HighRiskForcedCutIn",
+      "source": "simulation/scenario_runner/srunner/scenarios/highrisk_scenarios.py",
+      "configured_slots": [],
+      "required_parameters": [],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "SignalJunctionCrossingRoute",
+      "source": "simulation/scenario_runner/srunner/scenarios/junction_crossing_route.py",
+      "configured_slots": [
+        "Scenario7",
+        "Scenario8",
+        "Scenario9",
+        "Scenario10"
+      ],
+      "required_parameters": [
+        "ego_distance_to_drive",
+        "ego_expected_driven_distance",
+        "ego_max_velocity_allowed"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "NoSignalJunctionCrossingRoute",
+      "source": "simulation/scenario_runner/srunner/scenarios/junction_crossing_route.py",
+      "configured_slots": [
+        "Scenario7",
+        "Scenario8",
+        "Scenario9",
+        "Scenario10"
+      ],
+      "required_parameters": [
+        "ego_distance_to_drive",
+        "ego_expected_driven_distance",
+        "ego_max_velocity_allowed"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "ManeuverOppositeDirection",
+      "source": "simulation/scenario_runner/srunner/scenarios/maneuver_opposite_direction.py",
+      "configured_slots": [
+        "Scenario6"
+      ],
+      "required_parameters": [
+        "_ego_vehicle_drive_distance",
+        "_first_vehicle_location",
+        "_opposite_speed",
+        "_second_vehicle_location",
+        "_source_gap",
+        "_start_distance"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "NoSignalJunctionCrossing",
+      "source": "simulation/scenario_runner/srunner/scenarios/no_signal_junction_crossing.py",
+      "configured_slots": [],
+      "required_parameters": [],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "VehicleTurningRight",
+      "source": "simulation/scenario_runner/srunner/scenarios/object_crash_intersection.py",
+      "configured_slots": [
+        "Scenario4"
+      ],
+      "required_parameters": [
+        "number_of_attempts",
+        "other_actor_target_velocity",
+        "pass_distance"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "VehicleTurningLeft",
+      "source": "simulation/scenario_runner/srunner/scenarios/object_crash_intersection.py",
+      "configured_slots": [
+        "Scenario4"
+      ],
+      "required_parameters": [
+        "number_of_attempts",
+        "other_actor_target_velocity"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "VehicleTurningRoute",
+      "source": "simulation/scenario_runner/srunner/scenarios/object_crash_intersection.py",
+      "configured_slots": [
+        "Scenario4"
+      ],
+      "required_parameters": [
+        "number_of_attempts",
+        "other_actor_target_velocity",
+        "pass_distance"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "StationaryObjectCrossing",
+      "source": "simulation/scenario_runner/srunner/scenarios/object_crash_vehicle.py",
+      "configured_slots": [
+        "Scenario3"
+      ],
+      "required_parameters": [
+        "ego_vehicle_distance_driven",
+        "other_actor_target_velocity",
+        "start_distance"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "DynamicObjectCrossing",
+      "source": "simulation/scenario_runner/srunner/scenarios/object_crash_vehicle.py",
+      "configured_slots": [
+        "Scenario3"
+      ],
+      "required_parameters": [
+        "adversary_type",
+        "ego_vehicle_distance_driven",
+        "num_lane_changes",
+        "number_of_attempts",
+        "other_actor_max_brake",
+        "other_actor_target_velocity",
+        "time_to_reach",
+        "trigger_distance",
+        "walker_yaw"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "OppositeVehicleRunningRedLight",
+      "source": "simulation/scenario_runner/srunner/scenarios/opposite_vehicle_taking_priority.py",
+      "configured_slots": [],
+      "required_parameters": [
+        "ego_avg_velocity_expected",
+        "ego_distance_to_drive",
+        "ego_distance_to_traffic_light",
+        "ego_expected_driven_distance",
+        "ego_max_velocity_allowed",
+        "other_actor_distance",
+        "other_actor_max_brake",
+        "other_actor_target_velocity"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "OtherLeadingVehicle",
+      "source": "simulation/scenario_runner/srunner/scenarios/other_leading_vehicle.py",
+      "configured_slots": [
+        "Scenario5"
+      ],
+      "required_parameters": [
+        "ego_vehicle_drive_distance",
+        "first_vehicle_location",
+        "first_vehicle_speed",
+        "other_actor_max_brake",
+        "second_vehicle_location",
+        "second_vehicle_speed"
+      ],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "SignalizedJunctionLeftTurn",
+      "source": "simulation/scenario_runner/srunner/scenarios/signalized_junction_left_turn.py",
+      "configured_slots": [],
+      "required_parameters": [],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    },
+    {
+      "scenario_class": "SignalizedJunctionRightTurn",
+      "source": "simulation/scenario_runner/srunner/scenarios/signalized_junction_right_turn.py",
+      "configured_slots": [],
+      "required_parameters": [],
+      "role": "interaction",
+      "status": "PREPARED_AWAITING_NATIVE_VALIDATION",
+      "native_activated": false,
+      "verified_hard_interaction": false
+    }
+  ],
+  "prepared_configurations": 30
+}

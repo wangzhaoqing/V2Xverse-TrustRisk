@@ -1,0 +1,19 @@
+{
+  "original_path_arc_m": 97.79736606893552,
+  "unchanged_before_ego_s": 85.79736606893552,
+  "prior_references": [
+    {
+      "stage": "GHO_LAYOUT_01_reference_r0_a1",
+      "maximum_ego_s": 74.09264561372812
+    },
+    {
+      "stage": "GHO_LAYOUT_01_reference_r1_a1",
+      "maximum_ego_s": 74.09264561372812
+    },
+    {
+      "stage": "GHO_LAYOUT_01_reference_r2_a1",
+      "maximum_ego_s": 74.09264561372812
+    }
+  ],
+  "geometry_reselected": false
+}

@@ -1,0 +1,17 @@
+Background:
+  CRAZY_LEVEL: 3
+  CRAZY_PROPORTION: 50
+  pedestrian_amount: 100
+  turn_off_light: false
+  vehicle_amount: 70
+Scenario7:
+  OppositeVehicleRunningRedLight:
+    ego_avg_velocity_expected: 4
+    ego_distance_to_drive: 40
+    ego_distance_to_traffic_light: 32
+    ego_expected_driven_distance: 70
+    ego_max_velocity_allowed: 20
+    other_actor_distance: 50
+    other_actor_max_brake: 1.0
+    other_actor_target_velocity: 10
+    proportion: 1.0

@@ -1,0 +1,13 @@
+{
+  "version": "TR_EVAL_PREP_20261030",
+  "analysis": "Post-outcome supplemental metrics; original endpoint files remain immutable",
+  "running_delay_experiment": "Continues independently; no CARLA connection, no process manipulation, no runtime/code mutation",
+  "fixed_false_alarm_recall": "NOT_IDENTIFIABLE_WITHOUT_FIXED_THRESHOLD_AND_NEGATIVE_EVENT_EVALUATION",
+  "strict_legal_metrics": "Require independent time-resolved legal-path labels; conflict release, target-point visibility and CV1s are separate proxies",
+  "future_innovation": "Prediction validation, causal resampling and CPU-step observer utilities only; no model installed or control hook activated",
+  "existing_consumer_dt_s": 0.2,
+  "existing_consumer_steps": 10,
+  "future_provider_dt_s": 0.1,
+  "future_provider_steps": 50,
+  "modes": 6
+}

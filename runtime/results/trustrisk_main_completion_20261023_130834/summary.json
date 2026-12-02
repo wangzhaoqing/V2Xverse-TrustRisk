@@ -1,0 +1,150 @@
+{
+  "fatal_error": null,
+  "execution_errors": [
+    {
+      "key": "phy_RTV_H01_A_reference_r0",
+      "returncode": 2,
+      "error": "Execution/evidence failure retained; no automatic retry"
+    },
+    {
+      "key": "phy_RTV_H02_A_reference_r0",
+      "returncode": 2,
+      "error": "Execution/evidence failure retained; no automatic retry"
+    },
+    {
+      "key": "phy_RTV_H01_B_reference_r0",
+      "returncode": 2,
+      "error": "Execution/evidence failure retained; no automatic retry"
+    },
+    {
+      "key": "phy_RTV_H02_B_reference_r0",
+      "returncode": 2,
+      "error": "Execution/evidence failure retained; no automatic retry"
+    }
+  ],
+  "new_outer_attempts": 35,
+  "maximum_qualification_cells": 259,
+  "recovery": {
+    "completed": 90,
+    "new_runs": 0,
+    "status": "SEALED_PRECEDING_VERSION"
+  },
+  "replacements": {},
+  "freeze": {
+    "main_ready": false,
+    "recovery_ready": false,
+    "risk_counts": {
+      "GHO": {
+        "LOW": 3,
+        "HIGH": 3,
+        "BOUNDARY": 3
+      },
+      "ULT": {
+        "LOW": 3,
+        "BOUNDARY": 7
+      },
+      "IVI": {
+        "LOW": 3,
+        "BOUNDARY": 7
+      },
+      "CUT": {
+        "LOW": 3,
+        "BOUNDARY": 7
+      },
+      "RTV": {
+        "LOW": 3,
+        "BOUNDARY": 6,
+        "HIGH": 1
+      }
+    },
+    "recovery_semantic_coverage": {
+      "PEDESTRIAN": 6,
+      "CYCLIST": 4,
+      "MOTOR_VEHICLE": 20
+    },
+    "main_instances": 49,
+    "recovery_instances": 30,
+    "consolidated_gaps": [
+      {
+        "group": "MAIN_GHO",
+        "candidate_id": "GHO_HOLDOUT_01",
+        "reason": "HELDOUT_PHYSICAL_AND_LIVE_INPUT_REQUIRED"
+      },
+      {
+        "group": "MAIN_ALLOCATION",
+        "family": "GHO",
+        "observed": {
+          "LOW": 3,
+          "HIGH": 3,
+          "BOUNDARY": 3
+        },
+        "required": {
+          "LOW": 3,
+          "BOUNDARY": 4,
+          "HIGH": 3
+        }
+      },
+      {
+        "group": "MAIN_ALLOCATION",
+        "family": "ULT",
+        "observed": {
+          "LOW": 3,
+          "BOUNDARY": 7
+        },
+        "required": {
+          "LOW": 3,
+          "BOUNDARY": 4,
+          "HIGH": 3
+        }
+      },
+      {
+        "group": "MAIN_ALLOCATION",
+        "family": "IVI",
+        "observed": {
+          "LOW": 3,
+          "BOUNDARY": 7
+        },
+        "required": {
+          "LOW": 3,
+          "BOUNDARY": 4,
+          "HIGH": 3
+        }
+      },
+      {
+        "group": "MAIN_ALLOCATION",
+        "family": "CUT",
+        "observed": {
+          "LOW": 3,
+          "BOUNDARY": 7
+        },
+        "required": {
+          "LOW": 3,
+          "BOUNDARY": 4,
+          "HIGH": 3
+        }
+      },
+      {
+        "group": "MAIN_ALLOCATION",
+        "family": "RTV",
+        "observed": {
+          "LOW": 3,
+          "BOUNDARY": 6,
+          "HIGH": 1
+        },
+        "required": {
+          "LOW": 3,
+          "BOUNDARY": 4,
+          "HIGH": 3
+        }
+      }
+    ],
+    "forced_risk_assignment": false,
+    "automatic_reconstruction": false,
+    "formal_main_budget": 400,
+    "formal_recovery_budget": 90,
+    "recovery_archived_completed": 90
+  },
+  "formal_main": null,
+  "method_policies_retuned": false,
+  "automatic_retries": 0
+}

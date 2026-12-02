@@ -1,0 +1,6 @@
+{
+  "reason": "C0 completed but confirmation chatter remains; stop orchestration only, allow current C1 worker to complete. Exclude r15 from the final frozen matrix.",
+  "orchestrator_pid": 2309037,
+  "continuing_worker_group": 2309247,
+  "time": 1794502048.6789289
+}

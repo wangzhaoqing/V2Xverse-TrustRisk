@@ -1,0 +1,3274 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "GHO_Q09",
+      "family": "GHO",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 119004622,
+            "step": 452,
+            "world_time": 24.64196513220668,
+            "elapsed": 20.550000306218863,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.8133288025856018,
+                "iou": 0.5799093413244197,
+                "center_distance_m": 0.1468997353051883
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 3
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 119008233,
+            "step": 440,
+            "world_time": 24.055284217000008,
+            "elapsed": 19.950000297278166,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.6556867957115173,
+                "iou": 0.36723396351671406,
+                "center_distance_m": 0.28170343721351065
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 3
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "GHO_Q10",
+      "family": "GHO",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 119036524,
+            "step": 396,
+            "world_time": 21.808158203959465,
+            "elapsed": 17.75000026449561,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.7686147689819336,
+                "iou": 0.7603631405130017,
+                "center_distance_m": 0.0712020885024258
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 119040111,
+            "step": 392,
+            "world_time": 21.626579750329256,
+            "elapsed": 17.55000026151538,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.7532006502151489,
+                "iou": 0.4121346700346676,
+                "center_distance_m": 0.226724521318053
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "GHO_Q12",
+      "family": "GHO",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 119099411,
+            "step": 368,
+            "world_time": 20.464082181453705,
+            "elapsed": 16.350000243633986,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.8456807732582092,
+                "iou": 0.6777815931105291,
+                "center_distance_m": 0.03241809987226179
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 119102999,
+            "step": 376,
+            "world_time": 20.834264799952507,
+            "elapsed": 16.75000024959445,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.8449695110321045,
+                "iou": 0.18943678220167906,
+                "center_distance_m": 0.3977058317226968
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 3
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "GHO_M20_A",
+      "family": "GHO",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "C0/C1 each three coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.650000024586916,
+          "first_confirmed_fused_match": {
+            "frame": 138464345,
+            "step": 524,
+            "world_time": 28.27938100323081,
+            "elapsed": 24.150000359863043,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.8540295362472534,
+                "iou": 0.6444960854506147,
+                "center_distance_m": 0.05010023916279753
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.650000024586916,
+          "first_confirmed_fused_match": {
+            "frame": 138471363,
+            "step": 524,
+            "world_time": 28.263182803988457,
+            "elapsed": 24.150000359863043,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.8191702365875244,
+                "iou": 0.7520435675675637,
+                "center_distance_m": 0.07078081017828798
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "GHO_Q03",
+      "family": "GHO",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.5000000223517418,
+          "first_confirmed_fused_match": {
+            "frame": 118862171,
+            "step": 524,
+            "world_time": 28.23013598099351,
+            "elapsed": 24.150000359863043,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.7900294065475464,
+                "iou": 0.5998759363133811,
+                "center_distance_m": 0.13302645399538873
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.5000000223517418,
+          "first_confirmed_fused_match": {
+            "frame": 118865483,
+            "step": 524,
+            "world_time": 28.227613870054483,
+            "elapsed": 24.150000359863043,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.8048130869865417,
+                "iou": 0.760147212691554,
+                "center_distance_m": 0.06955627228062244
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "GHO_Q05",
+      "family": "GHO",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.0000000149011612,
+          "first_confirmed_fused_match": {
+            "frame": 118893824,
+            "step": 520,
+            "world_time": 28.03545073978603,
+            "elapsed": 23.95000035688281,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.6820273995399475,
+                "iou": 0.6293563317168723,
+                "center_distance_m": 0.11473740627872164
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.600000023841858,
+          "first_confirmed_fused_match": {
+            "frame": 118897125,
+            "step": 508,
+            "world_time": 27.42346489056945,
+            "elapsed": 23.350000347942114,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.6651527881622314,
+                "iou": 0.6523393906055532,
+                "center_distance_m": 0.12594676705482688
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "GHO_Q06",
+      "family": "GHO",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.8500000275671482,
+          "first_confirmed_fused_match": {
+            "frame": 118916751,
+            "step": 500,
+            "world_time": 27.012767888605595,
+            "elapsed": 22.95000034198165,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.8457332253456116,
+                "iou": 0.6524452641095068,
+                "center_distance_m": 0.05686669070307368
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 3
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.8500000275671482,
+          "first_confirmed_fused_match": {
+            "frame": 118920011,
+            "step": 500,
+            "world_time": 27.017758391797543,
+            "elapsed": 22.95000034198165,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.750695526599884,
+                "iou": 0.8825751436861614,
+                "center_distance_m": 0.014042394017834215
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 3
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "GHO_Q07",
+      "family": "GHO",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 2.0000000298023224,
+          "first_confirmed_fused_match": {
+            "frame": 118942138,
+            "step": 496,
+            "world_time": 26.94809527695179,
+            "elapsed": 22.750000339001417,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.8040395379066467,
+                "iou": 0.43018841292124205,
+                "center_distance_m": 0.23812648574116516
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 2.0000000298023224,
+          "first_confirmed_fused_match": {
+            "frame": 118944997,
+            "step": 496,
+            "world_time": 26.90207101032138,
+            "elapsed": 22.750000339001417,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.7984110116958618,
+                "iou": 0.3832029159930272,
+                "center_distance_m": 0.273689698527352
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 3
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "GHO_Q08",
+      "family": "GHO",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 2.650000039488077,
+          "first_confirmed_fused_match": {
+            "frame": 118972812,
+            "step": 484,
+            "world_time": 26.221816048026085,
+            "elapsed": 22.15000033006072,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.8104010820388794,
+                "iou": 0.580195862550657,
+                "center_distance_m": 0.163277059450372
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 3.0500000454485416,
+          "first_confirmed_fused_match": {
+            "frame": 118976080,
+            "step": 476,
+            "world_time": 25.832517243921757,
+            "elapsed": 21.750000324100256,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.6947116255760193,
+                "iou": 0.35740055702253093,
+                "center_distance_m": 0.2740756994467712
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "GHO_Q11",
+      "family": "GHO",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 2.2000000327825546,
+          "first_confirmed_fused_match": {
+            "frame": 119068670,
+            "step": 492,
+            "world_time": 26.569334220141172,
+            "elapsed": 22.550000336021185,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.7837095856666565,
+                "iou": 0.3986774005628246,
+                "center_distance_m": 0.22026983700790254
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 2.2000000327825546,
+          "first_confirmed_fused_match": {
+            "frame": 119071940,
+            "step": 492,
+            "world_time": 26.65423835068941,
+            "elapsed": 22.550000336021185,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 1,
+                "score": 0.7771845459938049,
+                "iou": 0.2812088748049906,
+                "center_distance_m": 0.3121245761531797
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 3
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "ULT_Q01",
+      "family": "ULT",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118847889,
+            "step": 248,
+            "world_time": 14.41658802703023,
+            "elapsed": 10.350000154227018,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7995592355728149,
+                "iou": 0.7978638139894687,
+                "center_distance_m": 0.07461265363571043
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 3
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118850631,
+            "step": 268,
+            "world_time": 15.402851145714521,
+            "elapsed": 11.35000016912818,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7123640775680542,
+                "iou": 0.7758803240673546,
+                "center_distance_m": 0.3684532464010983
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "ULT_Q02",
+      "family": "ULT",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118868852,
+            "step": 252,
+            "world_time": 14.667297437787056,
+            "elapsed": 10.55000015720725,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.715772271156311,
+                "iou": 0.7985297139575167,
+                "center_distance_m": 0.02749918356247404
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118871579,
+            "step": 260,
+            "world_time": 15.039785917848349,
+            "elapsed": 10.950000163167715,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.5997642874717712,
+                "iou": 0.7831887075601258,
+                "center_distance_m": 0.25463061216752164
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "ULT_Q03",
+      "family": "ULT",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118900530,
+            "step": 264,
+            "world_time": 15.218479815870523,
+            "elapsed": 11.150000166147947,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.791171133518219,
+                "iou": 0.7977702422467583,
+                "center_distance_m": 0.20184180475690877
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118903302,
+            "step": 288,
+            "world_time": 16.42332249879837,
+            "elapsed": 12.35000018402934,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.6410942673683167,
+                "iou": 0.8094269406890321,
+                "center_distance_m": 0.33262563111207455
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "ULT_Q07",
+      "family": "ULT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 3.200000047683716,
+          "first_confirmed_fused_match": {
+            "frame": 118823843,
+            "step": 296,
+            "world_time": 16.797138709574938,
+            "elapsed": 12.750000189989805,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7691380381584167,
+                "iou": 0.6862776116819881,
+                "center_distance_m": 0.2837653178868646
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 2.400000035762787,
+          "first_confirmed_fused_match": {
+            "frame": 118826426,
+            "step": 312,
+            "world_time": 17.609819553792477,
+            "elapsed": 13.550000201910734,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.31678518652915955,
+                "iou": 0.6900877387406249,
+                "center_distance_m": 0.12290189803420967
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "ULT_Q08",
+      "family": "ULT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 3.1000000461935997,
+          "first_confirmed_fused_match": {
+            "frame": 118948226,
+            "step": 300,
+            "world_time": 17.140598628669977,
+            "elapsed": 12.950000192970037,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7389634251594543,
+                "iou": 0.6748296795131966,
+                "center_distance_m": 0.33516786393755493
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 2.9000000432133675,
+          "first_confirmed_fused_match": {
+            "frame": 118950763,
+            "step": 304,
+            "world_time": 17.225048005580902,
+            "elapsed": 13.15000019595027,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.3904488682746887,
+                "iou": 0.6031148660418439,
+                "center_distance_m": 0.21292858214652455
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "ULT_Q11",
+      "family": "ULT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 3.35000004991889,
+          "first_confirmed_fused_match": {
+            "frame": 118979569,
+            "step": 292,
+            "world_time": 16.6370063200593,
+            "elapsed": 12.550000187009573,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7222670912742615,
+                "iou": 0.7207879295229572,
+                "center_distance_m": 0.4103481790969717
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 2.350000035017729,
+          "first_confirmed_fused_match": {
+            "frame": 118982143,
+            "step": 312,
+            "world_time": 17.621659617871046,
+            "elapsed": 13.550000201910734,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.4730544984340668,
+                "iou": 0.7132179699232797,
+                "center_distance_m": 0.35282808657006953
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "ULT_Q12",
+      "family": "ULT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 3.1000000461935997,
+          "first_confirmed_fused_match": {
+            "frame": 119012053,
+            "step": 296,
+            "world_time": 16.832792464643717,
+            "elapsed": 12.750000189989805,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8770891427993774,
+                "iou": 0.7382835411163039,
+                "center_distance_m": 0.35453822039978844
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 2.500000037252903,
+          "first_confirmed_fused_match": {
+            "frame": 119014612,
+            "step": 308,
+            "world_time": 17.462587621062994,
+            "elapsed": 13.350000198930502,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.3000001609325409,
+                "iou": 0.4561128356351294,
+                "center_distance_m": 0.253607902928131
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "ULT_Q13",
+      "family": "ULT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 3.1000000461935997,
+          "first_confirmed_fused_match": {
+            "frame": 119044003,
+            "step": 296,
+            "world_time": 16.893243867903948,
+            "elapsed": 12.750000189989805,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8889783024787903,
+                "iou": 0.7253421057394597,
+                "center_distance_m": 0.390730461259687
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 2.3000000342726707,
+          "first_confirmed_fused_match": {
+            "frame": 119046615,
+            "step": 312,
+            "world_time": 17.648303374648094,
+            "elapsed": 13.550000201910734,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.3739794194698334,
+                "iou": 0.6076061470193446,
+                "center_distance_m": 0.4405755670113455
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "ULT_Q14",
+      "family": "ULT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 3.200000047683716,
+          "first_confirmed_fused_match": {
+            "frame": 119075414,
+            "step": 296,
+            "world_time": 16.81331818550825,
+            "elapsed": 12.750000189989805,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7431269884109497,
+                "iou": 0.7567263080099029,
+                "center_distance_m": 0.2640796347882022
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.4000000208616257,
+          "first_confirmed_fused_match": {
+            "frame": 119078033,
+            "step": 332,
+            "world_time": 18.648712415248156,
+            "elapsed": 14.550000216811895,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.70522141456604,
+                "iou": 0.6471584109071706,
+                "center_distance_m": 0.27701715111297154
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "ULT_Q16",
+      "family": "ULT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 3.400000050663948,
+          "first_confirmed_fused_match": {
+            "frame": 119106918,
+            "step": 292,
+            "world_time": 16.609548192471266,
+            "elapsed": 12.550000187009573,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8081576824188232,
+                "iou": 0.7165582957362928,
+                "center_distance_m": 0.4019609175531698
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 2.600000038743019,
+          "first_confirmed_fused_match": {
+            "frame": 119109503,
+            "step": 308,
+            "world_time": 17.456446431577206,
+            "elapsed": 13.350000198930502,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.6350070238113403,
+                "iou": 0.8214561699514106,
+                "center_distance_m": 0.15629676310424087
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "IVI_Q07",
+      "family": "IVI",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118984487,
+            "step": 340,
+            "world_time": 19.04992773756385,
+            "elapsed": 14.95000022277236,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7104085087776184,
+                "iou": 0.9543163190000538,
+                "center_distance_m": 0.015375340482435895
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118986876,
+            "step": 340,
+            "world_time": 19.051691096276045,
+            "elapsed": 14.95000022277236,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 0,
+                "score": 0.2863713502883911,
+                "iou": 0.8688105977387381,
+                "center_distance_m": 0.06637479864026578
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "IVI_Q08",
+      "family": "IVI",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 119016969,
+            "step": 348,
+            "world_time": 19.4528771340847,
+            "elapsed": 15.350000228732824,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8243407607078552,
+                "iou": 0.9629029490029583,
+                "center_distance_m": 0.03036700871239923
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 119019353,
+            "step": 348,
+            "world_time": 19.451870400458574,
+            "elapsed": 15.350000228732824,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8586178421974182,
+                "iou": 0.9373231299737678,
+                "center_distance_m": 0.013672779548937827
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "IVI_Q09",
+      "family": "IVI",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 119049029,
+            "step": 356,
+            "world_time": 19.82353225722909,
+            "elapsed": 15.750000234693289,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8207083940505981,
+                "iou": 0.8552889990522973,
+                "center_distance_m": 0.10028699615913861
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 119051492,
+            "step": 356,
+            "world_time": 19.838706735521555,
+            "elapsed": 15.750000234693289,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.6671462059020996,
+                "iou": 0.9565166957136194,
+                "center_distance_m": 0.05343412635514945
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "IVI_Q01",
+      "family": "IVI",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.650000024586916,
+          "first_confirmed_fused_match": {
+            "frame": 118828759,
+            "step": 304,
+            "world_time": 17.23749614134431,
+            "elapsed": 13.15000019595027,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8334276080131531,
+                "iou": 0.817179256136779,
+                "center_distance_m": 0.029472329435370297
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.650000024586916,
+          "first_confirmed_fused_match": {
+            "frame": 118830899,
+            "step": 304,
+            "world_time": 17.221533194184303,
+            "elapsed": 13.15000019595027,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8835071325302124,
+                "iou": 0.9167290989546921,
+                "center_distance_m": 0.0718559672447002
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "IVI_Q02",
+      "family": "IVI",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.4000000208616257,
+          "first_confirmed_fused_match": {
+            "frame": 118874141,
+            "step": 308,
+            "world_time": 17.481599386781454,
+            "elapsed": 13.350000198930502,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.9132657647132874,
+                "iou": 0.9383185823145407,
+                "center_distance_m": 0.0678173927810238
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.4000000208616257,
+          "first_confirmed_fused_match": {
+            "frame": 118876285,
+            "step": 308,
+            "world_time": 17.43106034398079,
+            "elapsed": 13.350000198930502,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8277629017829895,
+                "iou": 0.9144573128565335,
+                "center_distance_m": 0.0712672991824673
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "IVI_Q03",
+      "family": "IVI",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.0500000156462193,
+          "first_confirmed_fused_match": {
+            "frame": 118905861,
+            "step": 316,
+            "world_time": 17.75959686562419,
+            "elapsed": 13.750000204890966,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8359535336494446,
+                "iou": 0.9647487485240198,
+                "center_distance_m": 0.01505633098126295
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.0500000156462193,
+          "first_confirmed_fused_match": {
+            "frame": 118908008,
+            "step": 316,
+            "world_time": 17.88012807816267,
+            "elapsed": 13.750000204890966,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.9084526300430298,
+                "iou": 0.9402910927564746,
+                "center_distance_m": 0.00891195449550818
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "IVI_Q04",
+      "family": "IVI",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 0.9500000141561031,
+          "first_confirmed_fused_match": {
+            "frame": 118923217,
+            "step": 320,
+            "world_time": 18.036548383533955,
+            "elapsed": 13.950000207871199,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8521568179130554,
+                "iou": 0.8084737480510351,
+                "center_distance_m": 0.10545735803129974
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 0.9500000141561031,
+          "first_confirmed_fused_match": {
+            "frame": 118925362,
+            "step": 320,
+            "world_time": 18.04562222212553,
+            "elapsed": 13.950000207871199,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.872891902923584,
+                "iou": 0.9207499865224785,
+                "center_distance_m": 0.13055187921044215
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "IVI_M20_C",
+      "family": "IVI",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "C0/C1 each three coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 0.9000000134110451,
+          "first_confirmed_fused_match": {
+            "frame": 146021147,
+            "step": 320,
+            "world_time": 18.12589819356799,
+            "elapsed": 13.950000207871199,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.7908676266670227,
+                "iou": 0.9213496286899432,
+                "center_distance_m": 0.1015466495631042
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 0.9000000134110451,
+          "first_confirmed_fused_match": {
+            "frame": 146025744,
+            "step": 320,
+            "world_time": 18.08778651431203,
+            "elapsed": 13.950000207871199,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8723234534263611,
+                "iou": 0.9313925767165857,
+                "center_distance_m": 0.1098597834559808
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "IVI_Q11",
+      "family": "IVI",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.4500000216066837,
+          "first_confirmed_fused_match": {
+            "frame": 119080371,
+            "step": 308,
+            "world_time": 17.418416429311037,
+            "elapsed": 13.350000198930502,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.9067158699035645,
+                "iou": 0.8521907862769511,
+                "center_distance_m": 0.0213060415104771
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.4500000216066837,
+          "first_confirmed_fused_match": {
+            "frame": 119082542,
+            "step": 308,
+            "world_time": 17.44780122861266,
+            "elapsed": 13.350000198930502,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.85763019323349,
+                "iou": 0.9058493733157382,
+                "center_distance_m": 0.03132136889471181
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "IVI_Q12",
+      "family": "IVI",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.2000000178813934,
+          "first_confirmed_fused_match": {
+            "frame": 119111852,
+            "step": 312,
+            "world_time": 17.635482352226973,
+            "elapsed": 13.550000201910734,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8000140190124512,
+                "iou": 0.9215782419911152,
+                "center_distance_m": 0.07923086628021028
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.2000000178813934,
+          "first_confirmed_fused_match": {
+            "frame": 119114018,
+            "step": 312,
+            "world_time": 17.662174005061388,
+            "elapsed": 13.550000201910734,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8962040543556213,
+                "iou": 0.9298468779090496,
+                "center_distance_m": 0.08035269824008454
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "CUT_Q04",
+      "family": "CUT",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118927409,
+            "step": 64,
+            "world_time": 5.221564125269651,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118930965,
+            "step": 64,
+            "world_time": 5.24122342094779,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "CUT_Q05",
+      "family": "CUT",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118957337,
+            "step": 64,
+            "world_time": 5.240982696413994,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118960910,
+            "step": 64,
+            "world_time": 5.229627076536417,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "CUT_Q06",
+      "family": "CUT",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118989173,
+            "step": 64,
+            "world_time": 5.212495464831591,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118992686,
+            "step": 64,
+            "world_time": 5.223023008555174,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "CUT_Q01",
+      "family": "CUT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 7.000000104308128,
+          "first_confirmed_fused_match": {
+            "frame": 118832972,
+            "step": 64,
+            "world_time": 5.2281775288283825,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 7.000000104308128,
+          "first_confirmed_fused_match": {
+            "frame": 118836126,
+            "step": 64,
+            "world_time": 5.248089140281081,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "CUT_Q02",
+      "family": "CUT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 7.350000109523535,
+          "first_confirmed_fused_match": {
+            "frame": 118878351,
+            "step": 64,
+            "world_time": 5.2533244006335735,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 7.350000109523535,
+          "first_confirmed_fused_match": {
+            "frame": 118881575,
+            "step": 64,
+            "world_time": 5.204117193818092,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "CUT_Q03",
+      "family": "CUT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 8.850000131875277,
+          "first_confirmed_fused_match": {
+            "frame": 118910055,
+            "step": 64,
+            "world_time": 5.232020299881697,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 8.850000131875277,
+          "first_confirmed_fused_match": {
+            "frame": 118913355,
+            "step": 64,
+            "world_time": 5.213056039065123,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "CUT_Q11",
+      "family": "CUT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 6.95000010356307,
+          "first_confirmed_fused_match": {
+            "frame": 119021651,
+            "step": 64,
+            "world_time": 5.189095418900251,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 6.95000010356307,
+          "first_confirmed_fused_match": {
+            "frame": 119024883,
+            "step": 64,
+            "world_time": 5.21643054112792,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "CUT_Q12",
+      "family": "CUT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 7.000000104308128,
+          "first_confirmed_fused_match": {
+            "frame": 119053817,
+            "step": 64,
+            "world_time": 5.21709393709898,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 7.000000104308128,
+          "first_confirmed_fused_match": {
+            "frame": 119057012,
+            "step": 64,
+            "world_time": 5.271253850311041,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "CUT_Q13",
+      "family": "CUT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 7.9500001184642315,
+          "first_confirmed_fused_match": {
+            "frame": 119084600,
+            "step": 64,
+            "world_time": 5.2448628433048725,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 7.9500001184642315,
+          "first_confirmed_fused_match": {
+            "frame": 119087826,
+            "step": 64,
+            "world_time": 5.220220174640417,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "CUT_Q14",
+      "family": "CUT",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 8.50000012665987,
+          "first_confirmed_fused_match": {
+            "frame": 119116075,
+            "step": 64,
+            "world_time": 5.3285120241343975,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 8.50000012665987,
+          "first_confirmed_fused_match": {
+            "frame": 119119346,
+            "step": 64,
+            "world_time": 5.1725711934268475,
+            "elapsed": 1.1500000171363354,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8107866644859314,
+                "iou": 0.659766105295239,
+                "center_distance_m": 0.2807588455023274
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "RTV_Q01",
+      "family": "RTV",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118853118,
+            "step": 228,
+            "world_time": 13.418513000011444,
+            "elapsed": 9.350000139325857,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.6386909484863281,
+                "iou": 0.7968274511255937,
+                "center_distance_m": 0.02087937990972353
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118857608,
+            "step": 260,
+            "world_time": 14.95085809752345,
+            "elapsed": 10.950000163167715,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.6570298075675964,
+                "iou": 0.8193803915793008,
+                "center_distance_m": 0.031964908912207476
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "RTV_Q02",
+      "family": "RTV",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118884764,
+            "step": 224,
+            "world_time": 13.213312689214945,
+            "elapsed": 9.150000136345625,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.688753068447113,
+                "iou": 0.7598702658913981,
+                "center_distance_m": 0.11214039794991802
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 118889195,
+            "step": 224,
+            "world_time": 13.232437670230865,
+            "elapsed": 9.150000136345625,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.6973978281021118,
+                "iou": 0.8099791087118544,
+                "center_distance_m": 0.12206318714408622
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "RTV_Q13",
+      "family": "RTV",
+      "physical_class": "NONCONTACT_CONTROL",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 119122562,
+            "step": 220,
+            "world_time": 13.054459139704704,
+            "elapsed": 8.950000133365393,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.5316808819770813,
+                "iou": 0.8850634166858702,
+                "center_distance_m": 0.02123366471898546
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": null,
+          "first_confirmed_fused_match": {
+            "frame": 119127062,
+            "step": 252,
+            "world_time": 14.63148708641529,
+            "elapsed": 10.55000015720725,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.7240126132965088,
+                "iou": 0.5783474594701142,
+                "center_distance_m": 0.06421613251082907
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [],
+      "proposed_role": "OBSERVED_NONCONTACT_CONTROL",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "RTV_Q04",
+      "family": "RTV",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 2.0000000298023224,
+          "first_confirmed_fused_match": {
+            "frame": 118839258,
+            "step": 236,
+            "world_time": 13.812537472695112,
+            "elapsed": 9.750000145286322,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.6260929107666016,
+                "iou": 0.5836721633264724,
+                "center_distance_m": 0.11131122975783751
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 2.0000000298023224,
+          "first_confirmed_fused_match": {
+            "frame": 118843371,
+            "step": 236,
+            "world_time": 13.814546577632427,
+            "elapsed": 9.750000145286322,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.6436400413513184,
+                "iou": 0.7009128121288377,
+                "center_distance_m": 0.06555824827491988
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "RTV_Q05",
+      "family": "RTV",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.8000000268220901,
+          "first_confirmed_fused_match": {
+            "frame": 118934410,
+            "step": 240,
+            "world_time": 14.027435135096312,
+            "elapsed": 9.950000148266554,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.7343596816062927,
+                "iou": 0.6494721584922988,
+                "center_distance_m": 0.06765812424424482
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.8000000268220901,
+          "first_confirmed_fused_match": {
+            "frame": 118938532,
+            "step": 240,
+            "world_time": 13.973980005830526,
+            "elapsed": 9.950000148266554,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.696570098400116,
+                "iou": 0.6776483904026439,
+                "center_distance_m": 0.05289185581859091
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "RTV_Q06",
+      "family": "RTV",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.4000000208616257,
+          "first_confirmed_fused_match": {
+            "frame": 118964435,
+            "step": 248,
+            "world_time": 14.426362507045269,
+            "elapsed": 10.350000154227018,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 3,
+                "score": 0.5113313794136047,
+                "iou": 0.4996095823243864,
+                "center_distance_m": 0.04435768585119643
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.4000000208616257,
+          "first_confirmed_fused_match": {
+            "frame": 118968574,
+            "step": 248,
+            "world_time": 14.444954387843609,
+            "elapsed": 10.350000154227018,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 3,
+                "score": 0.45910778641700745,
+                "iou": 0.5008061422464576,
+                "center_distance_m": 0.04839451042881108
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "RTV_Q07",
+      "family": "RTV",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.2000000178813934,
+          "first_confirmed_fused_match": {
+            "frame": 118996186,
+            "step": 252,
+            "world_time": 14.605844859033823,
+            "elapsed": 10.55000015720725,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.6196070313453674,
+                "iou": 0.33206385078361256,
+                "center_distance_m": 0.006461194448190896
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.2000000178813934,
+          "first_confirmed_fused_match": {
+            "frame": 119000368,
+            "step": 252,
+            "world_time": 14.648201618343592,
+            "elapsed": 10.55000015720725,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.6250065565109253,
+                "iou": 0.24846410003088468,
+                "center_distance_m": 0.01526563185917246
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "RTV_Q08",
+      "family": "RTV",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 0.6000000089406967,
+          "first_confirmed_fused_match": {
+            "frame": 119028127,
+            "step": 264,
+            "world_time": 15.247835233807564,
+            "elapsed": 11.150000166147947,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.7190084457397461,
+                "iou": 0.5836787299029976,
+                "center_distance_m": 0.09648629850587387
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.0000000149011612,
+          "first_confirmed_fused_match": {
+            "frame": 119032290,
+            "step": 256,
+            "world_time": 14.829408276826143,
+            "elapsed": 10.750000160187483,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.707771360874176,
+                "iou": 0.4026676301728778,
+                "center_distance_m": 0.01200673382564001
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "RTV_Q11",
+      "family": "RTV",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.4000000208616257,
+          "first_confirmed_fused_match": {
+            "frame": 119060207,
+            "step": 248,
+            "world_time": 14.431754071265459,
+            "elapsed": 10.350000154227018,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 3,
+                "score": 0.6349422931671143,
+                "iou": 0.4402876694618619,
+                "center_distance_m": 0.02086219531207075
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 1.4000000208616257,
+          "first_confirmed_fused_match": {
+            "frame": 119064359,
+            "step": 248,
+            "world_time": 14.430021651089191,
+            "elapsed": 10.350000154227018,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 3,
+                "score": 0.6679643988609314,
+                "iou": 0.46218916033106383,
+                "center_distance_m": 0.02212461389395827
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    },
+    {
+      "candidate_id": "RTV_Q12",
+      "family": "RTV",
+      "physical_class": "COAST_CONTACT_WITH_INFORMATION_CONFIRMED_PRIVILEGED_REFERENCE",
+      "repeated_physical_evidence": "Three original physical coast/reference pairs",
+      "actual_information_descriptors": [
+        {
+          "condition": "C0",
+          "confirmed_match_to_first_callback_s": 1.4500000216066837,
+          "first_confirmed_fused_match": {
+            "frame": 119091088,
+            "step": 248,
+            "world_time": 14.435021292418242,
+            "elapsed": 10.350000154227018,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 1,
+                "label": 3,
+                "score": 0.626145601272583,
+                "iou": 0.49428674111164894,
+                "center_distance_m": 0.0513934250233935
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 2
+          },
+          "queue_age_min_s": 0.0,
+          "queue_age_max_s": 0.0,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        },
+        {
+          "condition": "C1",
+          "confirmed_match_to_first_callback_s": 0.850000012665987,
+          "first_confirmed_fused_match": {
+            "frame": 119095304,
+            "step": 260,
+            "world_time": 15.041562739759684,
+            "elapsed": 10.950000163167715,
+            "after_observed_motion": true,
+            "matches": [
+              {
+                "index": 0,
+                "label": 3,
+                "score": 0.7489281296730042,
+                "iou": 0.6588971920076705,
+                "center_distance_m": 0.07946490480662344
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "queue_age_min_s": 0.4000000059604645,
+          "queue_age_max_s": 0.4000000059604645,
+          "scope": "GT-associated fused box confirmation-to-callback descriptor, not braking reaction margin or per-source attribution"
+        }
+      ],
+      "clean_reference_conditions": [
+        "C0",
+        "C1"
+      ],
+      "proposed_role": "CONTACT_CANDIDATE_WITH_REFERENCE_FEASIBILITY",
+      "formal_L_B_H": null,
+      "qualification_note": "Existing engineering result retained; no new physical failure inferred from empty formal label"
+    }
+  ],
+  "families": [
+    {
+      "family": "GHO",
+      "candidates": 10,
+      "contact_candidates": 7,
+      "noncontact_controls": 3,
+      "confirmation_to_contact_range_s": [
+        1.0000000149011612,
+        3.0500000454485416
+      ],
+      "formal_L_B_H_assigned": 0,
+      "scene_rebuild_scheduled": false
+    },
+    {
+      "family": "ULT",
+      "candidates": 10,
+      "contact_candidates": 7,
+      "noncontact_controls": 3,
+      "confirmation_to_contact_range_s": [
+        1.4000000208616257,
+        3.400000050663948
+      ],
+      "formal_L_B_H_assigned": 0,
+      "scene_rebuild_scheduled": false
+    },
+    {
+      "family": "IVI",
+      "candidates": 10,
+      "contact_candidates": 7,
+      "noncontact_controls": 3,
+      "confirmation_to_contact_range_s": [
+        0.9000000134110451,
+        1.650000024586916
+      ],
+      "formal_L_B_H_assigned": 0,
+      "scene_rebuild_scheduled": false
+    },
+    {
+      "family": "CUT",
+      "candidates": 10,
+      "contact_candidates": 7,
+      "noncontact_controls": 3,
+      "confirmation_to_contact_range_s": [
+        6.95000010356307,
+        8.850000131875277
+      ],
+      "formal_L_B_H_assigned": 0,
+      "scene_rebuild_scheduled": false
+    },
+    {
+      "family": "RTV",
+      "candidates": 10,
+      "contact_candidates": 7,
+      "noncontact_controls": 3,
+      "confirmation_to_contact_range_s": [
+        0.6000000089406967,
+        2.0000000298023224
+      ],
+      "formal_L_B_H_assigned": 0,
+      "scene_rebuild_scheduled": false
+    }
+  ],
+  "method_scores_used": false,
+  "strata_assignment": "No forced quota or clearance quantile labels",
+  "remaining": "Conservative independent action/urgency criterion and family semantics, using existing raw data first"
+}

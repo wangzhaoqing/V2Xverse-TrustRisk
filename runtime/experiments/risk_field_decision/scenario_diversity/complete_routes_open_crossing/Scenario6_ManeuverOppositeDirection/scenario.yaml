@@ -1,0 +1,15 @@
+Background:
+  CRAZY_LEVEL: 3
+  CRAZY_PROPORTION: 50
+  pedestrian_amount: 100
+  turn_off_light: true
+  vehicle_amount: 70
+Scenario6:
+  ManeuverOppositeDirection:
+    ego_vehicle_drive_distance: 32
+    first_vehicle_location: 8
+    opposite_speed: 5.56
+    proportion: 1.0
+    second_vehicle_location: 16
+    source_gap: 40
+    start_distance: 7.2

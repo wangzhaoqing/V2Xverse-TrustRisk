@@ -1,0 +1,164 @@
+{
+  "status": "FROZEN_BASELINE_TRIAGE",
+  "condition": "IVI_Q09/C1",
+  "methods": {
+    "P22": {
+      "native_status": "Failed - Agent got blocked",
+      "route_pct": 41.608612511364704,
+      "collision_events": 0,
+      "overlap_frames": 0,
+      "offroad_frames": 0,
+      "failed_safety_checks": [],
+      "source": "cells/IVI_Q09/C1/P22_attempt_1"
+    },
+    "M2": {
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "collision_events": 0,
+      "overlap_frames": 0,
+      "offroad_frames": 0,
+      "failed_safety_checks": [],
+      "source": "cells/IVI_Q09/C1/M2_attempt_1"
+    }
+  },
+  "blocked_trajectory": {
+    "final_ego_pose": {
+      "x": 36.8714485168457,
+      "y": -90.99679565429688,
+      "z": 0.033429984003305435,
+      "yaw": 179.99913024902344,
+      "pitch": -3.415094397496432e-05,
+      "roll": 0.0
+    },
+    "ego_route_s_m": 32.78717788843587,
+    "target_route_s_m": 109.04971147924033,
+    "target_completed": true,
+    "terminal_target_distance_m": 48.7197627233351,
+    "longest_stop_s": 27.75
+  },
+  "released_input": {
+    "first_empty_step": 464,
+    "last_empty_step": 972,
+    "empty_decisions": 128,
+    "state_counts": [
+      {
+        "applied_level": 3,
+        "input_level": 0,
+        "gate": "field_emergency",
+        "count": 128
+      }
+    ]
+  },
+  "terminal_decision": {
+    "step": 972,
+    "core_safe_count": 0,
+    "rejections": [
+      {
+        "reason": "opposes_lane_direction",
+        "sample": 0,
+        "lane": [
+          1419,
+          0,
+          2
+        ],
+        "count": 214
+      }
+    ],
+    "nominal_alignment": {
+      "ok": true,
+      "reason": "public_route_settled",
+      "lateral_error_m": 0.00689086256801185,
+      "heading_error_deg": 0.5492390372639379,
+      "body_margin_m": 0.6554634336094836,
+      "lane_width_m": 3.5
+    },
+    "nominal_dot": -0.026528463518682655,
+    "stationary_certificates": {
+      "driving_surface": true,
+      "execution_prefix": true,
+      "route_corridor": true
+    }
+  },
+  "same_junction_lane_queries": [
+    {
+      "world_xyz": [
+        36.8714485168457,
+        -90.99679565429688,
+        0.033429984003305435
+      ],
+      "query": {
+        "road": 1419,
+        "section": 0,
+        "lane": 2,
+        "junction": 1292,
+        "yaw_deg": 271.5320739746094
+      }
+    },
+    {
+      "world_xyz": [
+        36.7714485168457,
+        -90.99679565429688,
+        0.033429984003305435
+      ],
+      "query": {
+        "road": 1307,
+        "section": 0,
+        "lane": -1,
+        "junction": 1292,
+        "yaw_deg": -179.70263671875
+      }
+    },
+    {
+      "world_xyz": [
+        36.971448516845705,
+        -90.99679565429688,
+        0.033429984003305435
+      ],
+      "query": {
+        "road": 1307,
+        "section": 0,
+        "lane": -1,
+        "junction": 1292,
+        "yaw_deg": -179.7881317138672
+      }
+    },
+    {
+      "world_xyz": [
+        36.3714485168457,
+        -90.99679565429688,
+        0.033429984003305435
+      ],
+      "query": {
+        "road": 1307,
+        "section": 0,
+        "lane": -1,
+        "junction": 1292,
+        "yaw_deg": -179.53163146972656
+      }
+    }
+  ],
+  "passing_m2_witness": {
+    "frame": 10355678,
+    "world_xyz": [
+      36.918617248535156,
+      -90.9840087890625,
+      0.03257537633180618
+    ],
+    "lane": {
+      "road": 1307,
+      "section": 0,
+      "lane": -1,
+      "junction": 1292,
+      "yaw_deg": -179.76547241210938
+    },
+    "ego_heading_deg": 179.51071166992188
+  },
+  "conclusion": "At the stopped ego center the strict OpenDRIVE lookup selects the crossing connector 1419/2. Adjacent locations along the public route and the nearest passing M2 sample resolve to the forward connector 1307/-1 within the same junction. The native first-sample direction gate rejected all moving candidates even with no active tracks. This is a junction route-association failure to reproduce in the candidate verifier.",
+  "candidate_check": "Resolve a directed public-route connector using junction topology and strict spatial support. Keep full body coverage, executed prefix and contact checks, and reject off-route, wrong-direction and incompatible-marking controls.",
+  "evidence_sha256": {
+    "evaluator.log": "048ee753fa90714286d7ceacacc6dbf800320797c68cec73bf60c2a609bba065",
+    "M2_C1_scene.jsonl": "3373f96bd94b65bd9e5b6cfe68e94ec88900e27f69fe6cb43c63bcad3b887575",
+    "field_frames.jsonl": "1eaec3788c5accf1d227326f97a96d67263b40c833a0e18dee7db7373f7b92dc",
+    "Town05_geometry.xodr": "7edc53b0be840e177598da7a4ed9571146d7b2595ce280d154c90f92e8a48851"
+  }
+}

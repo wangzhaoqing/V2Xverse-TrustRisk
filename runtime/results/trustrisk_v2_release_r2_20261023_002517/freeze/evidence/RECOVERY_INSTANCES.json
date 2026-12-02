@@ -1,0 +1,394 @@
+{
+  "records": [
+    {
+      "candidate_id": "R1A_F01",
+      "state": "R1A",
+      "case_file": "cases/R1A_F01.json",
+      "case_sha256": "da334778f82269cad1e47046406e340235736daf2de006f0aac5e0b72bf06549",
+      "target_semantic": "PEDESTRIAN",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R1A_F01.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R1A_F02",
+      "state": "R1A",
+      "case_file": "cases/R1A_F02.json",
+      "case_sha256": "9a213c592d76be735f7cac1250777820122af20b0d1635ece7185c13d483e9d0",
+      "target_semantic": "PEDESTRIAN",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R1A_F02.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R1A_F03",
+      "state": "R1A",
+      "case_file": "cases/R1A_F03.json",
+      "case_sha256": "b0d7b0ddc8131e7455724e2f0a3a4fca4ecf77742074ae7eb434faebeaf95071",
+      "target_semantic": "PEDESTRIAN",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R1A_F03.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R1A_F04",
+      "state": "R1A",
+      "case_file": "cases/R1A_F04.json",
+      "case_sha256": "2f2ff9886af05550db3403c9debfece2d70d0ba01f9a2fa769a218b16aeb7a07",
+      "target_semantic": "CYCLIST",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R1A_F04.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R1A_F05",
+      "state": "R1A",
+      "case_file": "cases/R1A_F05.json",
+      "case_sha256": "adb40ae18fee039c1d4c28f3e96b36a111c7a25ac24b3310b58eb21870bcf66c",
+      "target_semantic": "CYCLIST",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R1A_F05.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R1B_F01",
+      "state": "R1B",
+      "case_file": "cases/R1B_F01.json",
+      "case_sha256": "26a1c54341796d532df0bad52fb1ed0120187c0706afc81ccc3afabbfe42fee6",
+      "target_semantic": "PEDESTRIAN",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R1B_F01.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R1B_F02",
+      "state": "R1B",
+      "case_file": "cases/R1B_F02.json",
+      "case_sha256": "3e1e1c3dfa6d62f09f3e89d504cfd15f02d537ea8643d077421ecd1a69008cb8",
+      "target_semantic": "PEDESTRIAN",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R1B_F02.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R1B_F03",
+      "state": "R1B",
+      "case_file": "cases/R1B_F03.json",
+      "case_sha256": "dff082091cf1efd3bdcf48868300f476fd84223cddb2a667c4a6c4ce74720f4e",
+      "target_semantic": "PEDESTRIAN",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R1B_F03.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R1B_F04",
+      "state": "R1B",
+      "case_file": "cases/R1B_F04.json",
+      "case_sha256": "d6d70a2fb93e464cf63627f03b6ec009382dd38cf67d8a20dbd5b3df921ec5b3",
+      "target_semantic": "CYCLIST",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R1B_F04.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R1B_F05",
+      "state": "R1B",
+      "case_file": "cases/R1B_F05.json",
+      "case_sha256": "af197ef94380ca554532457737616b69785062c67a397de37d618fb67a969086",
+      "target_semantic": "CYCLIST",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R1B_F05.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R2A_F01",
+      "state": "R2A",
+      "case_file": "cases/R2A_F01.json",
+      "case_sha256": "6cc4a956d4baadc5eebb5c64182a49ee66f8dab55bf4cff891c9e69b30e8bdf8",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R2A_F01.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R2A_F02",
+      "state": "R2A",
+      "case_file": "cases/R2A_F02.json",
+      "case_sha256": "878c1256b2b487867a5add34b7798c8557e3e7af07346552f3aa0abd472ea1b1",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R2A_F02.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R2A_F03",
+      "state": "R2A",
+      "case_file": "cases/R2A_F03.json",
+      "case_sha256": "e70e3c68447cf698034dfc1282d2db1f7fe1d67e2843726e0ff55c016e07c316",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R2A_F03.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R2A_F04",
+      "state": "R2A",
+      "case_file": "cases/R2A_F04.json",
+      "case_sha256": "14ef95c9fa2e3e17dc4e810b49f95dbcf16798da1b915412a440581283c9f3d5",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R2A_F04.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R2A_F05",
+      "state": "R2A",
+      "case_file": "cases/R2A_F05.json",
+      "case_sha256": "f93b3bfbd1173a3e3bbe2472925b27306c4f750363d8488ddceb254545e32054",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R2A_F05.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R2B_F01",
+      "state": "R2B",
+      "case_file": "cases/R2B_F01.json",
+      "case_sha256": "7d9b810ada854eb4d4978ef72ce5955e38e04815dc9302311cba2bf7700e85f7",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R2B_F01.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R2B_F02",
+      "state": "R2B",
+      "case_file": "cases/R2B_F02.json",
+      "case_sha256": "a39d5c0b9d1edfb71b8f3551046508c73070ce4ec7d3f00b964446a9cd7390f8",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R2B_F02.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R2B_F03",
+      "state": "R2B",
+      "case_file": "cases/R2B_F03.json",
+      "case_sha256": "893dc3efde364c9e7cdf734d49fbae66ad5e3f01f73bf9087467c758f1a973fc",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R2B_F03.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R2B_F04",
+      "state": "R2B",
+      "case_file": "cases/R2B_F04.json",
+      "case_sha256": "7a250c1e1381d632d1ef5d07a9143fc58e3f70510086f2bff9a5a012d943d5c9",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R2B_F04.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R2B_F05",
+      "state": "R2B",
+      "case_file": "cases/R2B_F05.json",
+      "case_sha256": "814394c541d43c259c709dcb539555f17e3c281da62bcc7ec2af681515ce6942",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R2B_F05.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R3A_F01",
+      "state": "R3A",
+      "case_file": "cases/R3A_F01.json",
+      "case_sha256": "b94bc2d22f48a6b03d819d6057f0e295b50ee8acb7713d7cc54cf44062778367",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R3A_F01.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R3A_F02",
+      "state": "R3A",
+      "case_file": "cases/R3A_F02.json",
+      "case_sha256": "02b25b14543dfaf430d02eb3a336202ad3e007893b7aaa181971c93349dd4fca",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R3A_F02.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R3A_F03",
+      "state": "R3A",
+      "case_file": "cases/R3A_F03.json",
+      "case_sha256": "da4adc1ce58752921fedb5d69c8746946f3be34c75a503822b71e4d0608f6cf4",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R3A_F03.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R3A_F04",
+      "state": "R3A",
+      "case_file": "cases/R3A_F04.json",
+      "case_sha256": "538832b25a0f84769099be04eb1dde6ad0934b9f48b2526ea83d23000bec3c97",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R3A_F04.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R3A_F05",
+      "state": "R3A",
+      "case_file": "cases/R3A_F05.json",
+      "case_sha256": "19a6f9037083b317b61ff203142a4099767ed94aaeb8fbfb4100ad02c8271b9c",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R3A_F05.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R3B_F01",
+      "state": "R3B",
+      "case_file": "cases/R3B_F01.json",
+      "case_sha256": "0c1b2879afd82ec16a58c652479f85484377e2ec2caab7fb3938e1d368242741",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R3B_F01.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R3B_F02",
+      "state": "R3B",
+      "case_file": "cases/R3B_F02.json",
+      "case_sha256": "1314520eca0184ae5a47490f23334b6bfdd5921d5d6409199ef8a31f36df8655",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R3B_F02.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R3B_F03",
+      "state": "R3B",
+      "case_file": "cases/R3B_F03.json",
+      "case_sha256": "f80ba98950884b68d829f7f9c93f0b5e4cb1447bc2eaf403a91c0294a02abf9a",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R3B_F03.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R3B_F04",
+      "state": "R3B",
+      "case_file": "cases/R3B_F04.json",
+      "case_sha256": "73ba4566780faf2fce29f7b8015edd6c21213a6d2416de964056b8750a6f4b3c",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R3B_F04.json",
+        "evidence/parent_binding.json"
+      ]
+    },
+    {
+      "candidate_id": "R3B_F05",
+      "state": "R3B",
+      "case_file": "cases/R3B_F05.json",
+      "case_sha256": "3193ce5bf03e6ee1c245142cc8afcc86badb4004b4a13008c28dad57b3e92255",
+      "target_semantic": "MOTOR_VEHICLE",
+      "physical_accepted": true,
+      "corridor_accepted": true,
+      "evidence": [
+        "evidence/recovery_R3B_F05.json",
+        "evidence/parent_binding.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "pins": {
+    "state.json": "c1e88df79d6bf9d8a8545e9060081668c26c7a13502f6b376bea0fac3eaf7127",
+    "EVIDENCE.sha256.json": "189a2f9424c62a0a24e8cb5d7163f54493dc288dde8f0132e4651ff5a4822401",
+    "summary.json": "48046b62419f05b1330f68e36905298d4fe6f40e1dfdd539bb9e8ec2fbed515f",
+    "formal_recovery/state.json": "53b95323f4561bf28360987bb9702fa76e436954d113e2020f59c051534f4929"
+  },
+  "source_review_sha256": "38c13bc55dca83db5025dae126e80d2418348be93505fdae45501c1b18efd771",
+  "old_package_manifest_sha256": "baa692b9e9efbc753529dc3808834d2e30ad53eed5ed915435e0205c754cb5dd"
+}

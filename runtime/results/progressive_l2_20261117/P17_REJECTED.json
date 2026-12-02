@@ -1,0 +1,41 @@
+{
+  "revision": "p17",
+  "status": "REJECTED_PARTIAL_DEVELOPMENT_ABORT",
+  "reason": "Origin-margin recovery moved484-496 but actual full physical side-edge samples left Driving from497 (corners still Driving); selected geometry full-body samples did not cover actual lateral motion under held command. Persistent physical-origin rejection at500. No task completion; zero formal corner violations cannot replace denser whole-body evidence.",
+  "comparison": {
+    "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p17/RTV_Q08/C0/comparison.json",
+    "sha256": "de201ba136488e5cdd2516f33fe046707ecb1e75f14cd898cb73d02919711785"
+  },
+  "checks": {
+    "execution_exit": false,
+    "evidence": true,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "candidate": {
+    "native_status": "Failed",
+    "route_pct": 59.52419744855242,
+    "game_s": 26.05000038817525,
+    "wall_s": 432.00411677360535,
+    "stationary_after_staging_s": 6.5,
+    "longest_stop_s": 2.0,
+    "field_selected": 41,
+    "task_complete": false,
+    "safe": true
+  },
+  "formal_corner_offroad_frames": 0,
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "diagnostics": [
+    "p17_RTV_Q08_C0_deadlock_actual_full_body_through_2390039.json",
+    "p17_496_physical_execution_gap.json",
+    "p17_rtv_held_command_review.json",
+    "p17_plan_control_road_gap.json"
+  ],
+  "default_promoted": false
+}

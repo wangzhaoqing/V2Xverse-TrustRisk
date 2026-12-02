@@ -1,0 +1,10 @@
+{
+  "pids": {
+    "trial": 1019762,
+    "queue": 1019763,
+    "metrics": 1019764
+  },
+  "policy_count": 32,
+  "check_log": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/p17_final_checks.log",
+  "analysis_freeze": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/analysis_freeze/p17_before_trial"
+}

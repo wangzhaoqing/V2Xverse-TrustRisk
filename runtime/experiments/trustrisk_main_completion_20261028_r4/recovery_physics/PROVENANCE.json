@@ -1,0 +1,11 @@
+{
+  "archive": "trustrisk_recovery_six_physics_20261015_044728.tar.gz",
+  "archive_sha256": "250daecb422bd75ef16fc12f6a17d74a6d16092b932ca4c6d38fe093b39e8ad1",
+  "verified_prior_hashes": 22,
+  "frozen_case_sha256": {
+    "R2B": "2884e0810bcfcee664514213c27f0dfcacd8ba63dbfeedd84fd9572e5ea4c961",
+    "R3A": "4bac23ce1c85be91e2f224884866b42f68b7c70bc00351c9cd5f3a797112cfa4"
+  },
+  "modified_scope": "Engineering reference controller and diagnostic logging only",
+  "algorithm_changes": false
+}

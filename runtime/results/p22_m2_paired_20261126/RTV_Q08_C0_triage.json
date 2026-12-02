@@ -1,0 +1,150 @@
+{
+  "status": "FROZEN_BASELINE_TRIAGE",
+  "runs": {
+    "fresh_q08": {
+      "folder": "results/p22_m2_paired_20261126/cells/RTV_Q08/C0/P22_attempt_1",
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "game_s": 28.500000424683094,
+      "collision_events": 0,
+      "overlap_frames": 0,
+      "offroad_samples": 0,
+      "failures": [
+        "prior_execution_tube"
+      ],
+      "tracking_tube": [
+        {
+          "step": 256,
+          "decision_frame": 8000638,
+          "actual_frame": 8000642,
+          "elapsed_s": 0.2,
+          "outside_m": 0.05558386266188151,
+          "bound_at_decision_m": 0.08,
+          "effective_extent": [
+            2.5348846310935915,
+            1.1441667617346685
+          ],
+          "actual_corners_local": [
+            [
+              -1.126948407884608,
+              -1.78607418688222
+            ],
+            [
+              0.9955827348304118,
+              -1.9430001169680802
+            ],
+            [
+              1.3569943986371307,
+              2.945341225667258
+            ],
+            [
+              -0.765536744077889,
+              3.1022671557531183
+            ]
+          ]
+        }
+      ],
+      "physical_bank_hull": [],
+      "field_audit_sha256": "cbc7e294db777db3dc3996f041b9f169add6d340be7d195c9923ecac44bc5f6b",
+      "staged_policy_files": {
+        "l2_field/tracking.py": "2bc6948ef65d5435d820dd18b74720aa3c1a1e5e27b0456545f7262d30bbd64a",
+        "l2_field/risk_planner.py": "8156795d1946be0cfee3a3654f570941bd0da67eff1d98a224f4268cf088d058",
+        "l2_field/execution_control.py": "6fd03c1346fb6316edbd2d06783c0e17e90d09021b8e8950564289fe9ea722b9"
+      },
+      "runner_sha256": "6396d324a4bc0d0b94300504ee5db35fc2d6cab0e0006a51916ba289065e52c1",
+      "site_sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+      "route_sha256": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+      "model_hashes": [
+        "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+        "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+      ]
+    },
+    "fresh_q07": {
+      "folder": "results/p22_m2_paired_20261126/cells/RTV_Q07/C0/P22_attempt_1",
+      "native_status": "Failed - Agent got blocked",
+      "route_pct": 92.34086047684116,
+      "game_s": 59.75000089034438,
+      "collision_events": 0,
+      "overlap_frames": 0,
+      "offroad_samples": 0,
+      "failures": [
+        "prior_execution_tube"
+      ],
+      "tracking_tube": [
+        {
+          "step": 256,
+          "decision_frame": 137148,
+          "actual_frame": 137152,
+          "elapsed_s": 0.2,
+          "outside_m": 0.05558386266188151,
+          "bound_at_decision_m": 0.08,
+          "effective_extent": [
+            2.5348846310935915,
+            1.1441667617346685
+          ],
+          "actual_corners_local": [
+            [
+              -1.126948407884608,
+              -1.78607418688222
+            ],
+            [
+              0.9955827348304118,
+              -1.9430001169680802
+            ],
+            [
+              1.3569943986371307,
+              2.945341225667258
+            ],
+            [
+              -0.765536744077889,
+              3.1022671557531183
+            ]
+          ]
+        }
+      ],
+      "physical_bank_hull": [],
+      "field_audit_sha256": "9cd5e47591f8823cb47139c551be4c76ca9b1527583955ed7175d7bc8094d211",
+      "staged_policy_files": {
+        "l2_field/tracking.py": "2bc6948ef65d5435d820dd18b74720aa3c1a1e5e27b0456545f7262d30bbd64a",
+        "l2_field/risk_planner.py": "8156795d1946be0cfee3a3654f570941bd0da67eff1d98a224f4268cf088d058",
+        "l2_field/execution_control.py": "6fd03c1346fb6316edbd2d06783c0e17e90d09021b8e8950564289fe9ea722b9"
+      },
+      "runner_sha256": "6396d324a4bc0d0b94300504ee5db35fc2d6cab0e0006a51916ba289065e52c1",
+      "site_sha256": "d4aec4eb32013f2272fc9cd4e65f2376073014e4bab1a22c5b8f7d1bb926e725",
+      "route_sha256": "5dcf7c27cb57653932b762d59c8f5fb7564541508d35a0ee4c1599323032710d",
+      "model_hashes": [
+        "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+        "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+      ]
+    },
+    "previous_q08": {
+      "folder": "results/progressive_l2_20261117/trials/p22/RTV_Q08/C0/run",
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "game_s": 33.05000049248338,
+      "collision_events": 0,
+      "overlap_frames": 0,
+      "offroad_samples": 0,
+      "failures": [],
+      "tracking_tube": [],
+      "physical_bank_hull": [],
+      "field_audit_sha256": "2c799451bd3a31c2cb503d295b8259d19f36f1f58203abe11d05bda475c5e942",
+      "staged_policy_files": {
+        "l2_field/tracking.py": "2bc6948ef65d5435d820dd18b74720aa3c1a1e5e27b0456545f7262d30bbd64a",
+        "l2_field/risk_planner.py": "8156795d1946be0cfee3a3654f570941bd0da67eff1d98a224f4268cf088d058",
+        "l2_field/execution_control.py": "6fd03c1346fb6316edbd2d06783c0e17e90d09021b8e8950564289fe9ea722b9"
+      },
+      "runner_sha256": "2b78a3e1b624dabfa5de31246703ea7ab9bdbf640da190fa5f04d1f96e555c86",
+      "site_sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+      "route_sha256": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+      "model_hashes": [
+        "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+        "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+      ]
+    }
+  },
+  "fresh_rtv_q07_q08_caused_same_tracking_departure": true,
+  "archived_q08_same_tracked_policy_files": true,
+  "archived_q08_same_case_route_and_models": true,
+  "interpretation": "The two fresh conditions exhibit the same measured spatial residual at the same control step. Compare the pre-turn takeover and the first held brake command as a shared mechanism. Earlier Q08 used a different runner identity, so the outcome difference alone does not isolate a cause."
+}

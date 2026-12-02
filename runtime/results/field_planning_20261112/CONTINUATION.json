@@ -1,0 +1,79 @@
+{
+  "objective": "Actual same-field L2 path planning, native paired development and heldout validation, improve measured outcomes; unfinished.",
+  "revision": "r16",
+  "workflow": "run_r16_sequence.sh",
+  "workflow_log": "r16_workflow.log",
+  "pilot_log": "r16_pilot.log",
+  "native_server": {
+    "port": 41000,
+    "pid": 154601,
+    "build": "784d9b9f"
+  },
+  "do_not_touch": "External CARLA on port2000 belongs to a different job.",
+  "main_cells": 56,
+  "source": "experiments/risk_field_decision/l2_field/risk_planner.py",
+  "remaining": [
+    "Finish r16 full development (12 candidate conditions with 12 old baselines) and automatic heldout validation (16 candidate+16 baselines). Pilot GHO C0/C1 both passed; do not mix prototype results into final matrix.",
+    "If any gates fail, diagnose and optimize into a new immutable revision; keep raw failures. If tuning on validation, reserve fresh untouched validation cases.",
+    "After full acceptance: promote current --field-planner functionality to --l2-field default, add mutually exclusive --legacy-field-planner and explicit baseline legacy flag in field_campaign.py. Current --field-planner is still required.",
+    "Run original CARLA41000 RTV_Q08 --show-bev --no-field-window through the new default, V2X_BEV_CAPTURE_DIR absolute output/bev_capture. Capture and inspect actual PNGs; run bev/audit_capture.py for turn, transforms, exact field and control frames.",
+    "Update usage/root/L2 README/taskbook with final version, full report and figures. View comparison_r16.png/PDF from auto wrapper (or winning version if changed).",
+    "Final concise Chinese with exact main matched metrics, remaining failed scenarios, actual field controls, limits Town05 fixed seeds and wallclock latency. Absolute file/image links. No premature final."
+  ],
+  "rejected": {
+    "r10": "R3 bypass confirmation accelerated wrongly; complete data",
+    "r11": "R3C0 improved44.9 but GHO blocked; complete data",
+    "r12": "Centerline corridor too restrictive; GHO blocked; complete data",
+    "r13": "Interrupted own diagnostic at72.05s, repeated safe-stop/L3 preference and reserve reacquisition. Not a complete main result.",
+    "r14": "Interrupted own development diagnostic at83.45s: ego-view confidence0.53 vsRSU0.92 removed stationary certificate. Excluded from complete paired matrix.",
+    "r15": "C0 completed66.25s vs68.15s,79actualfieldcontrols,29.1stop. Stop chatter remains; orchestration stopped but C1 worker allowed to complete. Final matrix will use r16."
+  },
+  "workflow_session": 75136,
+  "unit_tests": 65,
+  "preceding_worker_group": 2309247,
+  "pilot_result": {
+    "case": "GHO_Q09",
+    "C0": {
+      "completed": true,
+      "old_game_s": 68.15,
+      "new_game_s": 49.95,
+      "old_stop_s": 30.3,
+      "new_stop_s": 13.5,
+      "field_applied": 58
+    },
+    "C1": {
+      "completed": true,
+      "old_status": "Blocked63.80%",
+      "new_game_s": 43.75,
+      "new_stop_s": 10.65,
+      "field_applied": 30
+    }
+  },
+  "status": "Development complete:24 paired cells, all gates passed. Automatic independent validation32 new runs underway; full task NOT finished.",
+  "gui_evidence": "Optional V2X_BEV_CAPTURE_DIR saves actual SDL PNGs plus allframe trace. Capture first selected-field decisions too. bev/audit_capture.py checks exact field, controller input world pose across risk AND normal turn frames,consecutive control frames,noseheading; --require-turn requires>20deg. Must run RTV_Q08 with --require-turn AND GHO_Q09 actual new-MPC demo (RTV_Q08 r16 fieldselected0 becauseall nativeVRU guards). Not yet run.",
+  "report_evidence": "field_report.py now writes MD+JSON and independently checks staged source against frozen manifests; records analysis/native SHA. field_analysis.py checks full roadside proof and confirms same actor/lane/side at 3 fresh times.",
+  "minor_log_issue": "r16 finish() updates last_shift for a selected continuation pool but omits frame.shift update. Actual xy/controls correct; 4 C0 and2 C1 GHO rows log shift0 instead of actual candidate shift. field_analysis now derives lateral counts from uniquely matched accepted candidate and records discrepancy steps; core main selected counts unaffected. After acceptance, fix self.frame[shift]=chosen[shift] in release source as metadata-only, add targeted regression, prove runtime AST equals frozen winner after excluding only that assignment; GUI smoke must use released default. Do not need repeat full 56 for metadata-only fix; keep benchmark policy immutable and document it.",
+  "development_result": {
+    "old_tasks": "10/12",
+    "new_tasks": "11/12",
+    "matched_success_pairs": 10,
+    "old_game_s": 376.1,
+    "new_game_s": 356.65,
+    "time_improvement_pct": 5.1714969423,
+    "old_stopped_s": 63.65,
+    "new_stopped_s": 46.85,
+    "actual_field_controls": 89,
+    "collisions": 0,
+    "physical_offroad": 0,
+    "known_failure": "R3A_F01/C1 remains blocked29.12%,same asbaseline. C0/C1 both confirmat188, so not lateconfirmation; left10/12m at0.8mps swept gaps0.005/0.022<0.5. Do not lower safety thresholds to force pass."
+  },
+  "validation_caution": "RTV_Q08 new fieldselected0 duecorrectVRUprotocolprotection. ValidationRTV_Q01 C0 baseline29.70, candidate nearlydone at29.65 lastcheck. Do not waive predeclared heldout improvement gate if validation is only neutral; first finish actual 32 runs. If tuning on validation findings, treat it as development and reserve fresh unseen cases.",
+  "possible_next_if_validation_fails": "No runtime change now. Consider risk-field longitudinal profile search in VRU L2 while preserving exact keep geometry, decelerate/stop family, hazard identity and EACH native _candidate_l2_reserve check. Current blanketVRUguardpreventsallfieldselectionthere. Genericcruise/nudge is forbidden (r10 failure). Could search safe intermediate speedcaps onlyafterexplicitreserveproof. Need truthful controller/audit semantics (keep path means native lateral vs selected timed path); do not fake field_ names merely to pass audits. If new method needed, new immutable revision and new heldout cases, keep safety0.5m. R3C1 earlyconfirm hypothesis was disproven: bothC0/C1 observe172 andconfirm188; removinglateral0.5filterwouldnotfix.",
+  "validation_so_far": {
+    "RTV_Q01_C0": "old=new29.70s safecomplete,field0",
+    "RTV_Q01_C1": "old=new31.05s safecomplete,field0",
+    "GHO_Q12_C0": "old66.10s,stop28.55,new61.25s,stop25.60,57actualfieldcontrols,safecomplete (7.34% timegain)",
+    "GHO_Q12_C1": "old65.80s,stop27.7,safecomplete,newcurrentlyrunning"
+  },
+  "gui_note": "Inspect actual screenshots before visual changes. At low1mps,2sec controller rollout may lie inside4.9m ego body and be hard to see. If actual QA shows this problem, can optionally display REAL selected.path.points geometric reference (8m) alongside actual timed horizon marker, labeled honestly; no invented extendedfuture. Not implemented and do not expand blindly."
+}

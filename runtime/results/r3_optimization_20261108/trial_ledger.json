@@ -1,0 +1,266 @@
+[
+  {
+    "directory": "c0_v1",
+    "note": "中断诊断：候选选优后才检查前向空间，长曲线挤掉可行短曲线。",
+    "accepted": false,
+    "evaluator": {
+      "status": "EXITED",
+      "returncode": 0
+    },
+    "native": {
+      "native_status": "Failed - Agent crashed",
+      "route_pct": 24.052572243897345,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "game_s": 17.25000025704503
+    }
+  },
+  {
+    "directory": "c0_v2",
+    "note": "启动失败：查看端口被占用，无闭环结果。",
+    "accepted": false
+  },
+  {
+    "directory": "c0_v2_retry",
+    "note": "中断诊断：承诺路径首点未沿车道前进。",
+    "accepted": false,
+    "evaluator": {
+      "status": "EXITED",
+      "returncode": 0
+    },
+    "native": {
+      "native_status": "Failed",
+      "route_pct": 26.58415213547695,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "game_s": 21.250000316649675
+    }
+  },
+  {
+    "directory": "c0_v3",
+    "note": "中断诊断：合法相邻车道接缝的 CARLA 查询返回空。",
+    "accepted": false,
+    "evaluator": {
+      "status": "EXITED",
+      "returncode": 0
+    },
+    "native": {
+      "native_status": "Failed",
+      "route_pct": 25.318362302857636,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "game_s": 38.65000057592988
+    }
+  },
+  {
+    "directory": "c0_v4",
+    "note": "中断诊断：车身未完全进入目标车道就开始跟随。",
+    "accepted": false,
+    "evaluator": {
+      "status": "EXITED",
+      "returncode": 0
+    },
+    "native": {
+      "native_status": "Failed",
+      "route_pct": 32.913106278075105,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "game_s": 31.550000470131636
+    }
+  },
+  {
+    "directory": "c0_v5",
+    "note": "未通过：仍在通过前车阶段停车堵塞。",
+    "accepted": false,
+    "evaluator": {
+      "status": "EXITED",
+      "returncode": 0
+    },
+    "native": {
+      "native_status": "Failed - Agent got blocked",
+      "route_pct": 32.913106278075105,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "game_s": 48.050000716000795
+    }
+  },
+  {
+    "directory": "c0_v6",
+    "note": "未通过：短规划视野使静止确认过晚。",
+    "accepted": false,
+    "evaluator": {
+      "status": "EXITED",
+      "returncode": 0
+    },
+    "native": {
+      "native_status": "Failed - Agent got blocked",
+      "route_pct": 31.647316445455793,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "game_s": 46.40000069141388
+    }
+  },
+  {
+    "directory": "c0_v7",
+    "note": "中断诊断：已分离原静止目标的警告触发持续停车。",
+    "accepted": false,
+    "evaluator": {
+      "status": "EXITED",
+      "returncode": 0
+    },
+    "native": {
+      "native_status": "Failed",
+      "route_pct": 34.1788963370354,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "game_s": 39.40000058710575
+    }
+  },
+  {
+    "directory": "c0_v8",
+    "note": "未验收：原生路线完成，但独立实车身检查发现返道阶段越出行车区域。",
+    "accepted": false,
+    "evaluator": {
+      "status": "EXITED",
+      "returncode": 0
+    },
+    "native": {
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "game_s": 36.450000543147326
+    }
+  },
+  {
+    "directory": "c0_v9",
+    "note": "未通过：保留返道控制权后，短返道路径被道路检查正确拒绝，持续停车。",
+    "accepted": false,
+    "evaluator": {
+      "status": "EXITED",
+      "returncode": 0
+    },
+    "native": {
+      "native_status": "Failed",
+      "route_pct": 55.69733420503683,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "game_s": 62.10000092536211
+    }
+  },
+  {
+    "directory": "c0_v10",
+    "note": "启动失败：未激活 conda，子评测脚本找不到 python，无闭环结果。",
+    "accepted": false,
+    "evaluator": {
+      "status": "EXITED",
+      "returncode": 127
+    }
+  },
+  {
+    "directory": "c0_v10_retry",
+    "note": "未通过：返道时可视化候选池包含未复评对象，Agent 异常退出。",
+    "accepted": false,
+    "evaluator": {
+      "status": "EXITED",
+      "returncode": 0
+    },
+    "native": {
+      "native_status": "Failed - Agent crashed",
+      "route_pct": 41.77364061404084,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "game_s": 25.050000373274088
+    }
+  },
+  {
+    "directory": "c0_v11",
+    "note": "主动中断：真实完成状态会清空左绕执行方向；离线复核发现返道需重建该状态，未计为通过。",
+    "accepted": false,
+    "evaluator": {
+      "command": [
+        "bash",
+        "/home/wangzhaoqing/V2Xverse/runtime/results/r3_optimization_20261108/c0_v11/eval_research.sh",
+        "0",
+        "41000",
+        "risk_field_R3A_F01_C0_c6a9d94b3c",
+        "0",
+        "codriving_local_8_10",
+        ""
+      ],
+      "cwd": "/home/wangzhaoqing/V2Xverse/runtime",
+      "result_root": "/home/wangzhaoqing/V2Xverse/runtime/results/results_driving_risk_field_R3A_F01_C0_c6a9d94b3c",
+      "python_unbuffered": true,
+      "status": "EXITED",
+      "returncode": 0,
+      "stdout_sha256": "25fb70a5994670eff515791390570e8409e9f65c406e5441b9182c7182c02d24"
+    }
+  },
+  {
+    "directory": "c0_v12",
+    "accepted": true,
+    "note": "完整原生闭环及独立最终审计全部通过。",
+    "native": {
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "game_s": 46.15000068768859,
+      "stationary_after_staging_s": 6.6
+    },
+    "independent_checks": {
+      "identity": true,
+      "native_complete": true,
+      "no_collision": true,
+      "no_overlap": true,
+      "evidence": true,
+      "executed_lateral": true,
+      "actual_body_driving": true,
+      "forward_rejoin_seen": true
+    }
+  }
+]

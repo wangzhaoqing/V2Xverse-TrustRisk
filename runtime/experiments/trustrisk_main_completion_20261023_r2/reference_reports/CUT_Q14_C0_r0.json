@@ -1,0 +1,80 @@
+{
+  "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+  "errors": [],
+  "gate_opened": {
+    "frame": 135868424,
+    "t": 5.257416918873787,
+    "elapsed": 1.1500000171363354,
+    "first": {
+      "frame": 135868420,
+      "step": 60,
+      "t": 5.057416915893555,
+      "elapsed": 0.9500000141561031,
+      "matches": [
+        {
+          "index": 0,
+          "label": 0,
+          "score": 0.7302027940750122,
+          "iou": 0.828184316562285,
+          "center_distance_m": 0.22037920490000543
+        }
+      ],
+      "unambiguous": true,
+      "box_count": 2
+    },
+    "second": {
+      "frame": 135868424,
+      "step": 64,
+      "t": 5.257416918873787,
+      "elapsed": 1.1500000171363354,
+      "matches": [
+        {
+          "index": 0,
+          "label": 0,
+          "score": 0.8107866644859314,
+          "iou": 0.659766105295239,
+          "center_distance_m": 0.2807588455023274
+        }
+      ],
+      "unambiguous": true,
+      "box_count": 1
+    }
+  },
+  "first_reference_action": {
+    "frame": 135868424,
+    "elapsed": 1.1500000171363354
+  },
+  "reference_action_frames": 387,
+  "collision_events": [],
+  "overlap_frames": [],
+  "ego_road_anomaly_frames": [],
+  "body_surface": {
+    "ego": {
+      "sample_frames": 102,
+      "outside_driving_frames": [],
+      "lane_type_counts": {
+        "Driving": 918
+      }
+    },
+    "target": {
+      "sample_frames": 102,
+      "outside_driving_frames": [],
+      "lane_type_counts": {
+        "Driving": 918
+      }
+    }
+  },
+  "target_path_completed": false,
+  "post_gate_reached": true,
+  "completed_with_declared_tail": true,
+  "post_target_passage_tail_s": 12.200000181794167,
+  "post_target_passage_tail_m": 61.940195324269595,
+  "target_passage_scope": "CUT_POST_MERGE_FOLLOWING",
+  "physical_reference_succeeded": true,
+  "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+  "legal_approval": false,
+  "risk_level": null,
+  "formal_qualified": false,
+  "G0_G1": "NOT_APPROVED",
+  "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+}

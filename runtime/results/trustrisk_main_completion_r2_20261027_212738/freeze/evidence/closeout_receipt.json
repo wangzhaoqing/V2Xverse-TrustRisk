@@ -1,0 +1,6 @@
+{
+  "native_terminal_gate": true,
+  "recovery_physical_passed": 30,
+  "original_terminal_runs_reused": 2,
+  "parent_manifest": "9ebb91a4c23d88c5bbae0dbf49407f28d68e7d83b51dbff8ffd4b773565abd15"
+}

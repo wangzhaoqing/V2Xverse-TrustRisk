@@ -1,0 +1,39 @@
+{
+  "revision": "p16",
+  "status": "REJECTED_PARTIAL_DEVELOPMENT_ABORT",
+  "reason": "New effective-body origin gate deadlocked despite actual physical body Driving. All516 observed physical body grids passed608804points; 8cm dilation failed from484. No completed native route. Frozen P16 source/certificate/raw receipt retained.",
+  "comparison": {
+    "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p16/RTV_Q08/C0/comparison.json",
+    "sha256": "92ebc79778a3efcddbb97325c49bf7a6890e3dfef6d621952bc02e808404d0bc"
+  },
+  "checks": {
+    "execution_exit": false,
+    "evidence": true,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "candidate": {
+    "native_status": "Failed",
+    "route_pct": 57.38998196827428,
+    "game_s": 25.850000385195017,
+    "wall_s": 587.7231554985046,
+    "stationary_after_staging_s": 7.2,
+    "longest_stop_s": 2.0,
+    "field_selected": 37,
+    "task_complete": false,
+    "safe": true
+  },
+  "physical_offroad_frames": 0,
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "diagnostics": [
+    "p16_RTV_Q08_C0_actual_full_body_through_2259194.json",
+    "p16_physical_road_scope_probe.json"
+  ],
+  "default_promoted": false
+}

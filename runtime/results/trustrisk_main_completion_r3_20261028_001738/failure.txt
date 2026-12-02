@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "trustrisk_main_completion_20261027_r3/run_complete.py", line 143, in main
+    c=extend(world.client.get_world(),carla,c,out)
+  File "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/trustrisk_main_completion_20261027_r3/reference_tail.py", line 16, in extend
+    if wp is None or math.hypot(wp.transform.location.x-p['x'],wp.transform.location.y-p['y'])>.25:raise ValueError('Reference endpoint is not on original native lane')
+ValueError: Reference endpoint is not on original native lane

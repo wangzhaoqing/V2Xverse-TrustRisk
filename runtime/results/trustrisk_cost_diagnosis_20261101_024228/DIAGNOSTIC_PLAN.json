@@ -1,0 +1,74 @@
+{
+  "jobs": [
+    {
+      "job_id": "GHO_Q06_M2_C0",
+      "candidate_id": "GHO_Q06",
+      "family": "GHO",
+      "method": "M2",
+      "condition": "C0",
+      "case_file": "cases/GHO_Q06.json",
+      "case_sha256": "21ba336ebf697c4767d5fefcdad50f7cbbeefb915c26a63f06ee91939b07c4c5",
+      "risk_label": "BOUNDARY",
+      "held_out_layout": false,
+      "condition_reference_feasible": true,
+      "profile_only": true
+    },
+    {
+      "job_id": "ULT_Q07_M2_C0",
+      "candidate_id": "ULT_Q07",
+      "family": "ULT",
+      "method": "M2",
+      "condition": "C0",
+      "case_file": "cases/ULT_Q07.json",
+      "case_sha256": "9fc05a8b35d51d6b9b0e9e3ee85094f7d20ab4b05e4c8fd652a5bff4930ad924",
+      "risk_label": "BOUNDARY",
+      "held_out_layout": false,
+      "condition_reference_feasible": true,
+      "profile_only": true
+    },
+    {
+      "job_id": "IVI_Q01_M2_C0",
+      "candidate_id": "IVI_Q01",
+      "family": "IVI",
+      "method": "M2",
+      "condition": "C0",
+      "case_file": "cases/IVI_Q01.json",
+      "case_sha256": "8e35af9b1f1d28d5a8e19cd0f9dc6fd3a83c0c4b1fceeaf254756682aa918c58",
+      "risk_label": "BOUNDARY",
+      "held_out_layout": false,
+      "condition_reference_feasible": true,
+      "profile_only": true
+    },
+    {
+      "job_id": "CUT_Q01_M2_C0",
+      "candidate_id": "CUT_Q01",
+      "family": "CUT",
+      "method": "M2",
+      "condition": "C0",
+      "case_file": "cases/CUT_Q01.json",
+      "case_sha256": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+      "risk_label": "BOUNDARY",
+      "held_out_layout": false,
+      "condition_reference_feasible": true,
+      "profile_only": true
+    },
+    {
+      "job_id": "RTV_Q04_M2_C0",
+      "candidate_id": "RTV_Q04",
+      "family": "RTV",
+      "method": "M2",
+      "condition": "C0",
+      "case_file": "cases/RTV_Q04.json",
+      "case_sha256": "2a969f024b2fa71b0ab190556bd5580374de2a12291769eea3a984b9fb453e76",
+      "risk_label": "BOUNDARY",
+      "held_out_layout": false,
+      "condition_reference_feasible": true,
+      "profile_only": true
+    }
+  ],
+  "scope": "Function-cost diagnosis only; profiler overhead, not latency benchmark",
+  "scene_changed": false,
+  "controller_changed": false,
+  "thresholds_changed": false,
+  "formal_results_replaced": false
+}

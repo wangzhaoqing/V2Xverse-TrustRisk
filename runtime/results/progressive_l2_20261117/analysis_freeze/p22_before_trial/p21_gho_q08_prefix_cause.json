@@ -1,0 +1,324 @@
+{
+  "source_sha256": {
+    "trials/p21/GHO_Q08/C1/comparison.json": "487ea7d34ad18ae54da7f3cb77253f2b478ec5edd7321783227d063de25bf6da",
+    "trials/p21/GHO_Q08/C1/run/field_frames.jsonl": "d0fc965962b4cc678aff6d770ee4c83ccfdb94220efd707f8a45401967c244ed",
+    "trials/p21/GHO_Q08/C1/run/M2_C1_scene.jsonl": "183eae6ef41bda692012f770334caf6b95b50bfbec10173c68dd0ac2359390b4",
+    "trials/p21/GHO_Q08/C1/run/M2_C1_applied_control.jsonl": "77d5ee2206be370b7c71df1e6b8ee2ce169fd8e44cc999df5c62d7b2f221d865",
+    "diagnostics/p21_gho_q08_prefix_cause.py": "4af2ff809dc3bcc27d3312adc7f484b3f1f8c25f3315c78c3d20f43ef0aa36c0"
+  },
+  "case": "GHO_Q08/C1",
+  "revision": "p21",
+  "decision_step": 496,
+  "decision_frame": 1211108,
+  "gate": "selected",
+  "candidate": "field_progressive_offset_+0.00_d16.0+cap_0.60",
+  "actual_native": {
+    "native_status": "Completed",
+    "route_pct": 100.0,
+    "game_s": 32.600000485777855,
+    "wall_s": 495.90827894210815,
+    "stationary_after_staging_s": 4.2,
+    "longest_stop_s": 2.35,
+    "field_selected": 43,
+    "task_complete": false,
+    "safe": true
+  },
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "interval_count": 51,
+  "checked_ticks": 204,
+  "failing_ticks": 2,
+  "numeric_allowance_m": 0.001,
+  "two_second_tube_violations": [],
+  "coordinate_system": "decision-local x right, y forward",
+  "request": {
+    "initial_forward_mps": 1.3923532383042505,
+    "initial_actor_right_mps": 0.2049066245667221,
+    "initial_yaw_rate_rad_s": 0.11520040920782805,
+    "rear_to_actor_forward_m": 1.3935996113634492,
+    "rear_to_actor_right_m": -1.2736234798804702e-05,
+    "rear_offset_scope": "installed_same_actor_world_wheel_capture",
+    "command": {
+      "steer": 0.1917791835709153,
+      "throttle": 0.0,
+      "brake": 0.375
+    },
+    "physics": {
+      "wheelbase_m": 2.871128794961022,
+      "maximum_steer_angle_rad": 1.2217303432379762,
+      "steering_curve_kmh": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          20.0,
+          0.8999999761581421
+        ],
+        [
+          60.0,
+          0.800000011920929
+        ],
+        [
+          120.0,
+          0.699999988079071
+        ]
+      ]
+    },
+    "hold_s": 0.2,
+    "dt_s": 0.005,
+    "command_kind": "prepared_L2_GEOMETRIC_ACCEL_V2",
+    "own_state_sha256": "848e14b1cc4e9121245956fd0ff9b1033f358b569c376d540e64c14ad06830d9",
+    "geometry_sha256": "3dae9b22588eaacb1c74d4f41b7592be743413556a776ccb52955a7c44613085"
+  },
+  "initial_actual_speed_mps": 1.4073500861601542,
+  "model_longitudinal_profiles_mps2": {
+    "brake13_lower": -13.0,
+    "command8_nominal": -3.0,
+    "throttle8_or_coast_upper": 0.0
+  },
+  "previous_and_held_applied_controls": [
+    {
+      "frame": 1211096,
+      "provider": "METHOD",
+      "action": {
+        "throttle": 0.75,
+        "brake": 0.0,
+        "steer": 0.22581858932971954,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211097,
+      "provider": "HELD_PREVIOUS",
+      "action": {
+        "throttle": 0.75,
+        "brake": 0.0,
+        "steer": 0.22581858932971954,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211098,
+      "provider": "HELD_PREVIOUS",
+      "action": {
+        "throttle": 0.75,
+        "brake": 0.0,
+        "steer": 0.22581858932971954,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211099,
+      "provider": "HELD_PREVIOUS",
+      "action": {
+        "throttle": 0.75,
+        "brake": 0.0,
+        "steer": 0.22581858932971954,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211100,
+      "provider": "METHOD",
+      "action": {
+        "throttle": 0.75,
+        "brake": 0.0,
+        "steer": 0.2142115980386734,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211101,
+      "provider": "HELD_PREVIOUS",
+      "action": {
+        "throttle": 0.75,
+        "brake": 0.0,
+        "steer": 0.2142115980386734,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211102,
+      "provider": "HELD_PREVIOUS",
+      "action": {
+        "throttle": 0.75,
+        "brake": 0.0,
+        "steer": 0.2142115980386734,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211103,
+      "provider": "HELD_PREVIOUS",
+      "action": {
+        "throttle": 0.75,
+        "brake": 0.0,
+        "steer": 0.2142115980386734,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211104,
+      "provider": "METHOD",
+      "action": {
+        "throttle": 0.75,
+        "brake": 0.0,
+        "steer": 0.2028554379940033,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211105,
+      "provider": "HELD_PREVIOUS",
+      "action": {
+        "throttle": 0.75,
+        "brake": 0.0,
+        "steer": 0.2028554379940033,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211106,
+      "provider": "HELD_PREVIOUS",
+      "action": {
+        "throttle": 0.75,
+        "brake": 0.0,
+        "steer": 0.2028554379940033,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211107,
+      "provider": "HELD_PREVIOUS",
+      "action": {
+        "throttle": 0.75,
+        "brake": 0.0,
+        "steer": 0.2028554379940033,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211108,
+      "provider": "METHOD",
+      "action": {
+        "throttle": 0.0,
+        "brake": 0.375,
+        "steer": 0.19177918136119843,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211109,
+      "provider": "HELD_PREVIOUS",
+      "action": {
+        "throttle": 0.0,
+        "brake": 0.375,
+        "steer": 0.19177918136119843,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211110,
+      "provider": "HELD_PREVIOUS",
+      "action": {
+        "throttle": 0.0,
+        "brake": 0.375,
+        "steer": 0.19177918136119843,
+        "reverse": false
+      }
+    },
+    {
+      "frame": 1211111,
+      "provider": "HELD_PREVIOUS",
+      "action": {
+        "throttle": 0.0,
+        "brake": 0.375,
+        "steer": 0.19177918136119843,
+        "reverse": false
+      }
+    }
+  ],
+  "observed_body_samples": [
+    {
+      "frame": 1211109,
+      "elapsed_s": 0.05,
+      "actual_speed_mps": 1.5886740258942273,
+      "actual_actor_xy_local_m": [
+        0.008509730827940213,
+        0.07567576085624599
+      ],
+      "bank_max_forward_m": 0.06958993655717324,
+      "actual_yaw_change_deg": 0.33968353271484375,
+      "bank_max_yaw_change_deg": 0.3300248622894288,
+      "worst_corner": "front_left",
+      "edge_outward_unit_normal_right_forward": [
+        0.0,
+        1.0
+      ],
+      "signed_gap_to_nearest_support_m": -0.004800058476919222,
+      "prior_residual_m": 0.01
+    },
+    {
+      "frame": 1211110,
+      "elapsed_s": 0.1,
+      "actual_speed_mps": 1.7003862119191806,
+      "actual_actor_xy_local_m": [
+        0.017851124064782183,
+        0.158374583811374
+      ],
+      "bank_max_forward_m": 0.13912712294167714,
+      "actual_yaw_change_deg": 0.70330810546875,
+      "bank_max_yaw_change_deg": 0.6600497245788574,
+      "worst_corner": "front_left",
+      "edge_outward_unit_normal_right_forward": [
+        0.0,
+        1.0
+      ],
+      "signed_gap_to_nearest_support_m": -0.0010322920304233207,
+      "prior_residual_m": 0.02
+    },
+    {
+      "frame": 1211111,
+      "elapsed_s": 0.15000000000000002,
+      "actual_speed_mps": 1.6938344224263426,
+      "actual_actor_xy_local_m": [
+        0.028007513832149947,
+        0.24252517447103686
+      ],
+      "bank_max_forward_m": 0.2086156012870469,
+      "actual_yaw_change_deg": 1.0560531616210938,
+      "bank_max_yaw_change_deg": 0.9900745868682858,
+      "worst_corner": "front_left",
+      "edge_outward_unit_normal_right_forward": [
+        0.0,
+        1.0
+      ],
+      "signed_gap_to_nearest_support_m": 0.004168608971391929,
+      "prior_residual_m": 0.030000000000000002
+    },
+    {
+      "frame": 1211112,
+      "elapsed_s": 0.2,
+      "actual_speed_mps": 1.6136623922479867,
+      "actual_actor_xy_local_m": [
+        0.03808139898422655,
+        0.3234944877721436
+      ],
+      "bank_max_forward_m": 0.2780594148773262,
+      "actual_yaw_change_deg": 1.4238052368164062,
+      "bank_max_yaw_change_deg": 1.3200994491577143,
+      "worst_corner": "front_left",
+      "edge_outward_unit_normal_right_forward": [
+        0.0,
+        1.0
+      ],
+      "signed_gap_to_nearest_support_m": 0.0065996102455287975,
+      "prior_residual_m": 0.04
+    }
+  ],
+  "conclusion": "Following a change from 0.75 throttle to 0.375 brake, forward motion initially exceeded the coast upper profile. The front left body corner exceeded a forward facing support at two ticks. The trace constrains the longitudinal transient but cannot identify the internal drivetrain mechanism."
+}

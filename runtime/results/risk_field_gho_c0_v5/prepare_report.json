@@ -1,0 +1,15 @@
+{
+  "source_identity": {
+    "status": "KNOWN_FULL_SOURCE_MATCH",
+    "checked_source_files": 13,
+    "mismatches": [],
+    "runtime_modified": false,
+    "carla_started": false,
+    "automatic_freeze": false,
+    "note": "Known source identity only; not a complete environment/model/scenario inventory or safety approval."
+  },
+  "staged_agent_sha256": "655cfde8a12fafc8cda30007c6b6e8f5f91319f187b118e53786299068def42e",
+  "original_agent_modified": false,
+  "stage": "/home/wangzhaoqing/V2Xverse/runtime/results/risk_field_gho_c0_v5",
+  "scope": "Shared method adapter with fixed staging; generated only, no CARLA/model execution or formal approval"
+}

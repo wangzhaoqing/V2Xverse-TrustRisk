@@ -1,0 +1,13 @@
+{
+  "family": "GHO",
+  "ego_id": 560,
+  "target_id": 569,
+  "method": "M2",
+  "ego_control": "METHOD_AFTER_FIXED_STAGING",
+  "signal_policy": "UNCHANGED",
+  "legal_approval": false,
+  "lights": [],
+  "calibration_speed_mps": 3.4,
+  "initial_velocity_protocol": null,
+  "actual_speed_policy": "native method output; no forced speed"
+}

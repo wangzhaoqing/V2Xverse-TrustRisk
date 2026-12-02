@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "samples": 196,
+  "missing_frames": [],
+  "max_position_delta_m": 0.0,
+  "max_speed_delta_mps": 0.0,
+  "scope": "Reference/coast sampled prefix before first permitted GT action; no post-fork input equivalence claim"
+}

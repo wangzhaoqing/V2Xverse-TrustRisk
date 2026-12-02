@@ -1,0 +1,138 @@
+{
+  "condition": "C1",
+  "source_summary": "D:\\项目\\丰田\\4090\\five_qualification_complete_review_20261019\\evidence\\ULT_Q07_C1_a1\\smoke_summary.json",
+  "source_summary_sha256": "8c72e74be0c2c4c751f4d91e6bd4e9309fa79f23495459612ff63f77af791c28",
+  "site_sha256": "9fc05a8b35d51d6b9b0e9e3ee85094f7d20ab4b05e4c8fd652a5bff4930ad924",
+  "evidence_complete": true,
+  "input_gate": {
+    "candidate_id": "ULT_Q07",
+    "family": "ULT",
+    "status": "INPUT_RECORDS_CONSISTENT",
+    "errors": [],
+    "inference_records": 87,
+    "perception_records": 87,
+    "native_records": 174,
+    "delivered_records": 85,
+    "unmatched_source_frames": [],
+    "event_trigger_world_time": 14.40981950610876,
+    "target_first_observed_motion_world_time": 15.409819521009922,
+    "event_exposure": "MOTION_OBSERVED",
+    "first_ego_box_hit_world_time": 15.409819521009922,
+    "first_rsu_box_hit_world_time": 15.409819521009922,
+    "first_delivered_rsu_box_hit_world_time": 15.809819526970387,
+    "raw_rsu_lead_s": 0.0,
+    "delivered_rsu_lead_s": -0.4000000059604645,
+    "configured_delay_s": 0.4,
+    "queue_age_min_s": 0.4000000059604645,
+    "queue_age_max_s": 0.4000000059604645,
+    "source_aoi_min_s": 0.4000000059604645,
+    "source_aoi_max_s": 0.4000000059604645,
+    "timestamps": "Source time derived from synchronous sensor frames; application queue, not measured network timestamps",
+    "visibility_scope": "At least one native nonsemantic point inside same-frame target OBB after observed motion; possible contamination, not detection or occlusion proof",
+    "risk_tracker_observation": "REQUIRED",
+    "actual_target_detection": "NOT_ESTABLISHED",
+    "per_box_source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+    "calibration_trajectory_equivalence": false,
+    "legal_review": "PENDING",
+    "risk_label_status": "NOT_FROZEN",
+    "G0_G1": "NOT_APPROVED",
+    "formal_runs": 0
+  },
+  "opportunity": {
+    "status": "OBSERVATION_AUDITED",
+    "errors": [],
+    "policy": {
+      "version": "OFFLINE_FUSED_SPATIAL_V1",
+      "minimum_iou": 0.1,
+      "maximum_center_distance_m": 2.0,
+      "consecutive_max_gap_s": 0.25,
+      "required_consecutive_observations": 2,
+      "scope": "Association screen only; no risk threshold, source attribution or recognition guarantee"
+    },
+    "first_single_spatial_match": {
+      "frame": 118826410,
+      "step": 296,
+      "world_time": 16.809819541871548,
+      "elapsed": 12.750000189989805,
+      "after_observed_motion": true,
+      "matches": [
+        {
+          "index": 0,
+          "label": 0,
+          "score": 0.22140400111675262,
+          "iou": 0.5076171356797967,
+          "center_distance_m": 0.4841343791251438
+        }
+      ],
+      "unambiguous": true,
+      "box_count": 1
+    },
+    "first_two_observation_confirmation": {
+      "frame": 118826426,
+      "step": 312,
+      "world_time": 17.609819553792477,
+      "elapsed": 13.550000201910734,
+      "after_observed_motion": true,
+      "matches": [
+        {
+          "index": 0,
+          "label": 0,
+          "score": 0.31678518652915955,
+          "iou": 0.6900877387406249,
+          "center_distance_m": 0.12290189803420967
+        }
+      ],
+      "unambiguous": true,
+      "box_count": 1
+    },
+    "motion_world_time": 15.409819521009922,
+    "target_detection_status": "SPATIALLY_ASSOCIATED_FUSED_BOX",
+    "source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+    "legal_approval": false,
+    "risk_level": null,
+    "information_constrained_feasibility": "NOT_YET_TESTED",
+    "G0_G1": "NOT_APPROVED",
+    "caveat": "Offline GT association never enters control. Matching is not semantic correctness, source identity, occlusion proof or a successful information-limited avoidance experiment.",
+    "candidate_id": "ULT_Q07",
+    "family": "ULT",
+    "prewarm": {
+      "inference_frames_before_ego_staging_ends": 8,
+      "policy": "Witness only: sensor bootstrap 8 ticks, native inference during remaining 40-tick settling; independent driver brakes throughout staging",
+      "deployed_method_warmup_equivalence": "NOT_ESTABLISHED"
+    },
+    "confirmed_match_to_first_callback_s": 2.400000035762787,
+    "timing_margin_scope": "Observation-to-callback time only; not braking reaction budget or proof of avoidability"
+  },
+  "actual_model_loads": [
+    {
+      "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch_bestval_at15.pth",
+      "sha256": "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2",
+      "status": "torch.load_returned",
+      "scope": "File load identity; not proof every tensor was used"
+    },
+    {
+      "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt",
+      "sha256": "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+      "status": "torch.load_returned",
+      "scope": "File load identity; not proof every tensor was used"
+    }
+  ],
+  "calibration_driver": "INPUT_WITNESS_FIXED_COAST_V1",
+  "mode_audit": {
+    "expected": [
+      "True",
+      "perception"
+    ],
+    "markers": [
+      [
+        "True",
+        "perception"
+      ]
+    ],
+    "mode_verified": true,
+    "source_semantics": "full physical keep/cruise without risk arbitration",
+    "scope": "startup identity audit, not complete GT-isolation proof"
+  },
+  "not_deployed_method": true,
+  "formal_run": false
+}

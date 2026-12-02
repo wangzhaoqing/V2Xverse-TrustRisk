@@ -1,0 +1,4 @@
+{
+  "revision": "r17",
+  "reason": "Affected R3 return stays slow at settled heading but navigation offset >0.25 m. Retain completed cell and diagnose before other tests."
+}

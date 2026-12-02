@@ -1,0 +1,44 @@
+{
+  "revision": "P24",
+  "predecessor": "P23",
+  "original_policy_identity_sha256": "5aa2d8cdd851ffb05ec0869eeb559f9a15641d3ca42d50e1f576b1fb164fdb70",
+  "policy_identity_sha256": "d87a1ba6b645d58df691072d06f84a407fc725b7f770aa75ae37b5d5063d90d0",
+  "reference_port": 41000,
+  "calibration_receipt_sha256": "b3411f3d0d311cb43e3963b182a87e67799320dfaa9a08597c98c6608b897fd1",
+  "bootstrap_bound_m": 0.15,
+  "regression_conditions": [
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "RTV_Q01",
+      "C1"
+    ],
+    [
+      "RTV_Q08",
+      "C1"
+    ],
+    [
+      "R1A_F01",
+      "C1"
+    ],
+    [
+      "R2A_F02",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "R3A_F01",
+      "C1"
+    ],
+    [
+      "RTV_Q07",
+      "C0"
+    ]
+  ],
+  "scope": "Fresh tracking-envelope and preservation pilot after archived calibration. All unchanged acceptance gates apply; retain each outcome."
+}

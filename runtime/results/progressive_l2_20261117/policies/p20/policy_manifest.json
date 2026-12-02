@@ -1,0 +1,33 @@
+{
+  "contract": "field_continuous_collision_v1",
+  "braking_source": "executed_steer_hold_v1",
+  "execution_tube_model": "empirical_whole_body_tracking_v1",
+  "staging": "l2_field/progressive_staging.py",
+  "extra_modules": [
+    "contact.py",
+    "lattice.py",
+    "backup.py",
+    "tracking.py",
+    "progressive_staging.py",
+    "execution_control.py",
+    "public_map_reference.py",
+    "road_horizon.py",
+    "junction_road.py",
+    "driving_surface.py",
+    "execution_prefix.py",
+    "prefix_contact.py",
+    "control_preview.py"
+  ],
+  "execution_controller": "L2_GEOMETRIC_ACCEL_V2",
+  "driving_surface_contract": "sampled_physical_body_with_initial_tracking_margin_recovery_v2",
+  "execution_prefix_contract": "causal_rear_axle_execution_prefix_v1",
+  "control_preview_contract": "same_command_road_preview_ranking_v1",
+  "native_command_postprocess": {
+    "contract": "pnp_final_command_normalization_v1",
+    "source_relative_path": "simulation/leaderboard/team_code/pnp_infer_action_e2e.py",
+    "source_sha256": "de1b2c313aceed81d4f2c0c1fd3994cbbba00539077776395191bfeb83878af8",
+    "brake_deadband": 0.05,
+    "throttle_cutoff": 0.1,
+    "strict": true
+  }
+}

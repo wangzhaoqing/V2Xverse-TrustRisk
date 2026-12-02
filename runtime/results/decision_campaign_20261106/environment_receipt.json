@@ -1,0 +1,23 @@
+{
+  "captured_utc": "2026-11-06T06:34:33.955718",
+  "python": "3.7.12 | packaged by conda-forge | (default, Oct 26 2021, 06:08:21) \n[GCC 9.4.0]",
+  "executable": "/home/wangzhaoqing/miniconda3/envs/v2xverse/bin/python",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-debian-bookworm-sid",
+  "numpy": "1.18.3",
+  "torch": "1.10.1+cu113",
+  "torch_cuda": "11.3",
+  "carla_client": "784d9b9f",
+  "carla_server": "784d9b9f",
+  "port": 41000,
+  "carla_command": [
+    "CarlaUE4.sh",
+    "-opengl",
+    "-carla-port=41000",
+    "-windowed",
+    "-ResX=640",
+    "-ResY=360",
+    "-nosound"
+  ],
+  "gpu": "NVIDIA GeForce RTX 4090, 580.178.04",
+  "note": "Shared host, single dedicated CARLA instance, sequential native runs. No cloud-to-car network timing measured."
+}

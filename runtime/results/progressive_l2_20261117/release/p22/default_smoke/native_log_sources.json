@@ -1,0 +1,10 @@
+{
+  "result_root": "/home/wangzhaoqing/V2Xverse/runtime/results/results_driving_risk_field_GHO_Q09_C1_ece61d92eb",
+  "files": [
+    {
+      "source": "/home/wangzhaoqing/V2Xverse/runtime/results/results_driving_risk_field_GHO_Q09_C1_ece61d92eb/image/v2x_final/town05_short_collab/r0_repeat0/gho_route_11_24_16_49_24/log/log.log",
+      "file": "native_evaluator_log_0.txt",
+      "sha256": "8917febd1179fd5bf081af43551abada3153fee26a1f9106dc4e99c7df9fd9fd"
+    }
+  ]
+}

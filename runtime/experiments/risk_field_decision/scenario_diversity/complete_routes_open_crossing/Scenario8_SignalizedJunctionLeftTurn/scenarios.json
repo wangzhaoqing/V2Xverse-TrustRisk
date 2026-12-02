@@ -1,0 +1,34 @@
+{
+  "available_scenarios": [
+    {
+      "Town05": [
+        {
+          "scenario_type": "Scenario8",
+          "available_event_configurations": [
+            {
+              "transform": {
+                "pitch": 0.0,
+                "x": 7.220000000000001,
+                "y": 91.79,
+                "yaw": 359.0,
+                "z": 0.0
+              },
+              "other_actors": {
+                "front": [
+                  {
+                    "x": 63.31651306152344,
+                    "y": 87.76268768310547,
+                    "z": 0.4000000059604645,
+                    "pitch": 360.0,
+                    "yaw": 169.79376220703125,
+                    "roll": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

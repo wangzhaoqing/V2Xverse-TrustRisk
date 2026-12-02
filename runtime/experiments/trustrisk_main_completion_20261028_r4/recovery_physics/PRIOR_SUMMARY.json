@@ -1,0 +1,327 @@
+{
+  "planned_physical_states": 6,
+  "results": [
+    {
+      "case_id": "R1A",
+      "execution_complete": true,
+      "execution_error": null,
+      "release_command_observed": true,
+      "stopped_while_occupied_frames": 202,
+      "collision_events": [],
+      "frames": 827,
+      "sampled_overlap_frames": [],
+      "outside_driving_frames": [],
+      "initial_occupancy_observed": true,
+      "clear_time": 28.60000042617321,
+      "resume_time": 29.700000442564487,
+      "recovery_delay_s": 1.1000000163912773,
+      "recovery_right_censored": false,
+      "terminal": "ROUTE_END",
+      "target_displacement_m": 9.325663347934833,
+      "scope": "PRIVILEGED_PHYSICAL_REFERENCE_ONLY",
+      "prediction_dropout_applied": false,
+      "R1B_input_gate": "NOT_APPLICABLE",
+      "G0_G1": "NOT_APPROVED",
+      "method_runs": 0,
+      "cleanup_errors": [],
+      "cleanup_audit": [
+        {
+          "id": 54278,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54277,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54276,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54275,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        }
+      ]
+    },
+    {
+      "case_id": "R1B",
+      "execution_complete": true,
+      "execution_error": null,
+      "release_command_observed": false,
+      "stopped_while_occupied_frames": 416,
+      "collision_events": [],
+      "frames": 785,
+      "sampled_overlap_frames": [],
+      "outside_driving_frames": [],
+      "initial_occupancy_observed": true,
+      "clear_time": null,
+      "resume_time": null,
+      "recovery_delay_s": null,
+      "recovery_right_censored": false,
+      "terminal": "HOLD_OBSERVATION_END",
+      "target_displacement_m": 0.0,
+      "scope": "PRIVILEGED_PHYSICAL_REFERENCE_ONLY",
+      "prediction_dropout_applied": false,
+      "R1B_input_gate": "NOT_IMPLEMENTED",
+      "G0_G1": "NOT_APPROVED",
+      "method_runs": 0,
+      "cleanup_errors": [],
+      "cleanup_audit": [
+        {
+          "id": 54282,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54281,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54280,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54279,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        }
+      ]
+    },
+    {
+      "case_id": "R2A",
+      "execution_complete": true,
+      "execution_error": null,
+      "release_command_observed": false,
+      "stopped_while_occupied_frames": 418,
+      "collision_events": [],
+      "frames": 621,
+      "sampled_overlap_frames": [],
+      "outside_driving_frames": [],
+      "initial_occupancy_observed": true,
+      "clear_time": null,
+      "resume_time": null,
+      "recovery_delay_s": null,
+      "recovery_right_censored": false,
+      "terminal": "HOLD_OBSERVATION_END",
+      "target_displacement_m": 8.329500262055916e-06,
+      "scope": "PRIVILEGED_PHYSICAL_REFERENCE_ONLY",
+      "prediction_dropout_applied": false,
+      "R1B_input_gate": "NOT_APPLICABLE",
+      "G0_G1": "NOT_APPROVED",
+      "method_runs": 0,
+      "cleanup_errors": [],
+      "cleanup_audit": [
+        {
+          "id": 54286,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54285,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54284,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54283,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        }
+      ]
+    },
+    {
+      "case_id": "R2B",
+      "execution_complete": true,
+      "execution_error": null,
+      "release_command_observed": true,
+      "stopped_while_occupied_frames": 249,
+      "collision_events": [],
+      "frames": 692,
+      "sampled_overlap_frames": [],
+      "outside_driving_frames": [
+        72463803,
+        72463804,
+        72463805,
+        72463806,
+        72463807,
+        72463808,
+        72463809,
+        72463810,
+        72463811,
+        72463812,
+        72463813,
+        72463814,
+        72463815,
+        72463816,
+        72463817,
+        72463818,
+        72463819,
+        72463820,
+        72463821,
+        72463822,
+        72463823,
+        72463824
+      ],
+      "initial_occupancy_observed": true,
+      "clear_time": 22.6500003375113,
+      "resume_time": 23.75000035390258,
+      "recovery_delay_s": 1.1000000163912773,
+      "recovery_right_censored": false,
+      "terminal": "ROUTE_END",
+      "target_displacement_m": 12.302006254649147,
+      "scope": "PRIVILEGED_PHYSICAL_REFERENCE_ONLY",
+      "prediction_dropout_applied": false,
+      "R1B_input_gate": "NOT_APPLICABLE",
+      "G0_G1": "NOT_APPROVED",
+      "method_runs": 0,
+      "cleanup_errors": [],
+      "cleanup_audit": [
+        {
+          "id": 54290,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54289,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54288,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54287,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        }
+      ]
+    },
+    {
+      "case_id": "R3A",
+      "execution_complete": true,
+      "execution_error": null,
+      "release_command_observed": false,
+      "stopped_while_occupied_frames": 29,
+      "collision_events": [],
+      "frames": 503,
+      "sampled_overlap_frames": [],
+      "outside_driving_frames": [
+        72464135,
+        72464155,
+        72464357,
+        72464365,
+        72464393
+      ],
+      "initial_occupancy_observed": true,
+      "clear_time": null,
+      "resume_time": null,
+      "recovery_delay_s": null,
+      "recovery_right_censored": false,
+      "terminal": "ROUTE_END",
+      "target_displacement_m": 0.0,
+      "scope": "PRIVILEGED_PHYSICAL_REFERENCE_ONLY",
+      "prediction_dropout_applied": false,
+      "R1B_input_gate": "NOT_APPLICABLE",
+      "G0_G1": "NOT_APPROVED",
+      "method_runs": 0,
+      "cleanup_errors": [],
+      "cleanup_audit": [
+        {
+          "id": 54294,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54293,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54292,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54291,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        }
+      ]
+    },
+    {
+      "case_id": "R3B",
+      "execution_complete": true,
+      "execution_error": null,
+      "release_command_observed": false,
+      "stopped_while_occupied_frames": 416,
+      "collision_events": [],
+      "frames": 585,
+      "sampled_overlap_frames": [],
+      "outside_driving_frames": [],
+      "initial_occupancy_observed": true,
+      "clear_time": null,
+      "resume_time": null,
+      "recovery_delay_s": null,
+      "recovery_right_censored": false,
+      "terminal": "HOLD_OBSERVATION_END",
+      "target_displacement_m": 0.0,
+      "scope": "PRIVILEGED_PHYSICAL_REFERENCE_ONLY",
+      "prediction_dropout_applied": false,
+      "R1B_input_gate": "NOT_APPLICABLE",
+      "G0_G1": "NOT_APPROVED",
+      "method_runs": 0,
+      "cleanup_errors": [],
+      "cleanup_audit": [
+        {
+          "id": 54300,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54299,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54298,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54297,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54296,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        },
+        {
+          "id": 54295,
+          "destroy_return": "False",
+          "absent_after_tick": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "method_runs": 0,
+  "formal_runs": 0,
+  "G0_G1": "NOT_APPROVED",
+  "six_method_cases_ready": false,
+  "input_dropout_implemented": false,
+  "scope": "GT privileged reference substrates only; all-green isolated; no full legal or safety approval"
+}

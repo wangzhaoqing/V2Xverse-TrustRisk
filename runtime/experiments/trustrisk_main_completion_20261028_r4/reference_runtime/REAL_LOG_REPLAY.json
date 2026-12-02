@@ -1,0 +1,510 @@
+{
+  "cells": 100,
+  "pre_gate_control_frames_compared": 27872,
+  "errors": [],
+  "python37_syntax_passed": true,
+  "carla_execution": 0,
+  "scope": "Replay prior real logs to check gate and pre-permission control invariance. Does not validate new post-gate CARLA trajectories.",
+  "results": [
+    {
+      "stage": "CUT_Q01_C0_a1",
+      "gate_frame": 118832972,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q01_C1_a1",
+      "gate_frame": 118836126,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q02_C0_a1",
+      "gate_frame": 118878351,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q02_C1_a1",
+      "gate_frame": 118881575,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q03_C0_a1",
+      "gate_frame": 118910055,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q03_C1_a1",
+      "gate_frame": 118913355,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q04_C0_a1",
+      "gate_frame": 118927409,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q04_C1_a1",
+      "gate_frame": 118930965,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q05_C0_a1",
+      "gate_frame": 118957337,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q05_C1_a1",
+      "gate_frame": 118960910,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q06_C0_a1",
+      "gate_frame": 118989173,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q06_C1_a1",
+      "gate_frame": 118992686,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q11_C0_a1",
+      "gate_frame": 119021651,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q11_C1_a1",
+      "gate_frame": 119024883,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q12_C0_a1",
+      "gate_frame": 119053817,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q12_C1_a1",
+      "gate_frame": 119057012,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q13_C0_a1",
+      "gate_frame": 119084600,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q13_C1_a1",
+      "gate_frame": 119087826,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q14_C0_a1",
+      "gate_frame": 119116075,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "CUT_Q14_C1_a1",
+      "gate_frame": 119119346,
+      "prior_control_frames_verified": 63
+    },
+    {
+      "stage": "GHO_Q02_C0_a1",
+      "gate_frame": 118817158,
+      "prior_control_frames_verified": 527
+    },
+    {
+      "stage": "GHO_Q02_C1_a1",
+      "gate_frame": 118820406,
+      "prior_control_frames_verified": 527
+    },
+    {
+      "stage": "GHO_Q03_C0_a1",
+      "gate_frame": 118862171,
+      "prior_control_frames_verified": 523
+    },
+    {
+      "stage": "GHO_Q03_C1_a1",
+      "gate_frame": 118865483,
+      "prior_control_frames_verified": 523
+    },
+    {
+      "stage": "GHO_Q05_C0_a1",
+      "gate_frame": 118893824,
+      "prior_control_frames_verified": 519
+    },
+    {
+      "stage": "GHO_Q05_C1_a1",
+      "gate_frame": 118897125,
+      "prior_control_frames_verified": 507
+    },
+    {
+      "stage": "GHO_Q06_C0_a1",
+      "gate_frame": 118916751,
+      "prior_control_frames_verified": 499
+    },
+    {
+      "stage": "GHO_Q06_C1_a1",
+      "gate_frame": 118920011,
+      "prior_control_frames_verified": 499
+    },
+    {
+      "stage": "GHO_Q07_C0_a1",
+      "gate_frame": 118942138,
+      "prior_control_frames_verified": 495
+    },
+    {
+      "stage": "GHO_Q07_C1_a1",
+      "gate_frame": 118944997,
+      "prior_control_frames_verified": 495
+    },
+    {
+      "stage": "GHO_Q08_C0_a1",
+      "gate_frame": 118972812,
+      "prior_control_frames_verified": 483
+    },
+    {
+      "stage": "GHO_Q08_C1_a1",
+      "gate_frame": 118976080,
+      "prior_control_frames_verified": 475
+    },
+    {
+      "stage": "GHO_Q09_C0_a1",
+      "gate_frame": 119004622,
+      "prior_control_frames_verified": 451
+    },
+    {
+      "stage": "GHO_Q09_C1_a1",
+      "gate_frame": 119008233,
+      "prior_control_frames_verified": 439
+    },
+    {
+      "stage": "GHO_Q10_C0_a1",
+      "gate_frame": 119036524,
+      "prior_control_frames_verified": 395
+    },
+    {
+      "stage": "GHO_Q10_C1_a1",
+      "gate_frame": 119040111,
+      "prior_control_frames_verified": 391
+    },
+    {
+      "stage": "GHO_Q11_C0_a1",
+      "gate_frame": 119068670,
+      "prior_control_frames_verified": 491
+    },
+    {
+      "stage": "GHO_Q11_C1_a1",
+      "gate_frame": 119071940,
+      "prior_control_frames_verified": 491
+    },
+    {
+      "stage": "GHO_Q12_C0_a1",
+      "gate_frame": 119099411,
+      "prior_control_frames_verified": 367
+    },
+    {
+      "stage": "GHO_Q12_C1_a1",
+      "gate_frame": 119102999,
+      "prior_control_frames_verified": 375
+    },
+    {
+      "stage": "IVI_Q01_C0_a1",
+      "gate_frame": 118828759,
+      "prior_control_frames_verified": 303
+    },
+    {
+      "stage": "IVI_Q01_C1_a1",
+      "gate_frame": 118830899,
+      "prior_control_frames_verified": 303
+    },
+    {
+      "stage": "IVI_Q02_C0_a1",
+      "gate_frame": 118874141,
+      "prior_control_frames_verified": 307
+    },
+    {
+      "stage": "IVI_Q02_C1_a1",
+      "gate_frame": 118876285,
+      "prior_control_frames_verified": 307
+    },
+    {
+      "stage": "IVI_Q03_C0_a1",
+      "gate_frame": 118905861,
+      "prior_control_frames_verified": 315
+    },
+    {
+      "stage": "IVI_Q03_C1_a1",
+      "gate_frame": 118908008,
+      "prior_control_frames_verified": 315
+    },
+    {
+      "stage": "IVI_Q04_C0_a1",
+      "gate_frame": 118923217,
+      "prior_control_frames_verified": 319
+    },
+    {
+      "stage": "IVI_Q04_C1_a1",
+      "gate_frame": 118925362,
+      "prior_control_frames_verified": 319
+    },
+    {
+      "stage": "IVI_Q05_C0_a1",
+      "gate_frame": 118953115,
+      "prior_control_frames_verified": 327
+    },
+    {
+      "stage": "IVI_Q05_C1_a1",
+      "gate_frame": 118955281,
+      "prior_control_frames_verified": 327
+    },
+    {
+      "stage": "IVI_Q07_C0_a1",
+      "gate_frame": 118984487,
+      "prior_control_frames_verified": 339
+    },
+    {
+      "stage": "IVI_Q07_C1_a1",
+      "gate_frame": 118986876,
+      "prior_control_frames_verified": 339
+    },
+    {
+      "stage": "IVI_Q08_C0_a1",
+      "gate_frame": 119016969,
+      "prior_control_frames_verified": 347
+    },
+    {
+      "stage": "IVI_Q08_C1_a1",
+      "gate_frame": 119019353,
+      "prior_control_frames_verified": 347
+    },
+    {
+      "stage": "IVI_Q09_C0_a1",
+      "gate_frame": 119049029,
+      "prior_control_frames_verified": 355
+    },
+    {
+      "stage": "IVI_Q09_C1_a1",
+      "gate_frame": 119051492,
+      "prior_control_frames_verified": 355
+    },
+    {
+      "stage": "IVI_Q11_C0_a1",
+      "gate_frame": 119080371,
+      "prior_control_frames_verified": 307
+    },
+    {
+      "stage": "IVI_Q11_C1_a1",
+      "gate_frame": 119082542,
+      "prior_control_frames_verified": 307
+    },
+    {
+      "stage": "IVI_Q12_C0_a1",
+      "gate_frame": 119111852,
+      "prior_control_frames_verified": 311
+    },
+    {
+      "stage": "IVI_Q12_C1_a1",
+      "gate_frame": 119114018,
+      "prior_control_frames_verified": 311
+    },
+    {
+      "stage": "RTV_Q01_C0_a1",
+      "gate_frame": 118853118,
+      "prior_control_frames_verified": 227
+    },
+    {
+      "stage": "RTV_Q01_C1_a1",
+      "gate_frame": 118857608,
+      "prior_control_frames_verified": 259
+    },
+    {
+      "stage": "RTV_Q02_C0_a1",
+      "gate_frame": 118884764,
+      "prior_control_frames_verified": 223
+    },
+    {
+      "stage": "RTV_Q02_C1_a1",
+      "gate_frame": 118889195,
+      "prior_control_frames_verified": 223
+    },
+    {
+      "stage": "RTV_Q04_C0_a1",
+      "gate_frame": 118839258,
+      "prior_control_frames_verified": 235
+    },
+    {
+      "stage": "RTV_Q04_C1_a1",
+      "gate_frame": 118843371,
+      "prior_control_frames_verified": 235
+    },
+    {
+      "stage": "RTV_Q05_C0_a1",
+      "gate_frame": 118934410,
+      "prior_control_frames_verified": 239
+    },
+    {
+      "stage": "RTV_Q05_C1_a1",
+      "gate_frame": 118938532,
+      "prior_control_frames_verified": 239
+    },
+    {
+      "stage": "RTV_Q06_C0_a1",
+      "gate_frame": 118964435,
+      "prior_control_frames_verified": 247
+    },
+    {
+      "stage": "RTV_Q06_C1_a1",
+      "gate_frame": 118968574,
+      "prior_control_frames_verified": 247
+    },
+    {
+      "stage": "RTV_Q07_C0_a1",
+      "gate_frame": 118996186,
+      "prior_control_frames_verified": 251
+    },
+    {
+      "stage": "RTV_Q07_C1_a1",
+      "gate_frame": 119000368,
+      "prior_control_frames_verified": 251
+    },
+    {
+      "stage": "RTV_Q08_C0_a1",
+      "gate_frame": 119028127,
+      "prior_control_frames_verified": 263
+    },
+    {
+      "stage": "RTV_Q08_C1_a1",
+      "gate_frame": 119032290,
+      "prior_control_frames_verified": 255
+    },
+    {
+      "stage": "RTV_Q11_C0_a1",
+      "gate_frame": 119060207,
+      "prior_control_frames_verified": 247
+    },
+    {
+      "stage": "RTV_Q11_C1_a1",
+      "gate_frame": 119064359,
+      "prior_control_frames_verified": 247
+    },
+    {
+      "stage": "RTV_Q12_C0_a1",
+      "gate_frame": 119091088,
+      "prior_control_frames_verified": 247
+    },
+    {
+      "stage": "RTV_Q12_C1_a1",
+      "gate_frame": 119095304,
+      "prior_control_frames_verified": 259
+    },
+    {
+      "stage": "RTV_Q13_C0_a1",
+      "gate_frame": 119122562,
+      "prior_control_frames_verified": 219
+    },
+    {
+      "stage": "RTV_Q13_C1_a1",
+      "gate_frame": 119127062,
+      "prior_control_frames_verified": 251
+    },
+    {
+      "stage": "ULT_Q01_C0_a1",
+      "gate_frame": 118847889,
+      "prior_control_frames_verified": 247
+    },
+    {
+      "stage": "ULT_Q01_C1_a1",
+      "gate_frame": 118850631,
+      "prior_control_frames_verified": 267
+    },
+    {
+      "stage": "ULT_Q02_C0_a1",
+      "gate_frame": 118868852,
+      "prior_control_frames_verified": 251
+    },
+    {
+      "stage": "ULT_Q02_C1_a1",
+      "gate_frame": 118871579,
+      "prior_control_frames_verified": 259
+    },
+    {
+      "stage": "ULT_Q03_C0_a1",
+      "gate_frame": 118900530,
+      "prior_control_frames_verified": 263
+    },
+    {
+      "stage": "ULT_Q03_C1_a1",
+      "gate_frame": 118903302,
+      "prior_control_frames_verified": 287
+    },
+    {
+      "stage": "ULT_Q07_C0_a1",
+      "gate_frame": 118823843,
+      "prior_control_frames_verified": 295
+    },
+    {
+      "stage": "ULT_Q07_C1_a1",
+      "gate_frame": 118826426,
+      "prior_control_frames_verified": 311
+    },
+    {
+      "stage": "ULT_Q08_C0_a1",
+      "gate_frame": 118948226,
+      "prior_control_frames_verified": 299
+    },
+    {
+      "stage": "ULT_Q08_C1_a1",
+      "gate_frame": 118950763,
+      "prior_control_frames_verified": 303
+    },
+    {
+      "stage": "ULT_Q11_C0_a1",
+      "gate_frame": 118979569,
+      "prior_control_frames_verified": 291
+    },
+    {
+      "stage": "ULT_Q11_C1_a1",
+      "gate_frame": 118982143,
+      "prior_control_frames_verified": 311
+    },
+    {
+      "stage": "ULT_Q12_C0_a1",
+      "gate_frame": 119012053,
+      "prior_control_frames_verified": 295
+    },
+    {
+      "stage": "ULT_Q12_C1_a1",
+      "gate_frame": 119014612,
+      "prior_control_frames_verified": 307
+    },
+    {
+      "stage": "ULT_Q13_C0_a1",
+      "gate_frame": 119044003,
+      "prior_control_frames_verified": 295
+    },
+    {
+      "stage": "ULT_Q13_C1_a1",
+      "gate_frame": 119046615,
+      "prior_control_frames_verified": 311
+    },
+    {
+      "stage": "ULT_Q14_C0_a1",
+      "gate_frame": 119075414,
+      "prior_control_frames_verified": 295
+    },
+    {
+      "stage": "ULT_Q14_C1_a1",
+      "gate_frame": 119078033,
+      "prior_control_frames_verified": 331
+    },
+    {
+      "stage": "ULT_Q16_C0_a1",
+      "gate_frame": 119106918,
+      "prior_control_frames_verified": 291
+    },
+    {
+      "stage": "ULT_Q16_C1_a1",
+      "gate_frame": 119109503,
+      "prior_control_frames_verified": 307
+    }
+  ]
+}

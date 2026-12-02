@@ -1,0 +1,38 @@
+{
+  "status": "REJECTED_ACTUAL_DRIVING_SURFACE_VIOLATION",
+  "revision": "p15",
+  "reason": "CUT passed all checks; RTV developed203 actual offroad frames while prior execution tube and original road metadata passed. Whole-body Driving surface failure could be recorded by junction guard without being a hard rejection because native initial-straddling recovery permitted it. Reject full revision, retain all raw records; first offending actualframe1962157 corresponds selected524+0.10s.",
+  "comparison": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p15/RTV_Q08/C0/comparison.json",
+  "comparison_sha256": "66c4cde17e6f87e7d55e888221f02c236ad1f41e20a6cab738f9d58c741096c2",
+  "checks": {
+    "execution_exit": false,
+    "evidence": true,
+    "safe": false,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "candidate": {
+    "native_status": "Failed",
+    "route_pct": 63.79263960263248,
+    "game_s": 36.450000543147326,
+    "wall_s": 474.4127151966095,
+    "stationary_after_staging_s": 14.85,
+    "longest_stop_s": 8.9,
+    "field_selected": 50,
+    "task_complete": false,
+    "safe": false
+  },
+  "physical_offroad_frames": 203,
+  "passed_conditions": [
+    [
+      "CUT_Q01",
+      "C1"
+    ]
+  ],
+  "incomplete_development_abort": [
+    "RTV_Q08",
+    "C0"
+  ],
+  "remaining_not_run": true
+}

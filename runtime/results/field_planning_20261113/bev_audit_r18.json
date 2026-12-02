@@ -1,0 +1,55 @@
+{
+  "RTV_Q08": {
+    "checks": {
+      "every_control_frame": true,
+      "consecutive_ticks": true,
+      "snapshot_pose": true,
+      "ego_heading_up": true,
+      "exact_planning_field": true,
+      "selected_plan_world_alignment": true,
+      "selected_field_control": true,
+      "l2_only": true,
+      "expected_turn": true,
+      "actual_pngs": true
+    },
+    "frames": 652,
+    "captures": 18,
+    "selected_field_captures": 0,
+    "turning_observed": true,
+    "actual_yaw_range_deg": 92.98546991497278,
+    "max_own_pose_error_m": 0.0,
+    "coobserved_pose_frames": 651,
+    "unobserved_bootstrap_frames": [
+      2625061
+    ],
+    "max_selected_plan_world_error_m": 8.828668334517458e-06,
+    "max_nose_heading_error_deg": 0.00012970671139100887
+  },
+  "GHO_Q12": {
+    "checks": {
+      "every_control_frame": true,
+      "consecutive_ticks": true,
+      "snapshot_pose": true,
+      "ego_heading_up": true,
+      "exact_planning_field": true,
+      "selected_plan_world_alignment": true,
+      "selected_field_control": true,
+      "l2_only": true,
+      "expected_turn": true,
+      "actual_pngs": true,
+      "actual_field_plan_captured": true
+    },
+    "frames": 1225,
+    "captures": 63,
+    "selected_field_captures": 57,
+    "turning_observed": false,
+    "actual_yaw_range_deg": 10.94576263427735,
+    "max_own_pose_error_m": 0.0,
+    "coobserved_pose_frames": 1224,
+    "unobserved_bootstrap_frames": [
+      2646437
+    ],
+    "max_selected_plan_world_error_m": 7.764020707001064e-06,
+    "max_nose_heading_error_deg": 0.00011746035119131193
+  }
+}

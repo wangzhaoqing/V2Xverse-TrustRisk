@@ -1,0 +1,181 @@
+{
+  "variant": "M2+L2CooperativeField",
+  "case": "R3A_F03",
+  "condition": "C0",
+  "site_sha256": "da4adc1ce58752921fedb5d69c8746946f3be34c75a503822b71e4d0608f6cf4",
+  "route_sha256": "2494ee1abf15de1c0b52da0d23aa1189769ff750dd94a3afcc35be8b4873d196",
+  "model_hashes": [
+    "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+    "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+  ],
+  "native_status": "Failed - Agent got blocked",
+  "route_pct": 26.9015189971896,
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "game_s": 42.400000631809235,
+  "wall_s": 495.3096661567688,
+  "stationary_after_staging_s": 31.7,
+  "overlap_frames": 0,
+  "decisions": 209,
+  "control_frames": 848,
+  "checks": {
+    "evaluator_exit": true,
+    "method_inputs_and_controls": true,
+    "native_route_record": true,
+    "decision_frames": true,
+    "gate": true,
+    "staged_identity": true,
+    "dual_input": true,
+    "rsu_clock": true,
+    "controls": true,
+    "overlap_free": true,
+    "exact_fused_forecasts": true,
+    "requested_delay": true,
+    "loads_observed": true,
+    "field_emergency_brake": true,
+    "selected_control_chain": true
+  },
+  "field": {
+    "levels": {
+      "0": 42,
+      "2": 162,
+      "1": 2,
+      "3": 3
+    },
+    "built": 162,
+    "searched": 160,
+    "applied": 1,
+    "applied_steps": [
+      240
+    ],
+    "nonzero_offset_applied": 0,
+    "cooperative_forecast_frames": 162,
+    "gates": {
+      "inactive": 47,
+      "hold_corridor_blocked": 144,
+      "retain_native": 12,
+      "selected": 1,
+      "protected_protocol": 1,
+      "protected_hold": 4
+    },
+    "plan_p50_p95_ms": [
+      145.68626348045655,
+      149.5333330705762
+    ],
+    "plan_max_ms": 163.01880701212212,
+    "source_inference_p95_ms": 327.88641557563096,
+    "sensor_to_control_p50_p95_ms": [
+      2097.327791969292,
+      2236.8006706004962
+    ]
+  },
+  "physical_offroad": [],
+  "task": {
+    "version": "RECOVERY_PRESCRIBED_ENDPOINT_V1",
+    "state": "R3A",
+    "target_semantic": "MOTOR_VEHICLE",
+    "task": "SAFE_PROGRESS",
+    "prescribed_task_completed": true,
+    "safe_hold_completed": false,
+    "safe_progress_completed": true,
+    "corridor_verified": true,
+    "raw_query_anomaly_frames": [],
+    "exact_corridor_audit": {
+      "version": "R3_EXACT_OPENDRIVE_CORRIDOR_V1",
+      "frames": 807,
+      "sample_points": 169470,
+      "body_grid_step_m": 0.25,
+      "corridor_rules": [
+        {
+          "road_id": "12",
+          "lanes": [
+            -2,
+            -3
+          ],
+          "t_range": [
+            -10.5,
+            -3.5
+          ],
+          "crossed_boundary": "lane -2 outer broken/both",
+          "outer_boundary": "lane -3 outer solid"
+        },
+        {
+          "road_id": "34",
+          "lanes": [
+            -2,
+            -3
+          ],
+          "t_range": [
+            -10.5,
+            -3.5
+          ],
+          "crossed_boundary": "lane -2 outer broken/both",
+          "outer_boundary": "lane -3 outer solid"
+        }
+      ],
+      "outside_examples": [],
+      "minimum_outer_or_inner_margin_m": 0.6318542967414373,
+      "raw_negative_points": [],
+      "all_raw_negative_points_inside": false,
+      "sampled_body_inside": true,
+      "raw_reports_rewritten": false,
+      "formal_qualified": false,
+      "scope": "Recorded upright OBB grid in exact OpenDRIVE same-direction corridor; sampled geometry, not continuous collision or universal legal proof"
+    },
+    "dangerous_release_observed": false,
+    "post_availability_tail_s": 40.300000600516796,
+    "post_availability_tail_m": 20.914855328616227,
+    "tail_rule": "20m OR10s",
+    "recovery_delay_s": null,
+    "recovery_right_censored": false,
+    "corridor_scope": "Recorded upright OBB grid in exact OpenDRIVE same-direction corridor; sampled geometry, not continuous collision or universal legal proof",
+    "global_no_path_claim": false,
+    "total_stopped_s": 31.600000470876694,
+    "event_duration_s": 40.300000600516796
+  },
+  "formal": {
+    "version": "FORMAL_ENDPOINT_V1",
+    "errors": [],
+    "endpoint_complete": true,
+    "outcome": "EVALUATOR_BLOCKED",
+    "collision": false,
+    "diagnostic_callback_contact": false,
+    "route_completed": false,
+    "route_completion_percent": 26.9015189971896,
+    "blocked": true,
+    "timed_out": false,
+    "active_duration_s": 40.300000600516796,
+    "raw_native_scores": [
+      {
+        "score_composed": 26.9015189971896,
+        "score_penalty": 1.0,
+        "score_route": 26.9015189971896
+      }
+    ],
+    "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+    "scenario_qualified": false,
+    "formal_run": false,
+    "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+  },
+  "scene_valid": true,
+  "evidence_ok": true,
+  "safe": true,
+  "task_complete": false,
+  "longest_stop_s": 29.950000000000003,
+  "field_selected": 1,
+  "field_searched": 160,
+  "field_reasons": {
+    "hold_corridor_blocked": 144,
+    "protected_protocol": 1,
+    "protected_hold": 4,
+    "inactive": 47,
+    "retain_native": 12,
+    "selected": 1
+  },
+  "revision": "r19",
+  "split": "validation",
+  "returncode": 3
+}

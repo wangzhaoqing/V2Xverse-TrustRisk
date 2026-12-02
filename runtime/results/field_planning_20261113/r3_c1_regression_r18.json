@@ -1,0 +1,9 @@
+{
+  "case": "R3A_F01",
+  "condition": "C1",
+  "steps": 961,
+  "same_step_set": true,
+  "changed_control_steps": 0,
+  "first_differences": [],
+  "interpretation": "The remaining blocked task preserves the original baseline control behavior; not counted as task completion."
+}

@@ -1,0 +1,12 @@
+{
+  "python37_parsed_files": 12,
+  "unit_tests_passed": 11,
+  "new_server_carla_runs": 0,
+  "new_gpu_runs": 0,
+  "real_agent_staging_verified": true,
+  "fixed_controller_and_evaluators_bytes_verified": true,
+  "main_reference_runs": 200,
+  "new_delay_runs_planned": 200,
+  "rec_ablation_endpoint_replays100_passed": true,
+  "new_delay_results": "PENDING_SERVER"
+}

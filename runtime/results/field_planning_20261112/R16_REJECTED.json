@@ -1,0 +1,6 @@
+{
+  "reason": "Actual body footprint off-road in R3A_F02/C1 despite native Completed. Retain all 56 records; do not promote.",
+  "record": "R3A_F02/C1/r16/measurement.json",
+  "next_revision": "r17",
+  "next_plan": "../field_planning_20261113/evaluation_plan.json"
+}

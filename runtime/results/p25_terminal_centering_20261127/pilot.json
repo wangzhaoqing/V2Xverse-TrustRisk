@@ -1,0 +1,40 @@
+{
+  "revision": "P25",
+  "predecessor": "P24",
+  "port": 41000,
+  "p24_identity_sha256": "d87a1ba6b645d58df691072d06f84a407fc725b7f770aa75ae37b5d5063d90d0",
+  "sha256": {
+    "policy/identity.json": "2b2964b29f2d339f15159d38c875abcc67f45622c43cd4b7e49c98e37ad2ec5e",
+    "run_pilot.py": "94bdbe50c34476f778db21b41639988b856c78d8ef6ce955b204426e4b96fd2a",
+    "centering_audit.py": "cc478cf45c34ed7c97908058b69fc2760be42c185fbef89031466e5b478027f0",
+    "bounded_p22_audit.py": "37db75d5782a3e76ac609474b861e7a08402b7af80840b4a09239863698ab8f4",
+    "offline_rtv_ordering.json": "122361357d72a3f4aa88f6b0e5d38994fe6b5204e24016958c6f8d65da7635d7"
+  },
+  "regression_conditions": [
+    [
+      "RTV_Q08",
+      "C1"
+    ],
+    [
+      "RTV_Q07",
+      "C0"
+    ],
+    [
+      "RTV_Q07",
+      "C1"
+    ],
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "R1A_F01",
+      "C1"
+    ],
+    [
+      "R2A_F02",
+      "C1"
+    ]
+  ],
+  "scope": "Native check of earlier centering at recovery endpoints. Preserve original collision, road and control gates; retain every condition."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "REJECTED_NATIVE_COMPLETED_BUT_INCOMPLETE_EXECUTION_EVIDENCE",
+  "revision": "p14",
+  "reason": "CUT Completed100%28.05s and zero collisions/physical_offroad, but exhausted terminal navigation reference caused last field-emergency records to lack complete candidate certificates; all7 stopped, no success counted or promotion.",
+  "comparison": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p14/CUT_Q01/C1/comparison.json",
+  "comparison_sha256": "e299535e56ac174a830264006ced8138d0e9d1c0cc838a83b0605b6fe65b316b",
+  "checks": {
+    "execution_exit": false,
+    "evidence": false,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "candidate": {
+    "native_status": "Completed",
+    "route_pct": 100.0,
+    "game_s": 28.05000041797757,
+    "wall_s": 272.8010342121124,
+    "stationary_after_staging_s": 1.45,
+    "longest_stop_s": 1.35,
+    "field_selected": 59,
+    "task_complete": false,
+    "safe": true
+  },
+  "remaining_not_run": true
+}

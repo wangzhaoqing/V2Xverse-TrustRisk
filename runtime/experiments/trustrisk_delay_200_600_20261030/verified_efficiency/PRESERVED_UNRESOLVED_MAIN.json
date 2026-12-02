@@ -1,0 +1,136 @@
+{
+  "GHO_Q06_M0_C0": {
+    "job": {
+      "job_id": "GHO_Q06_M0_C0",
+      "candidate_id": "GHO_Q06",
+      "family": "GHO",
+      "method": "M0",
+      "condition": "C0",
+      "case_file": "cases/GHO_Q06.json",
+      "case_sha256": "21ba336ebf697c4767d5fefcdad50f7cbbeefb915c26a63f06ee91939b07c4c5",
+      "risk_label": "BOUNDARY",
+      "held_out_layout": false,
+      "condition_reference_feasible": true
+    },
+    "source_stage": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q06_M0_C0",
+    "review": "UNRESOLVED_TARGET_CONTACT_TERMINAL",
+    "eligible_to_continue_other_jobs": true,
+    "primary_collision": null,
+    "raw_endpoint": {
+      "version": "FORMAL_ENDPOINT_V1",
+      "errors": [
+        "RUNTIME_EVIDENCE_INCOMPLETE",
+        "UNDECLARED_OR_INVALID_TERMINAL",
+        "NATIVE_RECORD_INCOMPLETE"
+      ],
+      "endpoint_complete": false,
+      "outcome": "INVALID_TARGET_COLLISION",
+      "collision": null,
+      "diagnostic_callback_contact": true,
+      "route_completed": false,
+      "route_completion_percent": 76.47026750170446,
+      "blocked": false,
+      "timed_out": false,
+      "active_duration_s": 14.350000213831663,
+      "raw_native_scores": [
+        {
+          "score_composed": 76.47026750170446,
+          "score_penalty": 1.0,
+          "score_route": 76.47026750170446
+        }
+      ],
+      "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+      "scenario_qualified": false,
+      "formal_run": false,
+      "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+    },
+    "runtime_failed_checks": [
+      "valid_scene"
+    ],
+    "terminal": {
+      "reason": "INVALID_TARGET_COLLISION",
+      "frame": 1475199,
+      "time": 18.622439019382,
+      "events": [
+        {
+          "role": "target",
+          "frame": 1475199,
+          "t": 18.622439019382,
+          "other_id": 0,
+          "other_type": "static.road"
+        }
+      ],
+      "target_path_completed": false,
+      "event_triggered": true,
+      "scope": "Diagnostic controlled terminal; evaluator may mark AgentError; not official score",
+      "snapshot": {
+        "ego": {
+          "id": 21135,
+          "type_id": "vehicle.lincoln.mkz2017",
+          "x": 210.1136586977872,
+          "y": -64.847854622478,
+          "z": 0.7524120105029539,
+          "yaw": -90.66768646240234,
+          "ex": 2.4508416652679443,
+          "ey": 1.0641621351242065,
+          "ez": 0.7553732395172119,
+          "pitch": 0.04311215132474899,
+          "roll": -9.155390580417588e-05,
+          "speed": 7.76155570599262,
+          "vx": -0.09035849571228027,
+          "vy": -7.7610297203063965,
+          "transform": {
+            "x": 210.11370849609375,
+            "y": -64.84435272216797,
+            "z": 0.033548735082149506,
+            "yaw": -90.66768646240234,
+            "pitch": 0.04311215132474899,
+            "roll": -9.155390580417588e-05
+          }
+        },
+        "target": {
+          "id": 21144,
+          "type_id": "walker.pedestrian.0001",
+          "x": 210.82760620117188,
+          "y": -59.27644729614258,
+          "z": 0.16749995946884155,
+          "yaw": 179.3323974609375,
+          "ex": 0.3400000035762787,
+          "ey": 0.3400000035762787,
+          "ez": 0.9300000071525574,
+          "pitch": 0.0,
+          "roll": 0.0,
+          "speed": 4.162499069488289,
+          "vx": -1.3999041318893433,
+          "vy": 0.016376692801713943,
+          "transform": {
+            "x": 210.82760620117188,
+            "y": -59.27644729614258,
+            "z": 0.16749995946884155,
+            "yaw": 179.3323974609375,
+            "pitch": 0.0,
+            "roll": 0.0
+          }
+        }
+      }
+    },
+    "sampled_overlap_frames": [
+      1475189,
+      1475190,
+      1475191
+    ],
+    "target_height_min_m": 0.35124996304512024,
+    "safe_result_assigned": false,
+    "independent_infrastructure_cause_established": false,
+    "original_attempt_preserved": true,
+    "automatic_retry": false,
+    "source_hashes": {
+      "formal_endpoint.json": "885477028d426d806d62b33a4deeb26fde056a40f1ad2dea427bdc88cff464c6",
+      "smoke_summary.json": "8fcda63ccb03b4b0ddeaf7a025b11975b10f23ca238c76de9a6223ad7860ea74",
+      "runtime_checks.json": "192f756ade1731b469aa78a1e08f7138b83eca103df971ab671ab2ee9bc83a37",
+      "M0_C0_scene.jsonl": "7dab73ceff8b6e86e1660a50102646a0c92fcf528f32e8e49c4f31120be664a3",
+      "M0_C0_scene_end.json": "fc374da7f8430fe5b3781e80c832cbcfb73628377925c669ef88825aaf2d6ec3"
+    },
+    "scope": "Preserve unknown native endpoint and observed overlap; no causal independence or safe outcome inferred. Continue distinct unattempted frozen jobs only."
+  }
+}

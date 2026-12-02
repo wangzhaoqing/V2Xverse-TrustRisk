@@ -1,0 +1,249 @@
+{
+  "archive_sha256": "ea05c69e27557cc267052633346b3f068b7e19da7af902ace3c410d159548881",
+  "archive_bytes": 4842391,
+  "files": 595,
+  "manifest_entries": 910,
+  "declared_omitted_raw_files": 316,
+  "actual_omitted_files": 316,
+  "gzip_crc_complete": true,
+  "errors": [],
+  "startup_replay_passed": true,
+  "cells": [
+    {
+      "method": "M0",
+      "condition": "C0",
+      "outcome": "ROUTE_COMPLETED",
+      "startup": "SHARED_STARTUP_INTERFACE_VERIFIED",
+      "inferences": 95,
+      "cleanup_verified": true,
+      "input_errors": [],
+      "event_evidence": {
+        "outcome": "ROUTE_COMPLETED",
+        "diagnostic_callback_contact": false,
+        "diagnostic_callback_events": 0,
+        "official_records": 1,
+        "official_statuses": [
+          "Completed"
+        ],
+        "raw_official_collision_counts": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "official_collision_confirmed": false,
+        "official_scores_usable": true,
+        "status": "NATIVE_OFFICIAL_RECORD_AVAILABLE",
+        "contact_source_disagreement": false,
+        "formal_primary_endpoint_qualified": false,
+        "limitation": "Positive raw official events are retained. Missing/partial official records do not imply zero official collision. Controlled pilot terminal is not a valid leaderboard score by itself."
+      }
+    },
+    {
+      "method": "M1",
+      "condition": "C1",
+      "outcome": "EVALUATOR_BLOCKED",
+      "startup": "SHARED_STARTUP_INTERFACE_VERIFIED",
+      "inferences": 264,
+      "cleanup_verified": true,
+      "input_errors": [],
+      "event_evidence": {
+        "outcome": "EVALUATOR_BLOCKED",
+        "diagnostic_callback_contact": false,
+        "diagnostic_callback_events": 0,
+        "official_records": 1,
+        "official_statuses": [
+          "Failed - Agent got blocked"
+        ],
+        "raw_official_collision_counts": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "official_collision_confirmed": false,
+        "official_scores_usable": true,
+        "status": "NATIVE_OFFICIAL_RECORD_AVAILABLE",
+        "contact_source_disagreement": false,
+        "formal_primary_endpoint_qualified": false,
+        "limitation": "Positive raw official events are retained. Missing/partial official records do not imply zero official collision. Controlled pilot terminal is not a valid leaderboard score by itself."
+      }
+    },
+    {
+      "method": "M2",
+      "condition": "C0",
+      "outcome": "ROUTE_COMPLETED",
+      "startup": "SHARED_STARTUP_INTERFACE_VERIFIED",
+      "inferences": 288,
+      "cleanup_verified": true,
+      "input_errors": [],
+      "event_evidence": {
+        "outcome": "ROUTE_COMPLETED",
+        "diagnostic_callback_contact": false,
+        "diagnostic_callback_events": 0,
+        "official_records": 1,
+        "official_statuses": [
+          "Completed"
+        ],
+        "raw_official_collision_counts": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "official_collision_confirmed": false,
+        "official_scores_usable": true,
+        "status": "NATIVE_OFFICIAL_RECORD_AVAILABLE",
+        "contact_source_disagreement": false,
+        "formal_primary_endpoint_qualified": false,
+        "limitation": "Positive raw official events are retained. Missing/partial official records do not imply zero official collision. Controlled pilot terminal is not a valid leaderboard score by itself."
+      }
+    },
+    {
+      "method": "O_CV",
+      "condition": "C1",
+      "outcome": "ROUTE_COMPLETED",
+      "startup": "SHARED_STARTUP_INTERFACE_VERIFIED",
+      "inferences": 226,
+      "cleanup_verified": true,
+      "input_errors": [],
+      "event_evidence": {
+        "outcome": "ROUTE_COMPLETED",
+        "diagnostic_callback_contact": false,
+        "diagnostic_callback_events": 0,
+        "official_records": 1,
+        "official_statuses": [
+          "Completed"
+        ],
+        "raw_official_collision_counts": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "official_collision_confirmed": false,
+        "official_scores_usable": true,
+        "status": "NATIVE_OFFICIAL_RECORD_AVAILABLE",
+        "contact_source_disagreement": false,
+        "formal_primary_endpoint_qualified": false,
+        "limitation": "Positive raw official events are retained. Missing/partial official records do not imply zero official collision. Controlled pilot terminal is not a valid leaderboard score by itself."
+      }
+    },
+    {
+      "method": "O_CV",
+      "condition": "C0",
+      "outcome": "ROUTE_COMPLETED",
+      "startup": "SHARED_STARTUP_INTERFACE_VERIFIED",
+      "inferences": 227,
+      "cleanup_verified": true,
+      "input_errors": [],
+      "event_evidence": {
+        "outcome": "ROUTE_COMPLETED",
+        "diagnostic_callback_contact": false,
+        "diagnostic_callback_events": 0,
+        "official_records": 1,
+        "official_statuses": [
+          "Completed"
+        ],
+        "raw_official_collision_counts": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "official_collision_confirmed": false,
+        "official_scores_usable": true,
+        "status": "NATIVE_OFFICIAL_RECORD_AVAILABLE",
+        "contact_source_disagreement": false,
+        "formal_primary_endpoint_qualified": false,
+        "limitation": "Positive raw official events are retained. Missing/partial official records do not imply zero official collision. Controlled pilot terminal is not a valid leaderboard score by itself."
+      }
+    },
+    {
+      "method": "M2",
+      "condition": "C1",
+      "outcome": "ROUTE_COMPLETED",
+      "startup": "SHARED_STARTUP_INTERFACE_VERIFIED",
+      "inferences": 237,
+      "cleanup_verified": true,
+      "input_errors": [],
+      "event_evidence": {
+        "outcome": "ROUTE_COMPLETED",
+        "diagnostic_callback_contact": false,
+        "diagnostic_callback_events": 0,
+        "official_records": 1,
+        "official_statuses": [
+          "Completed"
+        ],
+        "raw_official_collision_counts": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "official_collision_confirmed": false,
+        "official_scores_usable": true,
+        "status": "NATIVE_OFFICIAL_RECORD_AVAILABLE",
+        "contact_source_disagreement": false,
+        "formal_primary_endpoint_qualified": false,
+        "limitation": "Positive raw official events are retained. Missing/partial official records do not imply zero official collision. Controlled pilot terminal is not a valid leaderboard score by itself."
+      }
+    },
+    {
+      "method": "M1",
+      "condition": "C0",
+      "outcome": "ROUTE_COMPLETED",
+      "startup": "SHARED_STARTUP_INTERFACE_VERIFIED",
+      "inferences": 203,
+      "cleanup_verified": true,
+      "input_errors": [],
+      "event_evidence": {
+        "outcome": "ROUTE_COMPLETED",
+        "diagnostic_callback_contact": false,
+        "diagnostic_callback_events": 0,
+        "official_records": 1,
+        "official_statuses": [
+          "Completed"
+        ],
+        "raw_official_collision_counts": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "official_collision_confirmed": false,
+        "official_scores_usable": true,
+        "status": "NATIVE_OFFICIAL_RECORD_AVAILABLE",
+        "contact_source_disagreement": false,
+        "formal_primary_endpoint_qualified": false,
+        "limitation": "Positive raw official events are retained. Missing/partial official records do not imply zero official collision. Controlled pilot terminal is not a valid leaderboard score by itself."
+      }
+    },
+    {
+      "method": "M0",
+      "condition": "C1",
+      "outcome": "COLLISION",
+      "startup": "SHARED_STARTUP_INTERFACE_VERIFIED",
+      "inferences": 79,
+      "cleanup_verified": true,
+      "input_errors": [],
+      "event_evidence": {
+        "outcome": "COLLISION",
+        "diagnostic_callback_contact": true,
+        "diagnostic_callback_events": 3,
+        "official_records": 1,
+        "official_statuses": [
+          "Failed - Agent crashed"
+        ],
+        "raw_official_collision_counts": {
+          "collisions_pedestrian": 1,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "official_collision_confirmed": true,
+        "official_scores_usable": false,
+        "status": "CONTROLLED_TERMINAL_PARTIAL_OFFICIAL_RECORD",
+        "contact_source_disagreement": false,
+        "formal_primary_endpoint_qualified": false,
+        "limitation": "Positive raw official events are retained. Missing/partial official records do not imply zero official collision. Controlled pilot terminal is not a valid leaderboard score by itself."
+      }
+    }
+  ],
+  "total_inferences": 1619,
+  "formal_main_runs": 0,
+  "formal_recovery_runs": 0,
+  "scope": "Old development GHO_B shared startup interface; not formal qualification"
+}

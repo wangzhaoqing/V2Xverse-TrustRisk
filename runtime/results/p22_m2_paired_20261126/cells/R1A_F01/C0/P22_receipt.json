@@ -1,0 +1,37 @@
+{
+  "method": "P22",
+  "case": "R1A_F01",
+  "condition": "C0",
+  "identity": {
+    "site_sha256": "da334778f82269cad1e47046406e340235736daf2de006f0aac5e0b72bf06549",
+    "route_sha256": "080fbba560b744ad1f645d1790c53be5c2bd72e63a2265f70060b6b857163170",
+    "model_hashes": [
+      "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+      "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+    ]
+  },
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "native_full_passage": true,
+  "safe_full_passage": false,
+  "safe_hold": false,
+  "collision_events": 0,
+  "collision_by_type": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "overlap_frames": 0,
+  "offroad_frames": 0,
+  "stop_s": 1.4,
+  "stop_count": 1,
+  "game_s": 19.750000294297934,
+  "wall_s": 395.4304003715515,
+  "failed_safety_checks": [],
+  "returncode": 0,
+  "source": "cells/R1A_F01/C0/P22_attempt_1",
+  "data_sha256": {
+    "native_execution": "6ee9e0c37a31be2c8a9c61b38884d35250e375469035814c043dca9455996676",
+    "trajectory": "e7d36cdf842b681425008aaf1a1af385f7d1e5d7c40000d077a7dd447641a73f"
+  }
+}

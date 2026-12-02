@@ -1,0 +1,40 @@
+{
+  "source": "/home/wangzhaoqing/V2Xverse/runtime/results/live_GHO_Q09_C1_20261116_1794840675640/run",
+  "stationary_simulation_s": 10.65,
+  "route_simulation_s": 43.7500006519258,
+  "native_wall_s": 355.4144449234009,
+  "l3_episodes": [
+    {
+      "start_s": 22.65,
+      "end_s": 23.65,
+      "duration_s": 1.0,
+      "reason": "no_admissible_candidate_l3:hold_stop_until_release_confirmed"
+    },
+    {
+      "start_s": 24.85,
+      "end_s": 26.05,
+      "duration_s": 1.2,
+      "reason": "no_admissible_candidate_l3:hold_stop_until_release_confirmed"
+    },
+    {
+      "start_s": 29.45,
+      "end_s": 33.25,
+      "duration_s": 3.8,
+      "reason": "no_admissible_candidate_l3:hold_stop_until_release_confirmed"
+    },
+    {
+      "start_s": 33.85,
+      "end_s": 34.45,
+      "duration_s": 0.6,
+      "reason": "no_admissible_candidate_l3:hold_stop_until_release_confirmed"
+    },
+    {
+      "start_s": 36.05,
+      "end_s": 36.65,
+      "duration_s": 0.6,
+      "reason": "no_admissible_candidate_l3:hold_stop_until_release_confirmed"
+    }
+  ],
+  "safe_continuation_geometry_switches": 20,
+  "interpretation": "Some stops are required by pedestrians and native safety. Repeated L2/L3 cycling and geometry-dependent confirmation are separately measured optimization targets; no safety gates may be bypassed."
+}

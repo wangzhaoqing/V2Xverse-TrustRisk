@@ -1,0 +1,17 @@
+2026-06-27 17:23:43,119 :: root :: INFO     :: Using perception checkpoint: /root/private_data/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24
+2026-06-27 17:24:17,351 :: root :: INFO     :: config at ./codriving/hypes_yaml/codriving/end2end_codriving.yaml loaded
+2026-06-27 17:24:17,770 :: root :: INFO     :: Rank 0 loaded checkpoint from: /root/private_data/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt
+2026-06-27 17:24:17,771 :: root :: INFO     :: Testing...
+2026-06-27 17:24:17,975 :: root :: INFO     :: Planning test sub route dir nums: 3560
+2026-06-27 18:14:55,002 :: root :: INFO     :: Using perception checkpoint: /root/private_data/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24
+2026-06-27 18:15:15,809 :: root :: INFO     :: config at ./codriving/hypes_yaml/codriving/end2end_codriving.yaml loaded
+2026-06-27 18:15:16,179 :: root :: INFO     :: Rank 0 loaded checkpoint from: /root/private_data/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt
+2026-06-27 18:15:16,180 :: root :: INFO     :: Testing...
+2026-06-27 18:15:16,321 :: root :: INFO     :: Planning test sub route dir nums: 3560
+2026-06-27 19:28:39,819 :: root :: INFO     :: average ADE: 0.6992160677909851, average FDE: 1.5537323951721191
+2026-06-27 19:28:39,961 :: root :: INFO     :: Planning test sub route dir nums: 3560
+2026-06-27 20:54:38,996 :: root :: INFO     :: average ADE: 0.7050844430923462, average FDE: 1.5642695426940918
+2026-06-27 20:54:39,215 :: root :: INFO     :: Planning test sub route dir nums: 3560
+2026-06-27 22:29:09,817 :: root :: INFO     :: average ADE: 0.7221308350563049, average FDE: 1.6019095182418823
+2026-06-27 22:29:09,986 :: root :: INFO     :: Planning test sub route dir nums: 3560
+2026-06-28 00:00:33,489 :: root :: INFO     :: average ADE: 0.7384192943572998, average FDE: 1.6335742473602295

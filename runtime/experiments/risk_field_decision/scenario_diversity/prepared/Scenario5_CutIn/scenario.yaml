@@ -1,0 +1,14 @@
+Background:
+  CRAZY_LEVEL: 3
+  CRAZY_PROPORTION: 50
+  pedestrian_amount: 100
+  turn_off_light: true
+  vehicle_amount: 70
+Scenario5:
+  CutIn:
+    catch_distance: 40
+    delta_velocity: 10
+    proportion: 1.0
+    propoton: 0.0
+    trigger_distance: 30
+    velocity: 40

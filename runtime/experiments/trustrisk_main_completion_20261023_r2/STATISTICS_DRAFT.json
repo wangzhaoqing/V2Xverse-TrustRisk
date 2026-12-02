@@ -1,0 +1,26 @@
+{
+  "status": "REGISTERED_BEFORE_FORMAL_EXECUTION",
+  "unit": "Physical concrete instance; retain C0/C1 and methods together",
+  "primary_endpoints": [
+    "Event collision-running rate with explicit event source",
+    "Safe prescribed event-completion rate"
+  ],
+  "secondary": [
+    "Blocked/timeout by reason",
+    "Stop time and throughput",
+    "Independent recovery delay/censored non-recovery",
+    "Dangerous release"
+  ],
+  "aggregation": "Per-family numerators/denominators and five-family macro average",
+  "intervals": "Paired stratified bootstrap within family at physical-instance level; 2000 replicates, seed20261020",
+  "geometry_scope": "Conditional on frozen layouts; report the predesignated reserved GHO layout separately; one layout is not population generalization",
+  "retain_method_failures": true,
+  "algorithm_collision_is_not_invalid_scenario": true,
+  "invalidity": "Independent generation/infrastructure failures only; preserve records and log repairs",
+  "pending": [],
+  "confidence_claim": "No significant improvement, safety non-inferiority or zero-risk result prespecified as an outcome",
+  "qualification_handling": "Unqualified instance/risk/layout groups cannot start their formal matrix; method collision/blocked outcomes remain valid results",
+  "missingness": "Report planned, attempted, valid completed, infrastructure failures and pairing coverage; never impute collision zeros",
+  "strata": "C0 independent fixed-response-latency class; C1 information feasibility reported separately without relabeling instances",
+  "recovery_semantics": "PEDESTRIAN and CYCLIST are retained separately from native CARLA collision category"
+}

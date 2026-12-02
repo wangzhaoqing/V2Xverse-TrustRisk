@@ -1,0 +1,43 @@
+{
+  "revision": "P23",
+  "predecessor": "P22",
+  "original_policy_identity_sha256": "9296e7d6461812a4ee250a461dabc54d190d0579b183b2bd70c9b39c26f6532f",
+  "policy_identity_sha256": "5aa2d8cdd851ffb05ec0869eeb559f9a15641d3ca42d50e1f576b1fb164fdb70",
+  "reference_port": 41000,
+  "mechanism": "For a detected pedestrian on an aligned nonjunction approach, search lane-centred targets for yielding. An observed stopped motor vehicle retains bypass authority. The original contact, road, route-corridor and execution gates still certify all candidates.",
+  "original_evidence": [
+    "../p22_m2_paired_20261126/R1A_F01_task_corridor_triage.json",
+    "../p22_m2_paired_20261126/R1A_F02_task_corridor_triage.json"
+  ],
+  "regression_conditions": [
+    [
+      "R1A_F01",
+      "C0"
+    ],
+    [
+      "R1A_F01",
+      "C1"
+    ],
+    [
+      "R1A_F02",
+      "C0"
+    ],
+    [
+      "R1A_F02",
+      "C1"
+    ],
+    [
+      "R3A_F03",
+      "C1"
+    ],
+    [
+      "R2A_F02",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ]
+  ],
+  "scope": "Small native pilot. Preserve the frozen 46-condition result and all existing acceptance checks."
+}

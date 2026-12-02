@@ -1,0 +1,222 @@
+[
+  {
+    "case": "CUT_Q01",
+    "condition": "C0",
+    "compared": 576,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "CUT_Q01",
+    "condition": "C1",
+    "compared": 571,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "CUT_Q05",
+    "condition": "C0",
+    "compared": 531,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "CUT_Q05",
+    "condition": "C1",
+    "compared": 566,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "CUT_Q06",
+    "condition": "C0",
+    "compared": 509,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "CUT_Q06",
+    "condition": "C1",
+    "compared": 555,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "IVI_Q01",
+    "condition": "C0",
+    "compared": 607,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "IVI_Q01",
+    "condition": "C1",
+    "compared": 638,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "IVI_Q08",
+    "condition": "C0",
+    "compared": 662,
+    "same_step_set": false,
+    "changed": 306,
+    "first_diff": [
+      356,
+      357,
+      358
+    ],
+    "complete": true
+  },
+  {
+    "case": "IVI_Q08",
+    "condition": "C1",
+    "compared": 679,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "IVI_Q09",
+    "condition": "C0",
+    "compared": 676,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "IVI_Q09",
+    "condition": "C1",
+    "compared": 669,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "RTV_Q01",
+    "condition": "C0",
+    "compared": 594,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "RTV_Q01",
+    "condition": "C1",
+    "compared": 621,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "RTV_Q07",
+    "condition": "C0",
+    "compared": 617,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "RTV_Q07",
+    "condition": "C1",
+    "compared": 993,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": false
+  },
+  {
+    "case": "RTV_Q08",
+    "condition": "C0",
+    "compared": 652,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "RTV_Q08",
+    "condition": "C1",
+    "compared": 703,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "ULT_Q01",
+    "condition": "C0",
+    "compared": 740,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "ULT_Q01",
+    "condition": "C1",
+    "compared": 749,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "ULT_Q07",
+    "condition": "C0",
+    "compared": 767,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "ULT_Q07",
+    "condition": "C1",
+    "compared": 761,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "ULT_Q08",
+    "condition": "C0",
+    "compared": 699,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  },
+  {
+    "case": "ULT_Q08",
+    "condition": "C1",
+    "compared": 747,
+    "same_step_set": true,
+    "changed": 0,
+    "first_diff": [],
+    "complete": true
+  }
+]

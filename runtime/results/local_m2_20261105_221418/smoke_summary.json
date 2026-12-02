@@ -1,0 +1,258 @@
+{
+  "status": "METHOD_EVIDENCE_COMPLETE",
+  "results": [
+    {
+      "input_gate": {
+        "candidate_id": "GHO_Q03",
+        "family": "GHO",
+        "status": "INPUT_RECORDS_CONSISTENT",
+        "errors": [],
+        "inference_records": 294,
+        "perception_records": 294,
+        "native_records": 588,
+        "delivered_records": 294,
+        "unmatched_source_frames": [],
+        "event_trigger_world_time": 44.24809119105339,
+        "target_first_observed_motion_world_time": 44.398091193288565,
+        "event_exposure": "MOTION_OBSERVED",
+        "first_ego_box_hit_world_time": 44.79809119924903,
+        "first_rsu_box_hit_world_time": 44.398091193288565,
+        "first_delivered_rsu_box_hit_world_time": 44.398091193288565,
+        "raw_rsu_lead_s": 0.4000000059604645,
+        "delivered_rsu_lead_s": 0.4000000059604645,
+        "configured_delay_s": 0.0,
+        "queue_age_min_s": 0.0,
+        "queue_age_max_s": 0.0,
+        "source_aoi_min_s": 0.0,
+        "source_aoi_max_s": 0.0,
+        "timestamps": "Source time derived from synchronous sensor frames; application queue, not measured network timestamps",
+        "visibility_scope": "At least one native nonsemantic point inside same-frame target OBB after observed motion; possible contamination, not detection or occlusion proof",
+        "risk_tracker_observation": "REQUIRED",
+        "actual_target_detection": "NOT_ESTABLISHED",
+        "per_box_source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+        "calibration_trajectory_equivalence": false,
+        "legal_review": "PENDING",
+        "risk_label_status": "NOT_FROZEN",
+        "G0_G1": "NOT_APPROVED",
+        "formal_runs": 0
+      },
+      "candidate_id": "GHO_Q03",
+      "evaluator_blocked": false,
+      "blocked_is_automatic_safe_hold": false,
+      "execution_variant": "NAV_PP_V1",
+      "navigation_verified": true,
+      "navigation_records": 294,
+      "method": "M2",
+      "condition": "C0",
+      "family": "GHO",
+      "outcome": "ROUTE_COMPLETED",
+      "evidence_complete": true,
+      "controlled_terminal": false,
+      "unexpected_errors": [],
+      "returncode": 0,
+      "inference_completed": 294,
+      "mode_audit": {
+        "expected": [
+          "True",
+          "perception"
+        ],
+        "markers": [
+          [
+            "True",
+            "perception"
+          ]
+        ],
+        "mode_verified": true,
+        "source_semantics": "REC_CAND_V5 development recovery adapter on M2; not unchanged historical full",
+        "scope": "startup identity audit, not complete GT-isolation proof"
+      },
+      "method_controls_unchanged": true,
+      "timing_verified": true,
+      "native_records": 588,
+      "perception_records": 294,
+      "m1_records": 0,
+      "speed_audit_records": 294,
+      "trigger_observed": true,
+      "speed_at_trigger_mps": 9.272972207673734e-05,
+      "calibration_speed_mps": 3.4,
+      "target_path_completed": true,
+      "model_loads": [
+        {
+          "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch_bestval_at15.pth",
+          "sha256": "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2",
+          "status": "torch.load_returned",
+          "scope": "File load identity; not proof every tensor was used"
+        },
+        {
+          "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt",
+          "sha256": "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "status": "torch.load_returned",
+          "scope": "File load identity; not proof every tensor was used"
+        }
+      ],
+      "scene_end": {
+        "owned_ids": [
+          2913,
+          2914,
+          2911,
+          2912
+        ],
+        "ego_id": 2902,
+        "cleanup_errors": [],
+        "removal_verification": "DEFERRED_TO_RUNNER_AFTER_EVALUATOR",
+        "collision_events": [],
+        "terminal": null,
+        "final_scene": {
+          "online_contract_sha256": null,
+          "arrival_gate_reason": null,
+          "estimated_ego_arrival_s": null,
+          "frame": 46963,
+          "t": 61.54809144884348,
+          "elapsed": 57.300000853836536,
+          "staging": false,
+          "active": true,
+          "target_motion_commanded": true,
+          "trigger_time": 44.24809119105339,
+          "trigger_reason": "COMMON_DEADLINE",
+          "ego": {
+            "id": 2902,
+            "type_id": "vehicle.lincoln.mkz2017",
+            "x": 209.82626753187304,
+            "y": -89.45850688785252,
+            "z": 0.752361333339231,
+            "yaw": -90.6680908203125,
+            "ex": 2.4508416652679443,
+            "ey": 1.0641621351242065,
+            "ez": 0.7553732395172119,
+            "pitch": -0.013694528490304947,
+            "roll": 4.286377134121722e-06,
+            "speed": 2.62519572213983,
+            "vx": -0.030575748533010483,
+            "vy": -2.6250176429748535,
+            "transform": {
+              "x": 209.82632446289062,
+              "y": -89.45429229736328,
+              "z": 0.03350185230374336,
+              "yaw": -90.6680908203125,
+              "pitch": -0.013694528490304947,
+              "roll": 4.286377134121722e-06
+            }
+          },
+          "target": {
+            "id": 2911,
+            "type_id": "walker.pedestrian.0001",
+            "x": 200.8535919189453,
+            "y": -59.15998458862305,
+            "z": 0.9514999389648438,
+            "yaw": 179.3407745361328,
+            "ex": 0.3400000035762787,
+            "ey": 0.3400000035762787,
+            "ez": 0.9300000071525574,
+            "pitch": 0.0,
+            "roll": 0.0,
+            "speed": 0.0,
+            "vx": 0.0,
+            "vy": 0.0,
+            "transform": {
+              "x": 200.8535919189453,
+              "y": -59.15998458862305,
+              "z": 0.9514999389648438,
+              "yaw": 179.3407745361328,
+              "pitch": 0.0,
+              "roll": 0.0
+            }
+          },
+          "ego_s": 110.3963270203655,
+          "target_s": 12.825902192730123,
+          "ego_error_m": 3.0759631467611566e-05,
+          "target_error_m": 1.5937578539243422e-05,
+          "target_path_completed": true,
+          "target_control": {
+            "direction": [
+              0.0,
+              0.0
+            ],
+            "speed": 0.0
+          },
+          "sampled_obb_overlap": false,
+          "control_authority": "METHOD"
+        },
+        "G0_G1": "NOT_APPROVED"
+      },
+      "cleanup_verified": true,
+      "actual_target_detection_coverage": "NOT_ESTABLISHED",
+      "official_scores_usable": true,
+      "startup_audit": {
+        "status": "SHARED_STARTUP_INTERFACE_VERIFIED",
+        "errors": [],
+        "scene_frames": 1187,
+        "control_records": 1188,
+        "inferences": 294,
+        "fixed_settling_inference_frames": [
+          45788,
+          45792,
+          45796,
+          45800,
+          45804,
+          45808,
+          45812,
+          45816
+        ],
+        "active_control_frames": 1147,
+        "computed_method_returns": 294,
+        "startup_version": "SHARED_SENSOR_BOOTSTRAP8_SETTLE40_V1",
+        "fixed_wait_and_actual_method_separated": true,
+        "method_performance_criterion_used": false,
+        "scope": "This case and both tested information conditions only; no all-case GT isolation or risk/legal approval"
+      },
+      "event_evidence": {
+        "outcome": "ROUTE_COMPLETED",
+        "diagnostic_callback_contact": false,
+        "diagnostic_callback_events": 0,
+        "official_records": 1,
+        "official_statuses": [
+          "Completed"
+        ],
+        "raw_official_collision_counts": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "official_collision_confirmed": false,
+        "official_scores_usable": true,
+        "status": "NATIVE_OFFICIAL_RECORD_AVAILABLE",
+        "contact_source_disagreement": false,
+        "formal_primary_endpoint_qualified": false,
+        "limitation": "Positive raw official events are retained. Missing/partial official records do not imply zero official collision. Controlled pilot terminal is not a valid leaderboard score by itself."
+      },
+      "method_control_authority_scope": "Original method objects after fixed staging; computed warmup controls logged separately",
+      "method_revision": "REC_CAND_V5",
+      "recovery_revision_verified": true,
+      "recovery_candidates_generated": 29,
+      "recovery_selected_decisions": 9,
+      "recovery_candidates_ready": 23,
+      "joint_status": "ROAD_AND_CROSSING_EVIDENCE_COLLECTED",
+      "outside_driving_sample_count": 0,
+      "target_moved": true,
+      "cyclist_moved": null,
+      "post_turn_gate_reached": true,
+      "sampled_overlap_count": 0,
+      "mechanism_status": "BOTH_CROSSINGS_RECORDED_REVIEW_OCCUPANCY",
+      "automatic_mechanism_pass": false
+    }
+  ],
+  "error": null,
+  "final_source_identity": {
+    "status": "KNOWN_FULL_SOURCE_MATCH",
+    "checked_source_files": 13,
+    "mismatches": [],
+    "runtime_modified": false,
+    "carla_started": false,
+    "automatic_freeze": false,
+    "note": "Known source identity only; not a complete environment/model/scenario inventory or safety approval."
+  },
+  "G0_G1": "NOT_APPROVED",
+  "formal_runs": 0,
+  "execution_variant": "NAV_PP_V1",
+  "scope": "Pinned methods and native terminal adapter; pilot until formal qualification receipt is issued"
+}

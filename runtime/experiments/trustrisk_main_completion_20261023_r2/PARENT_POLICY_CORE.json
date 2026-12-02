@@ -1,0 +1,13 @@
+{
+  "modules": {
+    "m1_baseline.py": "32d2fdac2dcf631c7add34bbcd25bd8341bd6504847b51cfeadda9b0e38299bc",
+    "M1_CONFIG.json": "c56bf79814ca23850582b152072e36d2ba9045b70ac0efe7c6a6a195b31eb16c",
+    "recovery_candidate.py": "0d6b748768b55ffa101b0e2dada410f801e93a26d287a5f781bcadccb9dea5b9",
+    "navigation_control.py": "ce8cd8e0115876d499806dae918e345bc7a526ad53072da03b6e1ab855b003a6",
+    "common_input.py": "2396ef22e403a1a1ba25ed1ec539df74e431e8df59e7ef950356f207c8a49316",
+    "bridge_runtime.py": "ec1c0c77bbf9b6bcf2840c68c030ae8e4ee14541b56ff8c90e22e1fb0223821f",
+    "online_contract.py": "52576fb710a6bf8ff9acebb8d09bf9e271533d39a9a95e3c2786c729fbee87b8"
+  },
+  "source_package_sha256": "3e175b639f227be53909f1d899c4dc21e80eeb1849ee23b35afa685035eea343",
+  "retuning": false
+}

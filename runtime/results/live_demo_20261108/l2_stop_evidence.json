@@ -1,0 +1,17 @@
+{
+  "step": 224,
+  "level": 2,
+  "target_mps": 0.0,
+  "actual_mps": -0.0004423884658801107,
+  "reason": "persistent_blocker_l2_keep_until_bypass:blocker_no_safe_lane_candidate:left[left+cruise=inadmissible:unsafe:actor=1:reason=physical_swept_footprint,left+decel_0.40=inadmissible:unsafe:actor=1:reason=physical_swept_footprint,left+decel_0.70=inadmissible:unsafe:actor=1:reason=physical_swept_footprint];right[generation=boundary_forbids_change:pure_solid_marking_forbids:type=solid:perm=none]",
+  "field_built": true,
+  "tracks": 5,
+  "control": [
+    {
+      "throttle": 0.0,
+      "brake": 1.0,
+      "steer": -0.0021040348801761866,
+      "reverse": false
+    }
+  ]
+}

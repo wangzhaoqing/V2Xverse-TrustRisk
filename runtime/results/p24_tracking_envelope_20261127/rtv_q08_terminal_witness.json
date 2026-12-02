@@ -1,0 +1,253 @@
+{
+  "scope": "Archived failure diagnosis. Native acceptance is determined by the separate audit.",
+  "case": "RTV_Q08",
+  "condition": "C1",
+  "native_route_completion_pct": 95.4,
+  "native_collision_events": [],
+  "sampled_stop_test_failed": true,
+  "terminal_frame": 16266143,
+  "terminal_policy_step": 1200,
+  "terminal_gate": "field_emergency",
+  "terminal_gate_reason": "progressive_no_certified_motion_full_brake:l3_release_to_l0_planner:l3_normal_recovery_shadow:l3_shadow_best_admissible_moving",
+  "terminal_ego_speed_mps": 2.2885729647690386e-07,
+  "target_path_completed": true,
+  "target_distance_m": 26.631180897980283,
+  "nominal_alignment": {
+    "ok": false,
+    "reason": "public_route_not_settled",
+    "lateral_error_m": 0.6577562036347566,
+    "heading_error_deg": 0.14910165057300204,
+    "body_margin_m": 0.021692262711976662,
+    "lane_width_m": 3.5
+  },
+  "moving_candidate_gates": {
+    "driving_surface": 260,
+    "road": 26
+  },
+  "moving_physical_body_rejections": 260,
+  "route_progress_samples": {
+    "stations_m": [
+      62,
+      64,
+      66,
+      68,
+      70,
+      72
+    ],
+    "conditions": {
+      "C0": [
+        {
+          "frame": 15438315,
+          "station_m": 61.99342627267275,
+          "cross_track_m": 0.004925057367686485,
+          "speed_mps": 4.345064616831898,
+          "target_path_completed": true
+        },
+        {
+          "frame": 15438324,
+          "station_m": 63.92028637696045,
+          "cross_track_m": 0.0006842512785862585,
+          "speed_mps": 4.027111954314883,
+          "target_path_completed": true
+        },
+        {
+          "frame": 15438334,
+          "station_m": 66.03450488229859,
+          "cross_track_m": 0.027104073006441347,
+          "speed_mps": 4.637202534672917,
+          "target_path_completed": true
+        },
+        {
+          "frame": 15438342,
+          "station_m": 68.05045962463748,
+          "cross_track_m": 0.054274837817012304,
+          "speed_mps": 5.373370498277218,
+          "target_path_completed": true
+        },
+        {
+          "frame": 15438351,
+          "station_m": 69.96101461540867,
+          "cross_track_m": 0.05504370738973199,
+          "speed_mps": 2.7291563553568072,
+          "target_path_completed": true
+        },
+        {
+          "frame": 15438363,
+          "station_m": 71.90780261284394,
+          "cross_track_m": 0.03891145728014677,
+          "speed_mps": 3.875284197700137,
+          "target_path_completed": true
+        }
+      ],
+      "C1": [
+        {
+          "frame": 16265457,
+          "station_m": 62.083216759689655,
+          "cross_track_m": 0.10247326479191578,
+          "speed_mps": 4.518990836697652,
+          "target_path_completed": true
+        },
+        {
+          "frame": 16265467,
+          "station_m": 64.00410894035151,
+          "cross_track_m": 0.18116286344583796,
+          "speed_mps": 2.998803347696263,
+          "target_path_completed": true
+        },
+        {
+          "frame": 16265482,
+          "station_m": 65.98213884442552,
+          "cross_track_m": 0.3128197939453676,
+          "speed_mps": 2.114826985761429,
+          "target_path_completed": true
+        },
+        {
+          "frame": 16265500,
+          "station_m": 67.99092983729778,
+          "cross_track_m": 0.45213617217213,
+          "speed_mps": 2.188491911688783,
+          "target_path_completed": true
+        },
+        {
+          "frame": 16265522,
+          "station_m": 70.04228314038502,
+          "cross_track_m": 0.5439729698929345,
+          "speed_mps": 1.4445748745677982,
+          "target_path_completed": true
+        },
+        {
+          "frame": 16265538,
+          "station_m": 72.00837533300118,
+          "cross_track_m": 0.6275693215458197,
+          "speed_mps": 2.449066205516174,
+          "target_path_completed": true
+        }
+      ]
+    }
+  },
+  "upstream_motion_witnesses": [
+    {
+      "step": 512,
+      "gate": "selected",
+      "original_level": 0,
+      "nominal_alignment": {
+        "ok": true,
+        "reason": "public_route_settled",
+        "lateral_error_m": 0.03715606504055055,
+        "heading_error_deg": 3.704212207157049,
+        "body_margin_m": 0.4923008838841427,
+        "lane_width_m": 3.5
+      },
+      "field_track_count": 2,
+      "certified_options": [
+        {
+          "shift_m": 0.0,
+          "cost": -13.635559303177866,
+          "path": "field_progressive_offset_+0.00_d16.0+cap_4.71",
+          "preview_passed": true,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "step": 524,
+      "gate": "selected",
+      "original_level": 0,
+      "nominal_alignment": {
+        "ok": true,
+        "reason": "public_route_settled",
+        "lateral_error_m": 0.16485721234648162,
+        "heading_error_deg": 1.7874695508663825,
+        "body_margin_m": 0.44492066773860595,
+        "lane_width_m": 3.5
+      },
+      "field_track_count": 2,
+      "certified_options": [
+        {
+          "shift_m": 0.193,
+          "cost": -10.314265048827075,
+          "path": "field_progressive_offset_+0.19_d12.0+cap_3.61",
+          "preview_passed": true,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "step": 540,
+      "gate": "selected",
+      "original_level": 0,
+      "nominal_alignment": {
+        "ok": true,
+        "reason": "public_route_settled",
+        "lateral_error_m": 0.2980657461069618,
+        "heading_error_deg": 1.3653034765804046,
+        "body_margin_m": 0.3295775966184966,
+        "lane_width_m": 3.5
+      },
+      "field_track_count": 1,
+      "certified_options": [
+        {
+          "shift_m": 0.0,
+          "cost": -8.410026069332538,
+          "path": "field_progressive_offset_+0.00_d16.0+cap_3.04",
+          "preview_passed": true,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "step": 556,
+      "gate": "selected",
+      "original_level": 0,
+      "nominal_alignment": {
+        "ok": false,
+        "reason": "public_route_not_settled",
+        "lateral_error_m": 0.4314164001742498,
+        "heading_error_deg": 0.8889622751896122,
+        "body_margin_m": 0.21645813222392496,
+        "lane_width_m": 3.5
+      },
+      "field_track_count": 1,
+      "certified_options": [
+        {
+          "shift_m": 0.0,
+          "cost": -6.896092469256233,
+          "path": "field_progressive_offset_+0.00_d16.0+cap_2.37",
+          "preview_passed": true,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "step": 580,
+      "gate": "selected",
+      "original_level": 0,
+      "nominal_alignment": {
+        "ok": false,
+        "reason": "public_route_not_settled",
+        "lateral_error_m": 0.5416698071757745,
+        "heading_error_deg": 0.41706024900285305,
+        "body_margin_m": 0.12632249298540987,
+        "lane_width_m": 3.5
+      },
+      "field_track_count": 1,
+      "certified_options": [
+        {
+          "shift_m": 0.0,
+          "cost": -6.994780211855485,
+          "path": "field_progressive_offset_+0.00_d16.0+cap_4.84",
+          "preview_passed": true,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "step": 596,
+      "gate": "field_emergency",
+      "original_level": 3,
+      "nominal_alignment": null,
+      "field_track_count": 1,
+      "certified_options": []
+    }
+  ]
+}

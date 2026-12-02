@@ -1,0 +1,11 @@
+{
+  "experiments/risk_field_decision/progressive_audit.py": "cf95fefe81dae402e26902ed5d7f23794a75dc93e30db172431d61f40f161b84",
+  "experiments/risk_field_decision/compare.py": "6548fa24e0174138f172b555a7743f85ab719aa984031b873bd3923ad19890c4",
+  "experiments/risk_field_decision/field_campaign.py": "d72e3a991d1468bf3549398953128d3c7638905172b4809ab7d7079f5541cf31",
+  "experiments/risk_field_decision/run_cell.py": "0f126e2b6a96b3ec83bdc113fe97811686c1d4a82ba05b30a8a260ca46ff95a3",
+  "experiments/risk_field_decision/run_checks.sh": "31eef80d21c4a0daccd174c08eabfea0f16c24e022ab60918e10de4b98d73f5a",
+  "results/progressive_l2_20261117/p10_final_checks.log": "886c9ca6a3c313197ff3a24b4e24abda3926d437f36a1f9a99c6378ef79c93c2",
+  "results/progressive_l2_20261117/P10_ORDER.json": "fc26c2bc701d449d7be2ceff61cbdcc1234856b1d1ec5d1b84f150f7be14aced",
+  "results/progressive_l2_20261117/diagnostics/p10_rtv_integrated_certify_336.json": "1bdaa812b366b0f3fd97121f8c13c55eab837ee1b7e8f1b8de9f6f548c275007",
+  "results/progressive_l2_20261117/diagnostics/p9_rtv_bootstrap_08_counterfactual.json": "eb1192275c0b32767b9fdb52592c132b4297264ed672d610c7846a08eafa60c1"
+}

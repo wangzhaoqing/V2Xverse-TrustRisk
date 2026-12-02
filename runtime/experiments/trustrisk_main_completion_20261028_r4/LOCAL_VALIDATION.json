@@ -1,0 +1,18 @@
+{
+  "python37_parse": true,
+  "unit_tests_expected": 61,
+  "actual_carla_runs": 0,
+  "actual_gpu_runs": 0,
+  "actual_formal_runs": 0,
+  "actual_parent_import_and_unqualified_freeze_verified": true,
+  "ancestor_routes_verified": 84,
+  "accepted_cases_missing_published_routes": 6,
+  "raw_none_exact_anchor_and_wrong_lane_rejection_tested": true,
+  "new_scene_qualification": "PENDING_SERVER",
+  "native_endpoint_anchor_execution": "PENDING_SERVER",
+  "actual_unit_tests_passed": 61,
+  "IVI_slot_binding_corrected_against_original_plan": true,
+  "changed_IVI_case_fields": [
+    "prospective_replaces"
+  ]
+}

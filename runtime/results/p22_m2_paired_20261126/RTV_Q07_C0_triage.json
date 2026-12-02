@@ -1,0 +1,77 @@
+{
+  "status": "FROZEN_BASELINE_TRIAGE",
+  "condition": "RTV_Q07/C0",
+  "method": "P22",
+  "native_status": "Failed - Agent got blocked",
+  "route_pct": 92.34086047684116,
+  "native_collision_events": 0,
+  "sampled_overlaps": 0,
+  "sampled_offroad_points": 0,
+  "stationary_s": 34.35,
+  "longest_stop_s": 29.950000000000003,
+  "field_frames_sha256": "10e51d3e10861406d7d793c1f06b606e848a255bcc6015bd5af9b38cf348f840",
+  "terminal_decision": {
+    "step": 1192,
+    "gate": "field_emergency",
+    "native_reason": "l3_release_to_l0_planner:l3_normal_recovery_shadow:l3_shadow_best_admissible_moving",
+    "original_risk_level": 0,
+    "applied_risk_level": 3,
+    "candidate_rejections": {
+      "driving_surface": 147,
+      "road": 25,
+      "execution_prefix": 80
+    },
+    "prefix_road_failure_with_contact_and_roi_pass": 80,
+    "first_prefix_road_failure": {
+      "pose_index": 34,
+      "time_s": 0.17,
+      "reason": "outside_driving_surface",
+      "query_index": 108,
+      "world_xy": [
+        -192.61508126401458,
+        124.54211225429627
+      ],
+      "lookup": {
+        "driving": false,
+        "waypoint": null,
+        "z_error_m": null
+      }
+    },
+    "published_map_reference_extended": true,
+    "published_endpoint_remaining_m": 4.992597155632937
+  },
+  "earlier_tracking_tube_failure": [
+    {
+      "step": 256,
+      "decision_frame": 137148,
+      "actual_frame": 137152,
+      "elapsed_s": 0.2,
+      "outside_m": 0.05558386266188151,
+      "bound_at_decision_m": 0.08,
+      "effective_extent": [
+        2.5348846310935915,
+        1.1441667617346685
+      ],
+      "actual_corners_local": [
+        [
+          -1.126948407884608,
+          -1.78607418688222
+        ],
+        [
+          0.9955827348304118,
+          -1.9430001169680802
+        ],
+        [
+          1.3569943986371307,
+          2.945341225667258
+        ],
+        [
+          -0.765536744077889,
+          3.1022671557531183
+        ]
+      ]
+    }
+  ],
+  "physical_bank_hull_failure": [],
+  "next_diagnostic": "Assess a feasible centering or return-to-nominal trajectory from pre-stop poses; investigate earlier commanded motion vs the predicted tracking tube during the right-turn transient separately. Do not loosen road, contact or audit gates."
+}

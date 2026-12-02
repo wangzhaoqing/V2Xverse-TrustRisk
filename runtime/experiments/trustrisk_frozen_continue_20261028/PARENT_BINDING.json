@@ -1,0 +1,26 @@
+{
+  "parent_archive_sha256": "19975587feadcba49de7c291d3f0a4e61f840d882b8c71b0958a04de3252bdd9",
+  "parent_pins": {
+    "summary.json": "53de5894b665e2b83d0f0943ab01bf29b97483157f593cc63040c325e0049d09",
+    "state.json": "04372eb125c5506be8c228a7d33db51b707b95d4987a77e0ece516aef2c3de04",
+    "EVIDENCE.sha256.json": "d470fc3a4b446cfa7bd418dabce207a4b754f2e2ed01228930b743ca25a2a812",
+    "FINAL_SOURCE_MODEL_RECEIPT.json": "6b2362b989fac54262b0c988ad6ba1e085ee8db8a30161df09b38f970e6d52b1",
+    "formal_main/state.json": "1933fc6570aaf582c06421cd58d3b093c4baadfd28af643ac1c56615ec0af1b3",
+    "formal_main/summary.json": "51f545ff7d3bd27fbc08d727bc2d4f3208a7b80d30c6428552f9dbb220d54fa1",
+    "freeze/MAIN_QUALIFICATION.json": "68e2e0d838210318c6dc9db3790340fc5a06e90cd22ed7b770b63c3c2145ba85",
+    "freeze/FROZEN_PROTOCOL.json": "ae05bff101893b153112e0d0cf1eac3162da2b6d995765617b2429c78b7d5692",
+    "freeze/FREEZE_REPORT.json": "1e3567a290721104e2fbed7f32d1e9058b62fd024f7a606446f630a119cc4033",
+    "formal_main/GHO_Q06_M0_C0/formal_endpoint.json": "885477028d426d806d62b33a4deeb26fde056a40f1ad2dea427bdc88cff464c6",
+    "formal_main/GHO_Q06_M0_C0/smoke_summary.json": "8fcda63ccb03b4b0ddeaf7a025b11975b10f23ca238c76de9a6223ad7860ea74",
+    "formal_main/GHO_Q06_M0_C0/runtime_checks.json": "192f756ade1731b469aa78a1e08f7138b83eca103df971ab671ab2ee9bc83a37",
+    "formal_main/GHO_Q06_M0_C0/M0_C0_scene.jsonl": "7dab73ceff8b6e86e1660a50102646a0c92fcf528f32e8e49c4f31120be664a3",
+    "formal_main/GHO_Q06_M0_C0/M0_C0_scene_end.json": "fc374da7f8430fe5b3781e80c832cbcfb73628377925c669ef88825aaf2d6ec3"
+  },
+  "original_package_manifest_sha256": "a75dbd40b8d1bdd02e23cfb6e8848f95e8da3d93573b489fa5e913f820ae7549",
+  "qualification_sha256": "68e2e0d838210318c6dc9db3790340fc5a06e90cd22ed7b770b63c3c2145ba85",
+  "valid_completed": 50,
+  "unresolved_jobs": [
+    "GHO_Q06_M0_C0"
+  ],
+  "pending_unattempted": 349
+}

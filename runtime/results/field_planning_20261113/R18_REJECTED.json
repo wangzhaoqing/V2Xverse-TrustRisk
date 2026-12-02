@@ -1,0 +1,12 @@
+{
+  "revision": "r18",
+  "reason": "protected_native_protocol false on fresh validation GHO_Q10/C0",
+  "steps": [
+    544,
+    656
+  ],
+  "actual_collision": false,
+  "physical_offroad": false,
+  "not_promoted": true,
+  "fix_requires_new_validation": true
+}

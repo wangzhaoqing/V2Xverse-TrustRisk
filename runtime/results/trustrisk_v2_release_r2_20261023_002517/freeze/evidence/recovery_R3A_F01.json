@@ -1,0 +1,11 @@
+{
+  "candidate_id": "R3A_F01",
+  "state": "R3A",
+  "prior_summary_sha256": "10c4289c6b06c762ae3cb135f0c7ca0261bfc2b89d0410af9ff41f9eabf0c9ed",
+  "raw_surface_passed": false,
+  "physical_substrate_accepted": true,
+  "basis": "EXACT_OPENDRIVE_CORRIDOR_INDEPENDENT_REPLAY",
+  "formal_qualified": false,
+  "surface_report": "surface_replay/R3A_F01.json",
+  "trajectory_sha256": "b1933fe84a6513fe231ec1a0733b2850d6bb04b72fc2545f455d95e343b6c5c3"
+}

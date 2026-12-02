@@ -1,0 +1,23 @@
+{
+  "pending_candidates": 14,
+  "missing_high_slots": 7,
+  "retained_high_replacements": [
+    "CUT_Q11",
+    "CUT_Q12",
+    "CUT_Q13",
+    "ULT_Q11"
+  ],
+  "recovery90_reused": true,
+  "Q05_repeats_reused": 3,
+  "heldout_physical_reused": 8,
+  "fresh_heldout_online_required": true,
+  "risk_threshold_changed": false,
+  "gate_policy_changed": false,
+  "methods_retuned": false,
+  "maximum_new_qualification_cells": 161,
+  "maximum_new_physical_cells": 56,
+  "maximum_new_model_cells": 105,
+  "main_runs_if_qualified": 400,
+  "new_recovery_runs": 0,
+  "scope": "Fixed finite development alternatives; no guarantee of qualification before CARLA execution"
+}

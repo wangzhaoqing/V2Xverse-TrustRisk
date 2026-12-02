@@ -1,0 +1,42 @@
+{
+  "browser": "Firefox",
+  "live": [
+    {
+      "wall_s": 0.198,
+      "ui": "L0 · step 768 · 38.45 s"
+    },
+    {
+      "wall_s": 0.38,
+      "ui": "L0 · step 772 · 38.65 s"
+    },
+    {
+      "wall_s": 1.475,
+      "ui": "L3 · step 776 · 38.85 s"
+    },
+    {
+      "wall_s": 2.57,
+      "ui": "L3 · step 780 · 39.05 s"
+    },
+    {
+      "wall_s": 3.664,
+      "ui": "L3 · step 784 · 39.25 s"
+    },
+    {
+      "wall_s": 4.941,
+      "ui": "L0 · step 788 · 39.45 s"
+    },
+    {
+      "wall_s": 6.034,
+      "ui": "L0 · step 792 · 39.65 s"
+    }
+  ],
+  "url": "http://127.0.0.1:18768/?i=134&t=0.6",
+  "state": "L2 · step 548 · 27.45 s",
+  "details": {
+    "hot_pixels": 36943,
+    "canvas_visible": true,
+    "facts": "融合输入 2 路 · RSU 龄期 400 ms · 场内预测 2 个 · 候选 10 条",
+    "control": "field_+0.45+v0.65 · 0.47 m/s · 采用场内规划 · 160.7 ms",
+    "reason": "所选轨迹平均势 0.01 · 峰值 0.05 · l2_field_selected"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "evidence": {
+    "archive_sha256": "ff2494f564c6911dfd1bf9062c4632247361deccf1ae4cca050ae7aa747d3665",
+    "archive_bytes": 75687024,
+    "declared": 9912,
+    "checked": 7992,
+    "declared_raw_omissions": 1920,
+    "unexpected_missing": [],
+    "hash_mismatches": []
+  },
+  "physical_replay": 28,
+  "online_replay": 50,
+  "all_replays_equal": true,
+  "execution_errors": [],
+  "parent_fatal_error": "ValueError('Reference endpoint is not on original native lane')",
+  "new_formal_runs": 0
+}

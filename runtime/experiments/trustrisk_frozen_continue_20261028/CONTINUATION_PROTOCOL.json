@@ -1,0 +1,16 @@
+{
+  "version": "FROZEN_MATRIX_CONTINUATION_V1",
+  "scenes_changed": false,
+  "method_controls_changed": false,
+  "endpoints_changed": false,
+  "qualification_rerun": false,
+  "recovery_rerun": false,
+  "automatic_retry": false,
+  "unresolved_cell_reclassified": false,
+  "missing_collision_imputed_as_zero": false,
+  "original_missingness_rule": "Report planned, attempted, valid completed, infrastructure failures and pairing coverage; never impute collision zeros",
+  "original_invalidity_rule": "Independent generation/infrastructure failures only; preserve records and log repairs",
+  "original_missing_evidence_rule": "Preserve failure, mark incomplete, no automatic scene replacement or algorithm retuning",
+  "retained_original_unresolved_event": "Ground callback after sampled OBB overlap and target downward motion; independent cause and native primary collision unresolved",
+  "policy": "Keep unknown record and all50 original results, continue349 distinct frozen jobs in original order, stop different infrastructure/evidence failures, report400 attempted separately from valid endpoints; inferential comparisons blocked while unresolved."
+}

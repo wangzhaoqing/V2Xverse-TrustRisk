@@ -1,0 +1,40 @@
+{
+  "scope": "Read-only audit of the historical consumer, not a deployed new-model adapter",
+  "source_files": {
+    "types.py": "64f987e4c7626d92f49ef126654f963acfd063a443824d782e295fe670b77978",
+    "runtime.py": "9e9c7e070ace85144ed780dbe8d483a0d6bf15452c73e36cd841f1f4ad6fceab",
+    "geometry.py": "302ad6ac166a3af1909efe988be8d58e241d6ad73ed84bbca883836c7ea6319c",
+    "multilevel_decision.py": "d3c4e777a20a897cd6031db34cb331784267a506bb4f726a70d145708603f2ac"
+  },
+  "fields": [
+    "track_id",
+    "label",
+    "positions[T,2]",
+    "confidence",
+    "sigma[T]",
+    "source",
+    "age",
+    "metadata"
+  ],
+  "coordinates": "right,forward in current ego frame, metres",
+  "logged_prediction_grid": {
+    "dt_s": 0.2,
+    "steps": 10,
+    "horizon_s": 2.0
+  },
+  "provider_grid": {
+    "modes": 6,
+    "dt_s": 0.1,
+    "steps": 50,
+    "horizon_s": 5.0
+  },
+  "readiness": "SHADOW_VALIDATION_ONLY",
+  "not_installed": true,
+  "unresolved": [
+    "Multimode risk aggregation policy",
+    "Mode weight versus detection confidence versus risk semantics",
+    "Source-justified uncertainty for legacy sigma requirement",
+    "Predictor and ego-action horizon matching",
+    "Target association and loss/TTL policy"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "raw_query": {
+    "road_id": 34,
+    "lane_id": -3,
+    "s": 195.25975871086115,
+    "lane_type": "Driving",
+    "x": 152.44638061523438,
+    "y": -194.51820373535156,
+    "z": 0.0,
+    "yaw": -151.43597412109375
+  },
+  "original_endpoint": {
+    "x": 152.6941130989044,
+    "y": -194.3829202342977,
+    "z": 0.0,
+    "yaw": -151.2886160523396
+  },
+  "nearest_lane_search": false,
+  "actors_relocated": false,
+  "map_sha256": "7edc53b0be840e177598da7a4ed9571146d7b2595ce280d154c90f92e8a48851",
+  "basis": "EXACT_DECLARED_ROAD34_LANE_MINUS3_S195",
+  "expected_point": {
+    "x": 152.6941130989044,
+    "y": -194.3829202342977,
+    "z": 0.0,
+    "yaw": -151.2886160523396
+  },
+  "exact_query": {
+    "road_id": 34,
+    "lane_id": -3,
+    "s": 195.0,
+    "lane_type": "Driving",
+    "x": 152.69410705566406,
+    "y": -194.3829345703125,
+    "z": 0.0,
+    "yaw": -151.2886199951172
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "p5": {
+    "promoted": false,
+    "case": "R3A_F01/C0",
+    "max_evidence_duration": 0.60000000894,
+    "required": 0.8,
+    "confirmed_frames": 0,
+    "lane_evaluations": 0,
+    "route_pct": 24.052572243897345,
+    "unverified_hypothesis": "Global nearby non-vehicle precondition may interrupt stationary-target evidence because of unrelated side objects. Log rejection reasons and separate target evidence from candidate-wide safety evaluation in a future development cycle; not changed during current validation."
+  },
+  "old_gho_q03_c0": {
+    "p1_seconds": 52.95,
+    "p4_seconds": 57.35,
+    "p1_shadow_wait": 56,
+    "p1_no_admissible_l3": 6,
+    "p4_shadow_wait": 64,
+    "p4_no_admissible_l3": 16,
+    "interpretation": "Descriptive decision counts, not isolated causal effect. Policy remains frozen for validation."
+  },
+  "next_tasks": [
+    "T5: reduce recovery handoff oscillation across Q03/Q05/Q09 without relaxing final safety",
+    "T4: diagnose interrupted early evidence before revising stationary-blocker confirmation or path horizon"
+  ]
+}

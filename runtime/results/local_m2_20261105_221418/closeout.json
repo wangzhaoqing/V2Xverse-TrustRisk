@@ -1,0 +1,61 @@
+{
+  "status": "SAMPLED_EVIDENCE_REVIEW",
+  "family": "GHO",
+  "negative_control": false,
+  "method_outcome": "ROUTE_COMPLETED",
+  "frame_gap_count": 0,
+  "frame_gap_examples": [],
+  "total_post_motion_stop_s": 20.750000309199095,
+  "first_post_motion_stop_time": 22.498090866953135,
+  "minimum_sampled_bev_body_separation_m": 4.9779011476460004,
+  "legal_clear_time": null,
+  "legal_recovery_delay_s": null,
+  "legal_recovery_status": "UNKNOWN_LEGAL_PATH_NOT_CERTIFIED",
+  "automatic_safety_pass": false,
+  "G0_G1": "NOT_APPROVED",
+  "formal_runs": 0,
+  "policy": {
+    "clear_confirm_s": 0.5,
+    "resume_confirm_s": 0.5,
+    "resume_speed_mps": 0.5,
+    "resume_progress_m": 0.1,
+    "stop_speed_mps": 0.1,
+    "max_sample_gap_s": 0.075,
+    "scope": "Development metric revision; not pre-registered formal thresholds"
+  },
+  "road": {
+    "records": 1147,
+    "missing_frames": 0,
+    "outside_frames": [],
+    "outside_center_frames": [],
+    "status": "NO_SAMPLED_ANOMALY",
+    "scope": "Driving union centre/corner samples; no legal lane-direction or continuous containment proof"
+  },
+  "conflict_zone_status": "NOMINAL_SWEPT_BEV_INTERSECTION",
+  "zone_patches": 8,
+  "ego_occupancy": [
+    {
+      "start_time": 54.09809133782983,
+      "end_time": 55.698091361671686,
+      "start_frame": 46814,
+      "end_frame": 46846
+    }
+  ],
+  "target_occupancy": [
+    {
+      "start_time": 46.1480912193656,
+      "end_time": 48.09809124842286,
+      "start_frame": 46655,
+      "end_frame": 46694
+    }
+  ],
+  "joint_occupancy": [],
+  "zone_scope": "Union of intersections of consecutive nominal OBB hulls; actual same-frame OBB membership. 2D sampled screening; no continuous swept proof, road priority, or all-obstacle clearance.",
+  "recovery_applicability": "GEOMETRIC_CLEAR_ONLY",
+  "geometric_clear_time": 48.14809124916792,
+  "geometric_resume_time": 49.74809127300978,
+  "geometric_resume_delay_s": 1.600000023841858,
+  "geometric_resume_censored": false,
+  "geometric_censor_followup_s": null,
+  "target_reentry_after_clear": false
+}

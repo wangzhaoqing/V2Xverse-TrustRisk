@@ -1,0 +1,79 @@
+{
+  "status": "BOTH_CROSSINGS_RECORDED_REVIEW_OCCUPANCY",
+  "post_turn_gate": {
+    "elapsed": 54.85000081732869,
+    "frame": 3745,
+    "ego_s": 100.27959685785957,
+    "target_s": 12.825902192730123,
+    "ego_speed": 3.375460747021884,
+    "target_speed": 0.0
+  },
+  "low_speed_in_turn_frames": [],
+  "turn_completed": false,
+  "post_turn_gate_reached": true,
+  "target_release": {
+    "elapsed": 40.00000059604645,
+    "frame": 3448,
+    "ego_s": 72.43523058369115,
+    "target_s": 1.5302292987962857e-05,
+    "ego_speed": 9.272972207673734e-05,
+    "target_speed": 0.0
+  },
+  "target_first_moving": {
+    "elapsed": 40.350000601261854,
+    "frame": 3455,
+    "ego_s": 72.4351045224469,
+    "target_s": 0.10871099071419406,
+    "ego_speed": 3.37602484775613e-05,
+    "target_speed": 0.6211357898956111
+  },
+  "ego_turn_start": null,
+  "ego_turn_end": null,
+  "ego_conflict_crossing": {
+    "elapsed": 50.80000075697899,
+    "frame": 3664,
+    "ego_s": 80.24758271259326,
+    "target_s": 12.825902192730123,
+    "ego_speed": 4.093256064862811,
+    "target_speed": 0.0
+  },
+  "target_conflict_crossing": {
+    "elapsed": 42.900000639259815,
+    "frame": 3506,
+    "ego_s": 72.43508101011194,
+    "target_s": 3.5512523586416775,
+    "ego_speed": 2.2900618209904015e-07,
+    "target_speed": 1.4000949622923613
+  },
+  "crossing_delta_target_minus_ego_s": -7.900000117719173,
+  "descriptive_6m_window_overlap_frames": [],
+  "method_outcome": "ROUTE_COMPLETED",
+  "automatic_mechanism_pass": false,
+  "note": "No collision is required for a safe method; do not adjust trigger per method or relabel route completion as high-risk avoidance.",
+  "post_event_gate_ego_s": 100.20466678980415,
+  "post_event_gate_reached": true,
+  "family": "GHO",
+  "derived_crossing": {
+    "origin": {
+      "x": 210.17886352539062,
+      "y": -59.26890563964844,
+      "z": 0.0,
+      "yaw": -90.66909790039062,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    "ego": {
+      "error_m": 0.0,
+      "progress_m": 80.20466678980415
+    },
+    "target": {
+      "error_m": 0.0,
+      "progress_m": 3.499994498083043
+    },
+    "scope": "Offline nominal crossing projection; no controller input"
+  },
+  "target_actor_type": "walker.pedestrian.0001",
+  "sampled_overlap_frames": [],
+  "observed_path_error_max_m": 0.00675855114291425,
+  "no_legal_alternative_proven": false
+}

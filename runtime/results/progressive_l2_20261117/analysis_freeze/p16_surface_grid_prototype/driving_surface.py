@@ -1,0 +1,205 @@
+"""Independent sampled Driving coverage of the complete effective ego body.
+
+This is a hard surface check, separate from native lane/straddling semantics
+and the narrow junction exception. It samples poses and whole-body grids;
+it does not claim continuous polygon containment between those samples.
+"""
+import copy
+import math
+
+import numpy as np
+
+from team_code.trustrisk.road_policy import validate_road as _native_road
+from .contact import _model
+from .road_horizon import execution_road_prefix, array_sha256
+from .junction_road import _adapter, LANE_FOOTPRINT_MAP_SOURCE_SHA256
+
+
+CONTRACT='sampled_effective_body_driving_surface_v1'
+GRID_SPACING_M=.1
+POSE_SPACING_M=.1
+PROFILE_SPACING_S=.05
+MAX_ROAD_Z_ERROR_M=.5
+
+
+def _pose_plan(candidate,dt,extent):
+    model=_model(candidate,dt,extent)
+    prefix,horizon=execution_road_prefix(candidate,dt)
+    maximum=float(horizon['maximum_progress_m'])
+    if abs(max(max(p) for p in model['progress'])-maximum)>1e-8:
+        raise ValueError('Driving and contact progress models differ')
+    poses=[];sources=[];seen={}
+    def add(point,angle,source):
+        key=(float(point[0]),float(point[1]),float(angle))
+        if key in seen:
+            index=seen[key]
+            if source not in sources[index]:sources[index].append(source)
+        else:
+            seen[key]=len(poses);poses.append(key);sources.append([source])
+    add([0.,0.],0.,'actual_origin_yaw_zero')
+    geometry=model['geometry'];arc=model['arc']
+    if len(geometry)>1:
+        for i,angle in enumerate(model['geometric_angles']):
+            low=float(arc[i]);high=min(maximum,float(arc[i+1]))
+            if low>maximum:break
+            count=max(1,int(math.ceil(max(0.,high-low)/POSE_SPACING_M)))
+            for station in np.linspace(low,high,count+1):
+                point=[np.interp(station,arc,geometry[:,j]) for j in (0,1)]
+                add(point,angle,'geometry_segment_'+str(i))
+    times=np.linspace(0.,2.,int(round(2./PROFILE_SPACING_S))+1)
+    for role,nodes,angles in zip(('nominal','slow','fast'),model['nodes'],model['angles']):
+        for t in times:
+            point=[np.interp(t,model['knots'],nodes[:,j]) for j in (0,1)]
+            add(point,np.interp(t,model['knots'],angles),role+'_contact_clock')
+    return model,prefix,horizon,np.asarray(poses,dtype=float),sources
+
+
+def _body_grid(center,heading,extent):
+    length,width=extent
+    nx=max(1,int(math.ceil(2.*length/GRID_SPACING_M)))+1
+    ny=max(1,int(math.ceil(2.*width/GRID_SPACING_M)))+1
+    right=np.array([-heading[1],heading[0]])
+    grid=(center+np.linspace(-length,length,nx)[:,None,None]*heading+
+          np.linspace(-width,width,ny)[None,:,None]*right).reshape(-1,2)
+    order=[];seen=set()
+    def add(point):
+        key=tuple(point)
+        if key not in seen:seen.add(key);order.append(point)
+    for index in (0,ny-1,(nx-1)*ny,nx*ny-1):add(grid[index])
+    add(center)
+    for i in range(nx):
+        for j in range(ny):
+            if i in (0,nx-1) or j in (0,ny-1):add(grid[i*ny+j])
+    for point in grid:add(point)
+    return grid,np.asarray(order,dtype=float),(nx,ny)
+
+
+class _RawCounter:
+    def __init__(self,road_map):self.road_map=road_map;self.calls=0
+    def get_waypoint(self,*args,**kwargs):
+        self.calls+=1
+        return self.road_map.get_waypoint(*args,**kwargs)
+
+
+def _lookup(manager,resolver,counter,cache,point,z):
+    key=(float(point[0]),float(point[1]))
+    if key in cache:return cache[key],True,0
+    before=counter.calls
+    location=manager._make_carla_location(key[0],key[1],z)
+    wp=resolver.get_waypoint(location,project_to_road=False)
+    driving=wp is not None and manager._lane_type_is_driving(wp)
+    result=dict(driving=bool(driving),waypoint=None,z_error_m=None)
+    if wp is not None:
+        wz=float(wp.transform.location.z)
+        if not np.isfinite(wz):raise ValueError('Nonfinite Driving surface elevation')
+        result.update(z_error_m=abs(wz-z),waypoint=dict(road_id=int(wp.road_id),
+            section_id=int(wp.section_id),lane_id=int(wp.lane_id),lane_type=str(wp.lane_type),
+            is_junction=bool(wp.is_junction),z=wz))
+    cache[key]=result
+    return result,False,counter.calls-before
+
+
+def certify_driving_surface(manager,candidate,actor,extent):
+    """Return sampled whole-body Driving evidence; no manager context mutation.
+
+    ``extent`` is the complete effective [half-length, half-width], including
+    the already-declared tracking bound. It is neither reduced by native's
+    .05 m allowance nor enlarged with another padding. Boundary permissions
+    and solid markings remain the independent old road gates.
+    """
+    proof=dict(contract=CONTRACT,ok=False,reason='unvalidated',horizon_s=2.,dt=float(manager.planner_dt),
+        grid_spacing_m=GRID_SPACING_M,pose_spacing_m=POSE_SPACING_M,profile_spacing_s=PROFILE_SPACING_S,
+        maximum_road_z_error_m=MAX_ROAD_Z_ERROR_M,
+        heading_source='contact_model_geometry_and_profile_angles',
+        scope='discrete complete-prefix poses and whole effective-body grids; not continuous polygon containment')
+    try:
+        if actor is None:raise ValueError('Current own actor required for Driving surface')
+        extent=np.asarray(extent,dtype=float)
+        if extent.shape!=(2,) or not np.isfinite(extent).all() or min(extent)<=0.:
+            raise ValueError('Full finite positive effective extent required')
+        model,prefix,horizon,poses,sources=_pose_plan(candidate,float(manager.planner_dt),extent)
+        original=getattr(manager,'_road_validation_context',None)
+        road_map,transform=(actor.get_world().get_map(),actor.get_transform()) if original is None else original
+        adapter=_adapter(_native_road);map_class=adapter['map_class']
+        # Existing known contexts may already carry the same pinned resolver.
+        # Reuse its underlying map, never nest another resolver around it.
+        while type(road_map) is map_class:
+            if road_map.manager is not manager:raise ValueError('Wrong owner in Driving map resolver')
+            road_map=road_map.road_map
+        f=transform.get_forward_vector();r=transform.get_right_vector();p=transform.location
+        world_basis=np.asarray([[r.x,r.y],[f.x,f.y]],dtype=float)
+        pose_values=(float(p.x),float(p.y),float(p.z),float(r.x),float(r.y),float(f.x),float(f.y))
+        if not np.isfinite(pose_values).all():raise ValueError('Invalid own Driving surface pose')
+        now=float(manager._current_timestamp)
+        if not np.isfinite(now):raise ValueError('Invalid synchronous Driving surface clock')
+        key=(road_map,now,pose_values,tuple(extent),map_class,map_class.__init__.__code__,
+             map_class.get_waypoint.__code__,map_class.get_waypoint.__defaults__)
+        state=getattr(manager,'_progressive_driving_surface_cache',None)
+        if state is None or state[0]!=key:
+            state=(key,dict(points={},bodies={}))
+            manager._progressive_driving_surface_cache=state
+        cache=state[1];counter=_RawCounter(road_map);resolver=map_class(manager,counter)
+        nx=max(1,int(math.ceil(2.*extent[0]/GRID_SPACING_M)))+1
+        ny=max(1,int(math.ceil(2.*extent[1]/GRID_SPACING_M)))+1
+        extra_center=0 if nx%2 and ny%2 else 1
+        proof.update(input_sha256=horizon['input_sha256'],effective_extent=extent.tolist(),
+            geometry=model['geometry'].tolist(),geometry_sha256=array_sha256(model['geometry']),
+            road_prefix=prefix.tolist(),road_prefix_sha256=array_sha256(prefix),
+            maximum_progress_m=horizon['maximum_progress_m'],profile_progress_m=horizon['profile_progress_m'],
+            local_poses=poses.tolist(),local_poses_sha256=array_sha256(poses),pose_sources=sources,
+            own_pose_basis=list(pose_values),timestamp=now,
+            resolver=dict(kind='pinned_legal_neighbour_LaneFootprintMap',
+                class_source_sha256=LANE_FOOTPRINT_MAP_SOURCE_SHA256,runtime_code_identity_checked=True,
+                context_unchanged=True,one_resolver_layer=True),
+            poses_planned=len(poses),planned_grid_points=len(poses)*nx*ny,
+            planned_query_points=len(poses)*(nx*ny+extra_center),
+            body_checks=[],query_requests=0,query_cache_hits=0,body_cache_hits=0,
+            resolver_calls=0,actual_raw_map_queries=0,failure=None)
+        for index,local_pose in enumerate(poses):
+            body_key=tuple(local_pose)
+            if body_key in cache['bodies']:
+                body=copy.deepcopy(cache['bodies'][body_key]);body['body_cache_hit']=True
+                body['query_cache_hits']=body['query_requests'];body['resolver_calls']=0;body['actual_raw_map_queries']=0
+                proof['body_cache_hits']+=1
+            else:
+                center=np.asarray(manager._local_to_world(local_pose[None,:2],transform)[0],dtype=float)
+                local_direction=np.array([math.sin(local_pose[2]),math.cos(local_pose[2])])
+                heading=local_direction.dot(world_basis);norm=float(np.linalg.norm(heading))
+                if norm<.9 or not np.isfinite(norm):raise ValueError('Invalid transformed contact heading')
+                heading/=norm
+                grid,queries,shape=_body_grid(center,heading,extent)
+                body=dict(ok=False,body_cache_hit=False,world_center=center.tolist(),world_heading=heading.tolist(),
+                    grid_shape=list(shape),grid_points=len(grid),grid_sha256=array_sha256(grid),
+                    query_points=len(queries),query_points_sha256=array_sha256(queries),
+                    query_requests=0,query_cache_hits=0,resolver_calls=0,actual_raw_map_queries=0,
+                    driving_queries=0,maximum_z_error_m=0.,failure=None)
+                for query_index,point in enumerate(queries):
+                    result,hit,calls=_lookup(manager,resolver,counter,cache['points'],point,float(p.z))
+                    body['query_requests']+=1;body['query_cache_hits']+=int(hit)
+                    body['resolver_calls']+=int(not hit);body['actual_raw_map_queries']+=calls
+                    if result['driving']:body['driving_queries']+=1
+                    if result['z_error_m'] is not None:
+                        body['maximum_z_error_m']=max(body['maximum_z_error_m'],result['z_error_m'])
+                    reason=('outside_driving_surface' if not result['driving'] else
+                            'wrong_driving_surface_elevation' if result['z_error_m']>MAX_ROAD_Z_ERROR_M else None)
+                    if reason:
+                        body['failure']=dict(reason=reason,query_index=query_index,world_xy=point.tolist(),lookup=result)
+                        break
+                body['ok']=body['failure'] is None and body['query_requests']==len(queries)
+                cache['bodies'][body_key]=copy.deepcopy(body)
+            body.update(index=index,local_pose=local_pose.tolist(),sources=sources[index])
+            proof['body_checks'].append(body)
+            for name in ('query_requests','query_cache_hits','resolver_calls','actual_raw_map_queries'):
+                proof[name]+=body[name]
+            if not body['ok']:
+                proof['failure']=dict(pose_index=index,**body['failure'])
+                break
+        proof['poses_checked']=len(proof['body_checks'])
+        proof['ok']=proof['failure'] is None and proof['poses_checked']==proof['poses_planned']
+        proof['reason']='all_sampled_effective_body_points_driving' if proof['ok'] else proof['failure']['reason']
+        if getattr(manager,'_road_validation_context',None) is not original:
+            raise ValueError('Driving surface check changed the existing road context')
+        return proof
+    except (ValueError,TypeError,AttributeError,RuntimeError,OSError) as error:
+        proof.update(ok=False,reason='driving_surface_unavailable',detail=str(error))
+        return proof

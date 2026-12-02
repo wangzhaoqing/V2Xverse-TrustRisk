@@ -1,0 +1,72 @@
+{
+  "client": "784d9b9f",
+  "server": "784d9b9f",
+  "port": 41000,
+  "case": "RTV_Q08",
+  "condition": "C0",
+  "route_pct": 100.0,
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "status": "Completed",
+  "original_project_painter": true,
+  "display": {
+    "frames": 652,
+    "skipped": 0,
+    "with_plan": 640,
+    "orange_frames": 112,
+    "captures": [
+      "approach",
+      "turn",
+      "exit"
+    ],
+    "first_yaw": 0.06556699424982071,
+    "last_frame": 2927,
+    "max_delta_yaw": 92.94937136024237
+  },
+  "alignment": [
+    {
+      "stage": "approach",
+      "world_frame": 2288,
+      "plan_source_frame": 2288,
+      "yaw": 0.06556699424982071,
+      "plan_world_error_m": 0.0,
+      "map_samples": 144,
+      "road_center_match": 0.9791666666666666,
+      "ego_box_center": true,
+      "ego_trail_points": 0,
+      "target_trail_points": 0
+    },
+    {
+      "stage": "turn",
+      "world_frame": 2770,
+      "plan_source_frame": 2768,
+      "yaw": 40.329124450683594,
+      "plan_world_error_m": 0.0,
+      "map_samples": 405,
+      "road_center_match": 0.9876543209876543,
+      "ego_box_center": true,
+      "ego_trail_points": 0,
+      "target_box_center": true,
+      "target_trail_points": 51,
+      "target_trail_match": 1.0
+    },
+    {
+      "stage": "exit",
+      "world_frame": 2796,
+      "plan_source_frame": 2796,
+      "yaw": 75.4150619506836,
+      "plan_world_error_m": 0.0,
+      "map_samples": 372,
+      "road_center_match": 0.989247311827957,
+      "ego_box_center": true,
+      "ego_trail_points": 64,
+      "ego_trail_match": 1.0,
+      "target_box_center": true,
+      "target_trail_points": 25,
+      "target_trail_match": 1.0
+    }
+  ]
+}

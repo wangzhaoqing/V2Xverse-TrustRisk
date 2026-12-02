@@ -1,0 +1,14 @@
+Background:
+  CRAZY_LEVEL: 3
+  CRAZY_PROPORTION: 50
+  pedestrian_amount: 100
+  turn_off_light: true
+  vehicle_amount: 70
+Scenario2:
+  FollowLeadingVehicle:
+    first_vehicle_location: 25
+    first_vehicle_speed: 10
+    other_actor_max_brake: 1.0
+    other_actor_stop_in_front_intersection: 20
+    proportion: 1.0
+    trigger_distance: 20

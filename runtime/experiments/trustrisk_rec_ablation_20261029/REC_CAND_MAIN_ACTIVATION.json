@@ -1,0 +1,162 @@
+[
+  {
+    "job_id": "GHO_Q09_M2_C0",
+    "generated_frames": 11,
+    "ready_frames": 7,
+    "selected_frames": 5,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q09_M2_C1",
+    "generated_frames": 16,
+    "ready_frames": 10,
+    "selected_frames": 8,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q10_M2_C0",
+    "generated_frames": 13,
+    "ready_frames": 9,
+    "selected_frames": 6,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q10_M2_C1",
+    "generated_frames": 18,
+    "ready_frames": 12,
+    "selected_frames": 8,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q12_M2_C0",
+    "generated_frames": 22,
+    "ready_frames": 14,
+    "selected_frames": 9,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q12_M2_C1",
+    "generated_frames": 18,
+    "ready_frames": 12,
+    "selected_frames": 8,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_M20_A_M2_C0",
+    "generated_frames": 29,
+    "ready_frames": 23,
+    "selected_frames": 9,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_M20_A_M2_C1",
+    "generated_frames": 37,
+    "ready_frames": 31,
+    "selected_frames": 8,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q03_M2_C0",
+    "generated_frames": 29,
+    "ready_frames": 23,
+    "selected_frames": 9,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q03_M2_C1",
+    "generated_frames": 37,
+    "ready_frames": 31,
+    "selected_frames": 8,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q05_M2_C0",
+    "generated_frames": 19,
+    "ready_frames": 13,
+    "selected_frames": 9,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q05_M2_C1",
+    "generated_frames": 37,
+    "ready_frames": 31,
+    "selected_frames": 8,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q06_M2_C0",
+    "generated_frames": 30,
+    "ready_frames": 24,
+    "selected_frames": 9,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q06_M2_C1",
+    "generated_frames": 44,
+    "ready_frames": 32,
+    "selected_frames": 14,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q07_M2_C0",
+    "generated_frames": 29,
+    "ready_frames": 21,
+    "selected_frames": 10,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q07_M2_C1",
+    "generated_frames": 17,
+    "ready_frames": 10,
+    "selected_frames": 7,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q08_M2_C0",
+    "generated_frames": 18,
+    "ready_frames": 12,
+    "selected_frames": 8,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "GHO_Q08_M2_C1",
+    "generated_frames": 25,
+    "ready_frames": 17,
+    "selected_frames": 9,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  },
+  {
+    "job_id": "RTV_Q04_M2_C0",
+    "generated_frames": 138,
+    "ready_frames": 136,
+    "selected_frames": 0,
+    "outcome": "EVALUATOR_BLOCKED",
+    "safe_completed": false
+  },
+  {
+    "job_id": "RTV_Q07_M2_C0",
+    "generated_frames": 1,
+    "ready_frames": 0,
+    "selected_frames": 0,
+    "outcome": "ROUTE_COMPLETED",
+    "safe_completed": true
+  }
+]

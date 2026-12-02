@@ -1,0 +1,827 @@
+{
+  "scope": "Locally stored model checkpoints excluded from source publication. CARLA server, datasets and raw evidence must be restored separately as described in GITHUB_UPLOAD.md.",
+  "models": [
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch1.pth",
+      "bytes": 32817341,
+      "sha256": "5d8a13413c0c4323e4376c352cd5b4f1e379f49ccfe7875b5b06b7c911192bf0",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch10.pth",
+      "bytes": 32817341,
+      "sha256": "938ab1cda09ee265411117256397e4eef4cfefd85d836fc9187ab3028a6d7cc5",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch11.pth",
+      "bytes": 32817341,
+      "sha256": "9bbfa4136a066fdc8af1c03a6d88c4ff757aaecad953951b3cf40626bf4a3bf1",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch12.pth",
+      "bytes": 32817341,
+      "sha256": "4f963f088c4a0efeda33c253eea956bffc1896b7cd31aa8e023b3054224b9298",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch13.pth",
+      "bytes": 32817341,
+      "sha256": "b0361a683838f07b89fe031857f94e91b2ebaa74c769e4cd03d6acb3717e8f45",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch14.pth",
+      "bytes": 32817341,
+      "sha256": "5a97c075f1f91dbd475c8ed7b9fbdb4bec0f0c90109d0b0db1ad81ecf9b12091",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch15.pth",
+      "bytes": 32817341,
+      "sha256": "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch16.pth",
+      "bytes": 32817341,
+      "sha256": "eea6fa0850bd515ddc8c7cde2c294d139037c76e3bc5f1f69c3ad23d3be67c3b",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch17.pth",
+      "bytes": 32817341,
+      "sha256": "c93b4e6f1b94fa437d9fc641b5e71628825bae2b09f432d7c8dac0b93a9a7187",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch18.pth",
+      "bytes": 32817341,
+      "sha256": "799461e803a6beb0ed59e3092e137a053d57cc0ea244cc8920eaf168463f50f0",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch19.pth",
+      "bytes": 32817341,
+      "sha256": "c68c69e2a4f3c7f9fbfb0a241d68a4ec49dd85c5fd836e2795bfe415331efc9e",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch2.pth",
+      "bytes": 32817341,
+      "sha256": "9c6a1535e2ebac74fbfd38217dc262fa98d115f8eda58b1715e2a0ee19abe82a",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch20.pth",
+      "bytes": 32817341,
+      "sha256": "c9d469883e0d3cc43c376ae9f8113a76a07f91b8edbe57fe7881bdebbfdff3cf",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch21.pth",
+      "bytes": 32817341,
+      "sha256": "610ec2eb87705069f93687602cff97e1d3e643ea854de19276642335a1d51b5f",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch22.pth",
+      "bytes": 32817341,
+      "sha256": "3002361b44ff703bc9f595ea08263f00cd0ad5dbf1b6f6b1b4cb4839d759b41b",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch23.pth",
+      "bytes": 32817341,
+      "sha256": "fe04b5e237944ac56750e04aa7aa2a4f636be44d949469bcc8a29d60abfb9770",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch24.pth",
+      "bytes": 32817341,
+      "sha256": "2b64b8b19fc01fefa1121b9578716b5981d50866c1107c0cad57aa32f6e9bbee",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch25.pth",
+      "bytes": 32817341,
+      "sha256": "abd523c19981eec2bcd85dc6dbdf7b3f143a2634378cc97b3c235e8df5d8fe38",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch26.pth",
+      "bytes": 32817341,
+      "sha256": "2c3cec689f6f6dea78a19396b5df2fc9298ca887bfd0477d5998f6c50e675c85",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch27.pth",
+      "bytes": 32817341,
+      "sha256": "a4c11c90c1ae4eb339505134aaeb4d5a29334b9c21fd2add897ad94bf43bf53e",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch28.pth",
+      "bytes": 32817341,
+      "sha256": "53337b344293b64cd8b44feace87eb2d5e31fd508f494128c114041f88405f33",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch29.pth",
+      "bytes": 32817341,
+      "sha256": "68a039469519790b31b505e03f4da08c7c166ca7a143d21cc079d31d254b9094",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch3.pth",
+      "bytes": 32817341,
+      "sha256": "91153b321cb295593490e38463c0e81806b21f7364d84a2b5473a0fba05082a2",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch30.pth",
+      "bytes": 32817341,
+      "sha256": "7c82b3182f16bc8313415db1ffd0361c40b11e516cc3eb8826e623bc85678ad8",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch31.pth",
+      "bytes": 32817341,
+      "sha256": "5195c74435b49414da17e2dd590b4aa685689221711e46c8a58a4ba8b498f221",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch32.pth",
+      "bytes": 32817341,
+      "sha256": "bc82d40878baeb36054c62c86bea085c793851017f656aadd73aa9abcbf4d663",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch33.pth",
+      "bytes": 32817341,
+      "sha256": "404e7f804ef678e8e3ca79b622691a003abe97e9342e30151ef83aa94af81dc0",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch34.pth",
+      "bytes": 32817341,
+      "sha256": "9f5e4ee6b0ebef756d263122d8619fcb08c6358cfaa2e7fff5b37f2cf69c2c87",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch35.pth",
+      "bytes": 32817341,
+      "sha256": "a3fa0851eca90aeba58f27affb2758980e4e7802775e24451084531b360869ea",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch4.pth",
+      "bytes": 32817341,
+      "sha256": "e133afb8c3ad79320f04caaf6c7faf70d5dc4cbf4816a5f144d60d75f63b8ec3",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch5.pth",
+      "bytes": 32817341,
+      "sha256": "7cb2e891e8b2b8f11a1e539701f56f4013fafb185a6ddf91170da23af3802704",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch6.pth",
+      "bytes": 32817341,
+      "sha256": "437b5d4c9854f4244bfc8dc396428e2cc44c992cf230703ae494276ff3726681",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch7.pth",
+      "bytes": 32817341,
+      "sha256": "24ae44c53a400a73a0292801dca3c76ecddffdf8dec66f09ff0ec3ca894d6d20",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch8.pth",
+      "bytes": 32817341,
+      "sha256": "40b365dda0fa6a792d00b93fa6ccc9fa171814cc43ee9d1d4c07d77d6567e7fa",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch9.pth",
+      "bytes": 32817341,
+      "sha256": "f60375cb522bd5e3949263cdc07f14eff160ff03fb4cf827c5a12858c0f8ad43",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch_bestval_at15.pth",
+      "bytes": 32817341,
+      "sha256": "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2061327496098541569-acsnkb6hcb-50912-20260617-162045/models/epoch_0.ckpt",
+      "bytes": 20001267,
+      "sha256": "e94b6fa1806b7bc0fd272bbe33cec96eb1df296f41b2451f0c338f99d809adfa",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2061327496098541569-acsnkb6hcb-50912-20260617-162045/models/epoch_1.ckpt",
+      "bytes": 20001267,
+      "sha256": "490a77e59c325e212bab118e3b4be71018f7e61cff6c0f97993e7fd68ef2dda6",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2061327496098541569-acsnkb6hcb-50912-20260617-162045/models/epoch_2.ckpt",
+      "bytes": 20001267,
+      "sha256": "d5cba026824df5a96ecedd72b391856a61b811f4650a8d8f8136fae742ce9b0c",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2061327496098541569-acsnkb6hcb-50912-20260617-162045/models/epoch_3.ckpt",
+      "bytes": 20001267,
+      "sha256": "f22f602416ebb299e257c5480c60529355abb5885478fe89434755e049919f9d",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_10.ckpt",
+      "bytes": 20002291,
+      "sha256": "1fcb8315bcca0376948b467ac82ebdbb986d67bfdaec243bba47e027c5ff87ed",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_11.ckpt",
+      "bytes": 20002291,
+      "sha256": "96d6b86891f0c8bdbe9f6b5b1c5642b553ef96c21abc22b08b9e956680561960",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_12.ckpt",
+      "bytes": 20002291,
+      "sha256": "58056ce624bc2cf1464e809966f75f2a004433094ee6767507fe5d2637749f32",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_13.ckpt",
+      "bytes": 20002291,
+      "sha256": "e1bb9f6c6773f30d205fcf26fd60437c448e41679a6cb5fde38a124805e357f4",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_14.ckpt",
+      "bytes": 20002291,
+      "sha256": "12b5d86d0810d304784a0536d234e347ff3c2fbbdb3bb2f32d6701d253bf975c",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_15.ckpt",
+      "bytes": 20002291,
+      "sha256": "db4485ba53a264ecf5b662d8e85e477e4423e1cc96c2bff39ef8b5f04c526bed",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_16.ckpt",
+      "bytes": 20002291,
+      "sha256": "ec8b0e960ad2e8d2c6a1e9a23951e90cf195199e705de47da4fee231ff3b3c3c",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_17.ckpt",
+      "bytes": 20002291,
+      "sha256": "3e3330870a8de44e86b09864357ae2e9b72675e4e6526798e71fc9f58f9b0cfb",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_18.ckpt",
+      "bytes": 20002291,
+      "sha256": "03466dac76f6927e38922a75eb58054ba0461dca1dc22e81364fb82e85b7e107",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_19.ckpt",
+      "bytes": 20002291,
+      "sha256": "1cb3b45a20d98e31ebd0e8f559a5d94995f293c85d405609513724fa95bdee71",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_20.ckpt",
+      "bytes": 20002291,
+      "sha256": "b47124e6a4176c7c5e0210b6438b4dfb075ae608c43cfce3e99c9bca9e1d624e",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_21.ckpt",
+      "bytes": 20002291,
+      "sha256": "6cd4c7924638bd0505cfbb204fc472675a3ecc2759d8f1bff78ed11335470da1",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_22.ckpt",
+      "bytes": 20002291,
+      "sha256": "023bbef2a2086bcd74a2492710c7cf4214653f62bf63da8b7c70a1a7710d7e52",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_23.ckpt",
+      "bytes": 20002291,
+      "sha256": "12c28d2069a046d16dc1df968ce295caccf9b203078dcaa85f3a38e85fc6b065",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_24.ckpt",
+      "bytes": 20002291,
+      "sha256": "6cecca138216ad5cbfa58110c736868768f828ae88d65ddb6dd52d5db4d1d49b",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_25.ckpt",
+      "bytes": 20002291,
+      "sha256": "6d9466a5dca723ed5461171cc02ae93385bafdc75759532b1847faea3a6a115c",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_26.ckpt",
+      "bytes": 20002419,
+      "sha256": "ea35ab5ae82c50fc15a7849ba32b6cce04ae12f94d6a591bbc679af4894ad3d6",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_27.ckpt",
+      "bytes": 20002419,
+      "sha256": "46d4af850024350169c53f8ac93043163d7a10e4c9665e30656003b2817cdcde",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_28.ckpt",
+      "bytes": 20002419,
+      "sha256": "4399dfe4fe83ad9acdef5f81fb14956baf0306dda698a99edbe1f8ed12cf8bce",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_29.ckpt",
+      "bytes": 20002419,
+      "sha256": "da0be8003e97a1dce8c1c9a5cf12fa3ea3aa720ff9735d604558bdc09f2bb1a0",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_30.ckpt",
+      "bytes": 20002419,
+      "sha256": "c5a4a234d90297818b8fab4aec3f5562615dacbd97168026d1d390fd8b39d05d",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_31.ckpt",
+      "bytes": 20002419,
+      "sha256": "6744b003b441cdf59b42bdbf0bbd474dd1ce8b69eedda71f307cd59a7f0be7df",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_32.ckpt",
+      "bytes": 20002419,
+      "sha256": "21730c6ce630ddc787d9dd13be2fc017bdcb4e8e8f9ceab869201b348f79f04d",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_33.ckpt",
+      "bytes": 20002419,
+      "sha256": "9e355d68dbf55fee6f14a32c5f06e406379bf0df57bc64baaa4e9f3bde300823",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_4.ckpt",
+      "bytes": 20002291,
+      "sha256": "d0d4fbe6cc4a5e982f1652b05a55c519f8fda3ca16aa2d98caeeec184f9884d2",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_5.ckpt",
+      "bytes": 20002291,
+      "sha256": "d9d62a8bd8baa50a9db32d73bab637a7c68b54aab9a62305ea72871c0957485f",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_6.ckpt",
+      "bytes": 20002291,
+      "sha256": "fd63542951fa416a13ab56ad0ec0c0f9105d7a75d430fe8a95486d01b4141dbe",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_7.ckpt",
+      "bytes": 20002291,
+      "sha256": "1f017da91fdb700767b9d0ac7e2e0b005468e2f3b50f881c153e763cc320f851",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_8.ckpt",
+      "bytes": 20002291,
+      "sha256": "c329830cb6819b653219f8b6dad17089b5502bd01ec82c1fb13518143a393ab5",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2067536151744561154-acsnkb6hcb-61215-20260618-172137/models/epoch_9.ckpt",
+      "bytes": 20002291,
+      "sha256": "a0437e4a3ea2fb04e4f08e27c18b965620e93656f4f9ae1ca5bb1b7c7e004b8d",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_34.ckpt",
+      "bytes": 20002291,
+      "sha256": "040408fd7e9f1046ee12493e883c440f419b499c299fb1151919254842c12374",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_35.ckpt",
+      "bytes": 20002291,
+      "sha256": "4ae883ba93b9f486e814ce5164843099d8ab4204682177b328bee768e62be2ce",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_36.ckpt",
+      "bytes": 20002291,
+      "sha256": "34a0f1140941c8aa9f9a0fa86f406cc46f89466bf4036f89c5fc181cefcaaa6c",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_37.ckpt",
+      "bytes": 20002291,
+      "sha256": "8e5ddc0f4f870bda71990380933c4dfb86fae9f1f84ab9b31e659c163963b16d",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_38.ckpt",
+      "bytes": 20002291,
+      "sha256": "e4f1ffcab4701063624e037431a4ce81a24804bd884d0613fa2a08901ecea9d1",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_39.ckpt",
+      "bytes": 20002291,
+      "sha256": "6e5ed0d0e93bc586e480c03dfc3d78cab5d3df0bf90b1817b04ee8ced8d1dab3",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_40.ckpt",
+      "bytes": 20002291,
+      "sha256": "04bfa6f2ca7ace3dec80cdb20ca32a8c85effd426773773506e5ff95e3634bf7",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_41.ckpt",
+      "bytes": 20002291,
+      "sha256": "491fd92be620a0b171cf1984f403214b8c0c0ca3363c83cce34edd940eaaa384",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_42.ckpt",
+      "bytes": 20002291,
+      "sha256": "a048622349b83b70cc283ddbdda5d08649e4f84898156080669981e975729b3f",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_43.ckpt",
+      "bytes": 20002291,
+      "sha256": "d40216164d7406903efedfd5487f00e7f833dd89fb1d93ebccb72391c7a0c7b6",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_44.ckpt",
+      "bytes": 20002291,
+      "sha256": "810e9971a2ac7d636a9d3858bb236881463d0f9bb85a87f737930e90380d13e2",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_45.ckpt",
+      "bytes": 20002291,
+      "sha256": "f12314218e0738e54be15abbf95dc5d91aac9bd0d3cd7d695321ed06015b4dfa",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_46.ckpt",
+      "bytes": 20002291,
+      "sha256": "b6d8a628863f01916d3ebeda738f3ff5d7c1f6b8d2177d045e32ccf86db94562",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_47.ckpt",
+      "bytes": 20002291,
+      "sha256": "f0a6a7e2f7864784fcd90a9dcaf8cff57a7adf518aefbb12a370ea4a1b371149",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_48.ckpt",
+      "bytes": 20002291,
+      "sha256": "fd115758ba2eff897a423333f85444351668ffa9f12c8b8b8901cc15d2b115ab",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt",
+      "bytes": 20002291,
+      "sha256": "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/net_epoch_bestval_at16.pth",
+      "bytes": 32817341,
+      "sha256": "f53047434e7336e09857f86ef9a92b55a194f60b0e284fe8f295bb89f87241ee",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067164966259212290-acsnkb6hcb-31403-20260617-164329/models/epoch_0.ckpt",
+      "bytes": 20001267,
+      "sha256": "77799bad7c62ef3a4c3e99aafe8f3e8e5357e22f22543efd0de46f0b4d8b649a",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067164966259212290-acsnkb6hcb-31403-20260617-164329/models/epoch_1.ckpt",
+      "bytes": 20001267,
+      "sha256": "0e6a0788ecfa07146dcfe1ad531fc5f0b4a24ac2ca66b7f1caef232be7251250",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067164966259212290-acsnkb6hcb-31403-20260617-164329/models/epoch_2.ckpt",
+      "bytes": 20001267,
+      "sha256": "7e5998be0943a50d4280dc1e3035e48ab8f99b75f8427d11164b51e4fed8dae1",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067164966259212290-acsnkb6hcb-31403-20260617-164329/models/epoch_3.ckpt",
+      "bytes": 20001267,
+      "sha256": "1f9e51a65411a1043397ed578312ea791ee03ca67da516df591fae34556d35d5",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067164966259212290-acsnkb6hcb-31403-20260617-164329/models/epoch_4.ckpt",
+      "bytes": 20001267,
+      "sha256": "2500850934e27def7942ed673b22b4d3cd8743cfd083dc53dc1a42e37647b3a3",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_10.ckpt",
+      "bytes": 20002291,
+      "sha256": "3fca1cf25a8e7b03abdf8c2155734a671a9cbdb9d99dc1718f3e3dffd264f63e",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_11.ckpt",
+      "bytes": 20002291,
+      "sha256": "483690acbfb99bcf6c7d1519a20b027a639e9f041abd6de6d40a9be073688c69",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_12.ckpt",
+      "bytes": 20002291,
+      "sha256": "4f3019fa0f2491700e466c595a9bc6a0ebc7977f0e366367da2b773729b5cf56",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_13.ckpt",
+      "bytes": 20002291,
+      "sha256": "ec0ff885f096c7034d9fbe4d2853c4e53e9dd9fcffae12fd4fc059521d867551",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_14.ckpt",
+      "bytes": 20002291,
+      "sha256": "c42201f28c9c675a5b5f9666d942d7ba1f02b8c63e1b7efb2a4c3ed485e227bd",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_15.ckpt",
+      "bytes": 20002291,
+      "sha256": "d6dada64eababc69cd08dd0f873ccedbde328a39e8f839e0d60e588f048641fa",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_16.ckpt",
+      "bytes": 20002291,
+      "sha256": "7b5e4a97f51d9a9e9abf73b5a29d209e0900eb3a7ced3a588a26bb258729930e",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_17.ckpt",
+      "bytes": 20002291,
+      "sha256": "60d50f7ad8cfc41b872536515b84c1aca56d833dd441580be6d305d17e9deedc",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_18.ckpt",
+      "bytes": 20002291,
+      "sha256": "b68abecf8ed23fd532fe091bab75e1dedf34bc2f73d4444f5f9b7e34d102bc6b",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_19.ckpt",
+      "bytes": 20002291,
+      "sha256": "e3f768f5ccfd79e2993cb95a2ab870e63944450d17af9b0a5f20227b5af6f66e",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_20.ckpt",
+      "bytes": 20002291,
+      "sha256": "d817c2482caedc73b6df2f17901a5fba1f4b135fad3f0e2bfe8b0a0402d0e358",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_21.ckpt",
+      "bytes": 20002291,
+      "sha256": "d70b4f45190158d519bbe09bf8c2324c4f590209c35e9f348c4bca4be5b97d77",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_22.ckpt",
+      "bytes": 20002291,
+      "sha256": "85086a3686652a0cf92eb4da3cd6fcb7fd1669f5f8c7a5535255a3d4eb47a76f",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_23.ckpt",
+      "bytes": 20002291,
+      "sha256": "555440214758dd6d9460a5e0752349f9ea707ce197e619af566883cb53e881c0",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_24.ckpt",
+      "bytes": 20002291,
+      "sha256": "2e892e6a11004990ca93067439bf5db248a925fea9e784106d15b313b0c01b97",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_25.ckpt",
+      "bytes": 20002291,
+      "sha256": "f48e6b079b9ecde46f60cfad3631b719bfc9dcaaba8590c20c6dcb6ab7e0a322",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_26.ckpt",
+      "bytes": 20002291,
+      "sha256": "fc0e3e9c848114004cfbea3fdeb4678fe18cc7e0783136db1433ec5fafbd8964",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_27.ckpt",
+      "bytes": 20002419,
+      "sha256": "3ee5e92294912b200e4bbf2cfb586aae616db3fc1cd692545648233085926f8e",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_28.ckpt",
+      "bytes": 20002419,
+      "sha256": "b081682d3b179eeee7dadcb7f663e441e334dc7eec731c025b654893c28d37e1",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_29.ckpt",
+      "bytes": 20002419,
+      "sha256": "cccf64effeb9ce93d807700208c71b62dc248d525f612ab4399528c62c94f7f6",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_30.ckpt",
+      "bytes": 20002419,
+      "sha256": "3d6937c484715a16a1c7062befa66692826c32fed78daab4a4bfaf1fb6ff868f",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_31.ckpt",
+      "bytes": 20002419,
+      "sha256": "7a768b43172d6f476f83aa1b6faef74ca0221dbb98b8c6c74a88a6f1448a5993",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_32.ckpt",
+      "bytes": 20002419,
+      "sha256": "146590998262161b713f249963ac24614641b9aa211fb0549f37b146c02f8c28",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_33.ckpt",
+      "bytes": 20002419,
+      "sha256": "373e84a98d30fec1aeec2698bca1e5be227a45ed0a88633c126a8348b7c6de1d",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_34.ckpt",
+      "bytes": 20002419,
+      "sha256": "674ef3323af4510b781b2962560570ab6956c41f0751e2458e4d53218463c948",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_35.ckpt",
+      "bytes": 20002419,
+      "sha256": "ba0417a07cf1ee6779054006258ab2ae3fc319a3a57a8c7ca101995cfec929fb",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_36.ckpt",
+      "bytes": 20002419,
+      "sha256": "09188870bf265605c175b0fdb4dad57232248b4e90b496ddd2c8ff30b1a927fd",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_37.ckpt",
+      "bytes": 20002419,
+      "sha256": "656d75bd18b15f66655fd96380279b2e8b300810bc48754412471c8493af11c4",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_38.ckpt",
+      "bytes": 20002419,
+      "sha256": "bbc3d506d1c6a97d5faa56fa791a8157354ed27bbbf355f600d1f3318e4bd225",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_39.ckpt",
+      "bytes": 20002419,
+      "sha256": "386a47b905b50561c2f17ca82f81391ade7f26bc1a4a22fc7f59d9401f8dccb5",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_40.ckpt",
+      "bytes": 20002419,
+      "sha256": "4d1c3f091b4f0dbc157e3529ac85a679624822ccb4943505b7602190c7846630",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_41.ckpt",
+      "bytes": 20002419,
+      "sha256": "e199081e205bf12923e58b99c267e5eef78d31124714ed4be444e7d5b3ddb5e3",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_5.ckpt",
+      "bytes": 20002291,
+      "sha256": "08a9b8d773b9697aa94862baeffe6fdb79dfeb4562894fe485fcd5174930684c",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_6.ckpt",
+      "bytes": 20002291,
+      "sha256": "43164b33595154273536101175dc7040b819862aaeb3b9f8ffa9c8eb83c72551",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_7.ckpt",
+      "bytes": 20002291,
+      "sha256": "af5a0123cd2d2c5554932193cc997fbbb05038dad75af6e9cf90d09326330373",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_8.ckpt",
+      "bytes": 20002291,
+      "sha256": "c0e34f85d924466e52a86da549748a0015eceb4435076d47b80f1d8521b12735",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2067605670986989569-acsnkb6hcb-76079-20260618-215725/models/epoch_9.ckpt",
+      "bytes": 20002291,
+      "sha256": "64c39a9ccdd47d93b62eb04f0903aa8f7a66d9194bfec00c83caa1f14b6d1aad",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260626-132513/models/epoch_42.ckpt",
+      "bytes": 20002291,
+      "sha256": "7827e6a2564a582861624de9250e86066bf60428e86df47710a721627dc8797c",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260626-132513/models/epoch_43.ckpt",
+      "bytes": 20002291,
+      "sha256": "5102ff4f9aca6e63eff6779ee3dda5da4c021afb39126398c56363cc5add2a0f",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260626-132513/models/epoch_44.ckpt",
+      "bytes": 20002291,
+      "sha256": "8c37ffa0ca2a19ca5e39743786b31fb9d9a7e8ac4c8101ce0afee67e22f1f6cd",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260626-132513/models/epoch_45.ckpt",
+      "bytes": 20002291,
+      "sha256": "2c12159d6c07711a75245075ef8551cf1cdea9314649a953fb1600626c70c3a7",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260626-132513/models/epoch_46.ckpt",
+      "bytes": 20002291,
+      "sha256": "4343aca4726c6aa45356ece9758ddbf60829944158f64e4281686a4450529cfa",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260626-132513/models/epoch_47.ckpt",
+      "bytes": 20002291,
+      "sha256": "8055221477dab5aae0f6f40c7b9b1e85232c59a6251ea07c96603d2b182a681b",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260626-132513/models/epoch_48.ckpt",
+      "bytes": 20002291,
+      "sha256": "22406ec417ec2c071d498836e270ef54e9135c54609540d4621eae417c75ddad",
+      "included": false
+    },
+    {
+      "path": "runtime/opencood/logs/v2xverse_guanfang/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260626-132513/models/epoch_49.ckpt",
+      "bytes": 20002291,
+      "sha256": "daaecb2718ed0be0a647919aff7931d4d511890a190f4c605de6328da43de1a2",
+      "included": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "physical_reviews": [
+    {
+      "source": "main_completion_review_20261023/trustrisk_main_completion_20261023_130834/phy_RTV_H01_B_coast_r0",
+      "original_report_sha256": "f5390e70fca8891b2e543d2e48eb7a0951876105f89754a9ea9310364dc53e08",
+      "corrected_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "control_replay_errors": [],
+      "target_surface_certificates": 0
+    },
+    {
+      "source": "main_completion_review_20261023/trustrisk_main_completion_20261023_130834/phy_RTV_H01_B_reference_r0",
+      "original_report_sha256": "482685d9dde2cf2ac77748f44d03be5ff300fff6e688c3c1c632662104daae60",
+      "corrected_outcome": "CLEAN_DELAYED_REFERENCE",
+      "control_replay_errors": [],
+      "target_surface_certificates": 66
+    },
+    {
+      "source": "main_completion_review_20261023/trustrisk_main_completion_20261023_130834/phy_RTV_H02_B_coast_r0",
+      "original_report_sha256": "6acb754148e179cf2faf2f4350a0be0bd80bb84d120fc3c14cb4f986cb54d610",
+      "corrected_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "control_replay_errors": [],
+      "target_surface_certificates": 0
+    },
+    {
+      "source": "main_completion_review_20261023/trustrisk_main_completion_20261023_130834/phy_RTV_H02_B_reference_r0",
+      "original_report_sha256": "175458a8a037b976cb56cb54ec70b95472bf687d1b03407788cc0554510883df",
+      "corrected_outcome": "CLEAN_DELAYED_REFERENCE",
+      "control_replay_errors": [],
+      "target_surface_certificates": 67
+    }
+  ],
+  "actual_new_online_traces_recomputed": 2,
+  "Q05_all_three_reused": true,
+  "same_reserved_geometry_verified": true,
+  "recovery90_summary_exact_copy": true,
+  "new_carla_runs": 0,
+  "new_model_runs": 0,
+  "old_reports_not_modified": true
+}

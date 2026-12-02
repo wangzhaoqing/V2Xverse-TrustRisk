@@ -1,0 +1,118 @@
+{
+  "method": "P26",
+  "planned": 3,
+  "measured": 3,
+  "results": [
+    {
+      "method": "P26",
+      "case": "IVI_Q09",
+      "condition": "C1",
+      "identity": {
+        "site_sha256": "c92c75fed5604656c3a0d0f4c38e48a4a76b309a16f80c4f0ba6375847da92d1",
+        "route_sha256": "9aef3ad0803951aae75a00cbb8f50877046fedfeac950c6a17b4d5ab5724d363",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ]
+      },
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "native_full_passage": true,
+      "safe_full_passage": true,
+      "safe_hold": false,
+      "collision_events": 0,
+      "collision_by_type": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "offroad_frames": 0,
+      "stop_s": 4.95,
+      "stop_count": 3,
+      "game_s": 35.50000052899122,
+      "wall_s": 284.9999101161957,
+      "failed_safety_checks": [],
+      "returncode": 0,
+      "source": "cells/IVI_Q09/C1/P26_attempt_2",
+      "data_sha256": {
+        "native_execution": "17c0978da6a17592077f3de24c4097513fef8bb0c34ab4b67f4d38f51fe1718f",
+        "trajectory": "69ccc2cc032dfabd3449338c1d26cbcc5b40da3dd19350b2b44870dc31f43daf"
+      }
+    },
+    {
+      "method": "P26",
+      "case": "IVI_Q09",
+      "condition": "C0",
+      "identity": {
+        "site_sha256": "c92c75fed5604656c3a0d0f4c38e48a4a76b309a16f80c4f0ba6375847da92d1",
+        "route_sha256": "9aef3ad0803951aae75a00cbb8f50877046fedfeac950c6a17b4d5ab5724d363",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ]
+      },
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "native_full_passage": true,
+      "safe_full_passage": true,
+      "safe_hold": false,
+      "collision_events": 0,
+      "collision_by_type": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "offroad_frames": 0,
+      "stop_s": 1.95,
+      "stop_count": 1,
+      "game_s": 33.95000050589442,
+      "wall_s": 150.39740633964539,
+      "failed_safety_checks": [],
+      "returncode": 0,
+      "source": "cells/IVI_Q09/C0/P26_attempt_1",
+      "data_sha256": {
+        "native_execution": "5345f05c29e68e59e0dce403e471e39ff8037c5ec072f4790a9b81eaef431003",
+        "trajectory": "151df98f7ac3f7c099d6ab0adc2cf188019758f0f4b6fec8305a7a0a0c13338d"
+      }
+    },
+    {
+      "method": "P26",
+      "case": "GHO_Q09",
+      "condition": "C1",
+      "identity": {
+        "site_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "route_sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ]
+      },
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "native_full_passage": true,
+      "safe_full_passage": true,
+      "safe_hold": false,
+      "collision_events": 0,
+      "collision_by_type": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "offroad_frames": 0,
+      "stop_s": 1.6,
+      "stop_count": 1,
+      "game_s": 30.65000045672059,
+      "wall_s": 218.04378628730774,
+      "failed_safety_checks": [],
+      "returncode": 0,
+      "source": "cells/GHO_Q09/C1/P26_attempt_1",
+      "data_sha256": {
+        "native_execution": "535ce5becd719fd73c89b74a789036826b4ddac8aec85c01506f95c8f1c69df3",
+        "trajectory": "c674dbf7fa3e721f543431de24570e864f856f8e417de379371ce741a51efd0d"
+      }
+    }
+  ]
+}

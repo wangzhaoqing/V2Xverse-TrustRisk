@@ -1,0 +1,16 @@
+{
+  "original_files": {
+    "prepare_methods.py": "d628ab4ca2af692f205a477469af33dd03b55045c90820249a45d0b47c03f533",
+    "run_method_cell.py": "cce70176cc87dee342f10f050d6e096097a6e9065d243f1fd3c553d13a9f83f4"
+  },
+  "allowed_original_file_changes": [
+    "prepare_methods.py"
+  ],
+  "added_files": [
+    "run_ablation_cell.py",
+    "ablation_exec.py",
+    "ABLATION_VARIANT.json"
+  ],
+  "controller_modules_changed": false,
+  "generated_agent_sha256_lf": "655cfde8a12fafc8cda30007c6b6e8f5f91319f187b118e53786299068def42e"
+}

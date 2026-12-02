@@ -1,0 +1,41 @@
+{
+  "actual_parent_pins": {
+    "pins": {
+      "state.json": "2798e34db1002c9ceaf270704f739f60c654670a11dc6e1d59aeaa811b963bc1",
+      "EVIDENCE.sha256.json": "2db36b0f5e74ec48965177855247ca52c0262f98fd5318c6c1575145ff2f5be8",
+      "formal_recovery/summary.json": "d3f8664e2f3c75691c1770718adc1d94a19c5977f7de92076825b9c082ff15da",
+      "FINAL_SOURCE_MODEL_RECEIPT.json": "6b2362b989fac54262b0c988ad6ba1e085ee8db8a30161df09b38f970e6d52b1",
+      "selected_reserved.json": "b80e7bbe1447739f72e4f777802835d401013e5b0e407e95e28f8507d78a7645",
+      "heldout_history.json": "1bdf9ba5de2280f866c371cd3d01fc7edf6634712695e78721b28f277655776e",
+      "RESERVED_SELECTION.json": "c5227cba7dd5aeb5ac20279106ed9209fb158658aa84935d01007545ebfbcfea",
+      "CANDIDATE_BANK.json": "49a2f0b3f91508d8bf23ea3441744d9780b93fa5bf6df10fe08811fa0f18abe0",
+      "heldout_physical/summary.json": "cf2c784a7e7f77d44207d03201611b221ebe8d4f4c6b1e172c834fd005e8b162",
+      "heldout_physical/GHO_LAYOUT_01_aligned.json": "095d8807b53046d042a4e91e36990623f93a2d85faee0c985f345032ccf6d0c2",
+      "published_routes/GHO_HOLDOUT_01.json": "a9e66844a884360648d9dd2e98e198d28d6e4565400f9b3f4e93803a3f5f9ecb"
+    },
+    "archive_sha256": "e3ffec7b1316444bdca632045e15ad8ce367d08f32776a2f10f62844311d61ff",
+    "recovery_reused": 90,
+    "accepted_slots": [
+      "CUT_Q11",
+      "CUT_Q12",
+      "CUT_Q13",
+      "ULT_Q11"
+    ],
+    "heldout_physical_reused": 8,
+    "Q05_repeats_reused": 3,
+    "new_recovery_runs": 0
+  },
+  "accepted_slots_preserved": [
+    "CUT_Q11",
+    "CUT_Q12",
+    "CUT_Q13",
+    "ULT_Q11"
+  ],
+  "risk_reports_imported": 114,
+  "recovery90_exact_summary_copy": true,
+  "reserved_physical_evidence_imported": true,
+  "original_cut_allocation_preserved": true,
+  "unqualified_matrix_still_blocked": true,
+  "new_carla_runs": 0,
+  "new_model_runs": 0
+}

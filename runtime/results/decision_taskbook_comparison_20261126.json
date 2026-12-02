@@ -1,0 +1,4270 @@
+{
+  "schema": "TRUSTRISK_TASKBOOK_DECISION_PAIRED_EVIDENCE_V1",
+  "date": "2026-11-26",
+  "dataset": "V2Xverse / CARLA Town05, frozen case files, C0=0 ms and C1=400 ms roadside delay",
+  "sources": [
+    {
+      "path": "项目资料/丰田AI中心课题【中文与英文】-2026-09.xlsx",
+      "sha256": "65125db0f5da5b044ba0a0b53bcf62e0a9e188fddf486458ae0bdea6096a2e4d"
+    },
+    {
+      "path": "results/progressive_l2_20261117/report_p22.json",
+      "sha256": "317149464bf21d31d905587ddd6f3ae9ddbd9496c41e821c9189089e46677bc9"
+    },
+    {
+      "path": "results/progressive_l2_20261117/p22_vs_p12.json",
+      "sha256": "46ed3bc000006e89b9c5f6fdd98dcfb2a9327f18b569b9d5e6a65489cdaf25f1"
+    },
+    {
+      "path": "results/progressive_l2_20261117/release/p22/validation.json",
+      "sha256": "2b53ad11227c22469c7d64c3db2b96e1cde4aa58f0d45456a56ec5b675f53f9f"
+    },
+    {
+      "path": "results/field_planning_20261113_r19/report_r19_all.json",
+      "sha256": "7187be5cd4e01a41d239a78a60f6039c1c376f5a48ef7862686d7c2a6b4baf4a"
+    },
+    {
+      "path": "results/field_planning_20261113_r19/report_r19_validation.json",
+      "sha256": "5fc110c1b1df1f5573100adee184ca916614382cb1524fe689622b0862ec2572"
+    },
+    {
+      "path": "results/trustrisk_main_completion_r4_20261028_021930/freeze/runtime/geometry.py",
+      "sha256": "dc45e6fd9b69666e5d9cb52cf440d162d4961a7bec6e513a61577ad5d6abbfc6"
+    }
+  ],
+  "methodology": {
+    "comparison": "Archived counterpart M2 uses TrustRisk without the cooperative occupancy risk field. Replay evidence matches case, RSU delay, public navigation route and loaded model hashes. End-to-end versions also differ in recovery, control and handoff. No component ablation, random independent repeats or fresh simulator runs.",
+    "r19_main": "All 32 of the 46 r19 conditions in the five original traffic families. Recovery conditions are outside this subset. The 46 published pairs use the old L2 risk-field planner as baseline.",
+    "p22": "All six intended passage conditions out of the seven predeclared targeted regression conditions have matched M2 baselines. R2A_F01/C1 is prescribed SAFE_HOLD, counted in 7-condition task results and excluded from the direct M2 passage comparison.",
+    "complete": "Native Completed with 100% route, zero native collision and zero sampled ego-target overlap. Candidate safe_complete is cross-checked against the published stricter task result.",
+    "native_paired_s": "Native simulation time summed only over conditions both versions completed safely. No failed or prescribed-hold time enters this quantity.",
+    "stationary_s": "20 Hz post-staging samples of actual ego speed < 0.15 m/s, 0.05 s per sample. Stop episodes use contiguous segments of at least 10 samples (0.50 s).",
+    "near_conflict": "At every active 20 Hz sample, use actual horizontal velocities and fixed observed headings to extrapolate both oriented boxes under constant velocity. Intersection time is the start of the common overlap interval from all four separating axes. Evaluate thresholds 1.0, 1.5 and 2.0 s, count distinct contiguous runs of at least 4 samples. The analysis covers the scripted interaction target only and does not certify collision probability or all potential conflicts.",
+    "gap_m": "Minimum observed horizontal distance between true anchored oriented vehicle and scripted target footprints during event-active samples. Cases without event activation in either method are excluded from aggregate conflict indicators.",
+    "post_clear_stop_s": "Ghost pedestrian event only, integrate post-staging stopped time after the last observed occupancy of the intersection of ego and target swept route footprint polygons. At least 0.50 s must be observed after exit. Include only pairs completing safely with both clearances available. This measures residual stopping after the interaction target clears, not all traffic obligations.",
+    "raw_native_road_query_alert_frames": "Native single-point road-query flags before the P22 independent footprint audit. They are distinct from audited physical offroad frames."
+  },
+  "p22_all_conditions": {
+    "passed_task": 7,
+    "safe_passage": 6,
+    "prescribed_safe_hold": 1,
+    "total_collision_events": 0,
+    "levels": {
+      "0": 599,
+      "1": 2,
+      "2": 391,
+      "3": 112
+    },
+    "verified_field_applied_controls": 391,
+    "observed_prior_tube_ticks": 1920,
+    "out_of_prior_tube_ticks": 0,
+    "configured_decision_period_ms": 200,
+    "per_condition_timing": [
+      {
+        "case": "CUT_Q01",
+        "condition": "C1",
+        "end_to_end_p95_ms": 8262.148903915659,
+        "offroad_frames_after_audit": 0,
+        "measurement": {
+          "path": "results/progressive_l2_20261117/trials/p22/CUT_Q01/C1/run/measurement.json",
+          "sha256": "037ec81c8fd5c2891bed33880bced5551d953f911deb73dd647256791124806f"
+        }
+      },
+      {
+        "case": "GHO_Q08",
+        "condition": "C1",
+        "end_to_end_p95_ms": 12332.237112917928,
+        "offroad_frames_after_audit": 0,
+        "measurement": {
+          "path": "results/progressive_l2_20261117/trials/p22/GHO_Q08/C1/run/measurement.json",
+          "sha256": "674c573ac32d990e4d1dbba5695eb8bdba7b19d5936fb057b1e603f9211274a2"
+        }
+      },
+      {
+        "case": "GHO_Q09",
+        "condition": "C0",
+        "end_to_end_p95_ms": 7990.639397437917,
+        "offroad_frames_after_audit": 0,
+        "measurement": {
+          "path": "results/progressive_l2_20261117/trials/p22/GHO_Q09/C0/run/measurement.json",
+          "sha256": "09d8617446d192c81b0a7434a22eeff4fdb1dc7c5fa45f409f4bf144ed538203"
+        }
+      },
+      {
+        "case": "GHO_Q09",
+        "condition": "C1",
+        "end_to_end_p95_ms": 6770.97724986961,
+        "offroad_frames_after_audit": 0,
+        "measurement": {
+          "path": "results/progressive_l2_20261117/trials/p22/GHO_Q09/C1/run/measurement.json",
+          "sha256": "72494e1f51cbb64ffe9035487f52467c6cfe32c87f72e21195c1e1b7726f581c"
+        }
+      },
+      {
+        "case": "R2A_F01",
+        "condition": "C1",
+        "end_to_end_p95_ms": 6168.549109646119,
+        "offroad_frames_after_audit": 0,
+        "measurement": {
+          "path": "results/progressive_l2_20261117/trials/p22/R2A_F01/C1/run/measurement.json",
+          "sha256": "5750105b606a3e5cfe542b9fd69bb37023558be1f03c015cd5fda502c48cde58"
+        }
+      },
+      {
+        "case": "R3A_F01",
+        "condition": "C0",
+        "end_to_end_p95_ms": 18800.937566423087,
+        "offroad_frames_after_audit": 0,
+        "measurement": {
+          "path": "results/progressive_l2_20261117/trials/p22/R3A_F01/C0/run/measurement.json",
+          "sha256": "1eccb13a68839636a1c19d1609f9c59e934445c6441684d620cba9d99497fff3"
+        }
+      },
+      {
+        "case": "RTV_Q08",
+        "condition": "C0",
+        "end_to_end_p95_ms": 64109.94268348448,
+        "offroad_frames_after_audit": 0,
+        "measurement": {
+          "path": "results/progressive_l2_20261117/trials/p22/RTV_Q08/C0/run/measurement.json",
+          "sha256": "b99cc69898e1a89e51a126a0a9a719f83ce23ea821da9901bce2a6ed7c8c5280"
+        }
+      }
+    ]
+  },
+  "summary": {
+    "r19_main": {
+      "n": 32,
+      "both": 31,
+      "active_pairs": 32,
+      "clear_pairs": [
+        "GHO_Q08/C0",
+        "GHO_Q08/C1",
+        "GHO_Q09/C0",
+        "GHO_Q09/C1",
+        "GHO_Q10/C0",
+        "GHO_Q10/C1",
+        "GHO_Q12/C0",
+        "GHO_Q12/C1"
+      ],
+      "baseline": {
+        "complete": 32,
+        "collisions": 0,
+        "native_paired_s": 1290.3500192277133,
+        "stop_paired_s": 321.44999999999993,
+        "stop_paired_bouts": 194,
+        "longest_paired_stop_s": 6.300000000000001,
+        "gap_min": 1.5993132859321915,
+        "gap_median": 7.911848656894174,
+        "overlap_frames": 0,
+        "conflict_cells": {
+          "1.0": 0,
+          "1.5": 0,
+          "2.0": 0
+        },
+        "conflict_episodes": {
+          "1.0": 0,
+          "1.5": 0,
+          "2.0": 0
+        },
+        "conflict_s": {
+          "1.0": 0.0,
+          "1.5": 0.0,
+          "2.0": 0.0
+        },
+        "exposure_s": 967.1,
+        "post_clear_stop_s": 237.20000353455544
+      },
+      "candidate": {
+        "complete": 31,
+        "collisions": 0,
+        "native_paired_s": 1129.800016835332,
+        "stop_paired_s": 172.45000000000002,
+        "stop_paired_bouts": 114,
+        "longest_paired_stop_s": 4.0,
+        "gap_min": 1.5993132859321915,
+        "gap_median": 7.473823244074358,
+        "overlap_frames": 0,
+        "conflict_cells": {
+          "1.0": 0,
+          "1.5": 0,
+          "2.0": 0
+        },
+        "conflict_episodes": {
+          "1.0": 0,
+          "1.5": 0,
+          "2.0": 0
+        },
+        "conflict_s": {
+          "1.0": 0.0,
+          "1.5": 0.0,
+          "2.0": 0.0
+        },
+        "exposure_s": 818.4000000000001,
+        "post_clear_stop_s": 89.85000133886933
+      }
+    },
+    "p22": {
+      "n": 6,
+      "both": 5,
+      "active_pairs": 6,
+      "clear_pairs": [
+        "GHO_Q08/C1",
+        "GHO_Q09/C0",
+        "GHO_Q09/C1"
+      ],
+      "baseline": {
+        "complete": 5,
+        "collisions": 0,
+        "native_paired_s": 249.20000371336937,
+        "stop_paired_s": 87.85000000000001,
+        "stop_paired_bouts": 53,
+        "longest_paired_stop_s": 3.7,
+        "gap_min": 3.4738386633347402,
+        "gap_median": 7.9157001053870495,
+        "overlap_frames": 0,
+        "conflict_cells": {
+          "1.0": 0,
+          "1.5": 0,
+          "2.0": 0
+        },
+        "conflict_episodes": {
+          "1.0": 0,
+          "1.5": 0,
+          "2.0": 0
+        },
+        "conflict_s": {
+          "1.0": 0.0,
+          "1.5": 0.0,
+          "2.0": 0.0
+        },
+        "exposure_s": 217.05,
+        "post_clear_stop_s": 72.8500010855496
+      },
+      "candidate": {
+        "complete": 6,
+        "collisions": 0,
+        "native_paired_s": 157.0000023394823,
+        "stop_paired_s": 14.900000000000002,
+        "stop_paired_bouts": 10,
+        "longest_paired_stop_s": 2.35,
+        "gap_min": 1.1543433893183443,
+        "gap_median": 3.479441218341109,
+        "overlap_frames": 0,
+        "conflict_cells": {
+          "1.0": 0,
+          "1.5": 1,
+          "2.0": 1
+        },
+        "conflict_episodes": {
+          "1.0": 0,
+          "1.5": 1,
+          "2.0": 1
+        },
+        "conflict_s": {
+          "1.0": 0.0,
+          "1.5": 0.2,
+          "2.0": 1.0
+        },
+        "exposure_s": 108.85000000000001,
+        "post_clear_stop_s": 1.5000000223517418
+      }
+    }
+  },
+  "pairs": {
+    "r19_main": [
+      {
+        "case": "CUT_Q01",
+        "condition": "C0",
+        "family": "CUT",
+        "baseline": {
+          "samples": 547,
+          "active_samples": 547,
+          "overlap_frames": 0,
+          "stationary_s": 1.55,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "c87b000cccfd64202681755702ab664782d66e04de4f7e0fafc2064589dcb189"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "38495af67160b67efa149a62e2dff316db0cdd403a04068120bd5d503c36e133"
+          },
+          "native_s": 29.40000043809414,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "ed9e8f7d3110add873af482c87783852e5c42b9d0eec892f3f879f21d5a87fdc"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C0/formal_endpoint.json",
+            "sha256": "dda50b200a9c70edd5db1d44959d8b0c63c286c297178e6509feae60b8b767e8"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 535,
+          "active_samples": 535,
+          "overlap_frames": 0,
+          "stationary_s": 1.55,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/CUT_Q01/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "20e2ad9393eff4dafb1fbe98a5eeb05a442103cbc51aedef44b043817ff1ba4e"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/CUT_Q01/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "9169c5339a47aa69eab133181b2edde984ba6fc3464f1e309b7f0881d6fe9bb6"
+          },
+          "native_s": 28.800000429153442,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/CUT_Q01/C0/r19/measurement.json",
+            "sha256": "626e74a515dee36041935ad9d8152dab736dabbe8b9fb8b06ac484957d74dd0d"
+          }
+        },
+        "matched": {
+          "site": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+          "navigation_route": "aacd4de3b7b4136a0423a8fa21ac7ee6807cf7d7a386fe18c527462e9b7092f2",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "CUT_Q01",
+        "condition": "C1",
+        "family": "CUT",
+        "baseline": {
+          "samples": 553,
+          "active_samples": 553,
+          "overlap_frames": 0,
+          "stationary_s": 1.35,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "f2e66f68b7dfac25b00930249b02f1230abed467d5b0240f011431eacf3e7520"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "22b30bcb8d8903670bcdca092bc770e7b8f3091065dfeeb69e1be23a1d649176"
+          },
+          "native_s": 29.700000442564487,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "d9ffdc1ba8a7da18fee8515818be1204d0173620d2c85e9190da954c93283b28"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C1/formal_endpoint.json",
+            "sha256": "11ab3015f4f21578e63f630b9455fab33674915565e2ae59aac886578daf3b93"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 530,
+          "active_samples": 530,
+          "overlap_frames": 0,
+          "stationary_s": 1.35,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/CUT_Q01/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "ba4fb7d195b0aa4ee755c36a3d57b216ecfb9e458bea07f8efb7c91d15da0307"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/CUT_Q01/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "16d393b41fe39b250b148b7d12818ca673470a8c44c8249577fb2ff3d599d409"
+          },
+          "native_s": 28.550000425428152,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/CUT_Q01/C1/r19/measurement.json",
+            "sha256": "634d832d59161b8d8865b40471a85eec597ae974dc6c315f471f140e54ac843d"
+          }
+        },
+        "matched": {
+          "site": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+          "navigation_route": "aacd4de3b7b4136a0423a8fa21ac7ee6807cf7d7a386fe18c527462e9b7092f2",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "CUT_Q05",
+        "condition": "C0",
+        "family": "CUT",
+        "baseline": {
+          "samples": 489,
+          "active_samples": 489,
+          "overlap_frames": 0,
+          "stationary_s": 1.35,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q05_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "ffb467c21bc6798f489a7887d269cbff238bc18cf725013053ceb727b3ec23ef"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q05_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "df8afe89818c6e3162907f7a074f8a79930dae9a4c2e106196f031bf46129c54"
+          },
+          "native_s": 26.50000039488077,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q05_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "00ecfab26e5ef5ed6793119d7428b47a8135a7628e9357769df352c2e859ef64"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q05_M2_C0/formal_endpoint.json",
+            "sha256": "bb33bb2f57d496932f2f9193f0405caaa8b1c12143bc53e3f6991c7d37fc2978"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q05_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q05_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 490,
+          "active_samples": 490,
+          "overlap_frames": 0,
+          "stationary_s": 1.35,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/CUT_Q05/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "ff79c4efd350fd1f3a0e772eaeabdd362169ee2b3f258c06527dc9cc21fb875c"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/CUT_Q05/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "86ef6e509bfd5f375a97c200b0f380c58c8f9f11543cad9324cff5b8a1c31046"
+          },
+          "native_s": 26.55000039562583,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/CUT_Q05/C0/r19/measurement.json",
+            "sha256": "420fe41aa11249541d8254d8761e6ff1701651c770c1597cd7fff90c960aaa8c"
+          }
+        },
+        "matched": {
+          "site": "73b48054c56945178f6fa0c175927c61eb24d281cb0febcd14b862c366205da6",
+          "navigation_route": "6b17118b4427fa15d067e409ea6306a71aad7d3ff1dfeae92c2e58d1ab5dcd5e",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "CUT_Q05",
+        "condition": "C1",
+        "family": "CUT",
+        "baseline": {
+          "samples": 505,
+          "active_samples": 505,
+          "overlap_frames": 0,
+          "stationary_s": 1.6,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q05_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "237c941a78a741e1ba20073048923b087cea189c5130a7c0ae4d1ed8c6ce19a0"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q05_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "d3077000fae936e3600157724bc379c2ecdbfc1394f0a32781b7ee8639c44429"
+          },
+          "native_s": 27.3000004068017,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q05_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "8a6d76d49fff77791a318f74559980457ecb4224577697f7f11c527e5d4a911f"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q05_M2_C1/formal_endpoint.json",
+            "sha256": "3e5c6f004ba86553cf12953e8be1ed39303c5dc621b987bfccaa4bdf23ca55e4"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q05_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q05_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 525,
+          "active_samples": 525,
+          "overlap_frames": 0,
+          "stationary_s": 1.6,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/CUT_Q05/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "571c92bd8e69bc633ff6ebede0662361f9ba21bea8fda2293b05f72dce700a2a"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/CUT_Q05/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "a923b51f2824b68083a7fee6dde6bb974856ca414a4d7a9bd832b1a71cff2839"
+          },
+          "native_s": 28.300000421702862,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/CUT_Q05/C1/r19/measurement.json",
+            "sha256": "e589fe4b76b38b722897ecaa4981ed2d67ffc9fe4a3d0843dd93414859f84f80"
+          }
+        },
+        "matched": {
+          "site": "73b48054c56945178f6fa0c175927c61eb24d281cb0febcd14b862c366205da6",
+          "navigation_route": "6b17118b4427fa15d067e409ea6306a71aad7d3ff1dfeae92c2e58d1ab5dcd5e",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "CUT_Q06",
+        "condition": "C0",
+        "family": "CUT",
+        "baseline": {
+          "samples": 482,
+          "active_samples": 482,
+          "overlap_frames": 0,
+          "stationary_s": 1.35,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q06_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "529b6650af39f75176752ebefd19049f6b10c4fea17b7bb88b8a0f24a2e2203a"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q06_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "787dcbab63bda8bbc362a31470c65131818aa93a4239e077bce20724e3e1a531"
+          },
+          "native_s": 26.150000389665365,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q06_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "8c8ca5037cb5d9bf69d7e9bef8172b9cbbee0e23f7e95325f2c56c81f9a04003"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q06_M2_C0/formal_endpoint.json",
+            "sha256": "361bb1bcbe0b2d02edbda891070c215a167deceed91db4d27ea425542fd24daa"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q06_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q06_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 468,
+          "active_samples": 468,
+          "overlap_frames": 0,
+          "stationary_s": 1.35,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/CUT_Q06/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "9cce85a4431c72d13f3577a429e3dd5bad1bebbcfae67491d01b2cfbd737e111"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/CUT_Q06/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "79186b523fdc5b2b4a59828ecd0f0bca96f855dec3438ea5af50a32263f66a8b"
+          },
+          "native_s": 25.450000379234552,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/CUT_Q06/C0/r19/measurement.json",
+            "sha256": "03dd9dd5b6f19ed6258f6befef864ac6c533203b068d45135ec8e2cf39daa5b6"
+          }
+        },
+        "matched": {
+          "site": "ce407b7e5ef416fb4caefa559e44b5a06289112067cf3f994992ef3ed2fe63ed",
+          "navigation_route": "db2fe5123514cc21681db50622e8fb525707b7ab778803a5a357b90482a7fc79",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "CUT_Q06",
+        "condition": "C1",
+        "family": "CUT",
+        "baseline": {
+          "samples": 488,
+          "active_samples": 488,
+          "overlap_frames": 0,
+          "stationary_s": 1.35,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q06_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "95dba91fa96ec156b421bbe512b7de29740ccd2de4a3ac8a58b84ee803acb735"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q06_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "488044b72e750892145899801a2865890b0ab32ea13ed901f94ccbf9a4a7982b"
+          },
+          "native_s": 26.450000394135714,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q06_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "de5945dc9b3e2874c464b082b941821cecd6d4f0e23191975ffe30e0cd69ead4"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q06_M2_C1/formal_endpoint.json",
+            "sha256": "917b703f4552b6a82c25a4e068c1fdae00120c48b6fb0f75b6acfb694ac1f7c2"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q06_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q06_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 514,
+          "active_samples": 514,
+          "overlap_frames": 0,
+          "stationary_s": 1.5,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/CUT_Q06/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "15a53875b5afe6050fea3eea7bdbe8c9f887d866fd07a764d168e599f8601ee0"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/CUT_Q06/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "36d750d9526db50ea99608fca9c57720a21d58c9706636271cac9c0191171aa8"
+          },
+          "native_s": 27.750000413507223,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/CUT_Q06/C1/r19/measurement.json",
+            "sha256": "3547e68197c1fbf32301c82088d3b1424d2e21aaf1a5f9ec1198a9b1c3a5a6ac"
+          }
+        },
+        "matched": {
+          "site": "ce407b7e5ef416fb4caefa559e44b5a06289112067cf3f994992ef3ed2fe63ed",
+          "navigation_route": "db2fe5123514cc21681db50622e8fb525707b7ab778803a5a357b90482a7fc79",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "GHO_Q08",
+        "condition": "C0",
+        "family": "GHO",
+        "baseline": {
+          "samples": 1323,
+          "active_samples": 987,
+          "overlap_frames": 0,
+          "stationary_s": 32.7,
+          "stop_bouts": 19,
+          "max_stop_s": 3.7,
+          "gap_m": 7.912878107187464,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 25.719301849603653,
+          "post_clear_stop_s": 30.050000447779894,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "fdfe04c621c9da86ff009c4c3b010d53b4931f755f771f42c241e2200d5e3d56"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "a45268ab4b3337110598d08c0d26888fe53d779f07269a9aab9da0062236683f"
+          },
+          "native_s": 68.2000010162592,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "78d5ea27a0a9a766868ca329ca4d7093a6a2142817a2ef4d48ed9230d272a9c1"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C0/formal_endpoint.json",
+            "sha256": "0953c8837571c2d6b65366c104670ab2c565342be0f8d5c154eec8de4d745bed"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 860,
+          "active_samples": 514,
+          "overlap_frames": 0,
+          "stationary_s": 9.65,
+          "stop_bouts": 7,
+          "max_stop_s": 1.75,
+          "gap_m": 7.6046253333016045,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 25.07394074089825,
+          "post_clear_stop_s": 6.95000010356307,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/GHO_Q08/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "69a389d9c3fa9e2958d59ee009a4d5c0f06dc1f42e5e13af93ea18eee4e4c20d"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/GHO_Q08/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "50f485bc5c9b21adf3e83b7d910fdfa3787ec362abdb7e9a0b0208aff9fe9456"
+          },
+          "native_s": 45.05000067129731,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/GHO_Q08/C0/r19/measurement.json",
+            "sha256": "ea795b0aa7af86e345890958a1460c1be33110a642910f485d7a55e16cf6f93b"
+          }
+        },
+        "matched": {
+          "site": "796034709f5358b05d78e4ff40b231125382290d0568b03c49988edac20c020a",
+          "navigation_route": "d90b3a166c5011bb7cb2016955e0127d7d699ca4eb1ff8802bc0c6d89e8bfa30",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "GHO_Q08",
+        "condition": "C1",
+        "family": "GHO",
+        "baseline": {
+          "samples": 1230,
+          "active_samples": 885,
+          "overlap_frames": 0,
+          "stationary_s": 27.85,
+          "stop_bouts": 14,
+          "max_stop_s": 3.7,
+          "gap_m": 7.910819206600884,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 26.209866549819708,
+          "post_clear_stop_s": 25.55000038072467,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "621d7a5400559beb2116e479c070e9b669fdb509fd0c3c853bcc5e795fefa9ce"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "30fcb4cd3d7f785fe3b7ada80864a9252c921ad497334b4bd6c0be7640497a1e"
+          },
+          "native_s": 63.550000946968794,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "f2ed3a17976ede39318d814bc6a723cbd7fcb189503bb81b0f0274da197deb41"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C1/formal_endpoint.json",
+            "sha256": "9b48961cb2f05633d9f4fd9cfb7bd61f4428a59aa0bde0f21c3d2066223d3a6e"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 815,
+          "active_samples": 470,
+          "overlap_frames": 0,
+          "stationary_s": 9.4,
+          "stop_bouts": 5,
+          "max_stop_s": 2.5,
+          "gap_m": 7.495567428115522,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 24.976518407464027,
+          "post_clear_stop_s": 6.600000098347664,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/GHO_Q08/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "a47592bbab3c1565f5b4b226c68203689163b8f12c1c6c522fba8420471f5bea"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/GHO_Q08/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "724fc0c5859213b015cfcf3c73a9b252b328a56771531ed95247566775898553"
+          },
+          "native_s": 42.8000006377697,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/GHO_Q08/C1/r19/measurement.json",
+            "sha256": "dabc2db05b13b485b4d2b822758b6e9bcef456591b49798e2057d8e54b1006f8"
+          }
+        },
+        "matched": {
+          "site": "796034709f5358b05d78e4ff40b231125382290d0568b03c49988edac20c020a",
+          "navigation_route": "d90b3a166c5011bb7cb2016955e0127d7d699ca4eb1ff8802bc0c6d89e8bfa30",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "GHO_Q09",
+        "condition": "C0",
+        "family": "GHO",
+        "baseline": {
+          "samples": 1188,
+          "active_samples": 892,
+          "overlap_frames": 0,
+          "stationary_s": 25.75,
+          "stop_bouts": 19,
+          "max_stop_s": 3.1,
+          "gap_m": 7.921550083237211,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 22.964364416897297,
+          "post_clear_stop_s": 23.75000035390258,
+          "scene": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "24cddd1aa5b9dbd3c7b107b2819a345ff2315033450e7eb8a8716b520b78b3b4"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "16ec3fcdbf5b0778d483f3d2108e2cc81ce46df0d2e95e9a2702f25ee68e431a"
+          },
+          "native_s": 61.450000915676355,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "968c00139575aeb833eb5fc07193dc50aaa29e2cd1f789f134adbe6db1c2b15b"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C0/formal_endpoint.json",
+            "sha256": "73fafa6b2497c1ea8ec6429b18e9df9d2ae611fc37bb7166b8f1e18a370326e1"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 958,
+          "active_samples": 660,
+          "overlap_frames": 0,
+          "stationary_s": 13.5,
+          "stop_bouts": 12,
+          "max_stop_s": 1.35,
+          "gap_m": 7.552908868424832,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 22.569864366203547,
+          "post_clear_stop_s": 12.150000181049109,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/GHO_Q09/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "88acf1982606d4012198a62dafc45f0bd2585210f918d6e720e7e8d374eae80c"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/GHO_Q09/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "5de33d67380eaab8e7bb441a634cfc69c3f54c6d4801b3fe888b0c31bf1664a5"
+          },
+          "native_s": 49.950000744313,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/GHO_Q09/C0/r19/measurement.json",
+            "sha256": "478600ce5e8377c29b456466d8afa54b01c8859f65980b037f8ad91a8feb5d91"
+          }
+        },
+        "matched": {
+          "site": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+          "navigation_route": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "GHO_Q09",
+        "condition": "C1",
+        "family": "GHO",
+        "baseline": {
+          "samples": 1189,
+          "active_samples": 891,
+          "overlap_frames": 0,
+          "stationary_s": 25.400000000000002,
+          "stop_bouts": 15,
+          "max_stop_s": 3.2,
+          "gap_m": 7.920581004173215,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 23.071387980133295,
+          "post_clear_stop_s": 23.550000350922346,
+          "scene": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "c035c59e17124554769e1bd65f5d848a10ff069efd4a79832e6307a1a6caccd0"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "4aff1a05051be175479e83ede78568ab3f418da3e470970f3ecf64dc33867c53"
+          },
+          "native_s": 61.50000091642141,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "734f474677b3cfd45f929dbdf1b21349869bcbdf6d73c096ed7320441a01836b"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C1/formal_endpoint.json",
+            "sha256": "b3238e70b5af9450cfc5e52b84d39643dc7a7fa14aba8995b4b1dddf21f2366b"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 834,
+          "active_samples": 536,
+          "overlap_frames": 0,
+          "stationary_s": 10.65,
+          "stop_bouts": 5,
+          "max_stop_s": 3.8000000000000003,
+          "gap_m": 7.77432926268704,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 23.05552413314581,
+          "post_clear_stop_s": 9.00000013411045,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/GHO_Q09/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "0747b38549d1c6e4074d13a28b18490939b155cbc65d8aa110de34725891bb50"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/GHO_Q09/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "62916282f5321ed563c5b2dea8fd0c604265db545b9c10a43211c64be11be05b"
+          },
+          "native_s": 43.7500006519258,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/GHO_Q09/C1/r19/measurement.json",
+            "sha256": "699b44d119954f52eb68de0d834bc96067331372117bf0cbe7b9fee963c37494"
+          }
+        },
+        "matched": {
+          "site": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+          "navigation_route": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "GHO_Q10",
+        "condition": "C0",
+        "family": "GHO",
+        "baseline": {
+          "samples": 1368,
+          "active_samples": 1108,
+          "overlap_frames": 0,
+          "stationary_s": 33.7,
+          "stop_bouts": 21,
+          "max_stop_s": 4.5,
+          "gap_m": 7.918076486189453,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 21.125236093997955,
+          "post_clear_stop_s": 32.350000482052565,
+          "scene": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q10_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "16c5a3e6dba2f47b749b90274e0f6646d17fe3658e9f16a544a7fe7fc8fa99b7"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q10_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "71489df532093287df9fc2fad8d7d9a4d0e3b8e1f9cc6c21276641f49dd8c590"
+          },
+          "native_s": 70.4500010497868,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q10_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "f0922a4519fd10053deae2e1b4c3ac0a90ed078ae8da7589ee3b4ab0079c8b8b"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q10_M2_C0/formal_endpoint.json",
+            "sha256": "54b23d9b74f451e3db01f5c061730c6cf3400a9bccf21c5d704037acaf9255e7"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q10_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q10_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 755,
+          "active_samples": 494,
+          "overlap_frames": 0,
+          "stationary_s": 6.4,
+          "stop_bouts": 6,
+          "max_stop_s": 1.35,
+          "gap_m": 7.7335691939537075,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 21.300441183149815,
+          "post_clear_stop_s": 5.050000075250864,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/GHO_Q10/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "61fcb0477576ab3392b8a209af3654c63614e949e3b83b1d8cc6bfa696ecac95"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/GHO_Q10/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "4c6ecf1986e3039cba905a320a9f77cc87369c18777111e059a09924c4f61437"
+          },
+          "native_s": 39.800000593066216,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/GHO_Q10/C0/r19/measurement.json",
+            "sha256": "6c9f87e01e708d65afe605b67ef97892c72c550ad0fa0a78fd6dc817df326e8f"
+          }
+        },
+        "matched": {
+          "site": "5f805139e0041ac634db5297cbf31cdcb93d62228440343ca0792ac18e5cee63",
+          "navigation_route": "e5767c2224f53ac11478ae8b31668fbffc12cf6231f5f1677fab84bf7c4962f3",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "GHO_Q10",
+        "condition": "C1",
+        "family": "GHO",
+        "baseline": {
+          "samples": 1369,
+          "active_samples": 1109,
+          "overlap_frames": 0,
+          "stationary_s": 34.300000000000004,
+          "stop_bouts": 20,
+          "max_stop_s": 6.300000000000001,
+          "gap_m": 7.921938834956904,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 21.11632677540183,
+          "post_clear_stop_s": 32.95000049099326,
+          "scene": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q10_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "c3d5ebecb1c4ab08362946e2ceb27e0c02dc8500f9d3a360e8b7c425dcf3aa37"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q10_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "115dadc1d5225fd9a6664e0da11fc138b3459de2f06df590f67971ee8b51325a"
+          },
+          "native_s": 70.50000105053186,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q10_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "5c6b5f8e4804f63a1c560f1d2e20262a7b2b1216eea96df38400f5984a402e35"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q10_M2_C1/formal_endpoint.json",
+            "sha256": "9ab77bc4f879f3ecd44fba9d84c9e0683016cc95acd3f6c1634a870722a4862c"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q10_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q10_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 1029,
+          "active_samples": 769,
+          "overlap_frames": 0,
+          "stationary_s": 16.55,
+          "stop_bouts": 14,
+          "max_stop_s": 2.2,
+          "gap_m": 7.704695974808033,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 20.847213558852673,
+          "post_clear_stop_s": 15.20000022649765,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/GHO_Q10/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "dd49eb2b49b84092822250c487a5c8591b4ebf54cfaa42a32e89337f721f9a18"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/GHO_Q10/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "dd9991cb1f3b14cf83fd0812b1abfee54cb2571c284d70fdec9ed6c96c121cb3"
+          },
+          "native_s": 53.500000797212124,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/GHO_Q10/C1/r19/measurement.json",
+            "sha256": "66a5e8cb67efa5b777d14d703534d00f39e24a6c6eba390219177734afeac174"
+          }
+        },
+        "matched": {
+          "site": "5f805139e0041ac634db5297cbf31cdcb93d62228440343ca0792ac18e5cee63",
+          "navigation_route": "e5767c2224f53ac11478ae8b31668fbffc12cf6231f5f1677fab84bf7c4962f3",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "GHO_Q12",
+        "condition": "C0",
+        "family": "GHO",
+        "baseline": {
+          "samples": 1442,
+          "active_samples": 1207,
+          "overlap_frames": 0,
+          "stationary_s": 38.45,
+          "stop_bouts": 24,
+          "max_stop_s": 3.75,
+          "gap_m": 7.918708901204925,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 19.865908596664667,
+          "post_clear_stop_s": 37.10000055283308,
+          "scene": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "6e219a74ce9d08f870868014182a5dd187bca142c1a1ace3dc5e91b284fe4e5e"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "83aeba116e56fb17c7d43577dbaef217fa375070f224d3bec2f2156485ca0c2a"
+          },
+          "native_s": 74.1500011049211,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "9cdfb7862a9c33c797cbb819db992e08bb24f6f479e490bd393cb631ce7921bb"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M2_C0/formal_endpoint.json",
+            "sha256": "8829327859867f6d3e4c7eb02c46982e0ce4c5694da254e847d1a71449440815"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 1184,
+          "active_samples": 949,
+          "overlap_frames": 0,
+          "stationary_s": 25.6,
+          "stop_bouts": 17,
+          "max_stop_s": 3.7,
+          "gap_m": 7.452079060033194,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 19.459019549190998,
+          "post_clear_stop_s": 24.25000036135316,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/GHO_Q12/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "c4d6d639928b08e848736b5c980ce0aaf40b00b4bd0fd49e2ef7dd00ff364acb"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/GHO_Q12/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "59a04cfc6c2ce82efc4354d11f9ac74f51313f0b7ab566504fe91ef5c495dd44"
+          },
+          "native_s": 61.25000091269612,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/GHO_Q12/C0/r19/measurement.json",
+            "sha256": "7c69ee22a387223579c9ad8bc14c6c76c2e1ad4ece338983b5e329fa2b1e2b09"
+          }
+        },
+        "matched": {
+          "site": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+          "navigation_route": "fc145ddea1b95f1b80228c9ac50f259e14301a7babe446429476a407510433f1",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "GHO_Q12",
+        "condition": "C1",
+        "family": "GHO",
+        "baseline": {
+          "samples": 1386,
+          "active_samples": 1151,
+          "overlap_frames": 0,
+          "stationary_s": 33.25,
+          "stop_bouts": 22,
+          "max_stop_s": 4.7,
+          "gap_m": 7.921571300698522,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 19.915555998682976,
+          "post_clear_stop_s": 31.900000475347042,
+          "scene": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "f5ac7b3cc119f9bbd5f011ec504a507f06f6b56e1601307746a9ee680f08ce70"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "54c4582856f6f8f9efd4fc60040616c869142c3b9366abf8296c823869e827e2"
+          },
+          "native_s": 71.35000106319785,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "c0ebd2655b1e8b73b8c9216477a8e06db92822ef39bb131c559253cc49e06ed9"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M2_C1/formal_endpoint.json",
+            "sha256": "0220e64d4b37a1bc6155576a1e2a23a3adba1b26e23dbaf33b8cbc63676f8c02"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q12_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 944,
+          "active_samples": 709,
+          "overlap_frames": 0,
+          "stationary_s": 12.0,
+          "stop_bouts": 11,
+          "max_stop_s": 1.35,
+          "gap_m": 7.886801999185277,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 19.49205176346004,
+          "post_clear_stop_s": 10.650000158697367,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/GHO_Q12/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "70a4359875fe7e4075fe74a7ebbf99469c42b64621b0851752703cf184de84d3"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/GHO_Q12/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "5808b70dac602d5912c70d3a97acfd55288928c7627a9460f1e6f19efa07084e"
+          },
+          "native_s": 49.25000073388219,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/GHO_Q12/C1/r19/measurement.json",
+            "sha256": "46e4d32d71692c50967f6a233b4c62b0286173e2c3fd2cab6cb672ba0f5bdd45"
+          }
+        },
+        "matched": {
+          "site": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+          "navigation_route": "fc145ddea1b95f1b80228c9ac50f259e14301a7babe446429476a407510433f1",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "IVI_Q01",
+        "condition": "C0",
+        "family": "IVI",
+        "baseline": {
+          "samples": 429,
+          "active_samples": 429,
+          "overlap_frames": 0,
+          "stationary_s": 1.6500000000000001,
+          "stop_bouts": 1,
+          "max_stop_s": 1.3,
+          "gap_m": 12.48485666987256,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q01_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "93ed3685e1a74128490ae8a000ed753ae40369ffb6a6687d2ae3f4c05142f602"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q01_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "a3a5454924193c2537e9d0ad15cac148cd8fc2b51b26e21e667ebcd6a85c99a1"
+          },
+          "native_s": 30.350000452250242,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q01_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "643a7c16e79ab44e0574b042ee4f5c37a69c82c2a3048622d90e6a58284d1c2b"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q01_M2_C0/formal_endpoint.json",
+            "sha256": "5e0da31669177144951f593fd12df523733a834f0a953e8405442777fa871155"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q01_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q01_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 429,
+          "active_samples": 429,
+          "overlap_frames": 0,
+          "stationary_s": 1.6500000000000001,
+          "stop_bouts": 1,
+          "max_stop_s": 1.3,
+          "gap_m": 12.484853660291318,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/IVI_Q01/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "d3cd9f4b32b2364783fbd2ed5530850110bc53ffec1575976f338411738aa43f"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/IVI_Q01/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "1067f11c03be76c0f002b944bf7fda6600774e3f8ef6bc2710268e78a076b30c"
+          },
+          "native_s": 30.350000452250242,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/IVI_Q01/C0/r19/measurement.json",
+            "sha256": "c7ea0305962c95c5dfc32d4155b255187526d30c7178c1202d631272635f36de"
+          }
+        },
+        "matched": {
+          "site": "8e35af9b1f1d28d5a8e19cd0f9dc6fd3a83c0c4b1fceeaf254756682aa918c58",
+          "navigation_route": "fb5ecb038a89785115340588ce320be76d8503aedfe941d7066fd3d1a4ef6066",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "IVI_Q01",
+        "condition": "C1",
+        "family": "IVI",
+        "baseline": {
+          "samples": 482,
+          "active_samples": 482,
+          "overlap_frames": 0,
+          "stationary_s": 1.3,
+          "stop_bouts": 1,
+          "max_stop_s": 1.3,
+          "gap_m": 12.832912501495143,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q01_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "7ee47cf286da851120938fff5815d31f60a97e24d9cadc8b97c4d10968f62b80"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q01_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "d6ade54bbd13cf927acfda6395bad50c71ac6a61a37e35890c249ab28ce92348"
+          },
+          "native_s": 33.00000049173832,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q01_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "96eb347e0bbc72a9fe7893d776104cdf49de5b5cdf1cf300c8c3a0deeaf8323c"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q01_M2_C1/formal_endpoint.json",
+            "sha256": "361bb1bcbe0b2d02edbda891070c215a167deceed91db4d27ea425542fd24daa"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q01_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q01_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 460,
+          "active_samples": 460,
+          "overlap_frames": 0,
+          "stationary_s": 1.3,
+          "stop_bouts": 1,
+          "max_stop_s": 1.3,
+          "gap_m": 12.847745989713491,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/IVI_Q01/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "b0402fb30141768ae4581e278949db11b6d9e9d1d0072b58765e841a44b3905e"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/IVI_Q01/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "71b6248fda93f2a1548975f7342940d3713ffcc8024fa81133c26fe1ca56b617"
+          },
+          "native_s": 31.900000475347042,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/IVI_Q01/C1/r19/measurement.json",
+            "sha256": "cf7064b8f788d003dccf608ee03e530b51b32bc5f2842b2380107a3f5485f69a"
+          }
+        },
+        "matched": {
+          "site": "8e35af9b1f1d28d5a8e19cd0f9dc6fd3a83c0c4b1fceeaf254756682aa918c58",
+          "navigation_route": "fb5ecb038a89785115340588ce320be76d8503aedfe941d7066fd3d1a4ef6066",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "IVI_Q08",
+        "condition": "C0",
+        "family": "IVI",
+        "baseline": {
+          "samples": 492,
+          "active_samples": 492,
+          "overlap_frames": 0,
+          "stationary_s": 1.8,
+          "stop_bouts": 1,
+          "max_stop_s": 1.3,
+          "gap_m": 5.852604112366423,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q08_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "5ee7763240799fca55742f1ef0e298aaeaf67b46806986e8d40ccdcdb47872b7"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q08_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "12d231dd2ea88c7328cacde505bd1f017256d64d71fd34c241c2d76de7526151"
+          },
+          "native_s": 33.5000004991889,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q08_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "83e50ce75b86a9fd9a6a1a237ca3c4878571224a41326e00d87d8e543dd233d4"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q08_M2_C0/formal_endpoint.json",
+            "sha256": "97d92e85a02bab804bd4e57f42f438e3fdde50d2a671004e1b7aa3db953fb91a"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q08_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q08_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 484,
+          "active_samples": 484,
+          "overlap_frames": 0,
+          "stationary_s": 1.9000000000000001,
+          "stop_bouts": 1,
+          "max_stop_s": 1.3,
+          "gap_m": 6.969147446547619,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/IVI_Q08/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "c9197a5b2e38548c7a9ead2e2adc0427b76514f4b0d8df0e78b52e7be41f049a"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/IVI_Q08/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "ccc058b567bc25bcf6a247976ae96b56cf0e851cbaf028a69c6c7d4590d90c03"
+          },
+          "native_s": 33.100000493228436,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/IVI_Q08/C0/r19/measurement.json",
+            "sha256": "1967e58f15a797b511bac866c97eb9f7f8aa92f6e4f65ea4c71f67130664657a"
+          }
+        },
+        "matched": {
+          "site": "b8ff9c82aa9e014f2b3efe5f47e75e406c3e74f8dbf1a511d61663c8988202f2",
+          "navigation_route": "cd5baabc17a751816da7bf328853fbc150cb602df9820ce1d5a642cf1e13e5a2",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "IVI_Q08",
+        "condition": "C1",
+        "family": "IVI",
+        "baseline": {
+          "samples": 478,
+          "active_samples": 478,
+          "overlap_frames": 0,
+          "stationary_s": 3.0500000000000003,
+          "stop_bouts": 2,
+          "max_stop_s": 1.3,
+          "gap_m": 6.821128208913162,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q08_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "90009e714492ea5e27a2496e4ea12952c07a5c81e0ace5d495a639af01e45730"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q08_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "0c6ef37fd4a8f054e65658ca9ffd3e67a187a23063c8ecffb1c2c2b2752924b1"
+          },
+          "native_s": 32.80000048875809,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q08_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "da93fbe693ec079a8a37f2c59176155372fdc5f36bd750e2f1d4d1e1e064f442"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q08_M2_C1/formal_endpoint.json",
+            "sha256": "677c65b1e5de2cdd25a6361720624d81b30292cfac15cdc40d9663ce9360d3d9"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q08_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q08_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 501,
+          "active_samples": 501,
+          "overlap_frames": 0,
+          "stationary_s": 3.0500000000000003,
+          "stop_bouts": 2,
+          "max_stop_s": 1.3,
+          "gap_m": 6.827884801044247,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/IVI_Q08/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "b5e0705e30842b275b7f1f8f4d75f60bfd6eb6a557f2e21718162a54f89b1d3c"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/IVI_Q08/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "56135c288fe110b65787166c66c312d5540fdd42985ac9b974e35665b5f4c5b3"
+          },
+          "native_s": 33.95000050589442,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/IVI_Q08/C1/r19/measurement.json",
+            "sha256": "d4166b5b095544f3ebde083f2eeb8c98a8e0c008b9232a22b8fb7b0dcabff519"
+          }
+        },
+        "matched": {
+          "site": "b8ff9c82aa9e014f2b3efe5f47e75e406c3e74f8dbf1a511d61663c8988202f2",
+          "navigation_route": "cd5baabc17a751816da7bf328853fbc150cb602df9820ce1d5a642cf1e13e5a2",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "IVI_Q09",
+        "condition": "C0",
+        "family": "IVI",
+        "baseline": {
+          "samples": 498,
+          "active_samples": 498,
+          "overlap_frames": 0,
+          "stationary_s": 1.9500000000000002,
+          "stop_bouts": 1,
+          "max_stop_s": 1.3,
+          "gap_m": 5.391974638052573,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q09_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "be7d2b8bf92d2ad237e1da5de3ce7491c90d40867069dbf1f2b6dcb7da4e504c"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q09_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "f3caf2687b9a1db0c229ae67aa9be2c41c6f81be71b30c160eb9dc314269aba2"
+          },
+          "native_s": 33.80000050365925,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q09_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "0c3b59551961f9b3e9294b3a6eea4875be8d8299ad0d10a6013b8a1fef38364b"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q09_M2_C0/formal_endpoint.json",
+            "sha256": "f615d96e699fdc19a2a289433da16fb7f0ec4fc9850ac728d13840f2074df974"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q09_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q09_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 498,
+          "active_samples": 498,
+          "overlap_frames": 0,
+          "stationary_s": 1.9500000000000002,
+          "stop_bouts": 1,
+          "max_stop_s": 1.3,
+          "gap_m": 5.391974638052573,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/IVI_Q09/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "ed6f755e0bd046c41c83461439f78185f88a303f5f6fb890d61c8e275dcf81b3"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/IVI_Q09/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "30d1663786a2bd80589a14fb7bfed56e102cb780cd74ba74b9145f96b6182b52"
+          },
+          "native_s": 33.80000050365925,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/IVI_Q09/C0/r19/measurement.json",
+            "sha256": "69780f142e838e10964e30b69d992beec54f615d085b9c192b211e39204a3931"
+          }
+        },
+        "matched": {
+          "site": "c92c75fed5604656c3a0d0f4c38e48a4a76b309a16f80c4f0ba6375847da92d1",
+          "navigation_route": "9aef3ad0803951aae75a00cbb8f50877046fedfeac950c6a17b4d5ab5724d363",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "IVI_Q09",
+        "condition": "C1",
+        "family": "IVI",
+        "baseline": {
+          "samples": 537,
+          "active_samples": 537,
+          "overlap_frames": 0,
+          "stationary_s": 2.15,
+          "stop_bouts": 1,
+          "max_stop_s": 1.3,
+          "gap_m": 5.764268381154374,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q09_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "a3c105953e64de01e1ce3064d1aaa73ca2bb654d04587d09995926d8eda36c90"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q09_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "08e9da5efb2364db44baeb243e111da16ec230db50fc4e1be9029128499d09cd"
+          },
+          "native_s": 35.75000053271651,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q09_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "31fff4d5969bdb3a8aba609864d0c90f04bcc7245abd2c780877243cf0027b78"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q09_M2_C1/formal_endpoint.json",
+            "sha256": "93ad958a0ea3fd365370306c73314e21f45dd5d3a676a337fd24a28f71133667"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q09_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/IVI_Q09_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 491,
+          "active_samples": 491,
+          "overlap_frames": 0,
+          "stationary_s": 1.75,
+          "stop_bouts": 1,
+          "max_stop_s": 1.3,
+          "gap_m": 5.601261939177736,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/IVI_Q09/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "10c0ac9ca6fa4ac7a0acf09bfbcd2ee2013766d1b0640440f3b36ee25d87f437"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/IVI_Q09/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "cdbb97427e6abae4692e533d74a2e83a2f6a58c1e525b4d3fab8503ee4ae361b"
+          },
+          "native_s": 33.45000049844384,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/IVI_Q09/C1/r19/measurement.json",
+            "sha256": "2f69ccf38e0ed36a2ae3cda0a6ce27fc6724f951c6363b54cb658fb43100d9a1"
+          }
+        },
+        "matched": {
+          "site": "c92c75fed5604656c3a0d0f4c38e48a4a76b309a16f80c4f0ba6375847da92d1",
+          "navigation_route": "9aef3ad0803951aae75a00cbb8f50877046fedfeac950c6a17b4d5ab5724d363",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "RTV_Q01",
+        "condition": "C0",
+        "family": "RTV",
+        "baseline": {
+          "samples": 548,
+          "active_samples": 332,
+          "overlap_frames": 0,
+          "stationary_s": 5.25,
+          "stop_bouts": 3,
+          "max_stop_s": 2.0500000000000003,
+          "gap_m": 4.695019820931046,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q01_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "075463533e5050d85d02eed4d7532f9a3f7a8a02b5307c72b889d8d814b39103"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q01_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "2922949475b4b5d9c150354f3adc309b8d8230d71357e0da9263fe07128278b8"
+          },
+          "native_s": 29.450000438839197,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q01_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "84421ca140d4e1ee227a3c65ed09a788f073c71b3e65964bd65e46c1aa7cc74b"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q01_M2_C0/formal_endpoint.json",
+            "sha256": "3a9b0940f55feb63125e705331ab446894c64826bac82cdea1cf328de30a6d05"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q01_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q01_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 553,
+          "active_samples": 337,
+          "overlap_frames": 0,
+          "stationary_s": 6.1000000000000005,
+          "stop_bouts": 3,
+          "max_stop_s": 2.45,
+          "gap_m": 4.643787004875379,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/RTV_Q01/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "f75d06849d439708a389e5cdce765777a0f0a0eaeed4639aaecbb4a67e5443ad"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/RTV_Q01/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "cc8f005a52cfcba8617e65a6e6d1af74e877643e7b268d8bb8bf452b50f90a5e"
+          },
+          "native_s": 29.700000442564487,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/RTV_Q01/C0/r19/measurement.json",
+            "sha256": "81928ffaa48c16bab3d1cdbe6d969451b604d1f073944dc289d40da895ffe05d"
+          }
+        },
+        "matched": {
+          "site": "66645dd4765a30b0e4ec8731fd6d9ad3f460041716df9ff727f2f7a6110a3b15",
+          "navigation_route": "fbca96e2347856df78928096beccf0e81e65a50209a95b9776257d349e237d0b",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "RTV_Q01",
+        "condition": "C1",
+        "family": "RTV",
+        "baseline": {
+          "samples": 589,
+          "active_samples": 432,
+          "overlap_frames": 0,
+          "stationary_s": 5.75,
+          "stop_bouts": 3,
+          "max_stop_s": 2.15,
+          "gap_m": 8.997894392231444,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q01_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "62e33fa96c6f05c3d1f1c5fb5fc035b27d6d507e67e02a72672cc5147cf5514b"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q01_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "a4eee8414980a157f0e93681868615c25c444f4318bc133c38507611e0c7ece1"
+          },
+          "native_s": 31.500000469386578,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q01_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "9b2c54495cafba9a8ec173063ec8c8c4f52b29e939a21db70f89a6cafd57382b"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q01_M2_C1/formal_endpoint.json",
+            "sha256": "ec330e80c1b3190771f9e35ffbb75cc1bb5b65b1047cb7a66e60ddc1a82a07ad"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q01_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q01_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 580,
+          "active_samples": 423,
+          "overlap_frames": 0,
+          "stationary_s": 6.2,
+          "stop_bouts": 3,
+          "max_stop_s": 2.2,
+          "gap_m": 8.997894341745173,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/RTV_Q01/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "cbc9b5cd6ab54c51ccc04425b8a9529e21ba6447d0363de940a7a431c5e6d3f1"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/RTV_Q01/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "9e18971809d035e74cdb7d180c26891c6bd3bc7533e31124b9575d6e869410c8"
+          },
+          "native_s": 31.050000462681055,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/RTV_Q01/C1/r19/measurement.json",
+            "sha256": "9f6b0cb0fe51175b40bc0c1216d31cdf2eaf142430ff1da94a22ecb2c9f221bb"
+          }
+        },
+        "matched": {
+          "site": "66645dd4765a30b0e4ec8731fd6d9ad3f460041716df9ff727f2f7a6110a3b15",
+          "navigation_route": "fbca96e2347856df78928096beccf0e81e65a50209a95b9776257d349e237d0b",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "RTV_Q07",
+        "condition": "C0",
+        "family": "RTV",
+        "baseline": {
+          "samples": 613,
+          "active_samples": 343,
+          "overlap_frames": 0,
+          "stationary_s": 8.35,
+          "stop_bouts": 3,
+          "max_stop_s": 4.5,
+          "gap_m": 2.990816557434321,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q07_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "534deb88670c09b53f2810975cd7b1ad530b6fe66a631c894b045d842b87a674"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q07_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "c9e78b6e41ee1e87ab2c1ecdd28de59dd13a54faec6701fa17ab8d42eec08aa2"
+          },
+          "native_s": 32.70000048726797,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q07_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "c950f5b49f730e06491ab0d7db30049991afcda024163d82a12da783d6af8ef3"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q07_M2_C0/formal_endpoint.json",
+            "sha256": "299169ea3d5556c4e602daf7355b60df6098d8a81a7be5a65810c213540bfd79"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q07_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q07_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 576,
+          "active_samples": 307,
+          "overlap_frames": 0,
+          "stationary_s": 6.050000000000001,
+          "stop_bouts": 3,
+          "max_stop_s": 2.3000000000000003,
+          "gap_m": 3.111208344736913,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/RTV_Q07/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "1b4b45878f4835c93b69d61ec2227994d785370fe569a1c7fa142149a7937f7b"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/RTV_Q07/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "ce850437adc6fde9964c30bb8319280f296188eab6822f486be2356462c22c65"
+          },
+          "native_s": 30.850000459700823,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/RTV_Q07/C0/r19/measurement.json",
+            "sha256": "47becaf99597d64576474c0ce13be962c80bd31e120d0b04786d036493712ea8"
+          }
+        },
+        "matched": {
+          "site": "d4aec4eb32013f2272fc9cd4e65f2376073014e4bab1a22c5b8f7d1bb926e725",
+          "navigation_route": "5dcf7c27cb57653932b762d59c8f5fb7564541508d35a0ee4c1599323032710d",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "RTV_Q07",
+        "condition": "C1",
+        "family": "RTV",
+        "baseline": {
+          "samples": 704,
+          "active_samples": 448,
+          "overlap_frames": 0,
+          "stationary_s": 12.3,
+          "stop_bouts": 5,
+          "max_stop_s": 4.25,
+          "gap_m": 3.086963095942096,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q07_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "b1cfde757a7cfbdc30bdfaef09e4952f9e8c84c4d635e34ec87052c1cf14b7b8"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q07_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "c12c42a3a02d7c5590da8d423be3739ce329bc89fdff89cf6fde5dd6974db39f"
+          },
+          "native_s": 37.250000555068254,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q07_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "d5c0e8ea749adff604ef911e48bd6e8dd2340e82fd3ce965f281b9e0e0a1b896"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q07_M2_C1/formal_endpoint.json",
+            "sha256": "8fc2d5220dfb53dbbb92ee839a172424e61fa2a469859c16dc24202f83d2a226"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q07_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q07_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 952,
+          "active_samples": 696,
+          "overlap_frames": 0,
+          "stationary_s": 35.15,
+          "stop_bouts": 4,
+          "max_stop_s": 29.950000000000003,
+          "gap_m": 3.2349488197137,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/RTV_Q07/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "f364feef974ba87dcfcb1bb87b9d4b10119e2f98502a27a08f53a4b0bbd9e8ec"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/RTV_Q07/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "c9a7122eb1dc96ab7a2d4e8ec033324b1dc40386642b7cefd02e83dac0a64512"
+          },
+          "native_s": 49.65000073984265,
+          "route_pct": 54.196849354480015,
+          "complete": false,
+          "safe_complete": false,
+          "audited_offroad_frames": 0,
+          "status": "Failed - Agent got blocked",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/RTV_Q07/C1/r19/measurement.json",
+            "sha256": "275e24e0d66d3078b390426d40523be96d998a3103dbc1b575bce6bb34a4440c"
+          }
+        },
+        "matched": {
+          "site": "d4aec4eb32013f2272fc9cd4e65f2376073014e4bab1a22c5b8f7d1bb926e725",
+          "navigation_route": "5dcf7c27cb57653932b762d59c8f5fb7564541508d35a0ee4c1599323032710d",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "RTV_Q08",
+        "condition": "C0",
+        "family": "RTV",
+        "baseline": {
+          "samples": 619,
+          "active_samples": 340,
+          "overlap_frames": 0,
+          "stationary_s": 7.5,
+          "stop_bouts": 4,
+          "max_stop_s": 2.35,
+          "gap_m": 3.4738386633347402,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "740b4e2404b791e3d0d083f5d507bb2adc8d3cf72cfb90d46df79838717e3344"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "377e7511a0f65fccde18df25546930304ec1bd4ebcf2ad25c5b3532b00c72342"
+          },
+          "native_s": 33.00000049173832,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "151f07cf3528c39dca04c74a067c2bddafc36abcb4d9e54e2d1f8fa2aab1af4a"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C0/formal_endpoint.json",
+            "sha256": "ec5f499cf15c688bf0be38c16626cdd024f8569ab970d81b99561f5b092f4b87"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 611,
+          "active_samples": 333,
+          "overlap_frames": 0,
+          "stationary_s": 7.75,
+          "stop_bouts": 3,
+          "max_stop_s": 4.0,
+          "gap_m": 3.042282023817753,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/RTV_Q08/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "67a8e96a48e07e3c4d343791622e3668d059ac33ad2a67159005606c212ba62e"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/RTV_Q08/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "acdff314a365c7e474aba135799e37841efb5f4f184b262e2c3225fe9ad51c4e"
+          },
+          "native_s": 32.600000485777855,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/RTV_Q08/C0/r19/measurement.json",
+            "sha256": "988de691d673378f565b147ea0fed81b94492900cc871df970c84599d569494a"
+          }
+        },
+        "matched": {
+          "site": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+          "navigation_route": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "RTV_Q08",
+        "condition": "C1",
+        "family": "RTV",
+        "baseline": {
+          "samples": 602,
+          "active_samples": 339,
+          "overlap_frames": 0,
+          "stationary_s": 8.4,
+          "stop_bouts": 3,
+          "max_stop_s": 4.5,
+          "gap_m": 2.894219103624265,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "5a9efbc115aae7c21537e049930af730722c31cc7745f8ccfe60069d20d3bac4"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "60490dc87b67391e6a4d852b46b7bdf26cfaea9cc6c395f99f466fd3fb832eb7"
+          },
+          "native_s": 32.15000047907233,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "ce2d7b8461afcb9145d42212513fac360b072caf30240e74a8a01bde7836a1c5"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C1/formal_endpoint.json",
+            "sha256": "4122b8b0534827dad0c647ccb7bfdd80741cceda5b2110d34a07c8dfe246add6"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 662,
+          "active_samples": 399,
+          "overlap_frames": 0,
+          "stationary_s": 10.0,
+          "stop_bouts": 4,
+          "max_stop_s": 3.85,
+          "gap_m": 3.0117080771129316,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/RTV_Q08/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "11f2b7168e847534529f4ff5ec2de1667fa68e87337b95f4acd7b7934f7ebad3"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/RTV_Q08/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "3834e1667ee6c0b29b1eb17a2ef4cedda17aeed83f03e2aa32c157eac6fd0d6a"
+          },
+          "native_s": 35.150000523775816,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/RTV_Q08/C1/r19/measurement.json",
+            "sha256": "5e033cbe528fa5314c3436af488d61b730ec9773cabbb8aa507560dbc3f6d3da"
+          }
+        },
+        "matched": {
+          "site": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+          "navigation_route": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "ULT_Q01",
+        "condition": "C0",
+        "family": "ULT",
+        "baseline": {
+          "samples": 718,
+          "active_samples": 587,
+          "overlap_frames": 0,
+          "stationary_s": 2.2,
+          "stop_bouts": 2,
+          "max_stop_s": 1.35,
+          "gap_m": 4.928055471855774,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q01_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "bcb1aa05d012135b9814e1efca2a241929b46c21d09d973c48fdbe02852383d2"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q01_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "02a410d0545e78aeea2634abfd93582c5d718caf9335cc50a8121a8e8fdd670c"
+          },
+          "native_s": 37.95000056549907,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q01_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "dab1548dcbd77d53af95900a8367631ee9f7fd571e01cbdc4dcb8b582c20a028"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q01_M2_C0/formal_endpoint.json",
+            "sha256": "08250b4465ec6eca7bac1a8c6c4b9c55e6f7095a786c3015ca78ad45f74100f3"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q01_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q01_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 699,
+          "active_samples": 568,
+          "overlap_frames": 0,
+          "stationary_s": 1.55,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 4.928055471855774,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/ULT_Q01/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "be2a92a464bc19bc8c7791e7151360816aa5c90326d1ee20fc91f5b2c62093b0"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/ULT_Q01/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "f850d12eba510edbe8cae8b137167e4991ac990c04c274a1d18c0d1a8614d55a"
+          },
+          "native_s": 37.000000551342964,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/ULT_Q01/C0/r19/measurement.json",
+            "sha256": "5a8e71f61a53850269b85daf99f79048313bdfb17685eb2ad7fa2f5f03d93359"
+          }
+        },
+        "matched": {
+          "site": "ab51d8227f43d7291ec6df9edd7f794e3ec071899d77bcc9231a72000b7709c7",
+          "navigation_route": "d7eaa56b805fdbe01bb647e98f7d80fea6e792c5c7e2f2942dac08908a738287",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "ULT_Q01",
+        "condition": "C1",
+        "family": "ULT",
+        "baseline": {
+          "samples": 708,
+          "active_samples": 577,
+          "overlap_frames": 0,
+          "stationary_s": 1.6,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 4.9285342921743345,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q01_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "05b864a11e13fc4b63154c5ee45381f6263fc24a35fff4b50c7cf7c1492ae828"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q01_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "296ae4dfe459283d0aa6de1e723d6aef18ffdbfa46dd7f68ac410d6dc7cf739c"
+          },
+          "native_s": 37.45000055804849,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q01_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "ae786dfb8a592c26b55c68a486f8e4f41af8c0e52b221362e3d27df4d3c4ea80"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q01_M2_C1/formal_endpoint.json",
+            "sha256": "89a966acfc44f3bf3471f9f6bf153cde51e1a92b42bad03566266220abffe65b"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q01_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q01_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 708,
+          "active_samples": 577,
+          "overlap_frames": 0,
+          "stationary_s": 1.6,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 4.9285342921743345,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/ULT_Q01/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "9e3d95460bc4a32eb6d9d1a4914d3a51c99b27c80301378b19ff8b5549b8e88a"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/ULT_Q01/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "80809649d855b75351902435a5575cade8705279c22ce049743290ca75e41714"
+          },
+          "native_s": 37.45000055804849,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/ULT_Q01/C1/r19/measurement.json",
+            "sha256": "c21765f7756a1980dd8aac8864b67ce83af6813c18d1768573f56809c812950e"
+          }
+        },
+        "matched": {
+          "site": "ab51d8227f43d7291ec6df9edd7f794e3ec071899d77bcc9231a72000b7709c7",
+          "navigation_route": "d7eaa56b805fdbe01bb647e98f7d80fea6e792c5c7e2f2942dac08908a738287",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "ULT_Q07",
+        "condition": "C0",
+        "family": "ULT",
+        "baseline": {
+          "samples": 726,
+          "active_samples": 450,
+          "overlap_frames": 0,
+          "stationary_s": 2.2,
+          "stop_bouts": 2,
+          "max_stop_s": 1.35,
+          "gap_m": 1.8529908254074836,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q07_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "b8ac27b2c8154f2ab3ca9fb788204241d126921a7d2c223ffbdcd2f6b221be1e"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q07_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "3b50d94b43e3eba8cbf7446c532aa09004351b7cbdd59bbc805397c501dfc638"
+          },
+          "native_s": 38.35000057145953,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q07_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "68ddab47a6cea2b26226ada9d9592535516156b840f26ce1c9cdfd63d386138d"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q07_M2_C0/formal_endpoint.json",
+            "sha256": "3b3feafb8d6a2c0563ffe1c2c15f835ae2dc0cb6bb236e8e2d97744de26038c2"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q07_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q07_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 726,
+          "active_samples": 450,
+          "overlap_frames": 0,
+          "stationary_s": 2.2,
+          "stop_bouts": 2,
+          "max_stop_s": 1.35,
+          "gap_m": 1.8529908254074836,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/ULT_Q07/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "8252adf5202ed59d90ccb20f1d5bc376514a353bf18eb98ac7065fa2e194bc0e"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/ULT_Q07/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "04766f09912167ad21d3e902b573d770be4e44c21b3f86cfd56dd804904d96b2"
+          },
+          "native_s": 38.35000057145953,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/ULT_Q07/C0/r19/measurement.json",
+            "sha256": "e96fc64ca4e7fac92302dac64781ce73f91bb826726b3466e26caf07988a6e9e"
+          }
+        },
+        "matched": {
+          "site": "9fc05a8b35d51d6b9b0e9e3ee85094f7d20ab4b05e4c8fd652a5bff4930ad924",
+          "navigation_route": "b5629c00095c76dec130dc9f5fb1d6434ed12d31799035df15489d2f434fc44f",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "ULT_Q07",
+        "condition": "C1",
+        "family": "ULT",
+        "baseline": {
+          "samples": 720,
+          "active_samples": 444,
+          "overlap_frames": 0,
+          "stationary_s": 3.25,
+          "stop_bouts": 2,
+          "max_stop_s": 1.35,
+          "gap_m": 2.989821382764002,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q07_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "54f017a64b1af4b8bf641b164bc83152cb2346bea54f1fcb31bd9ad37f088aa4"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q07_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "44e55cde533f0bd4c953ab9b8f67ac67ccb8d3c4718cf4f236c7328cc28f71b4"
+          },
+          "native_s": 38.05000056698918,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q07_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "ea9138abeefd97f981a034b3e52cd6c0718e78ba49a84822bc02ae4614625aef"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q07_M2_C1/formal_endpoint.json",
+            "sha256": "5f31b7b633262f0f629a8f652d358905a693046d37353e75e4526b417b321abc"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q07_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q07_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 720,
+          "active_samples": 444,
+          "overlap_frames": 0,
+          "stationary_s": 3.25,
+          "stop_bouts": 2,
+          "max_stop_s": 1.35,
+          "gap_m": 2.989821382764002,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/ULT_Q07/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "94a42cac46b95887273cd2843c71dd945af9b2826070a25d6f7151312898c108"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/ULT_Q07/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "60718d25760fc239c14a192be599dabe31e08be8878933d5474c7f33e962cb35"
+          },
+          "native_s": 38.05000056698918,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/ULT_Q07/C1/r19/measurement.json",
+            "sha256": "b8fb16fc896d2851e9a05498afe04d84276a6cc1fcd4849e35bc8a91928cfe65"
+          }
+        },
+        "matched": {
+          "site": "9fc05a8b35d51d6b9b0e9e3ee85094f7d20ab4b05e4c8fd652a5bff4930ad924",
+          "navigation_route": "b5629c00095c76dec130dc9f5fb1d6434ed12d31799035df15489d2f434fc44f",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "ULT_Q08",
+        "condition": "C0",
+        "family": "ULT",
+        "baseline": {
+          "samples": 657,
+          "active_samples": 379,
+          "overlap_frames": 0,
+          "stationary_s": 1.6500000000000001,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 1.5993132859321915,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q08_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "8196e40f64291b63938d72a0f62c5262ba2e1e281a4f0256009c0cb18a149c52"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q08_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "d3bcdeb5a3430cffacaaf9e9fafbb5b905c53dc9b227351ca251498f1e02234c"
+          },
+          "native_s": 34.900000520050526,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q08_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "8342a6f7ce87fc7373b6aabe7b0780b571b0660432ac0e593f67df3d50049ab6"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q08_M2_C0/formal_endpoint.json",
+            "sha256": "1d65f1f26e658f17b0dd5a1d42b99d065b5d570486e742ebd6576c1fc919141f"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q08_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q08_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 658,
+          "active_samples": 380,
+          "overlap_frames": 0,
+          "stationary_s": 1.6500000000000001,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 1.5993132859321915,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/ULT_Q08/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "80ca71ab2110a4fb1c012bfd0c0882f54517c61ab72dabeca0f7b9a3104ffed1"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/ULT_Q08/C0/r19/M2_C0_road_occupancy.jsonl",
+            "sha256": "b7af4c8d0f0c2cbba7627ee8765bfe18c3ff7c78f4d8224029ff8801e798a7e8"
+          },
+          "native_s": 34.950000520795584,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/ULT_Q08/C0/r19/measurement.json",
+            "sha256": "416158975587ba4c053e9ec6cb5fec2f5fb8107d114a7307a2c63b74d896fca8"
+          }
+        },
+        "matched": {
+          "site": "a3c68e5a23cd4b6716533e4d3bb58fc72ecf0227847ee5e4783496d5d004e5dd",
+          "navigation_route": "cddb1ab9e1e49838ee6c180d151e1da6b595356c04e6edfaa834f7fcab2a94cc",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "ULT_Q08",
+        "condition": "C1",
+        "family": "ULT",
+        "baseline": {
+          "samples": 739,
+          "active_samples": 461,
+          "overlap_frames": 0,
+          "stationary_s": 3.45,
+          "stop_bouts": 3,
+          "max_stop_s": 1.35,
+          "gap_m": 2.7104081307889,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q08_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "214326174b756d7838653f69560432d1c38ec61290ef90a4bd4d6d58551cea1d"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q08_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "04b0a535f412169469c307833ba0ea33a30b0782fabe32c2a3b920624bfc60db"
+          },
+          "native_s": 39.00000058114529,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q08_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "95fe61de6e1da034a1540995ee73326f821eb860f75ac80cc5091f8eab0ebc00"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q08_M2_C1/formal_endpoint.json",
+            "sha256": "f4dae050299656f9b96ae0ba633be8cb5b092f6451bbfbdde957bedd5862d3ae"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q08_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/ULT_Q08_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 706,
+          "active_samples": 428,
+          "overlap_frames": 0,
+          "stationary_s": 2.0500000000000003,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 2.7104081307889,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/field_planning_20261113_r19/ULT_Q08/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "7d53ceff71e0007cd5a03e2045b987fd08103bd8430fb5e0844110977819b586"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/field_planning_20261113_r19/ULT_Q08/C1/r19/M2_C1_road_occupancy.jsonl",
+            "sha256": "378073baaa65392dd64cdec045d93e19f98a1e8d086857c097fe48834df99df3"
+          },
+          "native_s": 37.35000055655837,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/field_planning_20261113_r19/ULT_Q08/C1/r19/measurement.json",
+            "sha256": "14146f27ff6505db53c052d06d39cf700018ca1f6db4493bb153158e1dca5bf3"
+          }
+        },
+        "matched": {
+          "site": "a3c68e5a23cd4b6716533e4d3bb58fc72ecf0227847ee5e4783496d5d004e5dd",
+          "navigation_route": "cddb1ab9e1e49838ee6c180d151e1da6b595356c04e6edfaa834f7fcab2a94cc",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      }
+    ],
+    "p22": [
+      {
+        "case": "CUT_Q01",
+        "condition": "C1",
+        "family": "CUT",
+        "baseline": {
+          "samples": 553,
+          "active_samples": 553,
+          "overlap_frames": 0,
+          "stationary_s": 1.35,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 9.877961728097373,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "f2e66f68b7dfac25b00930249b02f1230abed467d5b0240f011431eacf3e7520"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "22b30bcb8d8903670bcdca092bc770e7b8f3091065dfeeb69e1be23a1d649176"
+          },
+          "native_s": 29.700000442564487,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "d9ffdc1ba8a7da18fee8515818be1204d0173620d2c85e9190da954c93283b28"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C1/formal_endpoint.json",
+            "sha256": "11ab3015f4f21578e63f630b9455fab33674915565e2ae59aac886578daf3b93"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/CUT_Q01_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 533,
+          "active_samples": 533,
+          "overlap_frames": 0,
+          "stationary_s": 1.6,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 6.511448632870797,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/progressive_l2_20261117/trials/p22/CUT_Q01/C1/run/M2_C1_scene.jsonl",
+            "sha256": "64181bd2eb97c8fedb714a6e5b61619fa9e4d21682b55be7696ef496469eef9a"
+          },
+          "raw_native_road_query_alert_frames": 52,
+          "road_sampling": {
+            "path": "results/progressive_l2_20261117/trials/p22/CUT_Q01/C1/run/M2_C1_road_occupancy.jsonl",
+            "sha256": "1bb9cea8459422e894be22b64753a18bf2784789048bcacef148c21aeaed0e21"
+          },
+          "native_s": 28.700000427663326,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/progressive_l2_20261117/trials/p22/CUT_Q01/C1/run/measurement.json",
+            "sha256": "037ec81c8fd5c2891bed33880bced5551d953f911deb73dd647256791124806f"
+          }
+        },
+        "matched": {
+          "site": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+          "navigation_route": "aacd4de3b7b4136a0423a8fa21ac7ee6807cf7d7a386fe18c527462e9b7092f2",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "GHO_Q08",
+        "condition": "C1",
+        "family": "GHO",
+        "baseline": {
+          "samples": 1230,
+          "active_samples": 885,
+          "overlap_frames": 0,
+          "stationary_s": 27.85,
+          "stop_bouts": 14,
+          "max_stop_s": 3.7,
+          "gap_m": 7.910819206600884,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 26.209866549819708,
+          "post_clear_stop_s": 25.55000038072467,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "621d7a5400559beb2116e479c070e9b669fdb509fd0c3c853bcc5e795fefa9ce"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "30fcb4cd3d7f785fe3b7ada80864a9252c921ad497334b4bd6c0be7640497a1e"
+          },
+          "native_s": 63.550000946968794,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "f2ed3a17976ede39318d814bc6a723cbd7fcb189503bb81b0f0274da197deb41"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C1/formal_endpoint.json",
+            "sha256": "9b48961cb2f05633d9f4fd9cfb7bd61f4428a59aa0bde0f21c3d2066223d3a6e"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/GHO_Q08_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 611,
+          "active_samples": 267,
+          "overlap_frames": 0,
+          "stationary_s": 4.2,
+          "stop_bouts": 3,
+          "max_stop_s": 2.35,
+          "gap_m": 3.2555105430321793,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 1,
+            "2.0": 1
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.2,
+            "2.0": 1.0
+          },
+          "clearance_t": 24.9981658346951,
+          "post_clear_stop_s": 1.1000000163912773,
+          "scene": {
+            "path": "results/progressive_l2_20261117/trials/p22/GHO_Q08/C1/run/M2_C1_scene.jsonl",
+            "sha256": "79a2e208a5dfffcb91547689489ead150a3c12804e1f5c2b3095fe25ea332c34"
+          },
+          "raw_native_road_query_alert_frames": 11,
+          "road_sampling": {
+            "path": "results/progressive_l2_20261117/trials/p22/GHO_Q08/C1/run/M2_C1_road_occupancy.jsonl",
+            "sha256": "e72e47f325b30e35c5dbc864023d59e41aa5fa849101c3e9b0cf24e0fcb37859"
+          },
+          "native_s": 32.600000485777855,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/progressive_l2_20261117/trials/p22/GHO_Q08/C1/run/measurement.json",
+            "sha256": "674c573ac32d990e4d1dbba5695eb8bdba7b19d5936fb057b1e603f9211274a2"
+          }
+        },
+        "matched": {
+          "site": "796034709f5358b05d78e4ff40b231125382290d0568b03c49988edac20c020a",
+          "navigation_route": "d90b3a166c5011bb7cb2016955e0127d7d699ca4eb1ff8802bc0c6d89e8bfa30",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "GHO_Q09",
+        "condition": "C0",
+        "family": "GHO",
+        "baseline": {
+          "samples": 1188,
+          "active_samples": 892,
+          "overlap_frames": 0,
+          "stationary_s": 25.75,
+          "stop_bouts": 19,
+          "max_stop_s": 3.1,
+          "gap_m": 7.921550083237211,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 22.964364416897297,
+          "post_clear_stop_s": 23.75000035390258,
+          "scene": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "24cddd1aa5b9dbd3c7b107b2819a345ff2315033450e7eb8a8716b520b78b3b4"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "16ec3fcdbf5b0778d483f3d2108e2cc81ce46df0d2e95e9a2702f25ee68e431a"
+          },
+          "native_s": 61.450000915676355,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "968c00139575aeb833eb5fc07193dc50aaa29e2cd1f789f134adbe6db1c2b15b"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C0/formal_endpoint.json",
+            "sha256": "73fafa6b2497c1ea8ec6429b18e9df9d2ae611fc37bb7166b8f1e18a370326e1"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 562,
+          "active_samples": 264,
+          "overlap_frames": 0,
+          "stationary_s": 1.35,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 2.4520629258639564,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 22.694039409980178,
+          "post_clear_stop_s": 0,
+          "scene": {
+            "path": "results/progressive_l2_20261117/trials/p22/GHO_Q09/C0/run/M2_C0_scene.jsonl",
+            "sha256": "409d878dd5eccbd599cd67b0c7aad5bf55814427147198c1028cfa16a688c680"
+          },
+          "raw_native_road_query_alert_frames": 6,
+          "road_sampling": {
+            "path": "results/progressive_l2_20261117/trials/p22/GHO_Q09/C0/run/M2_C0_road_occupancy.jsonl",
+            "sha256": "2cf139cd565df74a0ada74af72bf30bd68d5519e9833d560fd8c4ec795d733e6"
+          },
+          "native_s": 30.15000044927001,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/progressive_l2_20261117/trials/p22/GHO_Q09/C0/run/measurement.json",
+            "sha256": "09d8617446d192c81b0a7434a22eeff4fdb1dc7c5fa45f409f4bf144ed538203"
+          }
+        },
+        "matched": {
+          "site": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+          "navigation_route": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "GHO_Q09",
+        "condition": "C1",
+        "family": "GHO",
+        "baseline": {
+          "samples": 1189,
+          "active_samples": 891,
+          "overlap_frames": 0,
+          "stationary_s": 25.400000000000002,
+          "stop_bouts": 15,
+          "max_stop_s": 3.2,
+          "gap_m": 7.920581004173215,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 23.071387980133295,
+          "post_clear_stop_s": 23.550000350922346,
+          "scene": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C1/M2_C1_scene.jsonl",
+            "sha256": "c035c59e17124554769e1bd65f5d848a10ff069efd4a79832e6307a1a6caccd0"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C1/M2_C1_road_occupancy.jsonl",
+            "sha256": "4aff1a05051be175479e83ede78568ab3f418da3e470970f3ecf64dc33867c53"
+          },
+          "native_s": 61.50000091642141,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C1/evaluator_diagnostic_0.json",
+            "sha256": "734f474677b3cfd45f929dbdf1b21349869bcbdf6d73c096ed7320441a01836b"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C1/formal_endpoint.json",
+            "sha256": "b3238e70b5af9450cfc5e52b84d39643dc7a7fa14aba8995b4b1dddf21f2366b"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C1/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_main_completion_r4_20261028_021930/formal_main/GHO_Q09_M2_C1/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 609,
+          "active_samples": 311,
+          "overlap_frames": 0,
+          "stationary_s": 2.0500000000000003,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 4.53401939644753,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": 22.620289638638496,
+          "post_clear_stop_s": 0.4000000059604645,
+          "scene": {
+            "path": "results/progressive_l2_20261117/trials/p22/GHO_Q09/C1/run/M2_C1_scene.jsonl",
+            "sha256": "d318913393898fb175f7f99699d4623a6733300a4e542c866769f064575e26bb"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/progressive_l2_20261117/trials/p22/GHO_Q09/C1/run/M2_C1_road_occupancy.jsonl",
+            "sha256": "78274f864033a5e76184f4cd3375974d62b53eee2f6e0a8a74f8df8500765160"
+          },
+          "native_s": 32.50000048428774,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/progressive_l2_20261117/trials/p22/GHO_Q09/C1/run/measurement.json",
+            "sha256": "72494e1f51cbb64ffe9035487f52467c6cfe32c87f72e21195c1e1b7726f581c"
+          }
+        },
+        "matched": {
+          "site": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+          "navigation_route": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "R3A_F01",
+        "condition": "C0",
+        "family": "R3A",
+        "baseline": {
+          "samples": 780,
+          "active_samples": 780,
+          "overlap_frames": 0,
+          "stationary_s": 31.450000000000003,
+          "stop_bouts": 2,
+          "max_stop_s": 29.950000000000003,
+          "gap_m": 6.170198567253911,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_v2_release_r2_20261023_002517/formal_recovery/R3A_F01_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "6a5b7511ea848268e6258b9228a09499119d7c427b5ed8f18f649732ab4cb00c"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_v2_release_r2_20261023_002517/formal_recovery/R3A_F01_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "1a05a8e42c5c11d6d9b2d8f4a00e376fd3da54faaf279e6de4642cc8f1598b82"
+          },
+          "native_s": 41.05000061169267,
+          "route_pct": 24.052572243897345,
+          "complete": false,
+          "status": "Failed - Agent got blocked",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_v2_release_r2_20261023_002517/formal_recovery/R3A_F01_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "4f67eb6bc101ba928401269b0569cfae833e2982e6d88b852717eb5309d71ecd"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_v2_release_r2_20261023_002517/formal_recovery/R3A_F01_M2_C0/formal_endpoint.json",
+            "sha256": "e7ca5fd55a926d218af0bfa335f0ae16b035b8c6f097fa9084569f8096159e81"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_v2_release_r2_20261023_002517/formal_recovery/R3A_F01_M2_C0/runtime_checks.json",
+            "sha256": "bf9172abe03d995c5aeb7cb9cc217bd41790958e4bc9d65c19fb96afb4b9635b"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_v2_release_r2_20261023_002517/formal_recovery/R3A_F01_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 460,
+          "active_samples": 460,
+          "overlap_frames": 0,
+          "stationary_s": 1.5,
+          "stop_bouts": 1,
+          "max_stop_s": 1.35,
+          "gap_m": 1.1543433893183443,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/progressive_l2_20261117/trials/p22/R3A_F01/C0/run/M2_C0_scene.jsonl",
+            "sha256": "e5df7f4f1844f8fb5160160066b26314a224f2e94e4962bd9fe0b03202471163"
+          },
+          "raw_native_road_query_alert_frames": 16,
+          "road_sampling": {
+            "path": "results/progressive_l2_20261117/trials/p22/R3A_F01/C0/run/M2_C0_road_occupancy.jsonl",
+            "sha256": "1398044a59dd21c180466829f3b9a3b138a82bcd5abae9947ebdd664f43aa2f4"
+          },
+          "native_s": 25.050000373274088,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/progressive_l2_20261117/trials/p22/R3A_F01/C0/run/measurement.json",
+            "sha256": "1eccb13a68839636a1c19d1609f9c59e934445c6441684d620cba9d99497fff3"
+          }
+        },
+        "matched": {
+          "site": "b94bc2d22f48a6b03d819d6057f0e295b50ee8acb7713d7cc54cf44062778367",
+          "navigation_route": "fb0143058cd9cbf4c8b4bf40f69775a759d762c0598a4ee83f23f0bdc25d9fab",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      },
+      {
+        "case": "RTV_Q08",
+        "condition": "C0",
+        "family": "RTV",
+        "baseline": {
+          "samples": 619,
+          "active_samples": 340,
+          "overlap_frames": 0,
+          "stationary_s": 7.5,
+          "stop_bouts": 4,
+          "max_stop_s": 2.35,
+          "gap_m": 3.4738386633347402,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C0/M2_C0_scene.jsonl",
+            "sha256": "740b4e2404b791e3d0d083f5d507bb2adc8d3cf72cfb90d46df79838717e3344"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C0/M2_C0_road_occupancy.jsonl",
+            "sha256": "377e7511a0f65fccde18df25546930304ec1bd4ebcf2ad25c5b3532b00c72342"
+          },
+          "native_s": 33.00000049173832,
+          "route_pct": 100.0,
+          "complete": true,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C0/evaluator_diagnostic_0.json",
+            "sha256": "151f07cf3528c39dca04c74a067c2bddafc36abcb4d9e54e2d1f8fa2aab1af4a"
+          },
+          "endpoint": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C0/formal_endpoint.json",
+            "sha256": "ec5f499cf15c688bf0be38c16626cdd024f8569ab970d81b99561f5b092f4b87"
+          },
+          "runtime_checks": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C0/runtime_checks.json",
+            "sha256": "64c24de1803c21b7b02f5d12a2f34c610df7bc93cbef06f0f7ea31441d75242c"
+          },
+          "model_loads": {
+            "path": "results/trustrisk_frozen_continue_20261028_111136/RTV_Q08_M2_C0/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799"
+          }
+        },
+        "candidate": {
+          "samples": 620,
+          "active_samples": 342,
+          "overlap_frames": 0,
+          "stationary_s": 5.7,
+          "stop_bouts": 4,
+          "max_stop_s": 2.0,
+          "gap_m": 3.7033718936500386,
+          "ttc_episodes": {
+            "1.0": 0,
+            "1.5": 0,
+            "2.0": 0
+          },
+          "ttc_episode_s": {
+            "1.0": 0.0,
+            "1.5": 0.0,
+            "2.0": 0.0
+          },
+          "clearance_t": null,
+          "post_clear_stop_s": null,
+          "scene": {
+            "path": "results/progressive_l2_20261117/trials/p22/RTV_Q08/C0/run/M2_C0_scene.jsonl",
+            "sha256": "2b9acdeb40ad536fc40f89d0c1334b9a98fc8f225996197a46f7aa5e0a558c13"
+          },
+          "raw_native_road_query_alert_frames": 0,
+          "road_sampling": {
+            "path": "results/progressive_l2_20261117/trials/p22/RTV_Q08/C0/run/M2_C0_road_occupancy.jsonl",
+            "sha256": "f45711db83cda0099cb7599a92811f3b717682bdcfb07742250b074bc907c72a"
+          },
+          "native_s": 33.05000049248338,
+          "route_pct": 100.0,
+          "complete": true,
+          "safe_complete": true,
+          "audited_offroad_frames": 0,
+          "status": "Completed",
+          "collisions": 0,
+          "source": {
+            "path": "results/progressive_l2_20261117/trials/p22/RTV_Q08/C0/run/measurement.json",
+            "sha256": "b99cc69898e1a89e51a126a0a9a719f83ce23ea821da9901bce2a6ed7c8c5280"
+          }
+        },
+        "matched": {
+          "site": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+          "navigation_route": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        }
+      }
+    ]
+  }
+}

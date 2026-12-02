@@ -1,0 +1,166 @@
+{
+  "scope": "Offline same prior commands and actual traces; no replanning or native performance inference.",
+  "script_sha256": "fa12e152dfd2ca56cb5f838e981e5be7533db6db439464b7e6a3db22321d5d7d",
+  "model_sha256": "c0e679121f94371c5592fe6bd673880ea8f7726c51aee123e2b6b0906b995c23",
+  "model_contract": "rear_axle_command_body_prefix_propulsion_carryover_v2",
+  "source": "l2_field/execution_prefix.py",
+  "tolerance_m": 0.001,
+  "endpoint_residual_m": 0.04,
+  "cases": [
+    {
+      "case": "R3A_F01",
+      "condition": "C0",
+      "source_sha256": {
+        "comparison.json": "cf97f8083fd7410a608ae4ef029f5adf0dc85bdf0a35595941851245d80eef0c",
+        "M2_C0_applied_control.jsonl": "33399da7edc0bb4d8e1e38fa8a0e878be705f45b81718ec9f0a6a8c423ce2e7f",
+        "M2_C0_scene.jsonl": "c3244430b8d7d4074407c3e67fed1c0e21dc85e7f454b3ee1e3385195752154b",
+        "field_frames.jsonl": "d0697c7dd28f63d637c5805cc4350c75e2cc44cb497bff10a8a2c65dba0f5308"
+      },
+      "intervals_checked": 79,
+      "carryover_intervals": 19,
+      "ticks_checked": 312,
+      "old_failures": [],
+      "new_failures": [],
+      "counterexample": null
+    },
+    {
+      "case": "RTV_Q08",
+      "condition": "C0",
+      "source_sha256": {
+        "comparison.json": "d868ce1d37b62f4b08710ba450088c400029064057dd1d84e32f815b59cf9dd2",
+        "M2_C0_applied_control.jsonl": "bc4c0bb6fde04f35efa4cb8486d6baafb7d8e8b1786b9bb583116d026463cda1",
+        "M2_C0_scene.jsonl": "cde7bcb7caf6b1a089499db8464eaf75ccd94793b3c18dde55493e0201776e1b",
+        "field_frames.jsonl": "d6a9a2b79b04f890b98e2580c4dd59a0e7f0413556a17efe98115e7fe6966cc1"
+      },
+      "intervals_checked": 56,
+      "carryover_intervals": 18,
+      "ticks_checked": 224,
+      "old_failures": [],
+      "new_failures": [],
+      "counterexample": null
+    },
+    {
+      "case": "CUT_Q01",
+      "condition": "C1",
+      "source_sha256": {
+        "comparison.json": "24f176a32e227123cc8b8fd85da5e7a3101705ec8fff7c7aae6fd0b2710eb6bb",
+        "M2_C1_applied_control.jsonl": "f64ef2ec02622dc9bb242cb753c6bfd2e38f2ba5e5cbbaa89c4f3718b26ff7fa",
+        "M2_C1_scene.jsonl": "d314a65ac825f0d4b3730008caded842e00f31beee23e2870d2354812a08dbd6",
+        "field_frames.jsonl": "0d731801dcafd6df5e56c06863494b67655340dd139c72e9ca208a99a05db43d"
+      },
+      "intervals_checked": 67,
+      "carryover_intervals": 14,
+      "ticks_checked": 265,
+      "old_failures": [],
+      "new_failures": [],
+      "counterexample": null
+    },
+    {
+      "case": "GHO_Q09",
+      "condition": "C1",
+      "source_sha256": {
+        "comparison.json": "99e8b8ee2a0406259464a3727f9ffc9d68f8cb2c5b71f99b198b8345e1bfd318",
+        "M2_C1_applied_control.jsonl": "6a4b092c342db2a25d749b46c1e0e627e7307bb07a43746a9d5cb97e6056cce1",
+        "M2_C1_scene.jsonl": "b94b858ffb8310583a451fe84f295358663f31142e756feb0ec8b44ffc674448",
+        "field_frames.jsonl": "05ac7a30fd92bb03dce608d38eaeb7b8063e22b9f1e605db023c0c451ae73793"
+      },
+      "intervals_checked": 16,
+      "carryover_intervals": 0,
+      "ticks_checked": 64,
+      "old_failures": [],
+      "new_failures": [],
+      "counterexample": null
+    },
+    {
+      "case": "GHO_Q09",
+      "condition": "C0",
+      "source_sha256": {
+        "comparison.json": "025791dca9013e910ee83344c5c5843ddfc628b245c9125b32f552a8afd26b95",
+        "M2_C0_applied_control.jsonl": "40572d338a3ba21482f71132f6f2d20dcfe5eb8a7b5fed53561019f24f234289",
+        "M2_C0_scene.jsonl": "048df549afc96594b0604321a78d22849bbf105b04abd4810241d58bc59efbfb",
+        "field_frames.jsonl": "5aad8bc8eaf859af52917672ae2008a63c3ba5d050dbac5daba47ee7db0c19a8"
+      },
+      "intervals_checked": 57,
+      "carryover_intervals": 8,
+      "ticks_checked": 226,
+      "old_failures": [],
+      "new_failures": [],
+      "counterexample": null
+    },
+    {
+      "case": "GHO_Q08",
+      "condition": "C1",
+      "source_sha256": {
+        "comparison.json": "487ea7d34ad18ae54da7f3cb77253f2b478ec5edd7321783227d063de25bf6da",
+        "M2_C1_applied_control.jsonl": "77d5ee2206be370b7c71df1e6b8ee2ce169fd8e44cc999df5c62d7b2f221d865",
+        "M2_C1_scene.jsonl": "183eae6ef41bda692012f770334caf6b95b50bfbec10173c68dd0ac2359390b4",
+        "field_frames.jsonl": "d0fc965962b4cc678aff6d770ee4c83ccfdb94220efd707f8a45401967c244ed"
+      },
+      "intervals_checked": 51,
+      "carryover_intervals": 11,
+      "ticks_checked": 204,
+      "old_failures": [
+        {
+          "step": 496,
+          "frame": 1211111,
+          "t": 0.15000000000000002,
+          "old_signed_outside_m": 0.004168608971391929,
+          "new_signed_outside_m": -0.029140730821213923
+        },
+        {
+          "step": 496,
+          "frame": 1211112,
+          "t": 0.2,
+          "old_signed_outside_m": 0.0065996102455287975,
+          "new_signed_outside_m": -0.038664676775416476
+        }
+      ],
+      "new_failures": [],
+      "counterexample": {
+        "issued_command": {
+          "steer": 0.1917791835709153,
+          "throttle": 0.0,
+          "brake": 0.375
+        },
+        "previous_throttle": 0.75,
+        "ticks": [
+          {
+            "step": 496,
+            "frame": 1211109,
+            "t": 0.05,
+            "old_signed_outside_m": -0.004800058476919222,
+            "new_signed_outside_m": -0.00802734729581811
+          },
+          {
+            "step": 496,
+            "frame": 1211110,
+            "t": 0.1,
+            "old_signed_outside_m": -0.0010322920304233207,
+            "new_signed_outside_m": -0.017599891702967607
+          },
+          {
+            "step": 496,
+            "frame": 1211111,
+            "t": 0.15000000000000002,
+            "old_signed_outside_m": 0.004168608971391929,
+            "new_signed_outside_m": -0.029140730821213923
+          },
+          {
+            "step": 496,
+            "frame": 1211112,
+            "t": 0.2,
+            "old_signed_outside_m": 0.0065996102455287975,
+            "new_signed_outside_m": -0.038664676775416476
+          }
+        ]
+      }
+    }
+  ],
+  "total": {
+    "intervals_checked": 326,
+    "ticks_checked": 1295,
+    "carryover_intervals": 70,
+    "old_failures": 2,
+    "new_failures": 0
+  }
+}

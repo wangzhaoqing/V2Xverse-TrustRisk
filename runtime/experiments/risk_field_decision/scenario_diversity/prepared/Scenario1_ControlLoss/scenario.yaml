@@ -1,0 +1,25 @@
+Background:
+  CRAZY_LEVEL: 3
+  CRAZY_PROPORTION: 50
+  pedestrian_amount: 100
+  turn_off_light: true
+  vehicle_amount: 70
+Scenario1:
+  ControlLoss:
+    abort_distance_to_intersection: 10
+    distance:
+    - 14
+    - 48
+    - 74
+    dynamic_mean_for_steer: 0.001
+    dynamic_mean_for_throttle: 0.045
+    ego_vehicle_max_steer: 0.0
+    ego_vehicle_max_throttle: 1.0
+    ego_vehicle_target_velocity: 15
+    end_distance: 30
+    no_of_jitter: 10
+    noise_mean: 0
+    noise_std: 0.01
+    proportion: 1.0
+    start_distance: 20
+    trigger_dist: 2

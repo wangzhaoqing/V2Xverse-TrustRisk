@@ -1,0 +1,12 @@
+{
+  "status": "FAILED",
+  "auditor_sha256": "1a16aa356c0e83533ecb71dcea29b6f45d8d694dee6039b114e868f3cae739df",
+  "original_auditor_sha256": "51d7d6519c6bb726f48a9f13ffe465c35b3200785638338fd7b4d076e3fdcdca",
+  "case": [
+    "R2A_F01",
+    "C1"
+  ],
+  "original_archive_sha256": "532f622a7e5914fa863afa14ccff49fbd962e48beec8c820355c9a21589c70ed",
+  "simulator_ticks": 0,
+  "error": "Traceback (most recent call last):\n  File \"/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/recover_p22_r2.py\", line 254, in main\n    witnesses=evaluate(native,old,order)\n  File \"/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/recover_p22_r2.py\", line 160, in evaluate\n    verify_unchanged(original_report,summary,{'checks','progressive'})\n  File \"/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/recover_p22_r2.py\", line 141, in verify_unchanged\n    'Unrelated recorded values changed: '+str([k for k in set(old)|set(new) if k not in changed and old.get(k)!=new.get(k)]))\n  File \"/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/recover_p22_r2.py\", line 41, in require\n    raise ValueError(message)\nValueError: Unrelated recorded values changed: ['field']\n"
+}

@@ -1,0 +1,9 @@
+{
+  "trials": [
+    "pilot_baseline_rtv",
+    "pilot_field_rtv"
+  ],
+  "status": "interrupted_before_interaction",
+  "reason": "two concurrent GPU evaluators with synchronous kernel debugging caused 7-second inference; benchmark sequential execution with async kernels on identical model outputs",
+  "accepted": false
+}

@@ -1,0 +1,137 @@
+{
+  "protocol": "COMPLETE_INTERACTION_V2",
+  "source_route": "simulation/leaderboard/data/evaluation_routes/town05_short_r20.xml",
+  "source_route_id": "20",
+  "required_post_event_m": 80.0,
+  "original_post_event_m": 47.79493033885956,
+  "actual_post_event_m": 79.39713644981384,
+  "completion": "Actual behavior SUCCESS plus three seconds; native safety/blocked/timeout criteria remain active",
+  "public_route_extension": [
+    {
+      "x": -111.6966323852539,
+      "y": 151.1875762939453,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 2242,
+      "lane_id": 1
+    },
+    {
+      "x": -109.69601440429688,
+      "y": 151.19699096679688,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 2242,
+      "lane_id": 1
+    },
+    {
+      "x": -107.69540405273438,
+      "y": 151.20640563964844,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    },
+    {
+      "x": -105.69541931152344,
+      "y": 151.2158203125,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    },
+    {
+      "x": -103.69544219970703,
+      "y": 151.22523498535156,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    },
+    {
+      "x": -101.69547271728516,
+      "y": 151.23464965820312,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    },
+    {
+      "x": -99.69551086425781,
+      "y": 151.2440643310547,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    },
+    {
+      "x": -97.695556640625,
+      "y": 151.25347900390625,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    },
+    {
+      "x": -95.69560241699219,
+      "y": 151.2628936767578,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    },
+    {
+      "x": -93.6956558227539,
+      "y": 151.27230834960938,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    },
+    {
+      "x": -91.69571685791016,
+      "y": 151.28172302246094,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    },
+    {
+      "x": -89.69578552246094,
+      "y": 151.2911376953125,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    },
+    {
+      "x": -87.6683578491211,
+      "y": 151.29566955566406,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    },
+    {
+      "x": -85.55119323730469,
+      "y": 151.21702575683594,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    },
+    {
+      "x": -83.4393310546875,
+      "y": 151.02772521972656,
+      "z": 0.055450439453125,
+      "choices": 1,
+      "road_id": 41,
+      "lane_id": 1
+    }
+  ],
+  "approach_correction": null,
+  "original_prepared_files": {
+    "prepared/Scenario3_StationaryObjectCrossing/route.xml": "663636b6b34e056af58332aa5ef1a7560a2c83bddc0407f649acf4e8f048b187",
+    "prepared/Scenario3_StationaryObjectCrossing/scenarios.json": "6647f67dc93d188b5c091c2a489f03a372b44ca72e10b0e53c95b590c3a67a94",
+    "prepared/Scenario3_StationaryObjectCrossing/scenario.yaml": "51470e41c179066825e8fe2a3eba6b84d541f0388e7c0d64177df4349af62069"
+  }
+}

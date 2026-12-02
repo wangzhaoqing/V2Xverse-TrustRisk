@@ -1,0 +1,100 @@
+{
+  "archive_sha256": "f7844f0a00106a6b884166956b1e24f0a2f6daf88dfbc93c842bb27c070b9eba",
+  "archive_bytes": 270771,
+  "files": 84,
+  "manifest_entries": 105,
+  "omitted_raw_files": 22,
+  "gzip_crc_complete": true,
+  "integrity_errors": [],
+  "runtime_replay": {
+    "model_hashes": true,
+    "recovery_revision": true,
+    "navigation": true,
+    "startup": true,
+    "mode": false,
+    "timing": true,
+    "native": true,
+    "perception": true,
+    "m1": true,
+    "staged_lock": true,
+    "input_gate": true,
+    "cleanup": true
+  },
+  "subprocess_exitcode": "NOT_RECORDED_BY_R1",
+  "native_endpoint": {
+    "version": "FORMAL_ENDPOINT_V1",
+    "errors": [
+      "RUNTIME_EVIDENCE_INCOMPLETE"
+    ],
+    "endpoint_complete": false,
+    "outcome": "COLLISION",
+    "collision": true,
+    "diagnostic_callback_contact": true,
+    "route_completed": false,
+    "route_completion_percent": 69.23034511700187,
+    "blocked": false,
+    "timed_out": false,
+    "active_duration_s": 14.250000212341547,
+    "raw_native_scores": [
+      {
+        "score_composed": 34.61517255850094,
+        "score_penalty": 0.5,
+        "score_route": 69.23034511700187
+      }
+    ],
+    "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+    "scenario_qualified": false,
+    "formal_run": false,
+    "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+  },
+  "startup": {
+    "status": "SHARED_STARTUP_INTERFACE_VERIFIED",
+    "errors": [],
+    "scene_frames": 326,
+    "control_records": 327,
+    "inferences": 79,
+    "fixed_settling_inference_frames": [
+      11841353,
+      11841357,
+      11841361,
+      11841365,
+      11841369,
+      11841373,
+      11841377,
+      11841381
+    ],
+    "active_control_frames": 286,
+    "computed_method_returns": 79,
+    "startup_version": "SHARED_SENSOR_BOOTSTRAP8_SETTLE40_V1",
+    "fixed_wait_and_actual_method_separated": true,
+    "method_performance_criterion_used": false,
+    "scope": "This case and both tested information conditions only; no all-case GT isolation or risk/legal approval"
+  },
+  "mode_audit": {
+    "expected": [
+      "False",
+      "perception"
+    ],
+    "markers": [],
+    "mode_verified": false,
+    "source_semantics": "CoDriving with shared NAV_PP_V1 steering; TrustRisk disabled; not untouched native or B_PHY",
+    "scope": "startup identity audit, not complete GT-isolation proof"
+  },
+  "holdout_history": {
+    "candidate_id": "GHO_LAYOUT_01",
+    "conflict_xy": [
+      211.03939819335938,
+      13.861496925354007
+    ],
+    "executed_case_files_checked": 2244,
+    "near_executed_layouts": [],
+    "unlocated_executed_cases": [],
+    "errors": [],
+    "eligible_for_reserved_probe": true,
+    "scope": "Project results directory only; histories outside this tree are not certified unseen",
+    "new_geometry_inserted_into_formal_50": false
+  },
+  "inference_count": 79,
+  "formal_runs": 0,
+  "action": "Preserve failed cell; one explicit terminal replay with unbuffered stdout and process receipt, then pending work. No scenario/method changes."
+}

@@ -1,0 +1,13 @@
+{
+  "unit_tests_passed": 12,
+  "python37_syntax": true,
+  "temporary_runtime_constructed": true,
+  "actual_frozen_agent_inverse_verified": true,
+  "diagnostic_module_staged": true,
+  "actual_phase_capture_and_analysis_test": true,
+  "planned_M2_cells": 5,
+  "local_carla_runs": 0,
+  "local_gpu_runs": 0,
+  "online_cost_diagnosis_executed": false,
+  "old_latency_benchmark_replaced": false
+}

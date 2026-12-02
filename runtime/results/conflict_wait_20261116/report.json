@@ -1,0 +1,607 @@
+{
+  "schema": "TRUSTRISK_TARGETED_WAIT_REPORT_V1",
+  "status": "TARGETED_REGRESSION_PASSED",
+  "scope": "本报告为6个已见实例、7个条件的定向开发与回归，包含1个开发条件和6个回归条件；不是独立的新验证，不能替代此前r19的46条件评测。对照为已验收r19，候选为r20a。改善仅据仿真通行时间与停车时间判定；未统一测量路径长度、曲率、横向加速度或jerk，不声称轨迹更短或更平滑。目标场景墙钟耗时增加，不能声称实际运行提速。",
+  "baseline_revision": "accepted_r19",
+  "candidate_revision": "r20a",
+  "instances": 6,
+  "conditions_count": 7,
+  "development_count": 1,
+  "regression_count": 6,
+  "checks": {
+    "full_declared_matrix": true,
+    "all_trial_checks": true,
+    "baseline_hashes_verified": true,
+    "receipt_measurements_match": true,
+    "candidate_safety": true,
+    "target_wait_improvement": true
+  },
+  "plan": {
+    "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/plan.json",
+    "sha256": "ab30209e2f818add15f9e2499b5d953d520ef2111274304067e046be073612f3"
+  },
+  "baseline": {
+    "attempted": 7,
+    "safe_task_complete": 7,
+    "safe_full_route": 6,
+    "prescribed_safe_hold": 1,
+    "collision_total": 0,
+    "collided_conditions": 0,
+    "collisions_by_type": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0
+    },
+    "physical_offroad_frames": 0,
+    "offroad_conditions": 0
+  },
+  "candidate": {
+    "attempted": 7,
+    "safe_task_complete": 7,
+    "safe_full_route": 6,
+    "prescribed_safe_hold": 1,
+    "collision_total": 0,
+    "collided_conditions": 0,
+    "collisions_by_type": {
+      "collisions_layout": 0,
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0
+    },
+    "physical_offroad_frames": 0,
+    "offroad_conditions": 0
+  },
+  "both_safe_full_route_pairs": {
+    "pair_count": 6,
+    "conditions": [
+      {
+        "case": "GHO_Q09",
+        "condition": "C1"
+      },
+      {
+        "case": "GHO_Q09",
+        "condition": "C0"
+      },
+      {
+        "case": "GHO_Q08",
+        "condition": "C1"
+      },
+      {
+        "case": "RTV_Q08",
+        "condition": "C0"
+      },
+      {
+        "case": "R3A_F01",
+        "condition": "C0"
+      },
+      {
+        "case": "CUT_Q01",
+        "condition": "C1"
+      }
+    ],
+    "baseline": {
+      "game_s": 250.30000372976065,
+      "stationary_s": 51.35,
+      "longest_stop_s": 4.0
+    },
+    "candidate": {
+      "game_s": 242.9500036202371,
+      "stationary_s": 41.949999999999996,
+      "longest_stop_s": 4.0
+    },
+    "delta": {
+      "game_s": {
+        "absolute": -7.350000109523535,
+        "percent": -2.936476228525764
+      },
+      "stationary_s": {
+        "absolute": -9.400000000000006,
+        "percent": -18.30574488802338
+      },
+      "longest_stop_s": {
+        "absolute": 0.0,
+        "percent": 0.0
+      }
+    }
+  },
+  "target": {
+    "case": "GHO_Q09",
+    "condition": "C1",
+    "baseline": {
+      "task_complete": true,
+      "safe_full_route": true,
+      "prescribed_safe_hold": false,
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "game_s": 43.7500006519258,
+      "wall_s": 355.4144449234009,
+      "stationary_s": 10.65,
+      "longest_stop_s": 3.8000000000000003,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "collision_total": 0,
+      "physical_offroad_frames": 0
+    },
+    "candidate": {
+      "task_complete": true,
+      "safe_full_route": true,
+      "prescribed_safe_hold": false,
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "game_s": 43.30000064522028,
+      "wall_s": 416.8549654483795,
+      "stationary_s": 7.25,
+      "longest_stop_s": 1.4000000000000001,
+      "collisions": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "collision_total": 0,
+      "physical_offroad_frames": 0
+    },
+    "wall_change_percent": 17.287007155328293,
+    "wallclock_speedup": false
+  },
+  "conditions": [
+    {
+      "case": "GHO_Q09",
+      "condition": "C1",
+      "split": "development",
+      "baseline": {
+        "task_complete": true,
+        "safe_full_route": true,
+        "prescribed_safe_hold": false,
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 43.7500006519258,
+        "wall_s": 355.4144449234009,
+        "stationary_s": 10.65,
+        "longest_stop_s": 3.8000000000000003,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "candidate": {
+        "task_complete": true,
+        "safe_full_route": true,
+        "prescribed_safe_hold": false,
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 43.30000064522028,
+        "wall_s": 416.8549654483795,
+        "stationary_s": 7.25,
+        "longest_stop_s": 1.4000000000000001,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "checks": {
+        "evaluator_exit": true,
+        "evidence": true,
+        "safe": true,
+        "task_completed": true,
+        "native_protocol": true,
+        "matched_case": true,
+        "bev_telemetry": true,
+        "less_stationary": true,
+        "route_time_nonincrease": true
+      },
+      "evidence": {
+        "comparison": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/GHO_Q09/C1/comparison.json",
+          "sha256": "f16a39131c52c83f7f606779634f129d01253d19054a876c265c0ec4f822d8ed"
+        },
+        "baseline_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/live_GHO_Q09_C1_20261116_1794840675640/run/measurement.json",
+          "sha256": "5a0341921513001a6ae34e3b272b7051e9a84cf7b2b9ff61250b31c9cfa74866"
+        },
+        "candidate_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/GHO_Q09/C1/run/measurement.json",
+          "sha256": "a9584ad7f15b8f4c74816826bc20792aaf83a875a81635fa80b226163a5f3cfb"
+        }
+      }
+    },
+    {
+      "case": "GHO_Q09",
+      "condition": "C0",
+      "split": "regression",
+      "baseline": {
+        "task_complete": true,
+        "safe_full_route": true,
+        "prescribed_safe_hold": false,
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 49.950000744313,
+        "wall_s": 428.3480405807495,
+        "stationary_s": 13.5,
+        "longest_stop_s": 1.35,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "candidate": {
+        "task_complete": true,
+        "safe_full_route": true,
+        "prescribed_safe_hold": false,
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 46.000000685453415,
+        "wall_s": 605.0170381069183,
+        "stationary_s": 10.75,
+        "longest_stop_s": 1.35,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "checks": {
+        "evaluator_exit": true,
+        "evidence": true,
+        "safe": true,
+        "task_completed": true,
+        "native_protocol": true,
+        "matched_case": true,
+        "matched_case_source": true,
+        "matched_route": true
+      },
+      "evidence": {
+        "comparison": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/GHO_Q09/C0/comparison.json",
+          "sha256": "b8c563f5efe15b41ddc5063d8239c396127a2b82a7f659c3848dc7a93c8b1c16"
+        },
+        "baseline_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C0/r19/measurement.json",
+          "sha256": "478600ce5e8377c29b456466d8afa54b01c8859f65980b037f8ad91a8feb5d91"
+        },
+        "candidate_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/GHO_Q09/C0/run/measurement.json",
+          "sha256": "cfad1a6efff05fe97af40070e23a931813afee4521e05cfe4f1d3881b41a04d1"
+        }
+      }
+    },
+    {
+      "case": "GHO_Q08",
+      "condition": "C1",
+      "split": "regression",
+      "baseline": {
+        "task_complete": true,
+        "safe_full_route": true,
+        "prescribed_safe_hold": false,
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 42.8000006377697,
+        "wall_s": 215.2380645275116,
+        "stationary_s": 9.4,
+        "longest_stop_s": 2.5,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "candidate": {
+        "task_complete": true,
+        "safe_full_route": true,
+        "prescribed_safe_hold": false,
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 39.850000593811274,
+        "wall_s": 507.7494969367981,
+        "stationary_s": 6.15,
+        "longest_stop_s": 1.35,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "checks": {
+        "evaluator_exit": true,
+        "evidence": true,
+        "safe": true,
+        "task_completed": true,
+        "native_protocol": true,
+        "matched_case": true,
+        "matched_case_source": true,
+        "matched_route": true
+      },
+      "evidence": {
+        "comparison": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/GHO_Q08/C1/comparison.json",
+          "sha256": "33d356ff2eb2b11fb85d8f5f0e5ef5187b1d620f845b1bc6738c948369024f02"
+        },
+        "baseline_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q08/C1/r19/measurement.json",
+          "sha256": "dabc2db05b13b485b4d2b822758b6e9bcef456591b49798e2057d8e54b1006f8"
+        },
+        "candidate_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/GHO_Q08/C1/run/measurement.json",
+          "sha256": "4f5596f9782564ddb76f9182423095a3311c5cd74e09c2a7408247daab585b5d"
+        }
+      }
+    },
+    {
+      "case": "RTV_Q08",
+      "condition": "C0",
+      "split": "regression",
+      "baseline": {
+        "task_complete": true,
+        "safe_full_route": true,
+        "prescribed_safe_hold": false,
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 32.600000485777855,
+        "wall_s": 152.6908597946167,
+        "stationary_s": 7.75,
+        "longest_stop_s": 4.0,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "candidate": {
+        "task_complete": true,
+        "safe_full_route": true,
+        "prescribed_safe_hold": false,
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 32.600000485777855,
+        "wall_s": 396.72915267944336,
+        "stationary_s": 7.75,
+        "longest_stop_s": 4.0,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "checks": {
+        "evaluator_exit": true,
+        "evidence": true,
+        "safe": true,
+        "task_completed": true,
+        "native_protocol": true,
+        "matched_case": true,
+        "matched_case_source": true,
+        "matched_route": true,
+        "bev_telemetry": true
+      },
+      "evidence": {
+        "comparison": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/RTV_Q08/C0/comparison.json",
+          "sha256": "c320696e7d1ed5bd6d4964bdcb02569b500ea148d661e75030d1a48ac0ed5e93"
+        },
+        "baseline_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/RTV_Q08/C0/r19/measurement.json",
+          "sha256": "988de691d673378f565b147ea0fed81b94492900cc871df970c84599d569494a"
+        },
+        "candidate_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/RTV_Q08/C0/run/measurement.json",
+          "sha256": "bf0700b02831520cf9d425c58c85535a086501ab67dd31fb7648ccfaff728ae0"
+        }
+      }
+    },
+    {
+      "case": "R3A_F01",
+      "condition": "C0",
+      "split": "regression",
+      "baseline": {
+        "task_complete": true,
+        "safe_full_route": true,
+        "prescribed_safe_hold": false,
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 52.65000078454614,
+        "wall_s": 351.22943568229675,
+        "stationary_s": 8.7,
+        "longest_stop_s": 1.35,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "candidate": {
+        "task_complete": true,
+        "safe_full_route": true,
+        "prescribed_safe_hold": false,
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 52.65000078454614,
+        "wall_s": 683.3479375839233,
+        "stationary_s": 8.7,
+        "longest_stop_s": 1.35,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "checks": {
+        "evaluator_exit": true,
+        "evidence": true,
+        "safe": true,
+        "task_completed": true,
+        "native_protocol": true,
+        "matched_case": true,
+        "matched_case_source": true,
+        "matched_route": true
+      },
+      "evidence": {
+        "comparison": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/R3A_F01/C0/comparison.json",
+          "sha256": "5ea22b5f015b110800fe7e0f01dd3d3241b51c01f911d611fb3a95435da34de7"
+        },
+        "baseline_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/measurement.json",
+          "sha256": "f92cb12070b25bd0e13978208769ca162ab388d038c2b194ebce96012cd9e7af"
+        },
+        "candidate_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/R3A_F01/C0/run/measurement.json",
+          "sha256": "3fb84431942a966ef03fd411afe63ef584f4a86bc5b6af8acfc63a158b27a018"
+        }
+      }
+    },
+    {
+      "case": "R2A_F01",
+      "condition": "C1",
+      "split": "regression",
+      "baseline": {
+        "task_complete": true,
+        "safe_full_route": false,
+        "prescribed_safe_hold": true,
+        "native_status": "Failed - Agent got blocked",
+        "route_pct": 38.625864888102434,
+        "game_s": 42.30000063031912,
+        "wall_s": 358.9544520378113,
+        "stationary_s": 29.25,
+        "longest_stop_s": 6.0,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "candidate": {
+        "task_complete": true,
+        "safe_full_route": false,
+        "prescribed_safe_hold": true,
+        "native_status": "Failed - Agent got blocked",
+        "route_pct": 38.625864888102434,
+        "game_s": 42.30000063031912,
+        "wall_s": 376.333126783371,
+        "stationary_s": 29.25,
+        "longest_stop_s": 6.0,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "checks": {
+        "evaluator_exit": true,
+        "evidence": true,
+        "safe": true,
+        "task_completed": true,
+        "native_protocol": true,
+        "matched_case": true,
+        "matched_case_source": true,
+        "matched_route": true
+      },
+      "evidence": {
+        "comparison": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/R2A_F01/C1/comparison.json",
+          "sha256": "f47a0055bf74bf54252cce1e35910c7a5a9f423a9f52aac80b29eb0bef448192"
+        },
+        "baseline_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R2A_F01/C1/r19/measurement.json",
+          "sha256": "d42bc18454f5db7c2fc12da236373528f5abe172e607337ac9395499aebbd280"
+        },
+        "candidate_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/R2A_F01/C1/run/measurement.json",
+          "sha256": "16ddc5b0352e927064908527d45a7d70c59a5fc2d1e2f80c5ec0a4b26b956571"
+        }
+      }
+    },
+    {
+      "case": "CUT_Q01",
+      "condition": "C1",
+      "split": "regression",
+      "baseline": {
+        "task_complete": true,
+        "safe_full_route": true,
+        "prescribed_safe_hold": false,
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 28.550000425428152,
+        "wall_s": 152.37416219711304,
+        "stationary_s": 1.35,
+        "longest_stop_s": 1.35,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "candidate": {
+        "task_complete": true,
+        "safe_full_route": true,
+        "prescribed_safe_hold": false,
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "game_s": 28.550000425428152,
+        "wall_s": 168.98004126548767,
+        "stationary_s": 1.35,
+        "longest_stop_s": 1.35,
+        "collisions": {
+          "collisions_pedestrian": 0,
+          "collisions_vehicle": 0,
+          "collisions_layout": 0
+        },
+        "collision_total": 0,
+        "physical_offroad_frames": 0
+      },
+      "checks": {
+        "evaluator_exit": true,
+        "evidence": true,
+        "safe": true,
+        "task_completed": true,
+        "native_protocol": true,
+        "matched_case": true,
+        "matched_case_source": true,
+        "matched_route": true
+      },
+      "evidence": {
+        "comparison": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/CUT_Q01/C1/comparison.json",
+          "sha256": "9e51b4cc3a07bf7f8dd29da0e41b1cf23ddd9079c75c62404c53da5c4a7eaeac"
+        },
+        "baseline_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/CUT_Q01/C1/r19/measurement.json",
+          "sha256": "634d832d59161b8d8865b40471a85eec597ae974dc6c315f471f140e54ac843d"
+        },
+        "candidate_measurement": {
+          "path": "/home/wangzhaoqing/V2Xverse/runtime/results/conflict_wait_20261116/trials/r20a/CUT_Q01/C1/run/measurement.json",
+          "sha256": "2f74ef9a8de6dcee53fb3898857b4ce005fb86760f728371e883adbcb0d06f49"
+        }
+      }
+    }
+  ]
+}

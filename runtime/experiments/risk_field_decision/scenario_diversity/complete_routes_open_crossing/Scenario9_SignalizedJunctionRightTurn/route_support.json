@@ -1,0 +1,16 @@
+{
+  "protocol": "COMPLETE_INTERACTION_V2",
+  "source_route": "simulation/leaderboard/data/evaluation_routes/town05_short_r326.xml",
+  "source_route_id": "326",
+  "required_post_event_m": 80.0,
+  "original_post_event_m": 44.44419741630554,
+  "actual_post_event_m": 80.0,
+  "completion": "Actual behavior SUCCESS plus three seconds; native safety/blocked/timeout criteria remain active",
+  "public_route_extension": [],
+  "approach_correction": null,
+  "original_prepared_files": {
+    "prepared/Scenario9_SignalizedJunctionRightTurn/route.xml": "fb3a4caa9289c4d2d9b34ea965623e14b4a17a5da5f6c24b204760fa36982f67",
+    "prepared/Scenario9_SignalizedJunctionRightTurn/scenarios.json": "b17379aee3daf9b5c9f4e81a59e4427ada8daeafd787fa8b10cf61076b91ed1a",
+    "prepared/Scenario9_SignalizedJunctionRightTurn/scenario.yaml": "3d9c3501ea1bc6ca89f1ad868dee19e34e93fd6dfe6df4e7845c3d028b75540c"
+  }
+}

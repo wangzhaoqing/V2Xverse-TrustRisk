@@ -1,0 +1,62 @@
+{
+  "checks": {
+    "full_matrix_accepted": true,
+    "evaluator_exit": true,
+    "default_cli": true,
+    "default_selected_new_planner": true,
+    "same_frozen_policy": true,
+    "evidence": true,
+    "safe": true,
+    "full_route": true,
+    "actual_field_controls": true,
+    "protocol": true,
+    "diagnostics": true,
+    "bev_alignment": true,
+    "actual_selected_capture": true,
+    "actual_desktop_driver": true
+  },
+  "main_report": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/report_r19_all.json",
+  "main_report_sha256": "7187be5cd4e01a41d239a78a60f6039c1c376f5a48ef7862686d7c2a6b4baf4a",
+  "native_build": "784d9b9f",
+  "port": 41000,
+  "policy_revision": "r19",
+  "runner_sha256": "7b89d874283993e6a01b00431cb4d8a5eb2a96e8d27c429eb10d244177e84e3a",
+  "display_drivers": [
+    "x11"
+  ],
+  "smoke": {
+    "case": "GHO_Q09",
+    "condition": "C0",
+    "game_s": 49.950000744313,
+    "field_selected": 58,
+    "native_status": "Completed"
+  },
+  "bev": {
+    "checks": {
+      "every_control_frame": true,
+      "consecutive_ticks": true,
+      "snapshot_pose": true,
+      "ego_heading_up": true,
+      "exact_planning_field": true,
+      "selected_plan_world_alignment": true,
+      "selected_field_control": true,
+      "l2_only": true,
+      "expected_turn": true,
+      "actual_pngs": true
+    },
+    "frames": 999,
+    "captures": 66,
+    "selected_field_captures": 58,
+    "turning_observed": false,
+    "actual_yaw_range_deg": 11.747848510742195,
+    "max_own_pose_error_m": 0.0,
+    "coobserved_pose_frames": 998,
+    "unobserved_bootstrap_frames": [
+      2986472
+    ],
+    "max_selected_plan_world_error_m": 7.824772907762599e-06,
+    "max_nose_heading_error_deg": 0.00013402818868257782
+  },
+  "unit_tests": 73,
+  "unit_log_sha256": "6a0d4ab109dcd3adcc3405a57f3df19469b3402eef6a2acc742e4d85a5633124"
+}

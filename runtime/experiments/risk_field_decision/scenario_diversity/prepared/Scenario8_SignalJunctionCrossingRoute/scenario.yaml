@@ -1,0 +1,12 @@
+Background:
+  CRAZY_LEVEL: 3
+  CRAZY_PROPORTION: 50
+  pedestrian_amount: 100
+  turn_off_light: true
+  vehicle_amount: 70
+Scenario8:
+  SignalJunctionCrossingRoute:
+    ego_distance_to_drive: 20
+    ego_expected_driven_distance: 50
+    ego_max_velocity_allowed: 20
+    proportion: 1.0

@@ -1,0 +1,163 @@
+[
+  {
+    "candidate_id": "IVI_J01_A",
+    "scene_sha256": "e2a4196d404b62efe9283881b5914fcc1610c55a78903322645b4f880d70ba57",
+    "release": {
+      "frame": 117866,
+      "elapsed": 5.500000081956387,
+      "ego_s": 37.80940390345153,
+      "target_s": 0.029221809101253115,
+      "target_speed_mps": 3.825990520959594e-08
+    },
+    "first_motion": {
+      "frame": 117895,
+      "elapsed": 6.95000010356307,
+      "ego_s": 49.84886172132273,
+      "target_s": 0.04155978516587727,
+      "target_speed_mps": 0.48757546848112343
+    },
+    "measured_startup_lag_s": 1.4500000216066837,
+    "confirmation_to_contact_s": 0.15000000223517418,
+    "first_confirmation": {
+      "frame": 117899,
+      "step": 184,
+      "world_time": 11.310733765363693,
+      "elapsed": 7.1500001065433025,
+      "after_observed_motion": true,
+      "matches": [
+        {
+          "index": 0,
+          "label": 0,
+          "score": 0.8316537737846375,
+          "iou": 0.8999523390037597,
+          "center_distance_m": 0.052299363688744854
+        }
+      ],
+      "unambiguous": true,
+      "box_count": 1
+    },
+    "detector_used_with_unchanged_policy": true
+  },
+  {
+    "candidate_id": "IVI_J02_A",
+    "scene_sha256": "1dd31d269d6fa89c2eb2c9a12c46d8de8a4d21bd5969f1165b1cc0ee1c974fb6",
+    "release": {
+      "frame": 150135,
+      "elapsed": 5.500000081956387,
+      "ego_s": 37.80940390345153,
+      "target_s": 0.02921809336531335,
+      "target_speed_mps": 1.9796444218891124e-08
+    },
+    "first_motion": {
+      "frame": 150164,
+      "elapsed": 6.95000010356307,
+      "ego_s": 49.84886172132273,
+      "target_s": 0.041548442949570365,
+      "target_speed_mps": 0.4875754687307728
+    },
+    "measured_startup_lag_s": 1.4500000216066837,
+    "confirmation_to_contact_s": 0.2500000037252903,
+    "first_confirmation": {
+      "frame": 150168,
+      "step": 184,
+      "world_time": 11.278914760798216,
+      "elapsed": 7.1500001065433025,
+      "after_observed_motion": true,
+      "matches": [
+        {
+          "index": 0,
+          "label": 0,
+          "score": 0.5830909013748169,
+          "iou": 0.9109925100126991,
+          "center_distance_m": 0.12232480420073526
+        }
+      ],
+      "unambiguous": true,
+      "box_count": 1
+    },
+    "detector_used_with_unchanged_policy": true
+  },
+  {
+    "candidate_id": "IVI_J03_A",
+    "scene_sha256": "99e94f5ee17b0508d7cf56224dbb2bd43039709ab4978049735134eb269fe1a9",
+    "release": {
+      "frame": 182041,
+      "elapsed": 5.4500000812113285,
+      "ego_s": 37.4006667422322,
+      "target_s": 0.02922205529359388,
+      "target_speed_mps": 3.868204400863403e-08
+    },
+    "first_motion": {
+      "frame": 182070,
+      "elapsed": 6.900000102818012,
+      "ego_s": 49.42976562056964,
+      "target_s": 0.04155226600567431,
+      "target_speed_mps": 0.4875752726065281
+    },
+    "measured_startup_lag_s": 1.4500000216066837,
+    "confirmation_to_contact_s": 0.2500000037252903,
+    "first_confirmation": {
+      "frame": 182075,
+      "step": 184,
+      "world_time": 11.342820668593049,
+      "elapsed": 7.1500001065433025,
+      "after_observed_motion": true,
+      "matches": [
+        {
+          "index": 0,
+          "label": 0,
+          "score": 0.5826713442802429,
+          "iou": 0.891156117817474,
+          "center_distance_m": 0.12099342132172479
+        }
+      ],
+      "unambiguous": true,
+      "box_count": 1
+    },
+    "detector_used_with_unchanged_policy": true
+  },
+  {
+    "candidate_id": "RTV_J01_A",
+    "scene_sha256": "b38c1595965e5e926f7f37c91edef76493eb1df72c9d41b3bb6f5e9607e444ca",
+    "release": {
+      "frame": 145665,
+      "elapsed": 7.800000116229057,
+      "ego_s": 38.55846164854986,
+      "target_s": 0.0009995578536307682,
+      "target_speed_mps": 3.432769399759835e-07
+    },
+    "first_motion": {
+      "frame": 145689,
+      "elapsed": 9.00000013411045,
+      "ego_s": 45.062358670074204,
+      "target_s": 0.01613666808351037,
+      "target_speed_mps": 0.3522621743312891
+    },
+    "measured_startup_lag_s": 1.2000000178813934,
+    "confirmation_to_contact_s": null,
+    "first_confirmation": null,
+    "detector_used_with_unchanged_policy": true
+  },
+  {
+    "candidate_id": "RTV_J02_A",
+    "scene_sha256": "da64741b3cf4d321dee60fac20a057372ebb2ad9dfa6604db12e2afe37ffaccb",
+    "release": {
+      "frame": 177639,
+      "elapsed": 7.500000111758709,
+      "ego_s": 38.28248034073482,
+      "target_s": 0.0009995578536307682,
+      "target_speed_mps": 0.0
+    },
+    "first_motion": {
+      "frame": 177663,
+      "elapsed": 8.700000129640102,
+      "ego_s": 45.016117122818706,
+      "target_s": 0.016136668033279487,
+      "target_speed_mps": 0.3522621042033137
+    },
+    "measured_startup_lag_s": 1.2000000178813934,
+    "confirmation_to_contact_s": null,
+    "first_confirmation": null,
+    "detector_used_with_unchanged_policy": true
+  }
+]

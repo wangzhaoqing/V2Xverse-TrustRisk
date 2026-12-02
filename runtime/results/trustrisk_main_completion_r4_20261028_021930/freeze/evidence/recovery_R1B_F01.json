@@ -1,0 +1,9 @@
+{
+  "candidate_id": "R1B_F01",
+  "state": "R1B",
+  "prior_summary_sha256": "e7f1cc448ddbfbd332a2614d3f942501da2d2942cf5bd9b9af3cc13b5ee07047",
+  "raw_surface_passed": true,
+  "physical_substrate_accepted": true,
+  "basis": "ORIGINAL_SEALED_RAW_SURFACE",
+  "formal_qualified": false
+}

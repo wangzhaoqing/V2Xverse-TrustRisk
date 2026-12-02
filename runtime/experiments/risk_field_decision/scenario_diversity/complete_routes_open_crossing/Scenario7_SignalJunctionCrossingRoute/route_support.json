@@ -1,0 +1,177 @@
+{
+  "protocol": "COMPLETE_INTERACTION_V2",
+  "source_route": "simulation/leaderboard/data/evaluation_routes/town05_short_r146.xml",
+  "source_route_id": "146",
+  "required_post_event_m": 90.0,
+  "original_post_event_m": 49.740070044994354,
+  "actual_post_event_m": 89.73967009782791,
+  "completion": "Actual behavior SUCCESS plus three seconds; native safety/blocked/timeout criteria remain active",
+  "public_route_extension": [
+    {
+      "x": 61.334869384765625,
+      "y": -193.71295166015625,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 35,
+      "lane_id": 2
+    },
+    {
+      "x": 63.3348503112793,
+      "y": -193.72142028808594,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 35,
+      "lane_id": 2
+    },
+    {
+      "x": 65.33483123779297,
+      "y": -193.7299041748047,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 35,
+      "lane_id": 2
+    },
+    {
+      "x": 67.33480834960938,
+      "y": -193.73838806152344,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 35,
+      "lane_id": 2
+    },
+    {
+      "x": 69.33478546142578,
+      "y": -193.7468719482422,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 35,
+      "lane_id": 2
+    },
+    {
+      "x": 71.33477020263672,
+      "y": -193.75535583496094,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 73.33475494384766,
+      "y": -193.76382446289062,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 75.33473205566406,
+      "y": -193.77230834960938,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 77.33470916748047,
+      "y": -193.78079223632812,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 79.33467864990234,
+      "y": -193.7892608642578,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 81.33464050292969,
+      "y": -193.79774475097656,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 83.33460235595703,
+      "y": -193.8062286376953,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 85.33455657958984,
+      "y": -193.814697265625,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 87.33451080322266,
+      "y": -193.82318115234375,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 89.33445739746094,
+      "y": -193.8316650390625,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 91.33440399169922,
+      "y": -193.84014892578125,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 93.33434295654297,
+      "y": -193.84861755371094,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 95.33427429199219,
+      "y": -193.8571014404297,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 97.3342056274414,
+      "y": -193.86558532714844,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    },
+    {
+      "x": 99.3341293334961,
+      "y": -193.87405395507812,
+      "z": 0.0,
+      "choices": 1,
+      "road_id": 34,
+      "lane_id": 2
+    }
+  ],
+  "approach_correction": null,
+  "original_prepared_files": {
+    "prepared/Scenario7_SignalJunctionCrossingRoute/route.xml": "f2ef2c2a238c19656dba7b25e7064d96c58121f79f25c93bac03da199c81442c",
+    "prepared/Scenario7_SignalJunctionCrossingRoute/scenarios.json": "da1b5a8f79cf70eeb4ae1375cdd06b181c8c2b8e7db6d05daf284e680f3d03cb",
+    "prepared/Scenario7_SignalJunctionCrossingRoute/scenario.yaml": "688eea8e23636268caa03fec3347d9da9cda44131bc318b8052bf309e184c9f5"
+  }
+}

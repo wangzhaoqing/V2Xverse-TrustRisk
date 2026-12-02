@@ -1,0 +1,12 @@
+{
+  "checks": [
+    {
+      "real_source_staging": true,
+      "generated_agent_sha256_lf": "655cfde8a12fafc8cda30007c6b6e8f5f91319f187b118e53786299068def42e",
+      "controller_modules_changed": false,
+      "native_score_adapter_changed": false,
+      "backend_receipt_environment_check_passed": true,
+      "new_carla_runs": 0
+    }
+  ]
+}

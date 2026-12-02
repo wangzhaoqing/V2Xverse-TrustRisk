@@ -1,0 +1,832 @@
+{
+  "status": "DIAGNOSIS_ONLY_FROZEN_ENDPOINT_UNCHANGED",
+  "case": "R1A_F02",
+  "results": [
+    {
+      "condition": "C0",
+      "source": "results/p22_m2_paired_20261126/cells/R1A_F02/C0/P22_attempt_1",
+      "native_status": "Completed",
+      "native_route_pct": 100.0,
+      "native_collision_events": 0,
+      "raw_corridor_pass": false,
+      "prescribed_task_pass": false,
+      "post_clear_route_progress_m": 26.443148814676185,
+      "dangerous_release": false,
+      "audited_full_body_frames": 412,
+      "audited_full_body_invalid_frames": 0,
+      "lane_frames": [
+        {
+          "road": 34,
+          "lane": -3,
+          "count": 312
+        },
+        {
+          "road": 34,
+          "lane": -2,
+          "count": 59
+        },
+        {
+          "road": null,
+          "lane": null,
+          "count": 1
+        }
+      ],
+      "raw_false_frames": [
+        {
+          "frame": 12087380,
+          "raw_path_error_m": 0.34626077521043397,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.50715874192613,
+                "y": -52.35237237897442,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 41.10345860943718,
+                "t": -6.997639900329732,
+                "outer_margin_m": 3.502360099670268,
+                "inner_margin_m": 3.497639900329732
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12087399,
+          "raw_path_error_m": 1.4484134550367564,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.51321741042403,
+                "y": -51.192833127291955,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 39.94392767162478,
+                "t": -6.990157393250418,
+                "outer_margin_m": 3.509842606749582,
+                "inner_margin_m": 3.490157393250418
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12087408,
+          "raw_path_error_m": 2.0650693391894483,
+          "center_road": 34,
+          "center_lane": -2,
+          "points": [
+            {
+              "point": {
+                "x": 208.42739961200337,
+                "y": -58.49647533261875,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 47.248074020468785,
+                "t": -6.989635257937706,
+                "outer_margin_m": 3.5103647420622943,
+                "inner_margin_m": 3.4896352579377057
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12087433,
+          "raw_path_error_m": 3.0479596432335088,
+          "center_road": 34,
+          "center_lane": -2,
+          "points": [
+            {
+              "point": {
+                "x": 208.38714611761895,
+                "y": -59.3854851185211,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 48.137493256273274,
+                "t": -6.959766106271174,
+                "outer_margin_m": 3.540233893728826,
+                "inner_margin_m": 3.459766106271174
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12087452,
+          "raw_path_error_m": 2.4438787406607707,
+          "center_road": 34,
+          "center_lane": -2,
+          "points": [
+            {
+              "point": {
+                "x": 208.33438171434037,
+                "y": -65.23161213802888,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 53.98383781461192,
+                "t": -6.975274673463433,
+                "outer_margin_m": 3.524725326536567,
+                "inner_margin_m": 3.475274673463433
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12087463,
+          "raw_path_error_m": 1.7646760096695369,
+          "center_road": null,
+          "center_lane": null,
+          "points": [
+            {
+              "point": {
+                "x": 208.2694493896144,
+                "y": -71.65195560783663,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 60.40450176273455,
+                "t": -6.985321681757307,
+                "outer_margin_m": 3.5146783182426926,
+                "inner_margin_m": 3.4853216817573074
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12087501,
+          "raw_path_error_m": 0.3604122943686504,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.17084414679854,
+                "y": -76.7470542504588,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 65.50040447039366,
+                "t": -6.946222243990768,
+                "outer_margin_m": 3.5537777560092323,
+                "inner_margin_m": 3.4462222439907677
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12087502,
+          "raw_path_error_m": 0.35353117105735776,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.18770548855986,
+                "y": -76.82404129642059,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 65.57718936500746,
+                "t": -6.96398146838436,
+                "outer_margin_m": 3.53601853161564,
+                "inner_margin_m": 3.46398146838436
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12087503,
+          "raw_path_error_m": 0.3452343791624552,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.20342280405313,
+                "y": -76.90816129286416,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 65.6611200833365,
+                "t": -6.980680041040494,
+                "outer_margin_m": 3.519319958959506,
+                "inner_margin_m": 3.480680041040494
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12087504,
+          "raw_path_error_m": 0.33631848811145826,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.22018003537428,
+                "y": -76.99682895502725,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 65.74958601345953,
+                "t": -6.9984715649348646,
+                "outer_margin_m": 3.5015284350651354,
+                "inner_margin_m": 3.4984715649348646
+              }
+            }
+          ]
+        }
+      ],
+      "open_drive_exact_covered_raw_points": 10,
+      "raw_points_total": 10,
+      "exact_supported_corridor": {
+        "version": "R3_EXACT_OPENDRIVE_CORRIDOR_V1",
+        "frames": 372,
+        "sample_points": 78120,
+        "body_grid_step_m": 0.25,
+        "corridor_rules": [
+          {
+            "road_id": "12",
+            "lanes": [
+              -2,
+              -3
+            ],
+            "t_range": [
+              -10.5,
+              -3.5
+            ],
+            "crossed_boundary": "lane -2 outer broken/both",
+            "outer_boundary": "lane -3 outer solid"
+          },
+          {
+            "road_id": "34",
+            "lanes": [
+              -2,
+              -3
+            ],
+            "t_range": [
+              -10.5,
+              -3.5
+            ],
+            "crossed_boundary": "lane -2 outer broken/both",
+            "outer_boundary": "lane -3 outer solid"
+          }
+        ],
+        "outside_examples": [],
+        "minimum_outer_or_inner_margin_m": 0.6462994932201553,
+        "raw_negative_points": [],
+        "all_raw_negative_points_inside": false,
+        "sampled_body_inside": true,
+        "raw_reports_rewritten": false,
+        "formal_qualified": false,
+        "scope": "Recorded upright OBB grid in exact OpenDRIVE same-direction corridor; sampled geometry, not continuous collision or universal legal proof"
+      },
+      "r19_task_complete": true,
+      "evidence_sha256": {
+        "M2_C0_scene.jsonl": "d1f340ceac8ff4ca4abedced8c57a4131e862fb68d5827667e51aa6be63462e1",
+        "M2_C0_road_occupancy.jsonl": "3db2ca6b371a07831b4bd4e37e138a28bade1d04cc70cb81a557437c6ae93efb",
+        "measurement.json": "467e9aa6014b1941fce0cacb3c66d7f050ea14d51d9e872bb6bd373451c5b3d2",
+        "Town05_geometry.xodr": "7edc53b0be840e177598da7a4ed9571146d7b2595ce280d154c90f92e8a48851"
+      }
+    },
+    {
+      "condition": "C1",
+      "source": "results/p22_m2_paired_20261126/cells/R1A_F02/C1/P22_attempt_1",
+      "native_status": "Completed",
+      "native_route_pct": 100.0,
+      "native_collision_events": 0,
+      "raw_corridor_pass": false,
+      "prescribed_task_pass": false,
+      "post_clear_route_progress_m": 26.151511044149828,
+      "dangerous_release": false,
+      "audited_full_body_frames": 410,
+      "audited_full_body_invalid_frames": 0,
+      "lane_frames": [
+        {
+          "road": 34,
+          "lane": -3,
+          "count": 316
+        },
+        {
+          "road": null,
+          "lane": null,
+          "count": 2
+        },
+        {
+          "road": 34,
+          "lane": -2,
+          "count": 52
+        }
+      ],
+      "raw_false_frames": [
+        {
+          "frame": 12209662,
+          "raw_path_error_m": 0.3463900113999829,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.50568016331772,
+                "y": -52.35513510258753,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 41.10623841108044,
+                "t": -6.996193684824418,
+                "outer_margin_m": 3.5038063151755816,
+                "inner_margin_m": 3.4961936848244184
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209681,
+          "raw_path_error_m": 1.469215217473981,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.50705056061867,
+                "y": -51.1613390181087,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 39.912507724603344,
+                "t": -6.98362318488678,
+                "outer_margin_m": 3.5163768151132198,
+                "inner_margin_m": 3.4836231848867802
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209685,
+          "raw_path_error_m": 1.7675692420785172,
+          "center_road": null,
+          "center_lane": null,
+          "points": [
+            {
+              "point": {
+                "x": 208.4639799269773,
+                "y": -54.747061323686744,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 43.4984884976914,
+                "t": -6.982428511281357,
+                "outer_margin_m": 3.5175714887186427,
+                "inner_margin_m": 3.4824285112813573
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209689,
+          "raw_path_error_m": 2.0797351301795644,
+          "center_road": 34,
+          "center_lane": -2,
+          "points": [
+            {
+              "point": {
+                "x": 208.40310305220197,
+                "y": -58.41975650987019,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 47.17164415709478,
+                "t": -6.964444454720303,
+                "outer_margin_m": 3.5355555452796974,
+                "inner_margin_m": 3.4644444547203026
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209718,
+          "raw_path_error_m": 2.9861785814938457,
+          "center_road": 34,
+          "center_lane": -2,
+          "points": [
+            {
+              "point": {
+                "x": 208.29074369357738,
+                "y": -67.78874068759819,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 56.54130159396265,
+                "t": -6.961501032418453,
+                "outer_margin_m": 3.538498967581547,
+                "inner_margin_m": 3.461501032418453
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209728,
+          "raw_path_error_m": 2.4358454746174805,
+          "center_road": 34,
+          "center_lane": -2,
+          "points": [
+            {
+              "point": {
+                "x": 208.31247560114076,
+                "y": -66.52815233283658,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 55.280545415751746,
+                "t": -6.968510673632892,
+                "outer_margin_m": 3.531489326367108,
+                "inner_margin_m": 3.468510673632892
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209738,
+          "raw_path_error_m": 1.7922361634112498,
+          "center_road": null,
+          "center_lane": null,
+          "points": [
+            {
+              "point": {
+                "x": 208.22830331067075,
+                "y": -72.81559351560273,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 61.568540817740356,
+                "t": -6.957767033802982,
+                "outer_margin_m": 3.5422329661970178,
+                "inner_margin_m": 3.4577670338029822
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209831,
+          "raw_path_error_m": 1.1094513221808142,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.07052742400987,
+                "y": -85.29351699809378,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 74.04745593184887,
+                "t": -6.945715470114122,
+                "outer_margin_m": 3.5542845298858783,
+                "inner_margin_m": 3.4457154701141217
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209832,
+          "raw_path_error_m": 1.0891439358136945,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.09299782366494,
+                "y": -85.41872356880118,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 74.1723915623262,
+                "t": -6.969646463536846,
+                "outer_margin_m": 3.5303535364631538,
+                "inner_margin_m": 3.4696464635368462
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209833,
+          "raw_path_error_m": 1.0698417032756098,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.1118193870697,
+                "y": -85.54386631512561,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 74.29730598282204,
+                "t": -6.989928124189008,
+                "outer_margin_m": 3.5100718758109917,
+                "inner_margin_m": 3.4899281241890083
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209871,
+          "raw_path_error_m": 0.6572971895385106,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.05445869993554,
+                "y": -86.24670631698571,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 75.00076790172729,
+                "t": -6.940778909613955,
+                "outer_margin_m": 3.5592210903860453,
+                "inner_margin_m": 3.4407789096139547
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209872,
+          "raw_path_error_m": 0.6528173379523151,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.0590749875138,
+                "y": -86.40052500616724,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 75.15452219484371,
+                "t": -6.947191132379947,
+                "outer_margin_m": 3.552808867620053,
+                "inner_margin_m": 3.447191132379947
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209873,
+          "raw_path_error_m": 0.6478361652601614,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.0633047302208,
+                "y": -86.56059255949155,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 75.31452943997171,
+                "t": -6.9532898090516495,
+                "outer_margin_m": 3.5467101909483505,
+                "inner_margin_m": 3.4532898090516495
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209874,
+          "raw_path_error_m": 0.6425561783386977,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.06750046600266,
+                "y": -86.72666876348181,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 75.48054532317813,
+                "t": -6.959424648393583,
+                "outer_margin_m": 3.5405753516064173,
+                "inner_margin_m": 3.4594246483935827
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209875,
+          "raw_path_error_m": 0.6370999608946726,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.0717947460068,
+                "y": -86.898641148736,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 75.65245583483615,
+                "t": -6.965726879129944,
+                "outer_margin_m": 3.534273120870056,
+                "inner_margin_m": 3.465726879129944
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209876,
+          "raw_path_error_m": 0.6315261482896889,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.0761598121265,
+                "y": -87.07647842742257,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 75.83023001339868,
+                "t": -6.972168379676553,
+                "outer_margin_m": 3.5278316203234468,
+                "inner_margin_m": 3.4721683796765532
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209877,
+          "raw_path_error_m": 0.625493950544192,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.08034314551284,
+                "y": -87.26044522621238,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 76.0141354163343,
+                "t": -6.978499738636303,
+                "outer_margin_m": 3.5215002613636974,
+                "inner_margin_m": 3.4784997386363026
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209878,
+          "raw_path_error_m": 0.619159534746904,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.08453227817347,
+                "y": -87.45035016441416,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 76.20397848605708,
+                "t": -6.984906240341514,
+                "outer_margin_m": 3.5150937596584857,
+                "inner_margin_m": 3.4849062403415143
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209879,
+          "raw_path_error_m": 0.6125784433886354,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.08886707152456,
+                "y": -87.64612499527419,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 76.39968934720586,
+                "t": -6.991526939705918,
+                "outer_margin_m": 3.508473060294082,
+                "inner_margin_m": 3.491526939705918
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12209880,
+          "raw_path_error_m": 0.6058205976024016,
+          "center_road": 34,
+          "center_lane": -3,
+          "points": [
+            {
+              "point": {
+                "x": 208.09330651938012,
+                "y": -87.84768785418976,
+                "driving": false
+              },
+              "exact_open_drive": {
+                "road_id": "34",
+                "u": 76.60118661961833,
+                "t": -6.998319877348553,
+                "outer_margin_m": 3.5016801226514467,
+                "inner_margin_m": 3.4983198773485533
+              }
+            }
+          ]
+        }
+      ],
+      "open_drive_exact_covered_raw_points": 20,
+      "raw_points_total": 20,
+      "exact_supported_corridor": {
+        "version": "R3_EXACT_OPENDRIVE_CORRIDOR_V1",
+        "frames": 370,
+        "sample_points": 77700,
+        "body_grid_step_m": 0.25,
+        "corridor_rules": [
+          {
+            "road_id": "12",
+            "lanes": [
+              -2,
+              -3
+            ],
+            "t_range": [
+              -10.5,
+              -3.5
+            ],
+            "crossed_boundary": "lane -2 outer broken/both",
+            "outer_boundary": "lane -3 outer solid"
+          },
+          {
+            "road_id": "34",
+            "lanes": [
+              -2,
+              -3
+            ],
+            "t_range": [
+              -10.5,
+              -3.5
+            ],
+            "crossed_boundary": "lane -2 outer broken/both",
+            "outer_boundary": "lane -3 outer solid"
+          }
+        ],
+        "outside_examples": [],
+        "minimum_outer_or_inner_margin_m": 0.6471816425222077,
+        "raw_negative_points": [],
+        "all_raw_negative_points_inside": false,
+        "sampled_body_inside": true,
+        "raw_reports_rewritten": false,
+        "formal_qualified": false,
+        "scope": "Recorded upright OBB grid in exact OpenDRIVE same-direction corridor; sampled geometry, not continuous collision or universal legal proof"
+      },
+      "r19_task_complete": true,
+      "evidence_sha256": {
+        "M2_C1_scene.jsonl": "d65616fb243bd078bbf2d02b864508f1d8e1b5322589c7a782f67a2aa656723b",
+        "M2_C1_road_occupancy.jsonl": "fd5f098cc7344e0dd9a7cabd523c41b9f792abc3cce0f72e3bd8f1a32a8876f7",
+        "measurement.json": "9fb6988772b6a6ba2ef4b41785261512e051745e8027bdaa26b1a187c28bd025",
+        "Town05_geometry.xodr": "7edc53b0be840e177598da7a4ed9571146d7b2595ce280d154c90f92e8a48851"
+      }
+    }
+  ]
+}

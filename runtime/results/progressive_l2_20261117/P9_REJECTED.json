@@ -1,0 +1,64 @@
+{
+  "status": "REJECTED_NOT_PROMOTED",
+  "revision": "p9",
+  "policy_identity_sha256": "7e05e98e0cf10834f49bbbd702bb7034e6ea801859a5626f52b0054729f175a1",
+  "passed_conditions": [
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ]
+  ],
+  "failed_condition": [
+    "RTV_Q08",
+    "C0"
+  ],
+  "not_run": [
+    [
+      "R2A_F01",
+      "C1"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ]
+  ],
+  "checks": {
+    "execution_exit": false,
+    "evidence": false,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "native_candidate": {
+    "native_status": "Completed",
+    "route_pct": 100.0,
+    "game_s": 34.70000051707029,
+    "wall_s": 341.81965231895447,
+    "stationary_after_staging_s": 10.6,
+    "longest_stop_s": 5.7,
+    "field_selected": 0,
+    "task_complete": false,
+    "safe": true
+  },
+  "failure": "RTV first-L2 held-brake actual body left the previously declared 5 cm tube by 17.8308545 mm at +0.15 s; zero generated moving candidates at first-L2 step336. Later junction internal connector boundaries also caused unnecessary stops. No actual collision/offroad was recorded, but evidence failed.",
+  "evidence_path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p9/RTV_Q08/C0",
+  "calibration_rule": "P10 may use fixed future bootstrap 0.08m from development calibration; it cannot retroactively approve P9.",
+  "source_diagnostics": [
+    "diagnostics/p9_rtv_empty_pool_336.json",
+    "diagnostics/p9_rtv_road_probe_392.json",
+    "diagnostics/p9_rtv_bootstrap_08_counterfactual.json"
+  ]
+}

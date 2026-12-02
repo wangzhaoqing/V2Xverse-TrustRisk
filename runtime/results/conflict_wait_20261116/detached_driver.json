@@ -1,0 +1,7 @@
+{
+  "pid": 400474,
+  "script": "recover_and_continue.py",
+  "mode": "independent_session",
+  "previous_native_pid": 377825,
+  "reason": "Prior driver received SIGTERM; child evaluation retained"
+}

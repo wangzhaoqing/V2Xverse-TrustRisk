@@ -1,0 +1,47 @@
+{
+  "analyzer_sha256": "8cc9dea66aee050d9b8ba0cd976fe7a9e6a932ef9ab832235e36b0d762c21a3b",
+  "analytic_self_tests": "PASS",
+  "real_archived_r19_self_pair": "PASS_ZERO_DELTA",
+  "baseline": {
+    "scene": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/M2_C0_scene.jsonl",
+      "sha256": "fb4dc79b3090fad8a0578910316aebf3b37e13e8daf382e1c7771a01e4b7e7f6",
+      "bytes": 1786025,
+      "partial_last_line": false
+    },
+    "controls": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/M2_C0_applied_control.jsonl",
+      "sha256": "d9c8c0ed558fcb9fdd323fd50883f76726b0f946b29fd8e1af23bd045d2aba75",
+      "bytes": 623006,
+      "partial_last_line": false
+    },
+    "measurement": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/measurement.json",
+      "sha256": "f92cb12070b25bd0e13978208769ca162ab388d038c2b194ebce96012cd9e7af",
+      "bytes": 5895
+    },
+    "site": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/site.json",
+      "sha256": "b94bc2d22f48a6b03d819d6057f0e295b50ee8acb7713d7cc54cf44062778367",
+      "bytes": 89322
+    },
+    "route": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/navigation_route.json",
+      "sha256": "fb0143058cd9cbf4c8b4bf40f69775a759d762c0598a4ee83f23f0bdc25d9fab",
+      "bytes": 26226
+    },
+    "model_loads": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/M2_C0_model_loads.jsonl",
+      "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+      "bytes": 725,
+      "partial_last_line": false
+    },
+    "scene_end": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/M2_C0_scene_end.json",
+      "sha256": "0c70be880de3a567b0290db8c732cc1b85869810324c22e8f8fd0ebd7d403023",
+      "bytes": 2385
+    }
+  },
+  "declared_p8_pairs_currently_available": 0,
+  "scope": "Analysis checks only; self-pair never included in P8 results"
+}

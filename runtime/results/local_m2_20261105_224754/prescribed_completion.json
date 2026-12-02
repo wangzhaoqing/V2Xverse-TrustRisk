@@ -1,0 +1,16 @@
+{
+  "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+  "safe_event_completed": true,
+  "clearance_time": 48.141724817454815,
+  "tail_m": 37.96124601025356,
+  "tail_s": 13.40000019967556,
+  "tail_required": "20m OR 10s",
+  "total_stopped_s": 22.95000034198165,
+  "event_duration_s": 57.300000853836536,
+  "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+  "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+  "errors": [],
+  "post_event_gate_reached": true,
+  "outside_driving_sample_frames": [],
+  "event_exposed": true
+}

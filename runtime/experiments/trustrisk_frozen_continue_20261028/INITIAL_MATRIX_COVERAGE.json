@@ -1,0 +1,21 @@
+{
+  "scope": "main",
+  "planned": 400,
+  "attempted": 51,
+  "valid_completed": 50,
+  "retained_unresolved": 1,
+  "pending": 349,
+  "fully_paired_instances": 6,
+  "planned_instances": 50,
+  "error": null,
+  "frozen_matrix_all_attempted": false,
+  "all_primary_endpoints_complete": false,
+  "imported_valid_completed": 50,
+  "imported_unresolved": 1,
+  "automatic_retries": 0,
+  "scenes_modified": false,
+  "methods_retuned": false,
+  "missing_collisions_imputed_as_zero": false,
+  "all_method_failures_retained": true,
+  "inference_comparison_ready": false
+}

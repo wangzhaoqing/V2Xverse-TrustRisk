@@ -1,0 +1,32 @@
+{
+  "version": "NAV_PP_V1",
+  "route_sha256": "dd55d10d554b92eb52c248fca882a3b886d5bfd19fefc72c851cf61a9b3a8a36",
+  "points": 72,
+  "rear_offset_m": 1.4,
+  "minimum_lookahead_m": 2.5,
+  "lookahead_seconds": 0.6,
+  "physics": [
+    2.871128794961022,
+    1.2217303432379762,
+    [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        20.0,
+        0.8999999761581421
+      ],
+      [
+        60.0,
+        0.800000011920929
+      ],
+      [
+        120.0,
+        0.699999988079071
+      ]
+    ]
+  ],
+  "inputs": "public dense GPS route, GNSS, compass, own speed/static physics",
+  "scope": "Shared execution variant; original M0 is a separate historical baseline"
+}

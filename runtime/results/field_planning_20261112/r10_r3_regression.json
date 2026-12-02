@@ -1,0 +1,20 @@
+{
+  "first_control_difference_step": 188,
+  "baseline_control": {
+    "throttle": 0.0,
+    "brake": 1.0
+  },
+  "r10_control": {
+    "throttle": 0.75,
+    "brake": 0.0
+  },
+  "selected_reason": "persistent_blocker_l2_keep_until_bypass:blocker_shadow_lane_confirmation",
+  "outcome": {
+    "native_status": "Failed - Agent got blocked",
+    "route_pct": 30.381526612836478,
+    "game_s": 46.10000068694353,
+    "safe": true,
+    "evidence_ok": true
+  },
+  "fix": "r11 protects pending bypass, following headway and VRU emergency reserve from generic field trajectory substitution"
+}

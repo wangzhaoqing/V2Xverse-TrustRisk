@@ -1,0 +1,206 @@
+[
+  {
+    "method": "M0",
+    "condition": "ALL",
+    "family_count": 5,
+    "collision_rate_valid_family_macro": 0.4231578947368421,
+    "safe_completion_rate_valid_family_macro": 0.4236842105263158,
+    "planned_collision_fraction_family_macro_bounds": [
+      0.42,
+      0.43
+    ],
+    "planned_safe_completion_fraction_family_macro_bounds": [
+      0.42,
+      0.43
+    ],
+    "mean_total_stopped_s_family_macro": 1.191421070385136,
+    "scope": "Each family receives equal weight; valid-denominator means remain conditional on observed endpoints. Planned bounds preserve unknown values."
+  },
+  {
+    "method": "M1",
+    "condition": "ALL",
+    "family_count": 5,
+    "collision_rate_valid_family_macro": 0.01,
+    "safe_completion_rate_valid_family_macro": 0.94,
+    "planned_collision_fraction_family_macro_bounds": [
+      0.01,
+      0.01
+    ],
+    "planned_safe_completion_fraction_family_macro_bounds": [
+      0.94,
+      0.94
+    ],
+    "mean_total_stopped_s_family_macro": 4.041000060215592,
+    "scope": "Each family receives equal weight; valid-denominator means remain conditional on observed endpoints. Planned bounds preserve unknown values."
+  },
+  {
+    "method": "M2",
+    "condition": "ALL",
+    "family_count": 5,
+    "collision_rate_valid_family_macro": 0.0,
+    "safe_completion_rate_valid_family_macro": 0.99,
+    "planned_collision_fraction_family_macro_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_family_macro_bounds": [
+      0.99,
+      0.99
+    ],
+    "mean_total_stopped_s_family_macro": 7.417500110529363,
+    "scope": "Each family receives equal weight; valid-denominator means remain conditional on observed endpoints. Planned bounds preserve unknown values."
+  },
+  {
+    "method": "O_CV",
+    "condition": "ALL",
+    "family_count": 5,
+    "collision_rate_valid_family_macro": 0.0,
+    "safe_completion_rate_valid_family_macro": 1.0,
+    "planned_collision_fraction_family_macro_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_family_macro_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s_family_macro": 3.8585000574961303,
+    "scope": "Each family receives equal weight; valid-denominator means remain conditional on observed endpoints. Planned bounds preserve unknown values."
+  },
+  {
+    "method": "M0",
+    "condition": "C0",
+    "family_count": 5,
+    "collision_rate_valid_family_macro": 0.3844444444444444,
+    "safe_completion_rate_valid_family_macro": 0.44666666666666666,
+    "planned_collision_fraction_family_macro_bounds": [
+      0.38,
+      0.4
+    ],
+    "planned_safe_completion_fraction_family_macro_bounds": [
+      0.44,
+      0.46
+    ],
+    "mean_total_stopped_s_family_macro": 1.215444462555978,
+    "scope": "Each family receives equal weight; valid-denominator means remain conditional on observed endpoints. Planned bounds preserve unknown values."
+  },
+  {
+    "method": "M1",
+    "condition": "C0",
+    "family_count": 5,
+    "collision_rate_valid_family_macro": 0.0,
+    "safe_completion_rate_valid_family_macro": 0.96,
+    "planned_collision_fraction_family_macro_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_family_macro_bounds": [
+      0.96,
+      0.96
+    ],
+    "mean_total_stopped_s_family_macro": 3.518000052422285,
+    "scope": "Each family receives equal weight; valid-denominator means remain conditional on observed endpoints. Planned bounds preserve unknown values."
+  },
+  {
+    "method": "M2",
+    "condition": "C0",
+    "family_count": 5,
+    "collision_rate_valid_family_macro": 0.0,
+    "safe_completion_rate_valid_family_macro": 0.98,
+    "planned_collision_fraction_family_macro_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_family_macro_bounds": [
+      0.98,
+      0.98
+    ],
+    "mean_total_stopped_s_family_macro": 7.200000107288361,
+    "scope": "Each family receives equal weight; valid-denominator means remain conditional on observed endpoints. Planned bounds preserve unknown values."
+  },
+  {
+    "method": "O_CV",
+    "condition": "C0",
+    "family_count": 5,
+    "collision_rate_valid_family_macro": 0.0,
+    "safe_completion_rate_valid_family_macro": 1.0,
+    "planned_collision_fraction_family_macro_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_family_macro_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s_family_macro": 3.678000054806471,
+    "scope": "Each family receives equal weight; valid-denominator means remain conditional on observed endpoints. Planned bounds preserve unknown values."
+  },
+  {
+    "method": "M0",
+    "condition": "C1",
+    "family_count": 5,
+    "collision_rate_valid_family_macro": 0.46,
+    "safe_completion_rate_valid_family_macro": 0.4,
+    "planned_collision_fraction_family_macro_bounds": [
+      0.46,
+      0.46
+    ],
+    "planned_safe_completion_fraction_family_macro_bounds": [
+      0.4,
+      0.4
+    ],
+    "mean_total_stopped_s_family_macro": 1.167000017389655,
+    "scope": "Each family receives equal weight; valid-denominator means remain conditional on observed endpoints. Planned bounds preserve unknown values."
+  },
+  {
+    "method": "M1",
+    "condition": "C1",
+    "family_count": 5,
+    "collision_rate_valid_family_macro": 0.02,
+    "safe_completion_rate_valid_family_macro": 0.92,
+    "planned_collision_fraction_family_macro_bounds": [
+      0.02,
+      0.02
+    ],
+    "planned_safe_completion_fraction_family_macro_bounds": [
+      0.92,
+      0.92
+    ],
+    "mean_total_stopped_s_family_macro": 4.5640000680089,
+    "scope": "Each family receives equal weight; valid-denominator means remain conditional on observed endpoints. Planned bounds preserve unknown values."
+  },
+  {
+    "method": "M2",
+    "condition": "C1",
+    "family_count": 5,
+    "collision_rate_valid_family_macro": 0.0,
+    "safe_completion_rate_valid_family_macro": 1.0,
+    "planned_collision_fraction_family_macro_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_family_macro_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s_family_macro": 7.635000113770365,
+    "scope": "Each family receives equal weight; valid-denominator means remain conditional on observed endpoints. Planned bounds preserve unknown values."
+  },
+  {
+    "method": "O_CV",
+    "condition": "C1",
+    "family_count": 5,
+    "collision_rate_valid_family_macro": 0.0,
+    "safe_completion_rate_valid_family_macro": 1.0,
+    "planned_collision_fraction_family_macro_bounds": [
+      0.0,
+      0.0
+    ],
+    "planned_safe_completion_fraction_family_macro_bounds": [
+      1.0,
+      1.0
+    ],
+    "mean_total_stopped_s_family_macro": 4.03900006018579,
+    "scope": "Each family receives equal weight; valid-denominator means remain conditional on observed endpoints. Planned bounds preserve unknown values."
+  }
+]

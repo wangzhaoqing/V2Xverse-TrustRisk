@@ -1,0 +1,534 @@
+{
+  "archive_sha256": "38c13bc55dca83db5025dae126e80d2418348be93505fdae45501c1b18efd771",
+  "declared_files": 7231,
+  "locally_present_files": 5593,
+  "declared_raw_points_omitted": 1638,
+  "unexpected_omissions": [],
+  "present_hash_mismatches": 0,
+  "qualification_attempts": 89,
+  "successful_latency_prefix_recomputations": [
+    {
+      "job": "risk_IVI_M20_C_r0",
+      "samples": 162,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q01_r0",
+      "samples": 137,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q01_r0",
+      "samples": 150,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q02_r0",
+      "samples": 127,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q02_r0",
+      "samples": 150,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q03_r0",
+      "samples": 118,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q03_r0",
+      "samples": 158,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q04_r0",
+      "samples": 162,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q07_r0",
+      "samples": 299,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q08_r0",
+      "samples": 291,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q11_r0",
+      "samples": 134,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q11_r0",
+      "samples": 150,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q11_r0",
+      "samples": 303,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q12_r0",
+      "samples": 130,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q12_r0",
+      "samples": 154,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q12_r0",
+      "samples": 303,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q13_r0",
+      "samples": 124,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q13_r0",
+      "samples": 299,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q14_r0",
+      "samples": 120,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q14_r0",
+      "samples": 299,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q16_r0",
+      "samples": 303,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_M20_C_r1",
+      "samples": 162,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q01_r1",
+      "samples": 137,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q01_r1",
+      "samples": 150,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q02_r1",
+      "samples": 127,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q02_r1",
+      "samples": 150,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q03_r1",
+      "samples": 118,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q03_r1",
+      "samples": 158,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q04_r1",
+      "samples": 162,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q07_r1",
+      "samples": 299,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q08_r1",
+      "samples": 291,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q11_r1",
+      "samples": 134,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q11_r1",
+      "samples": 150,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q11_r1",
+      "samples": 303,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q12_r1",
+      "samples": 130,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q12_r1",
+      "samples": 154,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q12_r1",
+      "samples": 303,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q13_r1",
+      "samples": 124,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q13_r1",
+      "samples": 299,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q14_r1",
+      "samples": 120,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q14_r1",
+      "samples": 299,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q16_r1",
+      "samples": 303,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_M20_C_r2",
+      "samples": 162,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q01_r2",
+      "samples": 137,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q01_r2",
+      "samples": 150,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q02_r2",
+      "samples": 127,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q02_r2",
+      "samples": 150,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q03_r2",
+      "samples": 118,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q03_r2",
+      "samples": 158,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q04_r2",
+      "samples": 162,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q07_r2",
+      "samples": 299,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q08_r2",
+      "samples": 291,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q11_r2",
+      "samples": 134,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q11_r2",
+      "samples": 150,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q11_r2",
+      "samples": 303,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q12_r2",
+      "samples": 130,
+      "verified": true
+    },
+    {
+      "job": "risk_IVI_Q12_r2",
+      "samples": 154,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q12_r2",
+      "samples": 303,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q13_r2",
+      "samples": 124,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q13_r2",
+      "samples": 299,
+      "verified": true
+    },
+    {
+      "job": "risk_CUT_Q14_r2",
+      "samples": 120,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q14_r2",
+      "samples": 299,
+      "verified": true
+    },
+    {
+      "job": "risk_ULT_Q16_r2",
+      "samples": 303,
+      "verified": true
+    }
+  ],
+  "formal_endpoint_recomputations": [
+    {
+      "job": "R1A_F01_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F01_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F01_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F02_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F02_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F02_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F03_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F03_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F03_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F04_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F04_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F04_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F05_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F05_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1A_F05_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F01_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F01_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F01_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F02_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F02_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F02_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F03_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F03_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F03_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F04_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F04_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F04_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F05_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F05_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R1B_F05_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R2A_F01_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R2A_F01_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R2A_F01_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R2A_F02_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R2A_F02_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R2A_F02_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R2A_F03_M0_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R2A_F03_M1_C0",
+      "recomputed_equal": true,
+      "errors": []
+    },
+    {
+      "job": "R2A_F03_M2_C0",
+      "recomputed_equal": true,
+      "errors": []
+    }
+  ],
+  "formal_outcomes": {
+    "COLLISION": 13,
+    "ROUTE_COMPLETED": 10,
+    "EVALUATOR_BLOCKED": 16
+  },
+  "formal_completed": 39,
+  "formal_planned": 90,
+  "main_completed": 0,
+  "high_risk_confirmed": 0,
+  "formal_stopped_before_actors": "R2A_F04_M1_C0",
+  "safety_success_assumed": false
+}

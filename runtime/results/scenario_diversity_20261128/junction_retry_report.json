@@ -1,0 +1,148 @@
+{
+  "planned": 4,
+  "measured": 3,
+  "results": [
+    {
+      "case": "Scenario10_NoSignalJunctionCrossing",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [
+              "Route timeout."
+            ],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 57.050000850111246,
+            "duration_system": 359.79459953308105,
+            "route_length": 62.919996746187095
+          },
+          "route_id": "RouteScenario_140",
+          "scores": {
+            "score_composed": 91.94043347554489,
+            "score_penalty": 1.0,
+            "score_route": 91.94043347554489
+          },
+          "status": "Failed - Agent timed out"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "NoSignalJunctionCrossing",
+            "actors": [
+              {
+                "id": 42938,
+                "type": "vehicle.volkswagen.t2"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario7_OppositeVehicleRunningRedLight",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 26.80000039935112,
+            "duration_system": 125.02524280548096,
+            "route_length": 66.2819248822198
+          },
+          "route_id": "RouteScenario_138",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "OppositeVehicleRunningRedLight",
+            "actors": [
+              {
+                "id": 44619,
+                "type": "vehicle.volkswagen.t2"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "case": "Scenario8_SignalizedJunctionLeftTurn",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": [
+              "Agent got blocked at (x=20.108, y=90.939, z=0.033)"
+            ]
+          },
+          "meta": {
+            "duration_game": 40.15000059828162,
+            "duration_system": 389.60899114608765,
+            "route_length": 68.058145685781
+          },
+          "route_id": "RouteScenario_1",
+          "scores": {
+            "score_composed": 41.073911761907645,
+            "score_penalty": 1.0,
+            "score_route": 41.073911761907645
+          },
+          "status": "Failed - Agent got blocked"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "SignalizedJunctionLeftTurn",
+            "actors": [
+              {
+                "id": 45695,
+                "type": "vehicle.volkswagen.t2"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

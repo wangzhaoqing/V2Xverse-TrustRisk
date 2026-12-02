@@ -1,0 +1,14 @@
+{
+  "pins": {
+    "state.json": "915b9c86c54cfbd038b39d16b6cd61b55bd49be666c1fabcfe8b2f854941e51b",
+    "EVIDENCE.sha256.json": "a0c574d6bc076cdf0c2317439f4523bf432d0f978c5de3dede63ced4129b6100",
+    "formal_recovery/summary.json": "d3f8664e2f3c75691c1770718adc1d94a19c5977f7de92076825b9c082ff15da",
+    "FINAL_SOURCE_MODEL_RECEIPT.json": "6b2362b989fac54262b0c988ad6ba1e085ee8db8a30161df09b38f970e6d52b1",
+    "selected_reserved.json": "b80e7bbe1447739f72e4f777802835d401013e5b0e407e95e28f8507d78a7645",
+    "heldout_history.json": "1bdf9ba5de2280f866c371cd3d01fc7edf6634712695e78721b28f277655776e",
+    "RESERVED_SELECTION.json": "c5227cba7dd5aeb5ac20279106ed9209fb158658aa84935d01007545ebfbcfea"
+  },
+  "archive_sha256": "cdb616adca86f47171f9d1ff009f051b18636a0c00c1631b9f0953b7cf8d6951",
+  "recovery_reused": 90,
+  "Q05_repeats_reused": 3
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "interaction": "ControlLoss / Scenario1",
+    "route_id": "103",
+    "family": "Scenario1",
+    "condition": "C0",
+    "approach_m": 19.999998033046722,
+    "after_m": 37.00013393163681,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario1_ControlLoss/route.xml": "1c6c9b4667a80c5374eb5fbb03c62032650f22c39db6e638d694668a5c648abd",
+      "prepared/Scenario1_ControlLoss/scenarios.json": "9c4aa2a7e4b00ef4c480890b1fe4445838ffcb114f770489e188e055067c567d",
+      "prepared/Scenario1_ControlLoss/scenario.yaml": "eb429a4be142bfc00cd43b4da37f99d90fa1db9db97feb26d2097da2eda5a67c"
+    }
+  },
+  {
+    "interaction": "CutIn / Scenario1",
+    "route_id": "137",
+    "family": "Scenario1",
+    "condition": "C0",
+    "approach_m": 29.946263253688812,
+    "after_m": 50.09243196249008,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario1_CutIn/route.xml": "6f19dc045eab30d5a69fbe37aae08259bb76015cb7c6406dcc4316371c550de0",
+      "prepared/Scenario1_CutIn/scenarios.json": "7debeea3a1549e75fb86d4e24f0cb6bc9c823e819ef0943f80f32732fab0a5f7",
+      "prepared/Scenario1_CutIn/scenario.yaml": "7da936ae37107831ca15d8553fc16e69355f7fae53b78878f711ab518eaeadb9"
+    }
+  },
+  {
+    "interaction": "FollowLeadingVehicle / Scenario2",
+    "route_id": "319",
+    "family": "Scenario2",
+    "condition": "C0",
+    "approach_m": 26.29551190137863,
+    "after_m": 46.63055193424225,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario2_FollowLeadingVehicle/route.xml": "67ed0bd5be024c2538f6c08b66d18878fc7721b6d5f94c247aa046a9cfbd903f",
+      "prepared/Scenario2_FollowLeadingVehicle/scenarios.json": "92d64cb437f85ec568b82673d201729f6ab9cce74642e692e57faf17f1c34179",
+      "prepared/Scenario2_FollowLeadingVehicle/scenario.yaml": "24803c50381a234c142a49d7ede7d623f959e5c32804578f552a62f6bd586cb8"
+    }
+  },
+  {
+    "interaction": "FollowLeadingVehicleWithObstacle / Scenario2",
+    "route_id": "328",
+    "family": "Scenario2",
+    "condition": "C0",
+    "approach_m": 29.999993085861206,
+    "after_m": 46.2000167965889,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario2_FollowLeadingVehicleWithObstacle/route.xml": "c6311d3c5e31c7ea5b7a2388fe3cae5892ffea8fd94f145730e1ccfc27c9c70e",
+      "prepared/Scenario2_FollowLeadingVehicleWithObstacle/scenarios.json": "f6bfa3e7e62af1eba9c2694f3e3259ee921c9ad4f33f657cc49741f085ac991d",
+      "prepared/Scenario2_FollowLeadingVehicleWithObstacle/scenario.yaml": "cb9a8b57d74dc99d218386494ca268a97c85d242bff0f3185d68c70143ee8445"
+    }
+  },
+  {
+    "interaction": "CutIn / Scenario2",
+    "route_id": "305",
+    "family": "Scenario2",
+    "condition": "C0",
+    "approach_m": 30.513534545898438,
+    "after_m": 47.00000673532486,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario2_CutIn/route.xml": "c873bba58007bee41b53fdf54732f2e3755c1c0b2fefa36ab5c82c610a5ee69b",
+      "prepared/Scenario2_CutIn/scenarios.json": "a8c9702542e93a5d5455cc77158b7621ab64512fb3661651d8f9a1f43ec4e2bd",
+      "prepared/Scenario2_CutIn/scenario.yaml": "cf93a7cc5a579e524ce7890927f0d821df79fe543ae0824c4b7003ea09342a7e"
+    }
+  },
+  {
+    "interaction": "ChangeLane / Scenario2",
+    "route_id": "306",
+    "family": "Scenario2",
+    "condition": "C0",
+    "approach_m": 30.513534545898438,
+    "after_m": 47.00000673532486,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario2_ChangeLane/route.xml": "919bb384f3ae9a268903e529367709a18ff7e4cde0c07c49bf30f8c25d364d00",
+      "prepared/Scenario2_ChangeLane/scenarios.json": "a8c9702542e93a5d5455cc77158b7621ab64512fb3661651d8f9a1f43ec4e2bd",
+      "prepared/Scenario2_ChangeLane/scenario.yaml": "4874272f172285c29c8e6fa495c0e8dcb0bb10a99a4a3a88c9b3a69dfe9d9317"
+    }
+  },
+  {
+    "interaction": "StationaryObjectCrossing / Scenario3",
+    "route_id": "20",
+    "family": "Scenario3",
+    "condition": "C0",
+    "approach_m": 32.54243212938309,
+    "after_m": 47.79493033885956,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario3_StationaryObjectCrossing/route.xml": "663636b6b34e056af58332aa5ef1a7560a2c83bddc0407f649acf4e8f048b187",
+      "prepared/Scenario3_StationaryObjectCrossing/scenarios.json": "6647f67dc93d188b5c091c2a489f03a372b44ca72e10b0e53c95b590c3a67a94",
+      "prepared/Scenario3_StationaryObjectCrossing/scenario.yaml": "51470e41c179066825e8fe2a3eba6b84d541f0388e7c0d64177df4349af62069"
+    }
+  },
+  {
+    "interaction": "DynamicObjectCrossing / Scenario3",
+    "route_id": "4",
+    "family": "Scenario3",
+    "condition": "C0",
+    "approach_m": 12.200007140636444,
+    "after_m": 40.069996654987335,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario3_DynamicObjectCrossing/route.xml": "244f907cde245ea404ea1165c247ec7f9dc61ff744ee37dc8058ac9dc9ae9bf6",
+      "prepared/Scenario3_DynamicObjectCrossing/scenarios.json": "f86247a00623aded25fb9e1c24dd7cd6cd4138c9acc8671755de0d12c9cc92a9",
+      "prepared/Scenario3_DynamicObjectCrossing/scenario.yaml": "b7dc838637ddefca7c9438467061314f39773cef7da7ec15a7a709d16eed5f14"
+    }
+  },
+  {
+    "interaction": "ConstructionSetupCrossing / Scenario3",
+    "route_id": "111",
+    "family": "Scenario3",
+    "condition": "C0",
+    "approach_m": 13.000003814697266,
+    "after_m": 36.9999942779541,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario3_ConstructionSetupCrossing/route.xml": "ad101db3d494d4a632d8f8c782a7014a546a8733167b518a9ef9c9216698e753",
+      "prepared/Scenario3_ConstructionSetupCrossing/scenarios.json": "d90af9e13086bf96f4f144feb7ad821ea761adb22ce271ec2a1a14c1e962785f",
+      "prepared/Scenario3_ConstructionSetupCrossing/scenario.yaml": "fe262da860f894a9d36a2d179fb666ab5d27f19a8ebce33ec76489324ad82673"
+    }
+  },
+  {
+    "interaction": "VehicleTurningRight / Scenario4",
+    "route_id": "3",
+    "family": "Scenario4",
+    "condition": "C0",
+    "approach_m": 34.26375985145569,
+    "after_m": 42.7104726433754,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario4_VehicleTurningRight/route.xml": "f15b635502161047bb2e92dd5c2c1e5ffce4f7fcbdb0ba15228c5212fa183461",
+      "prepared/Scenario4_VehicleTurningRight/scenarios.json": "e5431310a0b8a1c0121834b27f3c0f15fefa1ee00f9548b2da3a77d4a69bc712",
+      "prepared/Scenario4_VehicleTurningRight/scenario.yaml": "91464259fc5553acedd4b9a637e7358af9ed9529cde731b7cba193a082e6130c"
+    }
+  },
+  {
+    "interaction": "VehicleTurningLeft / Scenario4",
+    "route_id": "313",
+    "family": "Scenario4",
+    "condition": "C0",
+    "approach_m": 40.84357935190201,
+    "after_m": 64.63698810338974,
+    "clipped": false,
+    "files": {
+      "prepared/Scenario4_VehicleTurningLeft/route.xml": "2c6c7217f664f7948a8b83d9b7cde34a4a5526fbd67bac707c5a49f12d3c779d",
+      "prepared/Scenario4_VehicleTurningLeft/scenarios.json": "a5e12c3487b076bac83ea05024ac6345b442fd7d7fffe753fa8be3a59a38c873",
+      "prepared/Scenario4_VehicleTurningLeft/scenario.yaml": "8fda9f480a20b9779111ca805d61ac9c61f7b358e931ce2602228eea46ed8f6c"
+    }
+  },
+  {
+    "interaction": "VehicleTurningRoute / Scenario4",
+    "route_id": "315",
+    "family": "Scenario4",
+    "condition": "C0",
+    "approach_m": 40.84357935190201,
+    "after_m": 64.63698810338974,
+    "clipped": false,
+    "files": {
+      "prepared/Scenario4_VehicleTurningRoute/route.xml": "024cbb357ef280a270d7d41870f9d29030111d2617dbf23e996bac7ba3c498eb",
+      "prepared/Scenario4_VehicleTurningRoute/scenarios.json": "a5e12c3487b076bac83ea05024ac6345b442fd7d7fffe753fa8be3a59a38c873",
+      "prepared/Scenario4_VehicleTurningRoute/scenario.yaml": "81296690533fb943f40d0c45f38a7a02a720592381575ecfc862529052f5354b"
+    }
+  },
+  {
+    "interaction": "OtherLeadingVehicle / Scenario5",
+    "route_id": "321",
+    "family": "Scenario5",
+    "condition": "C0",
+    "approach_m": 26.29551190137863,
+    "after_m": 46.63055193424225,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario5_OtherLeadingVehicle/route.xml": "fc450b5184209be8267e28f8da28b394c55116fcd0df2d8b191db3ffb42baa7e",
+      "prepared/Scenario5_OtherLeadingVehicle/scenarios.json": "bcbe90dbf8c97dc7b9e7ed1aecfd50c43c5a97fd5346ba5ceae5d8af053474be",
+      "prepared/Scenario5_OtherLeadingVehicle/scenario.yaml": "17097fe03a1a04cc9aa566a683306d907c20dcefee2fa671c6c9e804a0d2a486"
+    }
+  },
+  {
+    "interaction": "CutIn / Scenario5",
+    "route_id": "303",
+    "family": "Scenario5",
+    "condition": "C0",
+    "approach_m": 30.513534545898438,
+    "after_m": 47.00000673532486,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario5_CutIn/route.xml": "b468111ca13f3f99e4104f736bb264b4ae1e718201e4f7a919663198f38e35fb",
+      "prepared/Scenario5_CutIn/scenarios.json": "8369bb5d28f0112076a2ad01d4a73518b91fc9e1ce9328805a7ec8cae42d2757",
+      "prepared/Scenario5_CutIn/scenario.yaml": "736fe0126d2cbf04f5780b6c10ad1df5a9db733cd1ad161d1c3d41c84cd74e3c"
+    }
+  },
+  {
+    "interaction": "ManeuverOppositeDirection / Scenario6",
+    "route_id": "113",
+    "family": "Scenario6",
+    "condition": "C0",
+    "approach_m": 26.999998092651367,
+    "after_m": 19.999996185302734,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario6_ManeuverOppositeDirection/route.xml": "a98a84617056df3af6df1e804f8da9112dc5eafc32820b1b9dde5c3c9beb25f1",
+      "prepared/Scenario6_ManeuverOppositeDirection/scenarios.json": "865ba840693d70499c628b530ad523f51a0b3b9bb7dd8af70c88ada74d6b8396",
+      "prepared/Scenario6_ManeuverOppositeDirection/scenario.yaml": "767cae36eaaf284f663916aa9cf0a6f2a7dc1d96a6b6c1c6de039cf07307f977"
+    }
+  },
+  {
+    "interaction": "SignalJunctionCrossingRoute / Scenario7",
+    "route_id": "146",
+    "family": "Scenario7",
+    "condition": "C0",
+    "approach_m": 51.13001108169556,
+    "after_m": 49.740070044994354,
+    "clipped": false,
+    "files": {
+      "prepared/Scenario7_SignalJunctionCrossingRoute/route.xml": "f2ef2c2a238c19656dba7b25e7064d96c58121f79f25c93bac03da199c81442c",
+      "prepared/Scenario7_SignalJunctionCrossingRoute/scenarios.json": "da1b5a8f79cf70eeb4ae1375cdd06b181c8c2b8e7db6d05daf284e680f3d03cb",
+      "prepared/Scenario7_SignalJunctionCrossingRoute/scenario.yaml": "688eea8e23636268caa03fec3347d9da9cda44131bc318b8052bf309e184c9f5"
+    }
+  },
+  {
+    "interaction": "NoSignalJunctionCrossingRoute / Scenario7",
+    "route_id": "24",
+    "family": "Scenario7",
+    "condition": "C0",
+    "approach_m": 15.421124160289764,
+    "after_m": 66.85020726919174,
+    "clipped": false,
+    "files": {
+      "prepared/Scenario7_NoSignalJunctionCrossingRoute/route.xml": "9daad0a4522d06c21a4cad0ba1fcb2fbaffd7a1f5ec98bde06004222352003e0",
+      "prepared/Scenario7_NoSignalJunctionCrossingRoute/scenarios.json": "5c2a2e8a23d9d34e0513b35963ab8ddd53d4052afb2532dc13a7ac0aa6def3dd",
+      "prepared/Scenario7_NoSignalJunctionCrossingRoute/scenario.yaml": "c8cc1921ab71813db6b6ac066353ad824fcfce291888c6a487e6612e5fd953b3"
+    }
+  },
+  {
+    "interaction": "SignalJunctionCrossingRoute / Scenario8",
+    "route_id": "327",
+    "family": "Scenario8",
+    "condition": "C0",
+    "approach_m": 15.421124160289764,
+    "after_m": 66.85020726919174,
+    "clipped": false,
+    "files": {
+      "prepared/Scenario8_SignalJunctionCrossingRoute/route.xml": "f3821d3b03c140548c9155ae94ff735ea1b17cdcec375be599627dbda7e6a971",
+      "prepared/Scenario8_SignalJunctionCrossingRoute/scenarios.json": "57e8626b41ff52617c6a0f501cabd6a393a4deffcd85eac373d7685f6ed8528d",
+      "prepared/Scenario8_SignalJunctionCrossingRoute/scenario.yaml": "c519bfe9329b6406956e5e739129f05060af29070a996172d2436be488296eab"
+    }
+  },
+  {
+    "interaction": "NoSignalJunctionCrossingRoute / Scenario8",
+    "route_id": "28",
+    "family": "Scenario8",
+    "condition": "C0",
+    "approach_m": 14.605510473251343,
+    "after_m": 53.66853368282318,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario8_NoSignalJunctionCrossingRoute/route.xml": "7c5351d132addf8bda09b02f2ca01b93749b080c100eeeea72c874348a3f8dd3",
+      "prepared/Scenario8_NoSignalJunctionCrossingRoute/scenarios.json": "1a4de1bdd7ad84d142f6b0a0025f5700a287f9e7bebdb4c6e91d5f9d9c8caf49",
+      "prepared/Scenario8_NoSignalJunctionCrossingRoute/scenario.yaml": "ea1be66aeb89acdb205cdd83eecab15c4cfc9fb71baa5c98f2ff586a8ab915a3"
+    }
+  },
+  {
+    "interaction": "SignalJunctionCrossingRoute / Scenario9",
+    "route_id": "136",
+    "family": "Scenario9",
+    "condition": "C0",
+    "approach_m": 19.999998033046722,
+    "after_m": 43.00013440847397,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario9_SignalJunctionCrossingRoute/route.xml": "6d89a8a3db2cc978df02d3f940783906f1b5b26b11091fa44afe9f5c2fe4f6f2",
+      "prepared/Scenario9_SignalJunctionCrossingRoute/scenarios.json": "f929142502e5ae52b7f948cbf417d4551837875bffc0a21d60d3dcc9e04e34ae",
+      "prepared/Scenario9_SignalJunctionCrossingRoute/scenario.yaml": "d3e22190321069304a141e50b1f836f5e0477645e4f13e2b833060795d97493f"
+    }
+  },
+  {
+    "interaction": "NoSignalJunctionCrossingRoute / Scenario9",
+    "route_id": "316",
+    "family": "Scenario9",
+    "condition": "C0",
+    "approach_m": 28.30500966310501,
+    "after_m": 42.41715556383133,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario9_NoSignalJunctionCrossingRoute/route.xml": "66266fb2c88814305980d1daa6b3d56e883b7871e6d4685f23080503a34a30cb",
+      "prepared/Scenario9_NoSignalJunctionCrossingRoute/scenarios.json": "72e1d525b5291b501647ba9517b21c557b3b7cbed526649845814b98511c18cf",
+      "prepared/Scenario9_NoSignalJunctionCrossingRoute/scenario.yaml": "dc91387ef44666455bb6e26cb5fd83b94f3eacdf7451b70661d6b389de4f4616"
+    }
+  },
+  {
+    "interaction": "SignalJunctionCrossingRoute / Scenario10",
+    "route_id": "101",
+    "family": "Scenario10",
+    "condition": "C0",
+    "approach_m": 29.030001640319824,
+    "after_m": 36.81769806146622,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario10_SignalJunctionCrossingRoute/route.xml": "92f8bd613e7f8ebc9e769114794638e2f18b5190cc0dc2b47948986d2df21996",
+      "prepared/Scenario10_SignalJunctionCrossingRoute/scenarios.json": "de12cc804390eff6cc77d4752f5b8f308c51094bbf577a9b0fc839789d389783",
+      "prepared/Scenario10_SignalJunctionCrossingRoute/scenario.yaml": "49f06eabe1ed28f6182ee5443a99e51f40b0de3b428347a69271bd1a42eb7ad7"
+    }
+  },
+  {
+    "interaction": "NoSignalJunctionCrossingRoute / Scenario10",
+    "route_id": "104",
+    "family": "Scenario10",
+    "condition": "C0",
+    "approach_m": 21.000003397464752,
+    "after_m": 17.000000596046448,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario10_NoSignalJunctionCrossingRoute/route.xml": "a60715e90a5807ef77f93c82f9fe9c75506b0c826fb0f587f78dd072b6a82a39",
+      "prepared/Scenario10_NoSignalJunctionCrossingRoute/scenarios.json": "8231c7551a952270d0c0f04837639a85e1b34232d7f7a21bf375492eb96ba20d",
+      "prepared/Scenario10_NoSignalJunctionCrossingRoute/scenario.yaml": "f7767f7b57d1e0087fb3b5ae4a9b7f15364b1e75e05dbb9f6890267b79ea7515"
+    }
+  },
+  {
+    "interaction": "OppositeVehicleRunningRedLight / Scenario7",
+    "route_id": "138",
+    "family": "Scenario7",
+    "condition": "C0",
+    "approach_m": 15.224327623844147,
+    "after_m": 50.86225724220276,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario7_OppositeVehicleRunningRedLight/route.xml": "a7f3861a88dbf9a58eea8bbe63b67d89d4c0aae608631544b2be319d9c87435f",
+      "prepared/Scenario7_OppositeVehicleRunningRedLight/scenarios.json": "90317dd0b97ded71bfccefce53f4295c4ff294dcc3febf7906b401ba51aadeb7",
+      "prepared/Scenario7_OppositeVehicleRunningRedLight/scenario.yaml": "71c379c97ccfac21fd364d4cff2614814f29832d8bf7ea8e454471a2a5fea667"
+    }
+  },
+  {
+    "interaction": "SignalizedJunctionLeftTurn / Scenario8",
+    "route_id": "1",
+    "family": "Scenario8",
+    "condition": "C0",
+    "approach_m": 14.21825623512268,
+    "after_m": 54.08894318342209,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario8_SignalizedJunctionLeftTurn/route.xml": "a7705e7fba6141b9bbe9a6b12cb83b1dc8fdd916392cf1ce7a77d74e9d107536",
+      "prepared/Scenario8_SignalizedJunctionLeftTurn/scenarios.json": "e5633095b14474dba688adaa8041b4f80a04f956c9137f8cbe71f6bae4280fb4",
+      "prepared/Scenario8_SignalizedJunctionLeftTurn/scenario.yaml": "209a9891ae90daebceb1fd4154ee5eb0330bda3049c845d6e35e6964ea99c2f0"
+    }
+  },
+  {
+    "interaction": "SignalizedJunctionRightTurn / Scenario9",
+    "route_id": "326",
+    "family": "Scenario9",
+    "condition": "C0",
+    "approach_m": 34.058146834373474,
+    "after_m": 44.44419741630554,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario9_SignalizedJunctionRightTurn/route.xml": "fb3a4caa9289c4d2d9b34ea965623e14b4a17a5da5f6c24b204760fa36982f67",
+      "prepared/Scenario9_SignalizedJunctionRightTurn/scenarios.json": "b17379aee3daf9b5c9f4e81a59e4427ada8daeafd787fa8b10cf61076b91ed1a",
+      "prepared/Scenario9_SignalizedJunctionRightTurn/scenario.yaml": "3d9c3501ea1bc6ca89f1ad868dee19e34e93fd6dfe6df4e7845c3d028b75540c"
+    }
+  },
+  {
+    "interaction": "NoSignalJunctionCrossing / Scenario10",
+    "route_id": "140",
+    "family": "Scenario10",
+    "condition": "C0",
+    "approach_m": 29.920002102851868,
+    "after_m": 31.99999237060547,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario10_NoSignalJunctionCrossing/route.xml": "0cc3426c536c0d3429e224b7683fcd9a1808f2fc2a1b36140d60a7f8e767ef16",
+      "prepared/Scenario10_NoSignalJunctionCrossing/scenarios.json": "3dd70524df5d01d5569ba9c165bc0cc542ea0e83754913e19cc6809888d43fd5",
+      "prepared/Scenario10_NoSignalJunctionCrossing/scenario.yaml": "acf3667d0b01f877064ec2518c2ccb2b6d89d67411c1dc406121798577b86dc0"
+    }
+  },
+  {
+    "interaction": "HighRiskUnprotectedLeftTurn / Scenario8",
+    "route_id": "31",
+    "family": "Scenario8",
+    "condition": "C0",
+    "approach_m": 15.895120620727539,
+    "after_m": 99.93679976463318,
+    "clipped": false,
+    "files": {
+      "prepared/Scenario8_HighRiskUnprotectedLeftTurn/route.xml": "49d001369664ad265d46421200b2387b00d32f2b53d7b509208309c786965001",
+      "prepared/Scenario8_HighRiskUnprotectedLeftTurn/scenarios.json": "22edc4fa4a216b7bb01a9706f8318b3213e97fdbaad52b596f09f4cefbb2e138",
+      "prepared/Scenario8_HighRiskUnprotectedLeftTurn/scenario.yaml": "10a201c985dc805d88094167c2ff5b7ff5589d93d02c57656938ead32d5ac20b"
+    }
+  },
+  {
+    "interaction": "HighRiskIllegalJunctionIntrusion / Scenario7",
+    "route_id": "100",
+    "family": "Scenario7",
+    "condition": "C0",
+    "approach_m": 44.84636753797531,
+    "after_m": 19.464534878730774,
+    "clipped": false,
+    "files": {
+      "prepared/Scenario7_HighRiskIllegalJunctionIntrusion/route.xml": "a33816181a822dd7d45dc7ae0adbb6cb518ed05482db67cd31536de939c7d3c5",
+      "prepared/Scenario7_HighRiskIllegalJunctionIntrusion/scenarios.json": "22ec66f7fe4379e17f00b38578b749108fc53aabb96d14e20ac1ed1a26f6d337",
+      "prepared/Scenario7_HighRiskIllegalJunctionIntrusion/scenario.yaml": "168282586885a1f88798af29778fa2e4f63ae166c74852040289058125fb4a05"
+    }
+  },
+  {
+    "interaction": "HighRiskForcedCutIn / Scenario1",
+    "route_id": "147",
+    "family": "Scenario1",
+    "condition": "C0",
+    "approach_m": 40.11302274465561,
+    "after_m": 30.070009469985962,
+    "clipped": true,
+    "files": {
+      "prepared/Scenario1_HighRiskForcedCutIn/route.xml": "03b47291d04f429ff2d30f67ec106818eca6d6c3bb3bccfb00e39868fb3de5e3",
+      "prepared/Scenario1_HighRiskForcedCutIn/scenarios.json": "a34c9f10cf193ae8b76831e690cd34d45ec4c36e634a4176c63d4efd1a861283",
+      "prepared/Scenario1_HighRiskForcedCutIn/scenario.yaml": "9cf670c553625983aea3c3a2334e7743ded115e4e1cdbb28257f079ae9222c79"
+    }
+  }
+]

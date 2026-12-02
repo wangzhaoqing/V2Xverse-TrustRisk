@@ -1,0 +1,17 @@
+{
+  "version": "JOINT_MAIN_COMPLETION_R2",
+  "recovery_reused": 90,
+  "Q05_repeats_reused": 3,
+  "physical_RTV_cells_reused": 4,
+  "qualification_cells_maximum": 253,
+  "method_retuning": false,
+  "reference_hold_rule_retuning": false,
+  "new_layout_search": false,
+  "changes": {
+    "ULT": "Fixed release progress derived from prior ego and target coast crossing times; target arrives0.10/0.30s after the predicted ego centre crossing. Full turns retained.",
+    "IVI": "Fixed10m predecessor-lane warm approach, target begins4.2/4.3/4.4m before centre conflict, releases16–17.4m of ego approach before conflict. No reference hold-rule change.",
+    "CUT": "Ego start0.0–1.0m along original path, increasing gap compared with failed1.5–2.4m starts; full target approach and merge unchanged.",
+    "RTV": "A exactly reuses old B physical motion, independently re-evaluated with exact crosswalk support. B uses bicycle4m/s and fixed release distance9.5/9.7m.",
+    "reserved": "Same selected road34 station150, no new search or actor relocation. Raw query misses remain; exact lane-4 shoulder certificate supplies independent map support."
+  }
+}

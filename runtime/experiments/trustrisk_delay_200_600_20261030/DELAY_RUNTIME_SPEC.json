@@ -1,0 +1,33 @@
+{
+  "version": "FROZEN_DELAY_EXTENSION_V1",
+  "allowed_delays_s": [
+    0.2,
+    0.6
+  ],
+  "methods": [
+    "M1",
+    "M2"
+  ],
+  "fixed_modules": {
+    "m1_baseline.py": "32d2fdac2dcf631c7add34bbcd25bd8341bd6504847b51cfeadda9b0e38299bc",
+    "M1_CONFIG.json": "c56bf79814ca23850582b152072e36d2ba9045b70ac0efe7c6a6a195b31eb16c",
+    "recovery_candidate.py": "0d6b748768b55ffa101b0e2dada410f801e93a26d287a5f781bcadccb9dea5b9",
+    "navigation_control.py": "ce8cd8e0115876d499806dae918e345bc7a526ad53072da03b6e1ab855b003a6",
+    "common_input.py": "2396ef22e403a1a1ba25ed1ec539df74e431e8df59e7ef950356f207c8a49316",
+    "bridge_runtime.py": "ec1c0c77bbf9b6bcf2840c68c030ae8e4ee14541b56ff8c90e22e1fb0223821f",
+    "online_contract.py": "52576fb710a6bf8ff9acebb8d09bf9e271533d39a9a95e3c2786c729fbee87b8",
+    "rsu_delay.py": "20fccd00099e4be2b5f10d83db17232e25b158ffc56cd0e65beefd86c89ff1fd",
+    "formal_metrics.py": "1619cd25783b4f87986659ab00d1d83ce80bbaa0e8cee92ecb4489f0e3bb673e",
+    "event_completion.py": "88db5ee3712f773a3d67afe0ba5f6fdff7fb9dbab488ee132c632d0a2ac44496",
+    "native_terminal.py": "b48cd3015258f0efdac3a25dc4dab00c0fce4eaa72b7495688dc9b851dc51565"
+  },
+  "original_files": {
+    "prepare_methods.py": "d628ab4ca2af692f205a477469af33dd03b55045c90820249a45d0b47c03f533",
+    "run_method_cell.py": "cce70176cc87dee342f10f050d6e096097a6e9065d243f1fd3c553d13a9f83f4"
+  },
+  "original_runtime_manifest_sha256": "627e7dcc2c0fd4a28a1c398407ed2e554c051dcf162d1407d9ad1514228fa24d",
+  "allowed_original_file_changes": [
+    "prepare_methods.py"
+  ],
+  "generated_agent_sha256_lf": "655cfde8a12fafc8cda30007c6b6e8f5f91319f187b118e53786299068def42e"
+}

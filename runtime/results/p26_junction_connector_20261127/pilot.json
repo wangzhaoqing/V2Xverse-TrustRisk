@@ -1,0 +1,29 @@
+{
+  "revision": "P26",
+  "predecessor": "P25",
+  "port": 41000,
+  "p25_identity_sha256": "2b2964b29f2d339f15159d38c875abcc67f45622c43cd4b7e49c98e37ad2ec5e",
+  "sha256": {
+    "policy/identity.json": "6d4bc49237f153e936738f2cf3e2aae2fae99763a553cff5aeeb4de371257a41",
+    "run_pilot.py": "ad4424becee56ebe615dfcd1b221ee172f711189957e73972472ff30f04109bf",
+    "centering_audit.py": "cc478cf45c34ed7c97908058b69fc2760be42c185fbef89031466e5b478027f0",
+    "connector_audit.py": "0b47f3e625b56dc9351f5bfc1e7eb7e05b3520f53e0c2c743126ccef1ad3aaa2",
+    "bounded_p22_audit.py": "a24549560a4df63475e645960d94eeabef481a0a1594c8fee822bec0c15cd310",
+    "offline_replay.json": "0d4d3ef6b67dcbc749d0f54a4f71b65d149e3517e01c8926b7c17195eec02f8b"
+  },
+  "regression_conditions": [
+    [
+      "IVI_Q09",
+      "C1"
+    ],
+    [
+      "IVI_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ]
+  ],
+  "scope": "Native verification of uniquely supported origin lane association. Retain the original diagnostic and all later hard checks."
+}

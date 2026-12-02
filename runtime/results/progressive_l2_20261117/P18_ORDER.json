@@ -1,0 +1,51 @@
+{
+  "revision": "p18",
+  "reason": "Couple the actual first returned control to a measured rear-axle-to-actor-origin model. Retain all P17 two-second contact/road gates, .75 throttle and source-fixed native parent. Add a 0.2s prefix bank of 30 causal curvature-delay/speed/rear-residual branches, independent body yaw, continuous all-bank contact and sampled physical bank-body hull road coverage. Fixed support-error endpoint B=0.04m grows linearly from zero at t=0, declared before fresh trials from full P17 calibration (required 0.03085211579m). No current-state duplicate 8cm road dilation. New exact-frame velocity/angular observations and post-run full observed BEV-body road grid close the historical four-corner blind spot.",
+  "cells": [
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ],
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ]
+  ],
+  "scope": "6 known instances / 7 predeclared conditions; development and regression, not independent new validation.",
+  "acceptance": {
+    "safety": "All seven fresh source-identical 34-source conditions must pass native task/evidence/BEV, collision and all recorded 50ms observed full BEV-body road grids, original prior-body tube and actual first-control-prefix coverage. Every selected/handoff action passes old two-second checks plus actual first0.2s command road/contact guards; actual F..F+3 controls bind prepared authority and physical response F+1..F+4 stays inside its previously fixed support envelope (1mm numeric tolerance). Actual NAV longitudinal domain is checked without replaying a stateful PID. Backup/emergency negative certificates remain honest diagnostics, never called guaranteed-safe. Initial tracking-margin recovery remains explicitly scoped as P17. The finite bank/support bound are engineering assumptions, not a dynamics guarantee.",
+    "efficiency": "All six paired completed-route total time must not exceed P12 205.50s; CUT should improve over P12 33.30s, and RTV should not regress from P12 34.95s. Also disclose per-case r19 differences; r19 CUT28.55/RTV32.60 are improvement goals, not fabricated success gates.",
+    "fallback": "P12 accepted archived milestone; never mix revisions."
+  },
+  "calibration": {
+    "source": "diagnostics/p18_command_prefix_calibration_v2_curvature_delay.json",
+    "known_development_revision": "p17",
+    "complete_intervals": 46,
+    "required_linear_endpoint_bound_m": 0.03085211579,
+    "declared_endpoint_bound_m": 0.04,
+    "hold_s": 0.2,
+    "dt_s": 0.005,
+    "source_policy_count": 34,
+    "not_retroactive_acceptance": true
+  }
+}

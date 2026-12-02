@@ -1,0 +1,14 @@
+{
+  "status": "AUDITED_WITH_EXPLICIT_METRIC_GAPS",
+  "valid_records": 499,
+  "main_valid": 399,
+  "main_unresolved": 1,
+  "ablation_valid": 100,
+  "delay_records": 0,
+  "new_carla_runs": 0,
+  "new_gpu_runs": 0,
+  "running_experiment_modified": false,
+  "primary_endpoints_overwritten": false,
+  "legal_witness_records": 0,
+  "future_model_installed": false
+}

@@ -1,0 +1,10 @@
+{
+  "pid": 557965,
+  "log": "p21_rtv_audit_recovery.log",
+  "reason": "completed native assessment; post-run audit lost to combined timeout",
+  "resumed_drivers": {
+    "queue": 560297,
+    "metrics": 560298,
+    "report": 560299
+  }
+}

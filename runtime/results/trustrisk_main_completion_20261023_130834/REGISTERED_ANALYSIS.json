@@ -1,0 +1,653 @@
+{
+  "version": "V2_REGISTERED_ANALYSIS_V1",
+  "formal": {
+    "main": {
+      "completed": 0,
+      "status": "NOT_RUN"
+    },
+    "recovery": {
+      "planned": 90,
+      "completed": 90,
+      "infrastructure_error": null,
+      "groups": [
+        {
+          "group": "R1A",
+          "condition": "C0",
+          "method": "M0",
+          "valid_completed_runs": 5,
+          "collision_runs": 5,
+          "prescribed_completed_runs": 0,
+          "blocked_runs": 0,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            1.3500000201165676,
+            1.3500000201165676,
+            1.3500000201165676,
+            1.3500000201165676,
+            1.3500000201165676
+          ],
+          "all_run_duration_s": [
+            6.650000099092722,
+            6.600000098347664,
+            6.400000095367432,
+            6.3000000938773155,
+            6.200000092387199
+          ],
+          "conditional_success_duration_s": [],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 5,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R1A",
+          "condition": "C0",
+          "method": "M1",
+          "valid_completed_runs": 5,
+          "collision_runs": 0,
+          "prescribed_completed_runs": 5,
+          "blocked_runs": 0,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            4.000000059604645,
+            4.150000061839819,
+            3.7000000551342964,
+            5.800000086426735,
+            6.350000094622374
+          ],
+          "all_run_duration_s": [
+            19.900000296533108,
+            23.850000355392694,
+            21.450000319629908,
+            24.050000358372927,
+            24.900000371038914
+          ],
+          "conditional_success_duration_s": [
+            19.900000296533108,
+            23.850000355392694,
+            21.450000319629908,
+            24.050000358372927,
+            24.900000371038914
+          ],
+          "recovery_delays_s": [
+            0.7500000111758709,
+            0.3500000052154064,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 0,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R1A",
+          "condition": "C0",
+          "method": "M2",
+          "valid_completed_runs": 5,
+          "collision_runs": 0,
+          "prescribed_completed_runs": 5,
+          "blocked_runs": 0,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            4.100000061094761,
+            4.050000060349703,
+            6.2500000931322575,
+            9.400000140070915,
+            9.950000148266554
+          ],
+          "all_run_duration_s": [
+            20.300000302493572,
+            20.450000304728746,
+            23.500000350177288,
+            25.650000382214785,
+            25.900000385940075
+          ],
+          "conditional_success_duration_s": [
+            20.300000302493572,
+            20.450000304728746,
+            23.500000350177288,
+            25.650000382214785,
+            25.900000385940075
+          ],
+          "recovery_delays_s": [
+            0.0,
+            0.4000000059604645,
+            0.800000011920929,
+            0.6000000089406967,
+            0.30000000447034836
+          ],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 0,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R1B",
+          "condition": "C0",
+          "method": "M0",
+          "valid_completed_runs": 5,
+          "collision_runs": 5,
+          "prescribed_completed_runs": 0,
+          "blocked_runs": 0,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            1.3500000201165676,
+            1.3500000201165676,
+            1.3500000201165676,
+            1.3500000201165676,
+            1.3500000201165676
+          ],
+          "all_run_duration_s": [
+            6.650000099092722,
+            6.600000098347664,
+            6.400000095367432,
+            6.3000000938773155,
+            6.200000092387199
+          ],
+          "conditional_success_duration_s": [],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 5,
+          "rsu_loss_exposed_runs": 1,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R1B",
+          "condition": "C0",
+          "method": "M1",
+          "valid_completed_runs": 5,
+          "collision_runs": 0,
+          "prescribed_completed_runs": 5,
+          "blocked_runs": 5,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            35.450000528246164,
+            34.650000516325235,
+            36.25000054016709,
+            34.35000051185489,
+            34.50000051409006
+          ],
+          "all_run_duration_s": [
+            47.4500007070601,
+            46.90000069886446,
+            47.60000070929527,
+            45.80000068247318,
+            45.35000067576766
+          ],
+          "conditional_success_duration_s": [
+            47.4500007070601,
+            46.90000069886446,
+            47.60000070929527,
+            45.80000068247318,
+            45.35000067576766
+          ],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 5,
+          "rsu_loss_exposed_runs": 5,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R1B",
+          "condition": "C0",
+          "method": "M2",
+          "valid_completed_runs": 5,
+          "collision_runs": 0,
+          "prescribed_completed_runs": 5,
+          "blocked_runs": 5,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            45.200000673532486,
+            31.100000463426113,
+            31.350000467151403,
+            31.000000461935997,
+            31.45000046864152
+          ],
+          "all_run_duration_s": [
+            52.35000078007579,
+            38.000000566244125,
+            38.05000056698918,
+            37.05000055208802,
+            37.750000562518835
+          ],
+          "conditional_success_duration_s": [
+            52.35000078007579,
+            38.000000566244125,
+            38.05000056698918,
+            37.05000055208802,
+            37.750000562518835
+          ],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 5,
+          "rsu_loss_exposed_runs": 5,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R2A",
+          "condition": "C0",
+          "method": "M0",
+          "valid_completed_runs": 5,
+          "collision_runs": 5,
+          "prescribed_completed_runs": 0,
+          "blocked_runs": 0,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            1.3500000201165676,
+            1.3500000201165676,
+            1.3500000201165676,
+            1.3500000201165676,
+            1.3500000201165676
+          ],
+          "all_run_duration_s": [
+            6.45000009611249,
+            6.400000095367432,
+            6.350000094622374,
+            6.200000092387199,
+            6.100000090897083
+          ],
+          "conditional_success_duration_s": [],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 5,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R2A",
+          "condition": "C0",
+          "method": "M1",
+          "valid_completed_runs": 5,
+          "collision_runs": 0,
+          "prescribed_completed_runs": 5,
+          "blocked_runs": 5,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            34.400000512599945,
+            31.350000467151403,
+            33.650000501424074,
+            34.75000051781535,
+            37.250000555068254
+          ],
+          "all_run_duration_s": [
+            43.00000064074993,
+            39.65000059083104,
+            42.200000628829,
+            42.45000063255429,
+            45.40000067651272
+          ],
+          "conditional_success_duration_s": [
+            43.00000064074993,
+            39.65000059083104,
+            42.200000628829,
+            42.45000063255429,
+            45.40000067651272
+          ],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 5,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R2A",
+          "condition": "C0",
+          "method": "M2",
+          "valid_completed_runs": 5,
+          "collision_runs": 0,
+          "prescribed_completed_runs": 5,
+          "blocked_runs": 5,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            29.050000432878733,
+            29.050000432878733,
+            38.40000057220459,
+            29.950000446289778,
+            29.90000044554472
+          ],
+          "all_run_duration_s": [
+            38.20000056922436,
+            38.800000578165054,
+            47.20000070333481,
+            37.15000055357814,
+            37.000000551342964
+          ],
+          "conditional_success_duration_s": [
+            38.20000056922436,
+            38.800000578165054,
+            47.20000070333481,
+            37.15000055357814,
+            37.000000551342964
+          ],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 5,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R2B",
+          "condition": "C0",
+          "method": "M0",
+          "valid_completed_runs": 5,
+          "collision_runs": 5,
+          "prescribed_completed_runs": 0,
+          "blocked_runs": 0,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            1.3500000201165676,
+            1.3500000201165676,
+            1.3500000201165676,
+            1.3500000201165676,
+            1.3500000201165676
+          ],
+          "all_run_duration_s": [
+            6.45000009611249,
+            6.400000095367432,
+            6.350000094622374,
+            6.200000092387199,
+            6.100000090897083
+          ],
+          "conditional_success_duration_s": [],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 5,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R2B",
+          "condition": "C0",
+          "method": "M1",
+          "valid_completed_runs": 5,
+          "collision_runs": 0,
+          "prescribed_completed_runs": 5,
+          "blocked_runs": 0,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            7.250000108033419,
+            7.500000111758709,
+            7.800000116229057,
+            11.200000166893005,
+            11.750000175088644
+          ],
+          "all_run_duration_s": [
+            24.650000367313623,
+            24.350000362843275,
+            25.350000377744436,
+            27.750000413507223,
+            28.950000431388617
+          ],
+          "conditional_success_duration_s": [
+            24.650000367313623,
+            24.350000362843275,
+            25.350000377744436,
+            27.750000413507223,
+            28.950000431388617
+          ],
+          "recovery_delays_s": [
+            2.7000000402331352,
+            2.1500000320374966,
+            1.0500000156462193,
+            2.8500000424683094,
+            0.10000000149011612
+          ],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 0,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R2B",
+          "condition": "C0",
+          "method": "M2",
+          "valid_completed_runs": 5,
+          "collision_runs": 0,
+          "prescribed_completed_runs": 4,
+          "blocked_runs": 1,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            9.200000137090683,
+            7.1500001065433025,
+            9.850000146776438,
+            11.900000177323818,
+            38.800000578165054
+          ],
+          "all_run_duration_s": [
+            27.500000409781933,
+            27.35000040754676,
+            28.05000041797757,
+            30.45000045374036,
+            46.800000697374344
+          ],
+          "conditional_success_duration_s": [
+            27.500000409781933,
+            27.35000040754676,
+            28.05000041797757,
+            30.45000045374036
+          ],
+          "recovery_delays_s": [
+            4.850000072270632,
+            4.450000066310167,
+            3.8000000566244125,
+            4.6500000692903996
+          ],
+          "recovery_right_censored_runs": 1,
+          "no_clear_runs": 0,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R3A",
+          "condition": "C0",
+          "method": "M0",
+          "valid_completed_runs": 5,
+          "collision_runs": 5,
+          "prescribed_completed_runs": 0,
+          "blocked_runs": 0,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            8.550000127404928,
+            4.90000007301569,
+            1.3500000201165676,
+            3.8500000573694706,
+            5.800000086426735
+          ],
+          "all_run_duration_s": [
+            17.30000025779009,
+            12.800000190734863,
+            6.150000091642141,
+            11.200000166893005,
+            11.500000171363354
+          ],
+          "conditional_success_duration_s": [],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 0,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R3A",
+          "condition": "C0",
+          "method": "M1",
+          "valid_completed_runs": 5,
+          "collision_runs": 0,
+          "prescribed_completed_runs": 5,
+          "blocked_runs": 5,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            42.70000063627958,
+            32.50000048428774,
+            39.800000593066216,
+            32.600000485777855,
+            34.05000050738454
+          ],
+          "all_run_duration_s": [
+            57.20000085234642,
+            43.200000643730164,
+            53.85000080242753,
+            41.40000061690807,
+            44.80000066757202
+          ],
+          "conditional_success_duration_s": [
+            57.20000085234642,
+            43.200000643730164,
+            53.85000080242753,
+            41.40000061690807,
+            44.80000066757202
+          ],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 0,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R3A",
+          "condition": "C0",
+          "method": "M2",
+          "valid_completed_runs": 5,
+          "collision_runs": 0,
+          "prescribed_completed_runs": 5,
+          "blocked_runs": 5,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            31.350000467151403,
+            31.550000470131636,
+            31.350000467151403,
+            31.500000469386578,
+            31.600000470876694
+          ],
+          "all_run_duration_s": [
+            38.95000058040023,
+            38.60000057518482,
+            38.40000057220459,
+            37.70000056177378,
+            38.000000566244125
+          ],
+          "conditional_success_duration_s": [
+            38.95000058040023,
+            38.60000057518482,
+            38.40000057220459,
+            37.70000056177378,
+            38.000000566244125
+          ],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 0,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R3B",
+          "condition": "C0",
+          "method": "M0",
+          "valid_completed_runs": 5,
+          "collision_runs": 5,
+          "prescribed_completed_runs": 0,
+          "blocked_runs": 0,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            2.3000000342726707,
+            6.050000090152025,
+            5.800000086426735,
+            4.550000067800283,
+            3.7000000551342964
+          ],
+          "all_run_duration_s": [
+            8.850000131875277,
+            13.950000207871199,
+            12.10000018030405,
+            10.850000161677599,
+            9.650000143796206
+          ],
+          "conditional_success_duration_s": [],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 5,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R3B",
+          "condition": "C0",
+          "method": "M1",
+          "valid_completed_runs": 5,
+          "collision_runs": 0,
+          "prescribed_completed_runs": 5,
+          "blocked_runs": 4,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            40.45000060275197,
+            37.15000055357814,
+            45.10000067204237,
+            36.200000539422035,
+            33.100000493228436
+          ],
+          "all_run_duration_s": [
+            53.80000080168247,
+            49.40000073611736,
+            60.00000089406967,
+            46.45000069215894,
+            42.150000628083944
+          ],
+          "conditional_success_duration_s": [
+            53.80000080168247,
+            49.40000073611736,
+            60.00000089406967,
+            46.45000069215894,
+            42.150000628083944
+          ],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 5,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        },
+        {
+          "group": "R3B",
+          "condition": "C0",
+          "method": "M2",
+          "valid_completed_runs": 5,
+          "collision_runs": 0,
+          "prescribed_completed_runs": 5,
+          "blocked_runs": 5,
+          "timeout_runs": 0,
+          "total_stopped_s": [
+            31.250000465661287,
+            31.900000475347042,
+            31.250000465661287,
+            31.600000470876694,
+            31.500000469386578
+          ],
+          "all_run_duration_s": [
+            38.60000057518482,
+            39.00000058114529,
+            37.200000554323196,
+            37.750000562518835,
+            37.750000562518835
+          ],
+          "conditional_success_duration_s": [
+            38.60000057518482,
+            39.00000058114529,
+            37.200000554323196,
+            37.750000562518835,
+            37.750000562518835
+          ],
+          "recovery_delays_s": [],
+          "recovery_right_censored_runs": 0,
+          "no_clear_runs": 5,
+          "rsu_loss_exposed_runs": 0,
+          "cv_proxy_dangerous_release_runs": 0
+        }
+      ],
+      "incomplete_attempts_retained": true,
+      "missing_native_collision_imputed": false
+    }
+  },
+  "method_success_claims_prespecified": false
+}

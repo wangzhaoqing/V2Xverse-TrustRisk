@@ -1,0 +1,288 @@
+{
+  "status": "DIAGNOSIS_ONLY",
+  "conditions": [
+    {
+      "condition": "C0",
+      "terminal": {
+        "frame": 138086,
+        "route_station_m": 70.85954923863213,
+        "route_lateral_error_m": 0.6434061563585883,
+        "world_xy": [
+          -193.70655999841483,
+          124.68603335524595
+        ],
+        "heading_deg": 78.77522277832031,
+        "speed_mps": 2.289598678470012e-07
+      },
+      "target_finished": true,
+      "target_distance_m": 25.38447338526228,
+      "terminal_policy_step": 1192,
+      "terminal_recovery_gate": "field_emergency",
+      "nominal_alignment": {
+        "ok": false,
+        "reason": "public_route_not_settled",
+        "lateral_error_m": 0.6502247092241265,
+        "heading_error_deg": 1.166068570800424,
+        "body_margin_m": -0.01412880800510985,
+        "lane_width_m": 3.5
+      },
+      "core_safe_candidate_count": 0,
+      "candidate_count": 252,
+      "upstream": [
+        {
+          "p22": {
+            "frame": 137431,
+            "route_station_m": 64.88741491961429,
+            "route_lateral_error_m": 0.3263511741404673,
+            "world_xy": [
+              -194.68856132787838,
+              118.86987774423987
+            ],
+            "heading_deg": 82.00010681152344,
+            "speed_mps": 3.040521436586602
+          },
+          "nearest_r19_station": {
+            "frame": 2907625,
+            "route_station_m": 64.84977487221575,
+            "route_lateral_error_m": 0.010334911102461427,
+            "world_xy": [
+              -195.0262043388296,
+              118.84210202966449
+            ],
+            "heading_deg": 89.65164947509766,
+            "speed_mps": 4.083316671692904
+          },
+          "coarse_match_within_0_25m": true
+        },
+        {
+          "p22": {
+            "frame": 137444,
+            "route_station_m": 66.89132091349452,
+            "route_lateral_error_m": 0.46608849017660986,
+            "world_xy": [
+              -194.431403828735,
+              120.83623133221938
+            ],
+            "heading_deg": 82.16586303710938,
+            "speed_mps": 2.7049023266826455
+          },
+          "nearest_r19_station": {
+            "frame": 2907634,
+            "route_station_m": 66.84139550114503,
+            "route_lateral_error_m": 0.03891386882177889,
+            "world_xy": [
+              -194.93885926369288,
+              120.83324621515003
+            ],
+            "heading_deg": 87.57832336425781,
+            "speed_mps": 4.836091253271666
+          },
+          "coarse_match_within_0_25m": true
+        },
+        {
+          "p22": {
+            "frame": 137462,
+            "route_station_m": 68.89347278158048,
+            "route_lateral_error_m": 0.5819223372013395,
+            "world_xy": [
+              -194.09582403920098,
+              122.77809009620306
+            ],
+            "heading_deg": 80.52236938476562,
+            "speed_mps": 2.4177898553223502
+          },
+          "nearest_r19_station": {
+            "frame": 2907642,
+            "route_station_m": 68.82766988480724,
+            "route_lateral_error_m": 0.04957793226024866,
+            "world_xy": [
+              -194.7294099992204,
+              122.80961601042303
+            ],
+            "heading_deg": 84.30489349365234,
+            "speed_mps": 4.7784904349684565
+          },
+          "coarse_match_within_0_25m": true
+        },
+        {
+          "p22": {
+            "frame": 137475,
+            "route_station_m": 69.87248689292286,
+            "route_lateral_error_m": 0.6143360441595814,
+            "world_xy": [
+              -193.91159305995112,
+              123.74015985713048
+            ],
+            "heading_deg": 79.81686401367188,
+            "speed_mps": 0.9285651128556585
+          },
+          "nearest_r19_station": {
+            "frame": 2907647,
+            "route_station_m": 69.94949102226957,
+            "route_lateral_error_m": 0.04924376952977948,
+            "world_xy": [
+              -194.55513155874092,
+              123.919397145795
+            ],
+            "heading_deg": 82.3192138671875,
+            "speed_mps": 4.2412190691275065
+          },
+          "coarse_match_within_0_25m": true
+        }
+      ],
+      "r19_terminal": {
+        "frame": 2907678,
+        "route_station_m": 76.25368560686134,
+        "route_lateral_error_m": 0.03948172068959509,
+        "world_xy": [
+          -192.9471951329608,
+          130.01567326669843
+        ],
+        "heading_deg": 72.4619369506836,
+        "speed_mps": 4.2564706494366895
+      }
+    },
+    {
+      "condition": "C1",
+      "terminal": {
+        "frame": 3341917,
+        "route_station_m": 74.07008307098002,
+        "route_lateral_error_m": 0.6264267188035104,
+        "world_xy": [
+          -192.97797272928096,
+          127.7494585023034
+        ],
+        "heading_deg": 75.06953430175781,
+        "speed_mps": 6.674614824846389e-07
+      },
+      "target_finished": true,
+      "target_distance_m": 27.93441854680387,
+      "terminal_policy_step": 1224,
+      "terminal_recovery_gate": "field_emergency",
+      "nominal_alignment": {
+        "ok": false,
+        "reason": "public_route_not_settled",
+        "lateral_error_m": 0.6299673594751385,
+        "heading_error_deg": 2.085371441180847,
+        "body_margin_m": -0.032759064359934253,
+        "lane_width_m": 3.5
+      },
+      "core_safe_candidate_count": 0,
+      "candidate_count": 273,
+      "upstream": [
+        {
+          "p22": {
+            "frame": 3341266,
+            "route_station_m": 68.04608475932817,
+            "route_lateral_error_m": 0.4537910740812954,
+            "world_xy": [
+              -194.32690848582925,
+              121.97161350646898
+            ],
+            "heading_deg": 80.97988891601562,
+            "speed_mps": 2.545489120097578
+          },
+          "nearest_r19_station": {
+            "frame": 2912690,
+            "route_station_m": 41.431312497390465,
+            "route_lateral_error_m": 0.20193546777792296,
+            "world_xy": [
+              -197.89223687467188,
+              96.20285722640517
+            ],
+            "heading_deg": 25.638933181762695,
+            "speed_mps": 2.5703854660408574e-05
+          },
+          "coarse_match_within_0_25m": false
+        },
+        {
+          "p22": {
+            "frame": 3341286,
+            "route_station_m": 70.11436072815454,
+            "route_lateral_error_m": 0.5609225925289225,
+            "world_xy": [
+              -193.92672061912845,
+              123.96934740203015
+            ],
+            "heading_deg": 79.18312072753906,
+            "speed_mps": 2.5244593864883886
+          },
+          "nearest_r19_station": {
+            "frame": 2912690,
+            "route_station_m": 41.431312497390465,
+            "route_lateral_error_m": 0.20193546777792296,
+            "world_xy": [
+              -197.89223687467188,
+              96.20285722640517
+            ],
+            "heading_deg": 25.638933181762695,
+            "speed_mps": 2.5703854660408574e-05
+          },
+          "coarse_match_within_0_25m": false
+        },
+        {
+          "p22": {
+            "frame": 3341299,
+            "route_station_m": 72.0753265488135,
+            "route_lateral_error_m": 0.599962710710367,
+            "world_xy": [
+              -193.49836062016334,
+              125.86417556397122
+            ],
+            "heading_deg": 77.35628509521484,
+            "speed_mps": 3.039254602948913
+          },
+          "nearest_r19_station": {
+            "frame": 2912690,
+            "route_station_m": 41.431312497390465,
+            "route_lateral_error_m": 0.20193546777792296,
+            "world_xy": [
+              -197.89223687467188,
+              96.20285722640517
+            ],
+            "heading_deg": 25.638933181762695,
+            "speed_mps": 2.5703854660408574e-05
+          },
+          "coarse_match_within_0_25m": false
+        },
+        {
+          "p22": {
+            "frame": 3341308,
+            "route_station_m": 73.06054464875251,
+            "route_lateral_error_m": 0.618867357297964,
+            "world_xy": [
+              -193.24799122844655,
+              126.79728682718435
+            ],
+            "heading_deg": 76.12701416015625,
+            "speed_mps": 1.809364546952245
+          },
+          "nearest_r19_station": {
+            "frame": 2912690,
+            "route_station_m": 41.431312497390465,
+            "route_lateral_error_m": 0.20193546777792296,
+            "world_xy": [
+              -197.89223687467188,
+              96.20285722640517
+            ],
+            "heading_deg": 25.638933181762695,
+            "speed_mps": 2.5703854660408574e-05
+          },
+          "coarse_match_within_0_25m": false
+        }
+      ],
+      "r19_terminal": {
+        "frame": 2913225,
+        "route_station_m": 41.4313117962062,
+        "route_lateral_error_m": 0.20191340733236085,
+        "world_xy": [
+          -197.89225136804498,
+          96.2028738726376
+        ],
+        "heading_deg": 25.637210845947266,
+        "speed_mps": 2.49183166403601e-05
+      }
+    }
+  ],
+  "finding": "Restore route centering upstream of the terminal stop. The existing native handoff denies physical alignment at the terminal pose; the crossing target has already left. A wider calibrated body envelope does not exempt this case from the original road gates."
+}

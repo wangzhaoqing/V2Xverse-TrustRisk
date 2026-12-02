@@ -1,0 +1,412 @@
+{
+  "baseline": {
+    "variant": "M2",
+    "case": "GHO_Q03",
+    "condition": "C1",
+    "site_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+    "route_sha256": "dd55d10d554b92eb52c248fca882a3b886d5bfd19fefc72c851cf61a9b3a8a36",
+    "model_hashes": [
+      "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+      "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+    ],
+    "native_status": "Completed",
+    "route_pct": 100.0,
+    "collisions": {
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "collisions_layout": 0
+    },
+    "game_s": 65.05000096932054,
+    "wall_s": 370.29649448394775,
+    "stationary_after_staging_s": 28.35,
+    "overlap_frames": 0,
+    "decisions": 323,
+    "control_frames": 1301,
+    "checks": {
+      "evaluator_exit": true,
+      "method_inputs_and_controls": true,
+      "native_route_record": true,
+      "frozen_runtime_checks": true
+    }
+  },
+  "research": {
+    "variant": "M2+RiskField",
+    "case": "GHO_Q03",
+    "condition": "C1",
+    "site_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+    "route_sha256": "dd55d10d554b92eb52c248fca882a3b886d5bfd19fefc72c851cf61a9b3a8a36",
+    "model_hashes": [
+      "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+      "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+    ],
+    "native_status": "Failed - Agent got blocked",
+    "route_pct": 63.80040841247088,
+    "collisions": {
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "collisions_layout": 0
+    },
+    "game_s": 78.70000117272139,
+    "wall_s": 533.7911174297333,
+    "stationary_after_staging_s": 53.45,
+    "overlap_frames": 0,
+    "decisions": 391,
+    "control_frames": 1574,
+    "checks": {
+      "evaluator_exit": true,
+      "method_inputs_and_controls": true,
+      "native_route_record": true,
+      "measured_rsu_timing": true,
+      "applied_control_matches_navigation": true,
+      "active_agent_files": true,
+      "actual_agent_script": true,
+      "decision_steps": true,
+      "speed_and_level_match": true,
+      "navigation_longitudinal": true,
+      "dual_source_evidence": true,
+      "safety_branch_protected": true
+    },
+    "research": {
+      "dual_packets": 389,
+      "dual_local_modes": 304,
+      "measured_box_frames": 310,
+      "final_level_changes": 36,
+      "associated_modes_frames": 304,
+      "risk_scored_frames": 64,
+      "alternative_comparisons": 64,
+      "changed_and_applied": 22,
+      "changes": [
+        {
+          "step": 968,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -1.222562445946096e-06,
+            "reverse": false
+          }
+        },
+        {
+          "step": 972,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00041268361383117735,
+            "reverse": false
+          }
+        },
+        {
+          "step": 976,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00041486407280899584,
+            "reverse": false
+          }
+        },
+        {
+          "step": 980,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00041914544999599457,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1048,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00038492417661473155,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1052,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.0004052873991895467,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1120,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.0003722412802744657,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1124,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00040013797115534544,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1192,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00035596429370343685,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1196,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00037243487895466387,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1264,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00035475590266287327,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1268,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.000356239324901253,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1272,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.0003559711331035942,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1328,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00032700461451895535,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1332,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00033961585722863674,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1392,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.0003067713987547904,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1396,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.0003384444280527532,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1400,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.0003381762362550944,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1456,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00029408850241452456,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1460,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.0003222153754904866,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1528,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "yield_stop",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.00028892382397316396,
+            "reverse": false
+          }
+        },
+        {
+          "step": 1532,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold_wait",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.0003059863520320505,
+            "reverse": false
+          }
+        }
+      ],
+      "actions": {
+        "monitor": 136,
+        "ranked": 42,
+        "native_protected": 180,
+        "confirmed_recovery": 11,
+        "yield_stop": 9,
+        "hold_wait": 13
+      },
+      "sensor_ms_p95": 331.82155911345035,
+      "policy_ms_p95": 2.7653505094349384
+    },
+    "local_walker_matches_1p5m": {
+      "ego": {
+        "frames": 0,
+        "active_frames": 0,
+        "first_step": null
+      },
+      "rsu": {
+        "frames": 23,
+        "active_frames": 5,
+        "first_step": 464
+      }
+    }
+  }
+}

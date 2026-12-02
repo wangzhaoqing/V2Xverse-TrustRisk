@@ -1,0 +1,702 @@
+[
+  {
+    "job_id": "GHO_Q09_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q09_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q10_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q10_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q12_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q12_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_M20_A_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_M20_A_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q03_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q03_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q05_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q05_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q06_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q06_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q07_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q07_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q08_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_Q08_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_HOLDOUT_01_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "GHO_HOLDOUT_01_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q01_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q01_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q02_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q02_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q03_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q03_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q07_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q07_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q08_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q08_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_J01_A_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_J01_A_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_K02_A_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_K02_A_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_K03_A_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_K03_A_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q14_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q14_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q16_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "ULT_Q16_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q07_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q07_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q08_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q08_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q09_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q09_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q01_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q01_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q02_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q02_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_K01_A_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_K01_A_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_K02_A_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_K02_A_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_K03_A_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_K03_A_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q11_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q11_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q12_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "IVI_Q12_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q04_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q04_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q05_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q05_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q06_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q06_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q01_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q01_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q02_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q02_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q03_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q03_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_J01_A_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_J01_A_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_J02_A_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_J02_A_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_J03_A_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_J03_A_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q14_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "CUT_Q14_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q01_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q01_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q02_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q02_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q13_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q13_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q04_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q04_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q05_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q05_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q06_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q06_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q07_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q07_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q08_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_Q08_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_L01_A_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_L01_A_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_K02_A_M2_NO_REC_CAND_V5_C0",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  },
+  {
+    "job_id": "RTV_K02_A_M2_NO_REC_CAND_V5_C1",
+    "runtime_verified": true,
+    "actual_switch_disabled": true,
+    "endpoint_equal": true,
+    "completion_equal": true
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "source_state_sha256": "1933fc6570aaf582c06421cd58d3b093c4baadfd28af643ac1c56615ec0af1b3",
+  "original_records_copied_without_changes": 50,
+  "attempt_metadata_projected": [
+    "key",
+    "sealed",
+    "returncode"
+  ],
+  "original_unresolved_files_unchanged": true,
+  "real_simulator_rows": true,
+  "source_archive_sha256": "19975587feadcba49de7c291d3f0a4e61f840d882b8c71b0958a04de3252bdd9"
+}

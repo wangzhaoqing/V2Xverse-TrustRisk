@@ -1,0 +1,100 @@
+{
+  "updated": "2026-11-13T13:09:00.662015",
+  "task": "Same BEV field drives L2 planning; research, complete native matched optimization and validation; do not finalize partial.",
+  "revision": "r19",
+  "native_port": 41000,
+  "native_build": "784d9b9f",
+  "conda": "/home/wangzhaoqing/miniconda3/envs/v2xverse/bin/python",
+  "exec_session": 20971,
+  "workflow": "workflow.log",
+  "plan": "evaluation_plan.json",
+  "scope": "Town05 fixed seeds; end-to-end version comparison, no component ablation/wall-real-time/cross-map/real-car proof. Five stillblockedcases fullyretained; acceptedcomparativegoalachieved, notallcasespass.",
+  "r18_rejection": "Despite all28dev gates pass and GHO10C0/C1 safe complete40.65/53.50s, audit GHO10C0 protected_native_protocolFalse at544,656. Continuation pool selected by native blocker fallback before plan callback. Preserve r18 root; STOPPED clean afterCUT05C0 baseline.",
+  "r19_fix": "Filter current pool candidate from native _choose_blocker_candidate and _select_side_vru_l2_candidate, keeping native selection of other candidates. Corridor remains separate triple-confirmed<=1mps. Added real native fallback reproduction test,73checks passed. No changes to frozenr18 or native source.",
+  "runner_fix": "field_campaign diagnoses each candidate cell immediately (all protocol/corridor/clock/geometry and traffic checks) before expanding.",
+  "remaining": [],
+  "constraints": [
+    "Only original CARLA41000; neverexternal2000 orotherjobs.",
+    "No agents/goals. Chineseconcisecommentary~60sec.",
+    "Neverwaivepredeclaredgates/road/clearance/fixedendpoint. Native source stays unchanged.",
+    "No candidate reuse acrosspolicyhashes. Baselinereceipts allcopiedoriginalfiles immutable; newdiagnostics_<revision>.json for reusedcells."
+  ],
+  "files": {
+    "guide": "experiments/risk_field_decision/风险场规划使用说明.md",
+    "taskbook": "experiments/risk_field_decision/风险场规划任务书.md",
+    "field": "l2_field/risk_planner.py",
+    "report": "field_report.py"
+  },
+  "previous_context": "Fullprevious CONTINUATION in results/field_planning_20261113/CONTINUATION.json. 28r18devtasks24->26, pairedtime4.04%improve butr18NOTaccepted duefreshprotocolfailure. Actualoldr18BEVfiles viewverified; newr19mustrepeat.",
+  "latest_result": "Full30r19development cells COMPLETE, ALL16gatesPASS inreport_r19_development.json. Old25/30tasks=23saferoutes+2holds;new28/30=26saferoutes+2holds. Bothsafecomplete23pairs877.85->828.65s(-5.6046%), stops185.2->134.7(-27.27%). Newcollisions0/offroad0/367actualfieldcontrols. Oldoffroad29frames. RemainfailedR3F01C1andR3F02C0. Autoentered freshvalidation: GHO_Q08/C0/baselinecurrentlyrunning. DO NOTFINAL untilfullvalidationpasses/defaultpromotion/smoke/docs.",
+  "gui_status": "BOTH r19GUIcases done andcombined bev_audit_r19.json ALLchecksPASS. RTV08C0 652frames18PNG yawrange92.985deg; GHO12C0 1225frames63PNG,57actualfieldselectedcaptures. Allcoobservedposesmatch, numericcoordreconstructionerrors8.83e-6/7.76e-6m NOTtrackingaccuracy. Driverx11positive frompackets/frames. ManualactualL2 andturnedPNGs viewed. Mainr19publicationfigurescreated andviewed, fromactualGHO12step384andRTVturnedframe, nevergeneratedillustration.",
+  "tool_monitor": "functions store r19_progress command readonly currentstate+last3metrics; r19_controls generates ordinary_control_regression_r19.json. Nativeworkflow session20971; write_stdin timeout45000 thenexecprogress underfunctions.exec pragma50000 keepsupdates<=60sec. Avoidspeculativeanalysiswhilewaiting.",
+  "gui_files": {
+    "figure": "figures/bev_field_planning.png",
+    "metadata": "figures/bev_field_planning.json",
+    "turn": "figures/bev_turn_alignment.png",
+    "captions": "figures/README.md",
+    "hash": "7d67333b9c05b652dd572a0d54ac8c540494e8b0fee428a11255cc200b36e3d7"
+  },
+  "figure_proof": "GHO12step384fieldtracks==displayrisktracks, actualinputxy==fieldxy, controllerreturnedcontrols==actuallyapplied(<1e-6), nativeadmissible/road/executionboundsTrue,2contributors,x11. PNGcopiedunmodified frombev_2805071.png.",
+  "development_acceptance": {
+    "full_matrix": true,
+    "matched_inputs": true,
+    "frozen_policy": true,
+    "reused_evidence_identity": true,
+    "valid_evidence": true,
+    "no_new_safety_failures": true,
+    "prescribed_r3_corridor": true,
+    "task_noninferiority": true,
+    "no_task_regressions": true,
+    "actual_field_control": true,
+    "accepted_field_safety": true,
+    "continuation_evidence": true,
+    "stationary_corridor_evidence": true,
+    "traffic_and_route_rules": true,
+    "measured_improvement": true,
+    "bev_native_alignment": true
+  },
+  "ordinary_controls": "16 ordinarydevcells,10306actualcontrolsteps EXACTbaseline; R3F01C1all961controlsEXACTbaseline. Filesordinary_control_regression_r19.json andr3_c1_regression_r19.json. Rerunordinarycomparisonafterfreshvalidation toadd8ordinaryconditions.",
+  "report_update": "field_report.pyanalysis-onlyaddedcomparison_scope +MDqualification:wholeversioncomparisonincludesfieldranking,checkedrecoveryandhandoffguards; no componentablation. Allcontrolsourcefrozenunchanged.",
+  "native_workflow": "execsession20971ongoing, workflow.log. Functionsstore r19_val_progress monitorsfreshbaseline/candidate recentmeasurements +currentstate; r19_progress basic; r19_controls actualordinarycomparison. Usefunctions.execpragma50000, awaittools.write_stdin20971yield45000 thenexecprogress; conciseChinesestatus~60sec.",
+  "validation_progress": "GHO_Q08 FIRST independentvalidationcase BOTHconditions done, allper-cell auditspass. C0oldblocked67.4204%86.9s23field ->new100%safe45.05s36field. C1old100%safe55.8s21field->new100%safe42.8s32field (-23.3%). NowCUT_Q05/C0/r19 running; oldC0cachedsafe26.55. 32/46newcells complete, validation5/32measured including1cached. Still27valcells (14newcand+13freshbase) must finish. No tuningduringvalidation.",
+  "monitor": "Nativeworkflow session20971 active. functionsstore r19_val_progress nowcompactcurrentstate+valmeasured+last3valmetrics, usewrite_stdin45000 thenexecstoredcommand withpragma50000. Basicr19_progress andr19_controls remain. CONTINUEwork, NOFINAL untilallgatespasses+defaultCLIactuallypromoted+nativeGUIdefaultsmoke+finaltests/docs/figures.",
+  "important_new_validation_fact": "IVI_Q08/C0 baseline safe33.50s0field ->r19 safe33.10s1field, allpercellgatespass. Actualintendedfieldinterventionmeans finalordinarycontrolaudit WILL havechanges onthisvalidationcase. Do notassertall24ordinarycasesidentical! Only16developmentordinarycases10306controlsprovedexact. CurrentIVI08C1baseline running,35/46canddone,10/32valmeasured. CUT05bothsafeexactold26.55/28.30.",
+  "latest_validation": "44/46candidatescomplete;28/32validationrecordscomplete (incl1cachedCUTbaseline). OnlyR3A_F03C0/C1 baseline/new4nativecellsremain. CurrentR3F03C0baseline running. No r19tuningduringvalidation. GHO8C0oldblocked67.42%->new100%45.05s36field;C1old55.8->new42.8s32field. IVI08C0old33.5->new33.1s1field; C1same33.95. CUT05both26.55/28.30same; ULT07both38.35/38.05same; RTV07C0both30.85same; RTV07C1BOTHsafeBLOCKED54.1968%,49.65s0field (NEWthirdunresolvedcase,do notclaimonly2overall). R1F02both23.70/24.15same,safecomplete. R2F02bothSAFETYHOLDtaskpass C041.35,C154.05s, no route-timebars, new0field vsold1each. Allnewper-cellauditspassed. FreshheldoutR3notyetfinal.",
+  "unresolved_so_far": [
+    "R3A_F01/C1",
+    "R3A_F02/C0",
+    "RTV_Q07/C1"
+  ],
+  "status": "COMPLETE",
+  "required_work_remaining": [],
+  "final_report": "report_r19_all.md",
+  "final_integrity": "release/final_integrity.json",
+  "default_cli": "--l2-field now defaults to accepted r19; compatibility --field-planner retained, legacyexplicit --legacy-field-planner; actual noflag/nopolicydir nativeGUI smoke PASS49.95s58field999framesx11; runner+workingpolicy hashes match.",
+  "final_metrics": {
+    "baseline_tasks": 37,
+    "candidate_tasks": 41,
+    "conditions_per_arm": 46,
+    "safe_hold_each": 4,
+    "paired_safe_routes": 33,
+    "time_improvement_pct": 5.169068163989932,
+    "stop_improvement_pct": 26.00513259195894,
+    "heldout_time_improvement_pct": 4.021608643457386,
+    "field_controls": 444,
+    "new_collision": 0,
+    "new_offroad_frames": 0,
+    "unit_tests": 73
+  },
+  "unresolved_conditions": [
+    "R3A_F01_C1",
+    "R3A_F02_C0",
+    "R3A_F03_C0",
+    "R3A_F03_C1",
+    "RTV_Q07_C1"
+  ],
+  "finished_workflows": [
+    20971,
+    69320
+  ]
+}

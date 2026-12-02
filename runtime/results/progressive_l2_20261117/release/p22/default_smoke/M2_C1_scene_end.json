@@ -1,0 +1,111 @@
+{
+  "owned_ids": [
+    3701,
+    3702,
+    3699,
+    3700
+  ],
+  "ego_id": 3694,
+  "cleanup_errors": [],
+  "removal_verification": "DEFERRED_TO_RUNNER_AFTER_EVALUATOR",
+  "collision_events": [],
+  "terminal": null,
+  "final_scene": {
+    "online_contract_sha256": null,
+    "arrival_gate_reason": null,
+    "estimated_ego_arrival_s": null,
+    "frame": 17913449,
+    "t": 34.12208501622081,
+    "elapsed": 30.4000004529953,
+    "staging": false,
+    "active": true,
+    "target_motion_commanded": true,
+    "trigger_time": 18.62208478525281,
+    "trigger_reason": "DISTANCE",
+    "ego": {
+      "id": 3694,
+      "type_id": "vehicle.lincoln.mkz2017",
+      "x": 209.8261585963816,
+      "y": -89.47404716609188,
+      "z": 0.7531579575033505,
+      "yaw": -90.6689224243164,
+      "ex": 2.4508416652679443,
+      "ey": 1.0641621351242065,
+      "ez": 0.7553732395172119,
+      "pitch": -0.13647399842739105,
+      "roll": 5.7102941354969516e-05,
+      "speed": 3.116323360091533,
+      "vx": -0.03673620894551277,
+      "vy": -3.1161065101623535,
+      "vz": 0.00139747210778296,
+      "velocity_world": {
+        "x": -0.03673620894551277,
+        "y": -3.1161065101623535,
+        "z": 0.00139747210778296
+      },
+      "angular_velocity_degrees_per_s": {
+        "x": -0.8456746339797974,
+        "y": 0.009766490198671818,
+        "z": -0.011565573513507843
+      },
+      "transform": {
+        "x": 209.82623291015625,
+        "y": -89.46829223632812,
+        "z": 0.03430919721722603,
+        "yaw": -90.6689224243164,
+        "pitch": -0.13647399842739105,
+        "roll": 5.7102941354969516e-05
+      }
+    },
+    "target": {
+      "id": 3699,
+      "type_id": "walker.pedestrian.0001",
+      "x": 200.8535919189453,
+      "y": -59.15998458862305,
+      "z": 0.9514999389648438,
+      "yaw": 179.3407745361328,
+      "ex": 0.3400000035762787,
+      "ey": 0.3400000035762787,
+      "ez": 0.9300000071525574,
+      "pitch": 0.0,
+      "roll": 0.0,
+      "speed": 0.0,
+      "vx": 0.0,
+      "vy": 0.0,
+      "vz": 0.0,
+      "velocity_world": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "angular_velocity_degrees_per_s": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "transform": {
+        "x": 200.8535919189453,
+        "y": -59.15998458862305,
+        "z": 0.9514999389648438,
+        "yaw": 179.3407745361328,
+        "pitch": 0.0,
+        "roll": 0.0
+      }
+    },
+    "ego_s": 110.41186751087007,
+    "target_s": 12.825902192730123,
+    "ego_error_m": 4.1832210360432424e-05,
+    "target_error_m": 1.5937578539243422e-05,
+    "target_path_completed": true,
+    "target_control": {
+      "direction": [
+        0.0,
+        0.0
+      ],
+      "speed": 0.0
+    },
+    "sampled_obb_overlap": false,
+    "control_authority": "METHOD"
+  },
+  "G0_G1": "NOT_APPROVED"
+}

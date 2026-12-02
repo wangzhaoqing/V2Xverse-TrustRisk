@@ -1,0 +1,77 @@
+2026-11-24 16:49:24  RouteScenario_0 (repetition 0) Log file initialized!  
+2026-11-24 16:49:24  [1m> Loading the world[0m  
+2026-11-24 16:49:27  crazy traffic lights  
+2026-11-24 16:49:32  load scenarios for ego0  
+2026-11-24 16:49:32  gps distance:2026-11-24 16:49:32   2026-11-24 16:49:32  10  
+2026-11-24 16:49:32  ego id:0  
+2026-11-24 16:49:32  transform:Transform(Location(x=210.955368, y=21.104740, z=0.500000), Rotation(pitch=0.000000, yaw=-89.335365, roll=0.000000))  
+2026-11-24 16:49:32  route_scenarios:2026-11-24 16:49:32   2026-11-24 16:49:32  {}  
+2026-11-24 16:49:32  set ip sensor for ego vehicle 0  
+2026-11-24 16:49:47  [1m> Running the route[0m  
+2026-11-24 16:49:47  Set BEV producers  
+2026-11-24 16:49:50  [REC_CAND_V5] enabled: risk-evaluated candidate; not original method  
+2026-11-24 16:49:51  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-24 16:50:14  [TrustRisk][perception] step=100 detections=0 classes={0: 0, 1: 0, 3: 0}  
+2026-11-24 16:50:40  [TrustRisk][perception] step=200 detections=0 classes={0: 0, 1: 0, 3: 0}  
+2026-11-24 16:50:44  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-24 16:50:52  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-24 16:51:05  [TrustRisk][perception] step=300 detections=2 classes={0: 1, 1: 1, 3: 0}  
+2026-11-24 16:51:21  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-24 16:51:32  [TrustRisk][perception] step=400 detections=3 classes={0: 1, 1: 2, 3: 0}  
+2026-11-24 16:51:41  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=field_progressive_offset_+0.00_d16.0+cap_4.00 actor=3/vehicle pos=(2.94,10.72) reason=progressive_contact_free_joint  
+2026-11-24 16:51:46  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-24 16:52:00  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=field_progressive_offset_+0.00_d9.0+cap_4.00 actor=3/vehicle pos=(2.95,9.14) reason=progressive_contact_free_joint  
+2026-11-24 16:52:11  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=field_progressive_offset_+0.00_d9.0+cap_6.00 actor=3/vehicle pos=(2.96,8.88) reason=progressive_contact_free_joint  
+2026-11-24 16:52:19  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=field_progressive_offset_+0.00_d9.0+cap_8.00 actor=3/vehicle pos=(2.96,8.43) reason=progressive_contact_free_joint  
+2026-11-24 16:52:28  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=field_progressive_offset_+0.00_d6.0+cap_6.00 actor=3/vehicle pos=(2.97,7.95) reason=progressive_contact_free_joint  
+2026-11-24 16:52:42  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=field_progressive_offset_+0.00_d6.0+cap_8.00 actor=3/vehicle pos=(2.91,6.63) reason=progressive_contact_free_joint  
+2026-11-24 16:53:12  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=field_progressive_offset_+0.00_d9.0+cap_8.00 actor=3/vehicle pos=(2.88,3.22) reason=progressive_contact_free_joint  
+2026-11-24 16:53:19  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=field_progressive_offset_+0.00_d12.0+cap_8.00 actor=3/vehicle pos=(2.87,2.22) reason=progressive_contact_free_joint  
+2026-11-24 16:53:41  [TrustRisk][ego=0] L2 state=REPLAN mode=recommended_trajectory action=field_progressive_offset_+0.00_d16.0+cap_8.00 actor=3/vehicle pos=(2.90,0.21) reason=progressive_contact_free_joint  
+2026-11-24 16:53:48  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-24 16:53:53  [TrustRisk][perception] step=500 detections=3 classes={0: 1, 1: 2, 3: 0}  
+2026-11-24 16:54:05  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-24 16:54:07  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-24 16:54:11  [TrustRisk][ego=0] L0 state=NORMAL mode=planner action=keep+cruise reason=l0_safe_planner_owned  
+2026-11-24 16:54:19  [TrustRisk][perception] step=600 detections=2 classes={0: 1, 1: 1, 3: 0}  
+2026-11-24 16:54:32  destroy ego type 3 0  
+2026-11-24 16:54:32  flag1:2026-11-24 16:54:32   2026-11-24 16:54:32  True  
+2026-11-24 16:54:32  flag2:2026-11-24 16:54:32   2026-11-24 16:54:32  False  
+2026-11-24 16:54:32  [1m> Stopping the route[0m  
+2026-11-24 16:54:32  
+[1m========= Results of RouteScenario_0 (repetition 0) ------ [92mSUCCESS[0m [1m=========[0m
+
+╒═════════════════════════════════╤═════════════════════╕
+│ Start Time                      │ 2026-11-24 16:49:47 │
+├─────────────────────────────────┼─────────────────────┤
+│ End Time                        │ 2026-11-24 16:54:32 │
+├─────────────────────────────────┼─────────────────────┤
+│ Duration (System Time)          │ 285.57s             │
+├─────────────────────────────────┼─────────────────────┤
+│ Duration (Game Time)            │ 32.5s               │
+├─────────────────────────────────┼─────────────────────┤
+│ Ratio (System Time / Game Time) │ 0.114               │
+╘═════════════════════════════════╧═════════════════════╛
+
+╒═══════════════════════╤═════════╤═════════╕
+│ Criterion             │ Result  │ Value   │
+├───────────────────────┼─────────┼─────────┤
+│ RouteCompletionTest   │ [92mSUCCESS[0m │ 100 %   │
+├───────────────────────┼─────────┼─────────┤
+│ OutsideRouteLanesTest │ [92mSUCCESS[0m │ 0 %     │
+├───────────────────────┼─────────┼─────────┤
+│ CollisionTest         │ [92mSUCCESS[0m │ 0 times │
+├───────────────────────┼─────────┼─────────┤
+│ RunningRedLightTest   │ [92mSUCCESS[0m │ 0 times │
+├───────────────────────┼─────────┼─────────┤
+│ RunningStopTest       │ [92mSUCCESS[0m │ 0 times │
+├───────────────────────┼─────────┼─────────┤
+│ InRouteTest           │ [92mSUCCESS[0m │         │
+├───────────────────────┼─────────┼─────────┤
+│ AgentBlockedTest      │ [92mSUCCESS[0m │         │
+├───────────────────────┼─────────┼─────────┤
+│ Timeout               │ [92mSUCCESS[0m │         │
+╘═══════════════════════╧═════════╧═════════╛
+  
+2026-11-24 16:54:32  [1m> Registering the route statistics[0m  
+2026-11-24 16:54:32  [1m> Registering the global statistics[0m  

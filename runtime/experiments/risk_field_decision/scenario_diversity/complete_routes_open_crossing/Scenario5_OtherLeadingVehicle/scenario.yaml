@@ -1,0 +1,15 @@
+Background:
+  CRAZY_LEVEL: 3
+  CRAZY_PROPORTION: 50
+  pedestrian_amount: 100
+  turn_off_light: true
+  vehicle_amount: 70
+Scenario5:
+  OtherLeadingVehicle:
+    ego_vehicle_drive_distance: 140
+    first_vehicle_location: 35
+    first_vehicle_speed: 55
+    other_actor_max_brake: 1.0
+    proportion: 1.0
+    second_vehicle_location: 36
+    second_vehicle_speed: 45

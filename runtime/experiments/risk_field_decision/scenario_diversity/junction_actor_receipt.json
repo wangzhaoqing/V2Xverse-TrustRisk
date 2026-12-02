@@ -1,0 +1,82 @@
+[
+  {
+    "scenario": "OppositeVehicleRunningRedLight",
+    "trigger": {
+      "pitch": 0.0,
+      "x": -121.34025573730469,
+      "y": -123.45369720458984,
+      "yaw": 270.39354705810547,
+      "z": 0.0
+    },
+    "actor": {
+      "x": -160.8234100341797,
+      "y": -135.5713653564453,
+      "z": 0.4554504454135895,
+      "pitch": 0.0,
+      "yaw": 358.48919677734375,
+      "roll": 0.0
+    },
+    "selection_mode": "crossing",
+    "source": "Town05 same-junction Driving topology"
+  },
+  {
+    "scenario": "SignalizedJunctionLeftTurn",
+    "trigger": {
+      "pitch": 0.0,
+      "x": 7.220000000000001,
+      "y": 91.79,
+      "yaw": 359.0,
+      "z": 0.0
+    },
+    "actor": {
+      "x": 63.31651306152344,
+      "y": 87.76268768310547,
+      "z": 0.4000000059604645,
+      "pitch": 360.0,
+      "yaw": 169.79376220703125,
+      "roll": 0.0
+    },
+    "selection_mode": "oncoming",
+    "source": "Town05 same-junction Driving topology"
+  },
+  {
+    "scenario": "SignalizedJunctionRightTurn",
+    "trigger": {
+      "pitch": 360.0,
+      "x": -45.82151412963867,
+      "y": 118.0694580078125,
+      "yaw": 286.2447509765625,
+      "z": 0.0
+    },
+    "actor": {
+      "x": -81.64593505859375,
+      "y": 94.97328186035156,
+      "z": 0.4000000059604645,
+      "pitch": 360.0,
+      "yaw": 0.0655670166015625,
+      "roll": 0.0
+    },
+    "selection_mode": "crossing",
+    "source": "Town05 same-junction Driving topology"
+  },
+  {
+    "scenario": "NoSignalJunctionCrossing",
+    "trigger": {
+      "pitch": 0.0,
+      "x": -192.95,
+      "y": 34.76,
+      "yaw": 450.0,
+      "z": 0.0
+    },
+    "actor": {
+      "x": -155.973876953125,
+      "y": 84.38822937011719,
+      "z": 0.4000000059604645,
+      "pitch": 0.0,
+      "yaw": -179.93443298339844,
+      "roll": 0.0
+    },
+    "selection_mode": "crossing",
+    "source": "Town05 same-junction Driving topology"
+  }
+]

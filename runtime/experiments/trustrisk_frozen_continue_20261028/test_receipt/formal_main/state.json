@@ -1,0 +1,3011 @@
+{
+  "records": {
+    "GHO_Q09_M0_C0": {
+      "job": {
+        "job_id": "GHO_Q09_M0_C0",
+        "candidate_id": "GHO_Q09",
+        "family": "GHO",
+        "method": "M0",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q09.json",
+        "case_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 19.750000294297934,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 18.6626604385674,
+        "tail_m": 35.136169781006984,
+        "tail_s": 5.350000079721212,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 1.600000023841858,
+        "event_duration_s": 19.750000294297934,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q09_M1_C0": {
+      "job": {
+        "job_id": "GHO_Q09_M1_C0",
+        "candidate_id": "GHO_Q09",
+        "family": "GHO",
+        "method": "M1",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q09.json",
+        "case_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 34.00000050663948,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 22.949404135346413,
+        "tail_m": 42.46401770956486,
+        "tail_s": 15.300000227987766,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 2.600000038743019,
+        "event_duration_s": 34.00000050663948,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q09_M2_C0": {
+      "job": {
+        "job_id": "GHO_Q09_M2_C0",
+        "candidate_id": "GHO_Q09",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q09.json",
+        "case_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 59.35000088438392,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 22.964364416897297,
+        "tail_m": 43.51735606728049,
+        "tail_s": 40.6500006057322,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 25.55000038072467,
+        "event_duration_s": 59.35000088438392,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q09_O_CV_C0": {
+      "job": {
+        "job_id": "GHO_Q09_O_CV_C0",
+        "candidate_id": "GHO_Q09",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q09.json",
+        "case_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 50.900000758469105,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 22.934853065758944,
+        "tail_m": 42.853488221480404,
+        "tail_s": 32.20000047981739,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 17.900000266730785,
+        "event_duration_s": 50.900000758469105,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q09_M0_C1": {
+      "job": {
+        "job_id": "GHO_Q09_M0_C1",
+        "candidate_id": "GHO_Q09",
+        "family": "GHO",
+        "method": "M0",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q09.json",
+        "case_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 21.000000312924385,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 18.842290859669447,
+        "tail_m": 37.48660094896401,
+        "tail_s": 6.400000095367432,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 3.1500000469386578,
+        "event_duration_s": 21.000000312924385,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q09_M1_C1": {
+      "job": {
+        "job_id": "GHO_Q09_M1_C1",
+        "candidate_id": "GHO_Q09",
+        "family": "GHO",
+        "method": "M1",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q09.json",
+        "case_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 33.30000049620867,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 23.03848170861602,
+        "tail_m": 43.14775777200758,
+        "tail_s": 14.500000216066837,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 2.450000036507845,
+        "event_duration_s": 33.30000049620867,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q09_M2_C1": {
+      "job": {
+        "job_id": "GHO_Q09_M2_C1",
+        "candidate_id": "GHO_Q09",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q09.json",
+        "case_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 59.400000885128975,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 23.071387980133295,
+        "tail_m": 43.767842625411774,
+        "tail_s": 40.600000604987144,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 25.150000374764204,
+        "event_duration_s": 59.400000885128975,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q09_O_CV_C1": {
+      "job": {
+        "job_id": "GHO_Q09_O_CV_C1",
+        "candidate_id": "GHO_Q09",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q09.json",
+        "case_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 54.000000804662704,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 23.02145703136921,
+        "tail_m": 43.33802358949636,
+        "tail_s": 35.200000524520874,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 20.65000030770898,
+        "event_duration_s": 54.000000804662704,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q10_M1_C0": {
+      "job": {
+        "job_id": "GHO_Q10_M1_C0",
+        "candidate_id": "GHO_Q10",
+        "family": "GHO",
+        "method": "M1",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q10.json",
+        "case_sha256": "5f805139e0041ac634db5297cbf31cdcb93d62228440343ca0792ac18e5cee63",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "EVALUATOR_BLOCKED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": false,
+        "route_completion_percent": 63.80040841247088,
+        "blocked": true,
+        "timed_out": false,
+        "active_duration_s": 51.20000076293945,
+        "raw_native_scores": [
+          {
+            "score_composed": 63.80040841247088,
+            "score_penalty": 1.0,
+            "score_route": 63.80040841247088
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": false,
+        "clearance_time": 21.087871503084898,
+        "tail_m": 5.407063736026373,
+        "tail_s": 34.30000051110983,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 31.70000047236681,
+        "event_duration_s": 51.20000076293945,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": false,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q10_M2_C0": {
+      "job": {
+        "job_id": "GHO_Q10_M2_C0",
+        "candidate_id": "GHO_Q10",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q10.json",
+        "case_sha256": "5f805139e0041ac634db5297cbf31cdcb93d62228440343ca0792ac18e5cee63",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 68.35000101849437,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 21.125236093997955,
+        "tail_m": 45.32435078454861,
+        "tail_s": 51.45000076666474,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 33.25000049546361,
+        "event_duration_s": 68.35000101849437,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q10_O_CV_C0": {
+      "job": {
+        "job_id": "GHO_Q10_O_CV_C0",
+        "candidate_id": "GHO_Q10",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q10.json",
+        "case_sha256": "5f805139e0041ac634db5297cbf31cdcb93d62228440343ca0792ac18e5cee63",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 48.600000724196434,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 21.106514282524586,
+        "tail_m": 45.21132899694595,
+        "tail_s": 31.70000047236681,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 15.70000023394823,
+        "event_duration_s": 48.600000724196434,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q10_M0_C0": {
+      "job": {
+        "job_id": "GHO_Q10_M0_C0",
+        "candidate_id": "GHO_Q10",
+        "family": "GHO",
+        "method": "M0",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q10.json",
+        "case_sha256": "5f805139e0041ac634db5297cbf31cdcb93d62228440343ca0792ac18e5cee63",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 21.15000031515956,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 17.704782366752625,
+        "tail_m": 37.70119826234966,
+        "tail_s": 7.650000113993883,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 2.500000037252903,
+        "event_duration_s": 21.15000031515956,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q10_M1_C1": {
+      "job": {
+        "job_id": "GHO_Q10_M1_C1",
+        "candidate_id": "GHO_Q10",
+        "family": "GHO",
+        "method": "M1",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q10.json",
+        "case_sha256": "5f805139e0041ac634db5297cbf31cdcb93d62228440343ca0792ac18e5cee63",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 32.25000048056245,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 21.082908056676388,
+        "tail_m": 45.825522601615916,
+        "tail_s": 15.350000228732824,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 2.2500000335276127,
+        "event_duration_s": 32.25000048056245,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q10_M2_C1": {
+      "job": {
+        "job_id": "GHO_Q10_M2_C1",
+        "candidate_id": "GHO_Q10",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q10.json",
+        "case_sha256": "5f805139e0041ac634db5297cbf31cdcb93d62228440343ca0792ac18e5cee63",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 68.40000101923943,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 21.11632677540183,
+        "tail_m": 46.03089600577192,
+        "tail_s": 51.5000007674098,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 33.850000504404306,
+        "event_duration_s": 68.40000101923943,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q10_O_CV_C1": {
+      "job": {
+        "job_id": "GHO_Q10_O_CV_C1",
+        "candidate_id": "GHO_Q10",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q10.json",
+        "case_sha256": "5f805139e0041ac634db5297cbf31cdcb93d62228440343ca0792ac18e5cee63",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 50.25000074878335,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 21.119134049862623,
+        "tail_m": 45.828051836663576,
+        "tail_s": 33.350000496953726,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 16.100000239908695,
+        "event_duration_s": 50.25000074878335,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q10_M0_C1": {
+      "job": {
+        "job_id": "GHO_Q10_M0_C1",
+        "candidate_id": "GHO_Q10",
+        "family": "GHO",
+        "method": "M0",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q10.json",
+        "case_sha256": "5f805139e0041ac634db5297cbf31cdcb93d62228440343ca0792ac18e5cee63",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 22.600000336766243,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 17.742584735155106,
+        "tail_m": 38.090964105145886,
+        "tail_s": 9.050000134855509,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 2.650000039488077,
+        "event_duration_s": 22.600000336766243,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q12_M2_C0": {
+      "job": {
+        "job_id": "GHO_Q12_M2_C0",
+        "candidate_id": "GHO_Q12",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q12.json",
+        "case_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 72.05000107362866,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 19.865908596664667,
+        "tail_m": 48.118595427025454,
+        "tail_s": 56.40000084042549,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 38.250000569969416,
+        "event_duration_s": 72.05000107362866,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q12_O_CV_C0": {
+      "job": {
+        "job_id": "GHO_Q12_O_CV_C0",
+        "candidate_id": "GHO_Q12",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q12.json",
+        "case_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 43.400000646710396,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 19.859364623203874,
+        "tail_m": 48.177251829956404,
+        "tail_s": 27.750000413507223,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 10.100000150501728,
+        "event_duration_s": 43.400000646710396,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q12_M0_C0": {
+      "job": {
+        "job_id": "GHO_Q12_M0_C0",
+        "candidate_id": "GHO_Q12",
+        "family": "GHO",
+        "method": "M0",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q12.json",
+        "case_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 20.60000030696392,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 17.13445057719946,
+        "tail_m": 38.37180941048898,
+        "tail_s": 7.650000113993883,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 2.8500000424683094,
+        "event_duration_s": 20.60000030696392,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q12_M1_C0": {
+      "job": {
+        "job_id": "GHO_Q12_M1_C0",
+        "candidate_id": "GHO_Q12",
+        "family": "GHO",
+        "method": "M1",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q12.json",
+        "case_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 32.40000048279762,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 19.886757377535105,
+        "tail_m": 48.41212097593974,
+        "tail_s": 16.75000024959445,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 2.400000035762787,
+        "event_duration_s": 32.40000048279762,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q12_M2_C1": {
+      "job": {
+        "job_id": "GHO_Q12_M2_C1",
+        "candidate_id": "GHO_Q12",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q12.json",
+        "case_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 69.25000103190541,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 19.915555998682976,
+        "tail_m": 49.19732779341925,
+        "tail_s": 53.60000079870224,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 32.80000048875809,
+        "event_duration_s": 69.25000103190541,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q12_O_CV_C1": {
+      "job": {
+        "job_id": "GHO_Q12_O_CV_C1",
+        "candidate_id": "GHO_Q12",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q12.json",
+        "case_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 50.5500007532537,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 19.878708075731993,
+        "tail_m": 48.98761743920072,
+        "tail_s": 34.900000520050526,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 17.400000259280205,
+        "event_duration_s": 50.5500007532537,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q12_M0_C1": {
+      "job": {
+        "job_id": "GHO_Q12_M0_C1",
+        "candidate_id": "GHO_Q12",
+        "family": "GHO",
+        "method": "M0",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q12.json",
+        "case_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 20.250000301748514,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 17.163177009671926,
+        "tail_m": 37.65067374630914,
+        "tail_s": 7.300000108778477,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 1.600000023841858,
+        "event_duration_s": 20.250000301748514,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q12_M1_C1": {
+      "job": {
+        "job_id": "GHO_Q12_M1_C1",
+        "candidate_id": "GHO_Q12",
+        "family": "GHO",
+        "method": "M1",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q12.json",
+        "case_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+        "risk_label": "LOW",
+        "held_out_layout": false,
+        "condition_reference_feasible": false
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 34.70000051707029,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 19.87575107254088,
+        "tail_m": 49.28238749126852,
+        "tail_s": 19.05000028386712,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 2.3000000342726707,
+        "event_duration_s": 34.70000051707029,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_M20_A_O_CV_C0": {
+      "job": {
+        "job_id": "GHO_M20_A_O_CV_C0",
+        "candidate_id": "GHO_M20_A",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C0",
+        "case_file": "cases/GHO_M20_A.json",
+        "case_sha256": "cec9d4b50e656d896730ecd0f0aaf1c7764f5221f8953552e0a15f977bdabed2",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 48.45000072196126,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 42.717093516141176,
+        "tail_m": 35.12674083578122,
+        "tail_s": 9.950000148266554,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 12.700000189244747,
+        "event_duration_s": 48.45000072196126,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_M20_A_M0_C0": {
+      "job": {
+        "job_id": "GHO_M20_A_M0_C0",
+        "candidate_id": "GHO_M20_A",
+        "family": "GHO",
+        "method": "M0",
+        "condition": "C0",
+        "case_file": "cases/GHO_M20_A.json",
+        "case_sha256": "cec9d4b50e656d896730ecd0f0aaf1c7764f5221f8953552e0a15f977bdabed2",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 17.50000026077032,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": false,
+        "clearance_time": 20.797963354736567,
+        "tail_m": 6.524938501580635,
+        "tail_s": 0.9000000134110451,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 1.3500000201165676,
+        "event_duration_s": 17.50000026077032,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_M20_A_M1_C0": {
+      "job": {
+        "job_id": "GHO_M20_A_M1_C0",
+        "candidate_id": "GHO_M20_A",
+        "family": "GHO",
+        "method": "M1",
+        "condition": "C0",
+        "case_file": "cases/GHO_M20_A.json",
+        "case_sha256": "cec9d4b50e656d896730ecd0f0aaf1c7764f5221f8953552e0a15f977bdabed2",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 37.90000056475401,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 32.21794808283448,
+        "tail_m": 34.08010821063232,
+        "tail_s": 9.850000146776438,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 6.650000099092722,
+        "event_duration_s": 37.90000056475401,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_M20_A_M2_C0": {
+      "job": {
+        "job_id": "GHO_M20_A_M2_C0",
+        "candidate_id": "GHO_M20_A",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C0",
+        "case_file": "cases/GHO_M20_A.json",
+        "case_sha256": "cec9d4b50e656d896730ecd0f0aaf1c7764f5221f8953552e0a15f977bdabed2",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 57.300000853836536,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 48.094115901738405,
+        "tail_m": 37.96124601025356,
+        "tail_s": 13.40000019967556,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 22.95000034198165,
+        "event_duration_s": 57.300000853836536,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_M20_A_O_CV_C1": {
+      "job": {
+        "job_id": "GHO_M20_A_O_CV_C1",
+        "candidate_id": "GHO_M20_A",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C1",
+        "case_file": "cases/GHO_M20_A.json",
+        "case_sha256": "cec9d4b50e656d896730ecd0f0aaf1c7764f5221f8953552e0a15f977bdabed2",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 49.40000073611736,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 43.50594789907336,
+        "tail_m": 34.92145450779226,
+        "tail_s": 10.05000014975667,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 14.550000216811895,
+        "event_duration_s": 49.40000073611736,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_M20_A_M0_C1": {
+      "job": {
+        "job_id": "GHO_M20_A_M0_C1",
+        "candidate_id": "GHO_M20_A",
+        "family": "GHO",
+        "method": "M0",
+        "condition": "C1",
+        "case_file": "cases/GHO_M20_A.json",
+        "case_sha256": "cec9d4b50e656d896730ecd0f0aaf1c7764f5221f8953552e0a15f977bdabed2",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 17.900000266730785,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": false,
+        "clearance_time": 20.93004571646452,
+        "tail_m": 9.300167087789433,
+        "tail_s": 1.2000000178813934,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 1.3500000201165676,
+        "event_duration_s": 17.900000266730785,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_M20_A_M1_C1": {
+      "job": {
+        "job_id": "GHO_M20_A_M1_C1",
+        "candidate_id": "GHO_M20_A",
+        "family": "GHO",
+        "method": "M1",
+        "condition": "C1",
+        "case_file": "cases/GHO_M20_A.json",
+        "case_sha256": "cec9d4b50e656d896730ecd0f0aaf1c7764f5221f8953552e0a15f977bdabed2",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "COLLISION",
+        "collision": true,
+        "diagnostic_callback_contact": true,
+        "route_completed": false,
+        "route_completion_percent": 69.23034511700187,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 27.3000004068017,
+        "raw_native_scores": [
+          {
+            "score_composed": 34.61517255850094,
+            "score_penalty": 0.5,
+            "score_route": 69.23034511700187
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": false,
+        "clearance_time": null,
+        "tail_m": null,
+        "tail_s": null,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 3.1000000461935997,
+        "event_duration_s": 27.3000004068017,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": false,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_M20_A_M2_C1": {
+      "job": {
+        "job_id": "GHO_M20_A_M2_C1",
+        "candidate_id": "GHO_M20_A",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C1",
+        "case_file": "cases/GHO_M20_A.json",
+        "case_sha256": "cec9d4b50e656d896730ecd0f0aaf1c7764f5221f8953552e0a15f977bdabed2",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 62.9500009380281,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 48.12314898148179,
+        "tail_m": 39.49893143314941,
+        "tail_s": 19.05000028386712,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 27.950000416487455,
+        "event_duration_s": 62.9500009380281,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q03_M0_C0": {
+      "job": {
+        "job_id": "GHO_Q03_M0_C0",
+        "candidate_id": "GHO_Q03",
+        "family": "GHO",
+        "method": "M0",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q03.json",
+        "case_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 17.50000026077032,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": false,
+        "clearance_time": 20.730617554858327,
+        "tail_m": 7.194216215696258,
+        "tail_s": 1.0000000149011612,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 1.3500000201165676,
+        "event_duration_s": 17.50000026077032,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q03_M1_C0": {
+      "job": {
+        "job_id": "GHO_Q03_M1_C0",
+        "candidate_id": "GHO_Q03",
+        "family": "GHO",
+        "method": "M1",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q03.json",
+        "case_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 36.6000005453825,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 31.85497608780861,
+        "tail_m": 34.69633228535207,
+        "tail_s": 8.950000133365393,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 5.600000083446503,
+        "event_duration_s": 36.6000005453825,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q03_M2_C0": {
+      "job": {
+        "job_id": "GHO_Q03_M2_C0",
+        "candidate_id": "GHO_Q03",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q03.json",
+        "case_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 57.300000853836536,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 48.11841459199786,
+        "tail_m": 37.96124601025356,
+        "tail_s": 13.40000019967556,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 22.95000034198165,
+        "event_duration_s": 57.300000853836536,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q03_O_CV_C0": {
+      "job": {
+        "job_id": "GHO_Q03_O_CV_C0",
+        "candidate_id": "GHO_Q03",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q03.json",
+        "case_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 48.550000723451376,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 42.33608350530267,
+        "tail_m": 35.642767912974094,
+        "tail_s": 10.450000155717134,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 13.250000197440386,
+        "event_duration_s": 48.550000723451376,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q03_M0_C1": {
+      "job": {
+        "job_id": "GHO_Q03_M0_C1",
+        "candidate_id": "GHO_Q03",
+        "family": "GHO",
+        "method": "M0",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q03.json",
+        "case_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 17.900000266730785,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": false,
+        "clearance_time": 20.747458200901747,
+        "tail_m": 10.661016227243124,
+        "tail_s": 1.3500000201165676,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 1.3500000201165676,
+        "event_duration_s": 17.900000266730785,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q03_M1_C1": {
+      "job": {
+        "job_id": "GHO_Q03_M1_C1",
+        "candidate_id": "GHO_Q03",
+        "family": "GHO",
+        "method": "M1",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q03.json",
+        "case_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 35.450000528246164,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 32.373049806803465,
+        "tail_m": 33.78073265934523,
+        "tail_s": 7.300000108778477,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 4.750000070780516,
+        "event_duration_s": 35.450000528246164,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q03_M2_C1": {
+      "job": {
+        "job_id": "GHO_Q03_M2_C1",
+        "candidate_id": "GHO_Q03",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q03.json",
+        "case_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 62.9500009380281,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 48.12227674946189,
+        "tail_m": 39.49893143314941,
+        "tail_s": 19.05000028386712,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 27.950000416487455,
+        "event_duration_s": 62.9500009380281,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q03_O_CV_C1": {
+      "job": {
+        "job_id": "GHO_Q03_O_CV_C1",
+        "candidate_id": "GHO_Q03",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q03.json",
+        "case_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 49.30000073462725,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 42.65665205940604,
+        "tail_m": 36.05158957360048,
+        "tail_s": 10.850000161677599,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 14.45000021532178,
+        "event_duration_s": 49.30000073462725,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q05_M1_C0": {
+      "job": {
+        "job_id": "GHO_Q05_M1_C0",
+        "candidate_id": "GHO_Q05",
+        "family": "GHO",
+        "method": "M1",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q05.json",
+        "case_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 35.50000052899122,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 29.780953327193856,
+        "tail_m": 36.97720809229223,
+        "tail_s": 9.950000148266554,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 3.9500000588595867,
+        "event_duration_s": 35.50000052899122,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q05_M2_C0": {
+      "job": {
+        "job_id": "GHO_Q05_M2_C0",
+        "candidate_id": "GHO_Q05",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q05.json",
+        "case_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 54.6000008136034,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 46.687945917248726,
+        "tail_m": 37.804009746700146,
+        "tail_s": 12.10000018030405,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 20.550000306218863,
+        "event_duration_s": 54.6000008136034,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q05_O_CV_C0": {
+      "job": {
+        "job_id": "GHO_Q05_O_CV_C0",
+        "candidate_id": "GHO_Q05",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q05.json",
+        "case_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 47.550000708550215,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 37.787136452272534,
+        "tail_m": 39.22450131785381,
+        "tail_s": 14.000000208616257,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 13.300000198185444,
+        "event_duration_s": 47.550000708550215,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q05_M0_C0": {
+      "job": {
+        "job_id": "GHO_Q05_M0_C0",
+        "candidate_id": "GHO_Q05",
+        "family": "GHO",
+        "method": "M0",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q05.json",
+        "case_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 17.50000026077032,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": false,
+        "clearance_time": 20.24754459410906,
+        "tail_m": 10.459150671231157,
+        "tail_s": 1.4500000216066837,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 1.3500000201165676,
+        "event_duration_s": 17.50000026077032,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q05_M1_C1": {
+      "job": {
+        "job_id": "GHO_Q05_M1_C1",
+        "candidate_id": "GHO_Q05",
+        "family": "GHO",
+        "method": "M1",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q05.json",
+        "case_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 35.50000052899122,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 30.251773055642843,
+        "tail_m": 35.63268325931375,
+        "tail_s": 9.450000140815973,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 2.550000037997961,
+        "event_duration_s": 35.50000052899122,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q05_M2_C1": {
+      "job": {
+        "job_id": "GHO_Q05_M2_C1",
+        "candidate_id": "GHO_Q05",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q05.json",
+        "case_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 62.9500009380281,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 48.14242607355118,
+        "tail_m": 39.49893143314941,
+        "tail_s": 19.05000028386712,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 27.950000416487455,
+        "event_duration_s": 62.9500009380281,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q05_O_CV_C1": {
+      "job": {
+        "job_id": "GHO_Q05_O_CV_C1",
+        "candidate_id": "GHO_Q05",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q05.json",
+        "case_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 49.50000073760748,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 39.61321538314223,
+        "tail_m": 38.64537657209168,
+        "tail_s": 14.100000210106373,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 14.650000218302011,
+        "event_duration_s": 49.50000073760748,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q05_M0_C1": {
+      "job": {
+        "job_id": "GHO_Q05_M0_C1",
+        "candidate_id": "GHO_Q05",
+        "family": "GHO",
+        "method": "M0",
+        "condition": "C1",
+        "case_file": "cases/GHO_Q05.json",
+        "case_sha256": "609eb9831cd9306725371eb34ec01b71a42395a8482fc2df57d637c26c889e85",
+        "risk_label": "HIGH",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "COLLISION",
+        "collision": true,
+        "diagnostic_callback_contact": true,
+        "route_completed": false,
+        "route_completion_percent": 69.23034511700187,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 14.350000213831663,
+        "raw_native_scores": [
+          {
+            "score_composed": 34.61517255850094,
+            "score_penalty": 0.5,
+            "score_route": 69.23034511700187
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": false,
+        "clearance_time": null,
+        "tail_m": null,
+        "tail_s": null,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 1.600000023841858,
+        "event_duration_s": 14.350000213831663,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": false,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q06_M2_C0": {
+      "job": {
+        "job_id": "GHO_Q06_M2_C0",
+        "candidate_id": "GHO_Q06",
+        "family": "GHO",
+        "method": "M2",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q06.json",
+        "case_sha256": "21ba336ebf697c4767d5fefcdad50f7cbbeefb915c26a63f06ee91939b07c4c5",
+        "risk_label": "BOUNDARY",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 56.70000084489584,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 40.179625526070595,
+        "tail_m": 40.020093139401965,
+        "tail_s": 20.750000309199095,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 22.90000034123659,
+        "event_duration_s": 56.70000084489584,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    },
+    "GHO_Q06_O_CV_C0": {
+      "job": {
+        "job_id": "GHO_Q06_O_CV_C0",
+        "candidate_id": "GHO_Q06",
+        "family": "GHO",
+        "method": "O_CV",
+        "condition": "C0",
+        "case_file": "cases/GHO_Q06.json",
+        "case_sha256": "21ba336ebf697c4767d5fefcdad50f7cbbeefb915c26a63f06ee91939b07c4c5",
+        "risk_label": "BOUNDARY",
+        "held_out_layout": false,
+        "condition_reference_feasible": true
+      },
+      "endpoint": {
+        "version": "FORMAL_ENDPOINT_V1",
+        "errors": [],
+        "endpoint_complete": true,
+        "outcome": "ROUTE_COMPLETED",
+        "collision": false,
+        "diagnostic_callback_contact": false,
+        "route_completed": true,
+        "route_completion_percent": 100.0,
+        "blocked": false,
+        "timed_out": false,
+        "active_duration_s": 45.40000067651272,
+        "raw_native_scores": [
+          {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          }
+        ],
+        "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+        "scenario_qualified": false,
+        "formal_run": false,
+        "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+      },
+      "formal_registered": true,
+      "completion": {
+        "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+        "safe_event_completed": true,
+        "clearance_time": 33.28913141787052,
+        "tail_m": 40.349529584406355,
+        "tail_s": 16.300000242888927,
+        "tail_required": "20m OR 10s",
+        "total_stopped_s": 10.800000160932541,
+        "event_duration_s": 45.40000067651272,
+        "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+        "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+        "errors": [],
+        "post_event_gate_reached": true,
+        "outside_driving_sample_frames": [],
+        "event_exposed": true
+      }
+    }
+  },
+  "attempts": [
+    {
+      "key": "GHO_Q09_M0_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q09_M1_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q09_M2_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q09_O_CV_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q09_M0_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q09_M1_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q09_M2_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q09_O_CV_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q10_M1_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q10_M2_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q10_O_CV_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q10_M0_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q10_M1_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q10_M2_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q10_O_CV_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q10_M0_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q12_M2_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q12_O_CV_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q12_M0_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q12_M1_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q12_M2_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q12_O_CV_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q12_M0_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q12_M1_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_M20_A_O_CV_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_M20_A_M0_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_M20_A_M1_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_M20_A_M2_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_M20_A_O_CV_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_M20_A_M0_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_M20_A_M1_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_M20_A_M2_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q03_M0_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q03_M1_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q03_M2_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q03_O_CV_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q03_M0_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q03_M1_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q03_M2_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q03_O_CV_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q05_M1_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q05_M2_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q05_O_CV_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q05_M0_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q05_M1_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q05_M2_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q05_O_CV_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q05_M0_C1",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q06_M2_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q06_O_CV_C0",
+      "sealed": true,
+      "returncode": 0
+    },
+    {
+      "key": "GHO_Q06_M0_C0",
+      "sealed": true,
+      "returncode": 2
+    }
+  ]
+}

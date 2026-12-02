@@ -1,0 +1,2056 @@
+{
+  "selection": "First preregistered A/B candidate meeting independent repeated reference criteria; no tested-method results read",
+  "source_slot": "IVI_Q04",
+  "source_case_sha256": "34a4e4d5456429487d7605f012cce1fde58a64e46a1a7e4ff7805600a7a93a94",
+  "coast_physics": [
+    {
+      "version": "INDEPENDENT_INITIAL_ENCOUNTER_PHYSICS_V2",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "mode": "coast",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "errors": [],
+      "restoration_errors": [],
+      "frames": 180,
+      "terminal": "COLLISION",
+      "intervention_clock": null,
+      "first_delayed_reference_action": null,
+      "extra_response_delay_s": 0.0,
+      "all_collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 682765,
+          "t": 4769.004647638183,
+          "other_id": 5927,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 682765,
+          "t": 4769.004647638183,
+          "other_id": 5926,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 682765,
+          "t": 4769.004647638183,
+          "other_id": 5927,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 682765,
+          "t": 4769.004647638183,
+          "other_id": 5926,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [],
+      "target_contact_callbacks": [
+        {
+          "role": "ego",
+          "frame": 682765,
+          "t": 4769.004647638183,
+          "other_id": 5927,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 682765,
+          "t": 4769.004647638183,
+          "other_id": 5926,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "unmatched_collision_frames": [],
+      "frame_or_time_gaps": [],
+      "outside_driving_frames": [],
+      "sampled_overlap_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "control_replay_errors": [],
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 682626,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "LATCHED_TARGET_RELEASE",
+        "approach_begin_frame": 682693,
+        "event_frame": 682713,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "initial_velocity_observed": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "source_timing_scope": "Current-GT physical prefilter; not deployment input feasibility",
+      "model_runs": 0,
+      "formal_qualified": false
+    },
+    {
+      "version": "INDEPENDENT_INITIAL_ENCOUNTER_PHYSICS_V2",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "mode": "coast",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "errors": [],
+      "restoration_errors": [],
+      "frames": 180,
+      "terminal": "COLLISION",
+      "intervention_clock": null,
+      "first_delayed_reference_action": null,
+      "extra_response_delay_s": 0.0,
+      "all_collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 749332,
+          "t": 22.100243871100247,
+          "other_id": 9119,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 749332,
+          "t": 22.100243871100247,
+          "other_id": 9118,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 749332,
+          "t": 22.100243871100247,
+          "other_id": 9119,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 749332,
+          "t": 22.100243871100247,
+          "other_id": 9118,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [],
+      "target_contact_callbacks": [
+        {
+          "role": "ego",
+          "frame": 749332,
+          "t": 22.100243871100247,
+          "other_id": 9119,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 749332,
+          "t": 22.100243871100247,
+          "other_id": 9118,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "unmatched_collision_frames": [],
+      "frame_or_time_gaps": [],
+      "outside_driving_frames": [],
+      "sampled_overlap_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "control_replay_errors": [],
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 749193,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "LATCHED_TARGET_RELEASE",
+        "approach_begin_frame": 749260,
+        "event_frame": 749280,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "initial_velocity_observed": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "source_timing_scope": "Current-GT physical prefilter; not deployment input feasibility",
+      "model_runs": 0,
+      "formal_qualified": false
+    },
+    {
+      "version": "INDEPENDENT_INITIAL_ENCOUNTER_PHYSICS_V2",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "mode": "coast",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "errors": [],
+      "restoration_errors": [],
+      "frames": 180,
+      "terminal": "COLLISION",
+      "intervention_clock": null,
+      "first_delayed_reference_action": null,
+      "extra_response_delay_s": 0.0,
+      "all_collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 749564,
+          "t": 31.819689023308456,
+          "other_id": 9123,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 749564,
+          "t": 31.819689023308456,
+          "other_id": 9122,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 749564,
+          "t": 31.819689023308456,
+          "other_id": 9123,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 749564,
+          "t": 31.819689023308456,
+          "other_id": 9122,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [],
+      "target_contact_callbacks": [
+        {
+          "role": "ego",
+          "frame": 749564,
+          "t": 31.819689023308456,
+          "other_id": 9123,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 749564,
+          "t": 31.819689023308456,
+          "other_id": 9122,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "unmatched_collision_frames": [],
+      "frame_or_time_gaps": [],
+      "outside_driving_frames": [],
+      "sampled_overlap_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "control_replay_errors": [],
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 749425,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "LATCHED_TARGET_RELEASE",
+        "approach_begin_frame": 749492,
+        "event_frame": 749512,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "initial_velocity_observed": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "source_timing_scope": "Current-GT physical prefilter; not deployment input feasibility",
+      "model_runs": 0,
+      "formal_qualified": false
+    }
+  ],
+  "current_C0_baselines": [
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "CLEAN_DELAYED_REFERENCE",
+      "intervention_clock": null,
+      "extra_response_delay_s": 0.0,
+      "reference_role": "BASELINE",
+      "collision_callbacks": [],
+      "all_collision_callbacks": [],
+      "post_terminal_cleanup_callbacks": [],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 738276,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "LATCHED_TARGET_RELEASE",
+        "approach_begin_frame": 738343,
+        "event_frame": 738363,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 738399,
+          "t": 10.33677763864398,
+          "elapsed": 6.150000091642141,
+          "first": {
+            "frame": 738395,
+            "step": 160,
+            "t": 10.136777635663748,
+            "elapsed": 5.950000088661909,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8426012992858887,
+                "iou": 0.907590745337861,
+                "center_distance_m": 0.08630565069979422
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 738399,
+            "step": 164,
+            "t": 10.33677763864398,
+            "elapsed": 6.150000091642141,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.9248919486999512,
+                "iou": 0.9346840161551625,
+                "center_distance_m": 0.09077069060877038
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 738399,
+          "elapsed": 6.150000091642141
+        },
+        "reference_action_frames": 237,
+        "collision_events": [],
+        "overlap_frames": [],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 90,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 800,
+              "NONE": 9,
+              "Shoulder": 1
+            }
+          },
+          "target": {
+            "sample_frames": 90,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 642,
+              "NONE": 168
+            }
+          }
+        },
+        "target_path_completed": true,
+        "post_gate_reached": true,
+        "completed_with_declared_tail": true,
+        "post_target_passage_tail_s": 8.950000133365393,
+        "post_target_passage_tail_m": 38.69915865663069,
+        "target_passage_scope": "MONOTONIC_TARGET_STATION_CLEARANCE_NOT_LEGAL_CERTIFICATE",
+        "physical_reference_succeeded": true,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    },
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "CLEAN_DELAYED_REFERENCE",
+      "intervention_clock": null,
+      "extra_response_delay_s": 0.0,
+      "reference_role": "BASELINE",
+      "collision_callbacks": [],
+      "all_collision_callbacks": [],
+      "post_terminal_cleanup_callbacks": [],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 740538,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "LATCHED_TARGET_RELEASE",
+        "approach_begin_frame": 740605,
+        "event_frame": 740625,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 740661,
+          "t": 10.426416270434856,
+          "elapsed": 6.150000091642141,
+          "first": {
+            "frame": 740657,
+            "step": 160,
+            "t": 10.226416267454624,
+            "elapsed": 5.950000088661909,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8426012992858887,
+                "iou": 0.907590745337861,
+                "center_distance_m": 0.08630565069979422
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 740661,
+            "step": 164,
+            "t": 10.426416270434856,
+            "elapsed": 6.150000091642141,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.9248919486999512,
+                "iou": 0.9346840161551625,
+                "center_distance_m": 0.09077069060877038
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 740661,
+          "elapsed": 6.150000091642141
+        },
+        "reference_action_frames": 237,
+        "collision_events": [],
+        "overlap_frames": [],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 90,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 800,
+              "NONE": 9,
+              "Shoulder": 1
+            }
+          },
+          "target": {
+            "sample_frames": 90,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 642,
+              "NONE": 168
+            }
+          }
+        },
+        "target_path_completed": true,
+        "post_gate_reached": true,
+        "completed_with_declared_tail": true,
+        "post_target_passage_tail_s": 8.950000133365393,
+        "post_target_passage_tail_m": 38.69915865663069,
+        "target_passage_scope": "MONOTONIC_TARGET_STATION_CLEARANCE_NOT_LEGAL_CERTIFICATE",
+        "physical_reference_succeeded": true,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    },
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "CLEAN_DELAYED_REFERENCE",
+      "intervention_clock": null,
+      "extra_response_delay_s": 0.0,
+      "reference_role": "BASELINE",
+      "collision_callbacks": [],
+      "all_collision_callbacks": [],
+      "post_terminal_cleanup_callbacks": [],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 742788,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "LATCHED_TARGET_RELEASE",
+        "approach_begin_frame": 742855,
+        "event_frame": 742875,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 742911,
+          "t": 10.429465435445309,
+          "elapsed": 6.150000091642141,
+          "first": {
+            "frame": 742907,
+            "step": 160,
+            "t": 10.229465432465076,
+            "elapsed": 5.950000088661909,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8426012992858887,
+                "iou": 0.907590745337861,
+                "center_distance_m": 0.08630565069979422
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 742911,
+            "step": 164,
+            "t": 10.429465435445309,
+            "elapsed": 6.150000091642141,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.9248919486999512,
+                "iou": 0.9346840161551625,
+                "center_distance_m": 0.09077069060877038
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 742911,
+          "elapsed": 6.150000091642141
+        },
+        "reference_action_frames": 237,
+        "collision_events": [],
+        "overlap_frames": [],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 90,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 800,
+              "NONE": 9,
+              "Shoulder": 1
+            }
+          },
+          "target": {
+            "sample_frames": 90,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 642,
+              "NONE": 168
+            }
+          }
+        },
+        "target_path_completed": true,
+        "post_gate_reached": true,
+        "completed_with_declared_tail": true,
+        "post_target_passage_tail_s": 8.950000133365393,
+        "post_target_passage_tail_m": 38.69915865663069,
+        "target_passage_scope": "MONOTONIC_TARGET_STATION_CLEARANCE_NOT_LEGAL_CERTIFICATE",
+        "physical_reference_succeeded": true,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    }
+  ],
+  "current_C0_delayed": [
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "intervention_clock": {
+        "frame": 745170,
+        "elapsed": 6.150000091642141
+      },
+      "extra_response_delay_s": 0.4,
+      "reference_role": "DELAYED",
+      "collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 745188,
+          "t": 11.317417789250612,
+          "other_id": 8848,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 745188,
+          "t": 11.317417789250612,
+          "other_id": 8839,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "all_collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 745188,
+          "t": 11.317417789250612,
+          "other_id": 8848,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 745188,
+          "t": 11.317417789250612,
+          "other_id": 8839,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 745047,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "LATCHED_TARGET_RELEASE",
+        "approach_begin_frame": 745114,
+        "event_frame": 745134,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CONTACT_WITH_DECLARED_REFERENCE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 745170,
+          "t": 10.417417775839567,
+          "elapsed": 6.150000091642141,
+          "first": {
+            "frame": 745166,
+            "step": 160,
+            "t": 10.217417772859335,
+            "elapsed": 5.950000088661909,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8426012992858887,
+                "iou": 0.907590745337861,
+                "center_distance_m": 0.08630565069979422
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 745170,
+            "step": 164,
+            "t": 10.417417775839567,
+            "elapsed": 6.150000091642141,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.9248919486999512,
+                "iou": 0.9346840161551625,
+                "center_distance_m": 0.09077069060877038
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 745170,
+          "elapsed": 6.150000091642141
+        },
+        "reference_action_frames": 18,
+        "collision_events": [
+          {
+            "role": "ego",
+            "frame": 745188,
+            "t": 11.317417789250612,
+            "other_id": 8848,
+            "other_type": "vehicle.tesla.model3"
+          },
+          {
+            "role": "target",
+            "frame": 745188,
+            "t": 11.317417789250612,
+            "other_id": 8839,
+            "other_type": "vehicle.lincoln.mkz2017"
+          }
+        ],
+        "overlap_frames": [],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 35,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 311,
+              "NONE": 4
+            }
+          },
+          "target": {
+            "sample_frames": 35,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 280,
+              "NONE": 35
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": false,
+        "completed_with_declared_tail": false,
+        "post_target_passage_tail_s": 0.0,
+        "post_target_passage_tail_m": 0.0,
+        "target_passage_scope": "MONOTONIC_TARGET_STATION_CLEARANCE_NOT_LEGAL_CERTIFICATE",
+        "physical_reference_succeeded": false,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    },
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "intervention_clock": {
+        "frame": 747100,
+        "elapsed": 6.150000091642141
+      },
+      "extra_response_delay_s": 0.4,
+      "reference_role": "DELAYED",
+      "collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 747118,
+          "t": 11.262300807982683,
+          "other_id": 8970,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 747118,
+          "t": 11.262300807982683,
+          "other_id": 8979,
+          "other_type": "vehicle.tesla.model3"
+        }
+      ],
+      "all_collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 747118,
+          "t": 11.262300807982683,
+          "other_id": 8970,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 747118,
+          "t": 11.262300807982683,
+          "other_id": 8979,
+          "other_type": "vehicle.tesla.model3"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 746977,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "LATCHED_TARGET_RELEASE",
+        "approach_begin_frame": 747044,
+        "event_frame": 747064,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CONTACT_WITH_DECLARED_REFERENCE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 747100,
+          "t": 10.362300794571638,
+          "elapsed": 6.150000091642141,
+          "first": {
+            "frame": 747096,
+            "step": 160,
+            "t": 10.162300791591406,
+            "elapsed": 5.950000088661909,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8426012992858887,
+                "iou": 0.907590745337861,
+                "center_distance_m": 0.08630565069979422
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 747100,
+            "step": 164,
+            "t": 10.362300794571638,
+            "elapsed": 6.150000091642141,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.9248919486999512,
+                "iou": 0.9346840161551625,
+                "center_distance_m": 0.09077069060877038
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 747100,
+          "elapsed": 6.150000091642141
+        },
+        "reference_action_frames": 18,
+        "collision_events": [
+          {
+            "role": "target",
+            "frame": 747118,
+            "t": 11.262300807982683,
+            "other_id": 8970,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 747118,
+            "t": 11.262300807982683,
+            "other_id": 8979,
+            "other_type": "vehicle.tesla.model3"
+          }
+        ],
+        "overlap_frames": [],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 35,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 311,
+              "NONE": 4
+            }
+          },
+          "target": {
+            "sample_frames": 35,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 280,
+              "NONE": 35
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": false,
+        "completed_with_declared_tail": false,
+        "post_target_passage_tail_s": 0.0,
+        "post_target_passage_tail_m": 0.0,
+        "target_passage_scope": "MONOTONIC_TARGET_STATION_CLEARANCE_NOT_LEGAL_CERTIFICATE",
+        "physical_reference_succeeded": false,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    },
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "intervention_clock": {
+        "frame": 749008,
+        "elapsed": 6.150000091642141
+      },
+      "extra_response_delay_s": 0.4,
+      "reference_role": "DELAYED",
+      "collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 749026,
+          "t": 11.314371874555945,
+          "other_id": 9110,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 749026,
+          "t": 11.314371874555945,
+          "other_id": 9101,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "all_collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 749026,
+          "t": 11.314371874555945,
+          "other_id": 9110,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 749026,
+          "t": 11.314371874555945,
+          "other_id": 9101,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 748885,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "LATCHED_TARGET_RELEASE",
+        "approach_begin_frame": 748952,
+        "event_frame": 748972,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CONTACT_WITH_DECLARED_REFERENCE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 749008,
+          "t": 10.4143718611449,
+          "elapsed": 6.150000091642141,
+          "first": {
+            "frame": 749004,
+            "step": 160,
+            "t": 10.214371858164668,
+            "elapsed": 5.950000088661909,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8426012992858887,
+                "iou": 0.907590745337861,
+                "center_distance_m": 0.08630565069979422
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 749008,
+            "step": 164,
+            "t": 10.4143718611449,
+            "elapsed": 6.150000091642141,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.9248919486999512,
+                "iou": 0.9346840161551625,
+                "center_distance_m": 0.09077069060877038
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 749008,
+          "elapsed": 6.150000091642141
+        },
+        "reference_action_frames": 18,
+        "collision_events": [
+          {
+            "role": "ego",
+            "frame": 749026,
+            "t": 11.314371874555945,
+            "other_id": 9110,
+            "other_type": "vehicle.tesla.model3"
+          },
+          {
+            "role": "target",
+            "frame": 749026,
+            "t": 11.314371874555945,
+            "other_id": 9101,
+            "other_type": "vehicle.lincoln.mkz2017"
+          }
+        ],
+        "overlap_frames": [],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 35,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 311,
+              "NONE": 4
+            }
+          },
+          "target": {
+            "sample_frames": 35,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 280,
+              "NONE": 35
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": false,
+        "completed_with_declared_tail": false,
+        "post_target_passage_tail_s": 0.0,
+        "post_target_passage_tail_m": 0.0,
+        "target_passage_scope": "MONOTONIC_TARGET_STATION_CLEARANCE_NOT_LEGAL_CERTIFICATE",
+        "physical_reference_succeeded": false,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    }
+  ],
+  "C1_reference": {
+    "input_gate": {
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "status": "INPUT_RECORDS_CONSISTENT",
+      "errors": [],
+      "inference_records": 98,
+      "perception_records": 98,
+      "native_records": 196,
+      "delivered_records": 96,
+      "unmatched_source_frames": [],
+      "event_trigger_world_time": 8.60232738405466,
+      "target_first_observed_motion_world_time": 10.052327405661345,
+      "event_exposure": "MOTION_OBSERVED",
+      "first_ego_box_hit_world_time": 10.202327407896519,
+      "first_rsu_box_hit_world_time": 10.202327407896519,
+      "first_delivered_rsu_box_hit_world_time": 10.602327413856983,
+      "raw_rsu_lead_s": 0.0,
+      "delivered_rsu_lead_s": -0.4000000059604645,
+      "configured_delay_s": 0.4,
+      "queue_age_min_s": 0.4000000059604645,
+      "queue_age_max_s": 0.4000000059604645,
+      "source_aoi_min_s": 0.4000000059604645,
+      "source_aoi_max_s": 0.4000000059604645,
+      "timestamps": "Source time derived from synchronous sensor frames; application queue, not measured network timestamps",
+      "visibility_scope": "At least one native nonsemantic point inside same-frame target OBB after observed motion; possible contamination, not detection or occlusion proof",
+      "risk_tracker_observation": "REQUIRED",
+      "actual_target_detection": "NOT_ESTABLISHED",
+      "per_box_source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+      "calibration_trajectory_equivalence": false,
+      "legal_review": "PENDING",
+      "risk_label_status": "NOT_FROZEN",
+      "G0_G1": "NOT_APPROVED",
+      "formal_runs": 0
+    },
+    "candidate_id": "IVI_K02_A",
+    "evaluator_blocked": false,
+    "blocked_is_automatic_safe_hold": false,
+    "execution_variant": "LIVE_FUSED_CONFIRMATION_REFERENCE_V1",
+    "navigation_verified": true,
+    "navigation_records": 98,
+    "method": "B_PHY",
+    "condition": "C1",
+    "family": "IVI",
+    "outcome": "ROUTE_COMPLETED",
+    "evidence_complete": true,
+    "controlled_terminal": false,
+    "unexpected_errors": [],
+    "returncode": 0,
+    "inference_completed": 98,
+    "mode_audit": {
+      "expected": [
+        "True",
+        "perception"
+      ],
+      "markers": [
+        [
+          "True",
+          "perception"
+        ]
+      ],
+      "mode_verified": true,
+      "source_semantics": "full physical keep/cruise without risk arbitration",
+      "scope": "startup identity audit, not complete GT-isolation proof"
+    },
+    "audit_driver_verified": true,
+    "method_controls_unchanged": false,
+    "timing_verified": true,
+    "native_records": 196,
+    "perception_records": 98,
+    "m1_records": 0,
+    "speed_audit_records": 98,
+    "trigger_observed": true,
+    "speed_at_trigger_mps": 7.824667404557291,
+    "calibration_speed_mps": 8.5,
+    "target_path_completed": true,
+    "model_loads": [
+      {
+        "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch_bestval_at15.pth",
+        "sha256": "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2",
+        "status": "torch.load_returned",
+        "scope": "File load identity; not proof every tensor was used"
+      },
+      {
+        "path": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt",
+        "sha256": "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+        "status": "torch.load_returned",
+        "scope": "File load identity; not proof every tensor was used"
+      }
+    ],
+    "scene_end": {
+      "owned_ids": [
+        9250,
+        9251,
+        9249
+      ],
+      "ego_id": 9240,
+      "cleanup_errors": [],
+      "removal_verification": "DEFERRED_TO_RUNNER_AFTER_EVALUATOR",
+      "collision_events": [],
+      "terminal": null,
+      "final_scene": {
+        "online_contract_sha256": null,
+        "arrival_gate_reason": null,
+        "estimated_ego_arrival_s": null,
+        "frame": 751625,
+        "t": 22.202327586710453,
+        "elapsed": 17.950000267475843,
+        "staging": false,
+        "active": true,
+        "target_motion_commanded": true,
+        "trigger_time": 8.60232738405466,
+        "trigger_reason": null,
+        "ego": {
+          "id": 9240,
+          "type_id": "vehicle.lincoln.mkz2017",
+          "x": -7.350565401162593,
+          "y": -91.40485752958341,
+          "z": 0.7526969735566457,
+          "yaw": -179.912109375,
+          "ex": 2.4508416652679443,
+          "ey": 1.0641621351242065,
+          "ez": 0.7553732395172119,
+          "pitch": -0.04867875576019287,
+          "roll": -3.0517569030052982e-05,
+          "speed": 1.3936064530548784,
+          "vx": -1.3936047554016113,
+          "vy": -0.002175251254811883,
+          "transform": {
+            "x": -7.345913410186768,
+            "y": -91.40485382080078,
+            "z": 0.03384021669626236,
+            "yaw": -179.912109375,
+            "pitch": -0.04867875576019287,
+            "roll": -3.0517569030052982e-05
+          }
+        },
+        "target": {
+          "id": 9249,
+          "type_id": "vehicle.tesla.model3",
+          "x": 25.09994435889392,
+          "y": -43.66803769142426,
+          "z": 0.7370599260094619,
+          "yaw": 91.53147888183594,
+          "ex": 2.3958897590637207,
+          "ey": 1.081725001335144,
+          "ez": 0.744159996509552,
+          "pitch": -0.03268928453326225,
+          "roll": 9.11303413886344e-06,
+          "speed": 0.00013232907964342202,
+          "vx": 3.560067852959037e-06,
+          "vy": -0.00013227324234321713,
+          "transform": {
+            "x": 25.100736618041992,
+            "y": -43.69766616821289,
+            "z": 0.0015461730072274804,
+            "yaw": 91.53147888183594,
+            "pitch": -0.03268928453326225,
+            "roll": 9.11303413886344e-06
+          }
+        },
+        "ego_s": 87.40478452663051,
+        "target_s": 51.952736843551975,
+        "ego_error_m": 1.4768735930432772e-05,
+        "target_error_m": 2.270893161756362e-06,
+        "target_path_completed": true,
+        "target_control": {
+          "throttle": 0.0,
+          "brake": 1.0,
+          "steer": 9.685029426555991e-05
+        },
+        "sampled_obb_overlap": false,
+        "control_authority": "METHOD"
+      },
+      "G0_G1": "NOT_APPROVED"
+    },
+    "cleanup_verified": true,
+    "actual_target_detection_coverage": "NOT_ESTABLISHED",
+    "official_scores_usable": false,
+    "opportunity": {
+      "status": "OBSERVATION_AUDITED",
+      "errors": [],
+      "policy": {
+        "version": "OFFLINE_FUSED_SPATIAL_V1",
+        "minimum_iou": 0.1,
+        "maximum_center_distance_m": 2.0,
+        "consecutive_max_gap_s": 0.25,
+        "required_consecutive_observations": 2,
+        "scope": "Association screen only; no risk threshold, source attribution or recognition guarantee"
+      },
+      "first_single_spatial_match": {
+        "frame": 751385,
+        "step": 160,
+        "world_time": 10.202327407896519,
+        "elapsed": 5.950000088661909,
+        "after_observed_motion": true,
+        "matches": [
+          {
+            "index": 0,
+            "label": 0,
+            "score": 0.6948332786560059,
+            "iou": 0.9020204011785764,
+            "center_distance_m": 0.11552253248922616
+          }
+        ],
+        "unambiguous": true,
+        "box_count": 2
+      },
+      "first_two_observation_confirmation": {
+        "frame": 751389,
+        "step": 164,
+        "world_time": 10.402327410876751,
+        "elapsed": 6.150000091642141,
+        "after_observed_motion": true,
+        "matches": [
+          {
+            "index": 0,
+            "label": 0,
+            "score": 0.8377536535263062,
+            "iou": 0.8393379808581886,
+            "center_distance_m": 0.36570537488509536
+          }
+        ],
+        "unambiguous": true,
+        "box_count": 2
+      },
+      "motion_world_time": 10.052327405661345,
+      "target_detection_status": "SPATIALLY_ASSOCIATED_FUSED_BOX",
+      "source_attribution": "UNRESOLVED_INTERMEDIATE_FUSION",
+      "legal_approval": false,
+      "risk_level": null,
+      "information_constrained_feasibility": "NOT_YET_TESTED",
+      "G0_G1": "NOT_APPROVED",
+      "caveat": "Offline GT association never enters control. Matching is not semantic correctness, source identity, occlusion proof or a successful information-limited avoidance experiment.",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "prewarm": {
+        "inference_frames_before_ego_staging_ends": 8,
+        "policy": "Witness only: sensor bootstrap 8 ticks, native inference during remaining 40-tick settling; independent driver brakes throughout staging",
+        "deployed_method_warmup_equivalence": "NOT_ESTABLISHED"
+      },
+      "confirmed_match_to_first_callback_s": null,
+      "timing_margin_scope": "Observation-to-callback time only; not braking reaction budget or proof of avoidability"
+    },
+    "information_reference": {
+      "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+      "errors": [],
+      "gate_opened": {
+        "frame": 751389,
+        "t": 10.402327410876751,
+        "elapsed": 6.150000091642141,
+        "first": {
+          "frame": 751385,
+          "step": 160,
+          "t": 10.202327407896519,
+          "elapsed": 5.950000088661909,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.6948332786560059,
+              "iou": 0.9020204011785764,
+              "center_distance_m": 0.11552253248922616
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 2
+        },
+        "second": {
+          "frame": 751389,
+          "step": 164,
+          "t": 10.402327410876751,
+          "elapsed": 6.150000091642141,
+          "matches": [
+            {
+              "index": 0,
+              "label": 0,
+              "score": 0.8377536535263062,
+              "iou": 0.8393379808581886,
+              "center_distance_m": 0.36570537488509536
+            }
+          ],
+          "unambiguous": true,
+          "box_count": 2
+        }
+      },
+      "first_reference_action": {
+        "frame": 751389,
+        "elapsed": 6.150000091642141
+      },
+      "reference_action_frames": 237,
+      "collision_events": [],
+      "overlap_frames": [],
+      "ego_road_anomaly_frames": [],
+      "body_surface": {
+        "ego": {
+          "sample_frames": 90,
+          "outside_driving_frames": [],
+          "lane_type_counts": {
+            "Driving": 800,
+            "NONE": 9,
+            "Shoulder": 1
+          }
+        },
+        "target": {
+          "sample_frames": 90,
+          "outside_driving_frames": [],
+          "lane_type_counts": {
+            "Driving": 642,
+            "NONE": 168
+          }
+        }
+      },
+      "target_path_completed": true,
+      "post_gate_reached": true,
+      "completed_with_declared_tail": true,
+      "post_target_passage_tail_s": 8.950000133365393,
+      "post_target_passage_tail_m": 38.69915865663069,
+      "target_passage_scope": "MONOTONIC_TARGET_STATION_CLEARANCE_NOT_LEGAL_CERTIFICATE",
+      "physical_reference_succeeded": true,
+      "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+      "legal_approval": false,
+      "risk_level": null,
+      "formal_qualified": false,
+      "G0_G1": "NOT_APPROVED",
+      "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+    },
+    "method_revision": "LIVE_FUSED_CONFIRMATION_REFERENCE_V1",
+    "recovery_revision_verified": true,
+    "recovery_candidates_generated": 0,
+    "recovery_selected_decisions": 0,
+    "recovery_candidates_ready": 0,
+    "joint_status": "ROAD_AND_CROSSING_EVIDENCE_COLLECTED",
+    "outside_driving_sample_count": 0,
+    "target_moved": true,
+    "cyclist_moved": null,
+    "post_turn_gate_reached": true,
+    "sampled_overlap_count": 0,
+    "mechanism_status": "BOTH_CROSSINGS_RECORDED_REVIEW_OCCUPANCY",
+    "automatic_mechanism_pass": false
+  },
+  "initial_velocity_protocol": {
+    "version": "INITIAL_ENCOUNTER_STATE_V1",
+    "ego_mps": 8.5,
+    "target_mps": 0.0,
+    "apply_after_settling_tick": 40,
+    "scope": "One declared pre-trial velocity initialization after stable placement; no active-frame velocity/position reset or continuous speed clamp"
+  },
+  "response_delay_probes": [
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "intervention_clock": {
+        "frame": 745170,
+        "elapsed": 6.150000091642141
+      },
+      "extra_response_delay_s": 0.4,
+      "reference_role": "DELAYED",
+      "collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 745188,
+          "t": 11.317417789250612,
+          "other_id": 8848,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 745188,
+          "t": 11.317417789250612,
+          "other_id": 8839,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "all_collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 745188,
+          "t": 11.317417789250612,
+          "other_id": 8848,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 745188,
+          "t": 11.317417789250612,
+          "other_id": 8839,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 745047,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "LATCHED_TARGET_RELEASE",
+        "approach_begin_frame": 745114,
+        "event_frame": 745134,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CONTACT_WITH_DECLARED_REFERENCE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 745170,
+          "t": 10.417417775839567,
+          "elapsed": 6.150000091642141,
+          "first": {
+            "frame": 745166,
+            "step": 160,
+            "t": 10.217417772859335,
+            "elapsed": 5.950000088661909,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8426012992858887,
+                "iou": 0.907590745337861,
+                "center_distance_m": 0.08630565069979422
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 745170,
+            "step": 164,
+            "t": 10.417417775839567,
+            "elapsed": 6.150000091642141,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.9248919486999512,
+                "iou": 0.9346840161551625,
+                "center_distance_m": 0.09077069060877038
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 745170,
+          "elapsed": 6.150000091642141
+        },
+        "reference_action_frames": 18,
+        "collision_events": [
+          {
+            "role": "ego",
+            "frame": 745188,
+            "t": 11.317417789250612,
+            "other_id": 8848,
+            "other_type": "vehicle.tesla.model3"
+          },
+          {
+            "role": "target",
+            "frame": 745188,
+            "t": 11.317417789250612,
+            "other_id": 8839,
+            "other_type": "vehicle.lincoln.mkz2017"
+          }
+        ],
+        "overlap_frames": [],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 35,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 311,
+              "NONE": 4
+            }
+          },
+          "target": {
+            "sample_frames": 35,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 280,
+              "NONE": 35
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": false,
+        "completed_with_declared_tail": false,
+        "post_target_passage_tail_s": 0.0,
+        "post_target_passage_tail_m": 0.0,
+        "target_passage_scope": "MONOTONIC_TARGET_STATION_CLEARANCE_NOT_LEGAL_CERTIFICATE",
+        "physical_reference_succeeded": false,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    },
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "intervention_clock": {
+        "frame": 747100,
+        "elapsed": 6.150000091642141
+      },
+      "extra_response_delay_s": 0.4,
+      "reference_role": "DELAYED",
+      "collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 747118,
+          "t": 11.262300807982683,
+          "other_id": 8970,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 747118,
+          "t": 11.262300807982683,
+          "other_id": 8979,
+          "other_type": "vehicle.tesla.model3"
+        }
+      ],
+      "all_collision_callbacks": [
+        {
+          "role": "target",
+          "frame": 747118,
+          "t": 11.262300807982683,
+          "other_id": 8970,
+          "other_type": "vehicle.lincoln.mkz2017"
+        },
+        {
+          "role": "ego",
+          "frame": 747118,
+          "t": 11.262300807982683,
+          "other_id": 8979,
+          "other_type": "vehicle.tesla.model3"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 746977,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "LATCHED_TARGET_RELEASE",
+        "approach_begin_frame": 747044,
+        "event_frame": 747064,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CONTACT_WITH_DECLARED_REFERENCE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 747100,
+          "t": 10.362300794571638,
+          "elapsed": 6.150000091642141,
+          "first": {
+            "frame": 747096,
+            "step": 160,
+            "t": 10.162300791591406,
+            "elapsed": 5.950000088661909,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8426012992858887,
+                "iou": 0.907590745337861,
+                "center_distance_m": 0.08630565069979422
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 747100,
+            "step": 164,
+            "t": 10.362300794571638,
+            "elapsed": 6.150000091642141,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.9248919486999512,
+                "iou": 0.9346840161551625,
+                "center_distance_m": 0.09077069060877038
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 747100,
+          "elapsed": 6.150000091642141
+        },
+        "reference_action_frames": 18,
+        "collision_events": [
+          {
+            "role": "target",
+            "frame": 747118,
+            "t": 11.262300807982683,
+            "other_id": 8970,
+            "other_type": "vehicle.lincoln.mkz2017"
+          },
+          {
+            "role": "ego",
+            "frame": 747118,
+            "t": 11.262300807982683,
+            "other_id": 8979,
+            "other_type": "vehicle.tesla.model3"
+          }
+        ],
+        "overlap_frames": [],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 35,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 311,
+              "NONE": 4
+            }
+          },
+          "target": {
+            "sample_frames": 35,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 280,
+              "NONE": 35
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": false,
+        "completed_with_declared_tail": false,
+        "post_target_passage_tail_s": 0.0,
+        "post_target_passage_tail_m": 0.0,
+        "target_passage_scope": "MONOTONIC_TARGET_STATION_CLEARANCE_NOT_LEGAL_CERTIFICATE",
+        "physical_reference_succeeded": false,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    },
+    {
+      "version": "ACTUAL_LIVE_RESPONSE_LATENCY_V4",
+      "candidate_id": "IVI_K02_A",
+      "family": "IVI",
+      "execution_complete": true,
+      "prefix_verified": true,
+      "prefix_scope": "Within-run replay of actual current perception/controls; not historical cross-run equivalence",
+      "reference_control_replay_verified": true,
+      "risk_outcome": "TARGET_CONTACT_WITH_DELAYED_REFERENCE",
+      "intervention_clock": {
+        "frame": 749008,
+        "elapsed": 6.150000091642141
+      },
+      "extra_response_delay_s": 0.4,
+      "reference_role": "DELAYED",
+      "collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 749026,
+          "t": 11.314371874555945,
+          "other_id": 9110,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 749026,
+          "t": 11.314371874555945,
+          "other_id": 9101,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "all_collision_callbacks": [
+        {
+          "role": "ego",
+          "frame": 749026,
+          "t": 11.314371874555945,
+          "other_id": 9110,
+          "other_type": "vehicle.tesla.model3"
+        },
+        {
+          "role": "target",
+          "frame": 749026,
+          "t": 11.314371874555945,
+          "other_id": 9101,
+          "other_type": "vehicle.lincoln.mkz2017"
+        }
+      ],
+      "post_terminal_cleanup_callbacks": [],
+      "unmatched_primary_collision_frames": [],
+      "outside_driving_frames": [],
+      "target_surface_bad_frames": [],
+      "target_surface_certificates": [],
+      "initial_velocity_observed": true,
+      "initial_state_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "first_active_frame": 748885,
+        "scope": "Declared moving state following static sensor warmup; measured speed and heading, not natural acceleration history"
+      },
+      "moving_approach_audit": {
+        "applicable": true,
+        "verified": true,
+        "errors": [],
+        "samples": 20,
+        "anchor": "LATCHED_TARGET_RELEASE",
+        "approach_begin_frame": 748952,
+        "event_frame": 748972,
+        "scope": "Reference calibration only;1s of measured pre-event motion, complete original turn retained; static warmup and pre-trial initialization separately disclosed"
+      },
+      "information_reference": {
+        "status": "CONTACT_WITH_DECLARED_REFERENCE",
+        "errors": [],
+        "gate_opened": {
+          "frame": 749008,
+          "t": 10.4143718611449,
+          "elapsed": 6.150000091642141,
+          "first": {
+            "frame": 749004,
+            "step": 160,
+            "t": 10.214371858164668,
+            "elapsed": 5.950000088661909,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.8426012992858887,
+                "iou": 0.907590745337861,
+                "center_distance_m": 0.08630565069979422
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          },
+          "second": {
+            "frame": 749008,
+            "step": 164,
+            "t": 10.4143718611449,
+            "elapsed": 6.150000091642141,
+            "matches": [
+              {
+                "index": 0,
+                "label": 0,
+                "score": 0.9248919486999512,
+                "iou": 0.9346840161551625,
+                "center_distance_m": 0.09077069060877038
+              }
+            ],
+            "unambiguous": true,
+            "box_count": 1
+          }
+        },
+        "first_reference_action": {
+          "frame": 749008,
+          "elapsed": 6.150000091642141
+        },
+        "reference_action_frames": 18,
+        "collision_events": [
+          {
+            "role": "ego",
+            "frame": 749026,
+            "t": 11.314371874555945,
+            "other_id": 9110,
+            "other_type": "vehicle.tesla.model3"
+          },
+          {
+            "role": "target",
+            "frame": 749026,
+            "t": 11.314371874555945,
+            "other_id": 9101,
+            "other_type": "vehicle.lincoln.mkz2017"
+          }
+        ],
+        "overlap_frames": [],
+        "ego_road_anomaly_frames": [],
+        "body_surface": {
+          "ego": {
+            "sample_frames": 35,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 311,
+              "NONE": 4
+            }
+          },
+          "target": {
+            "sample_frames": 35,
+            "outside_driving_frames": [],
+            "lane_type_counts": {
+              "Driving": 280,
+              "NONE": 35
+            }
+          }
+        },
+        "target_path_completed": false,
+        "post_gate_reached": false,
+        "completed_with_declared_tail": false,
+        "post_target_passage_tail_s": 0.0,
+        "post_target_passage_tail_m": 0.0,
+        "target_passage_scope": "MONOTONIC_TARGET_STATION_CLEARANCE_NOT_LEGAL_CERTIFICATE",
+        "physical_reference_succeeded": false,
+        "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+        "legal_approval": false,
+        "risk_level": null,
+        "formal_qualified": false,
+        "G0_G1": "NOT_APPROVED",
+        "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+      },
+      "errors": [],
+      "model_runs": 1,
+      "formal_qualified": false
+    }
+  ],
+  "case_sha256": "b580e8b235434ad2e7b8220b63e43d7ed0fb3c43c766d3be0dccb3f613dc1688",
+  "family": "IVI",
+  "declared_corridor": {
+    "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+    "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+    "signal": "All-green isolated intrusion; not called red-light running",
+    "surface": "Driving union and declared junction crossing"
+  },
+  "risk": {
+    "label": "HIGH",
+    "reason": "BASE_FEASIBLE_BUT_FIXED_EXTRA_RESPONSE_DELAY_CONTACT"
+  },
+  "condition_reference_feasibility": {
+    "C0": true,
+    "C1": true
+  },
+  "method_scores_used": false,
+  "global_legal_certificate": false
+}

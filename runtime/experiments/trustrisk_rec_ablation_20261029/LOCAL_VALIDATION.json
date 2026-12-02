@@ -1,0 +1,13 @@
+{
+  "python37_parsed_files": 11,
+  "unit_tests_expected": 10,
+  "real_main399_endpoint_and_completion_replays": true,
+  "real_parent_job_matrix100_verified": true,
+  "real_source_agent_staging_verified": true,
+  "new_carla_runs": 0,
+  "new_gpu_runs": 0,
+  "original_main_modified": false,
+  "original_unknown_reclassified": false,
+  "install_test_scope": "Original install dispatch with unused numpy import stubbed; numerical/model behavior not exercised",
+  "new_ablation_results": "PENDING_SERVER"
+}

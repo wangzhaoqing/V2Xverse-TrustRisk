@@ -1,0 +1,42 @@
+{
+  "status": "PENDING_NOT_APPLIED",
+  "revision": "p13",
+  "current_default_unchanged": true,
+  "never_writes_guides": true,
+  "source_script_sha256": "820a27390d6989792237f50fc73f00782dd399f3df23f48aab5ec04f1a2bb82b",
+  "patch_sha256": "532d7b5d944b82e917dd409c1053143ad5e73fd8d8915d3f0dbc67f2f617919f",
+  "evidence_variables": {
+    "report_md": "__PENDING_FINAL_REPORT_MD__",
+    "report_json": "__PENDING_FINAL_REPORT_JSON__",
+    "receipt": "__PENDING_DEFAULT_SMOKE_RECEIPT__",
+    "results": "〔待填：最终版本七条件正式报告；不得使用 P12 或部分 P13 结果代填〕"
+  },
+  "bash_blocks_syntax_checked": 16,
+  "documents": {
+    "使用指南.md": {
+      "before_sha256": "180865f7062beeb7e593ec7f83eac7d129d03e159294e357279c7605bdcbed34",
+      "prepared_sha256": "8947fdb982812f4e58e481381cefbeb5033e1a3a9d1b83dd6352125924e0d7e2"
+    },
+    "experiments/risk_field_decision/风险场规划使用说明.md": {
+      "before_sha256": "e733e2687c64d1c222d4e98fb278c5a4672ac8a3756ffc13ab656660d37094b4",
+      "prepared_sha256": "84f9850adfd42300a586afaec56b77d6351dc1d25a78b360f27c9fb117503fb5"
+    },
+    "experiments/risk_field_decision/README.md": {
+      "before_sha256": "8aae741fb10f315356296abd25c5520a1dad473af12d5716440b3dbdba075263",
+      "prepared_sha256": "a205be522c8eebd90f038078a891055984ebc0a6a2e625d63d296146afec8e3c"
+    },
+    "experiments/risk_field_decision/variants/stable_continuation/README.md": {
+      "before_sha256": "c203a4921975202893cbafb90c56ea3c71ca080e827d7744071272d1a213b6e7",
+      "prepared_sha256": "b7055746cc687990f3780fda641e87278861178975dcf745a4392ae7bd628d0b"
+    },
+    "experiments/risk_field_decision/variants/progressive_l2/README.md": {
+      "before_sha256": "a879075601137c3e8131792245f408b8746af541380ce6d014f7ea24572fdc1f",
+      "prepared_sha256": "95896fad68c1d0f07d32901220deec9fa6a319f80a7a0367ffd9f80940a54664"
+    },
+    "experiments/risk_field_decision/variants/progressive_l2/L2联合规划任务书.md": {
+      "before_sha256": "70ade70a0f44acd6b49ccdbfcb894a735639d2677499d8fb10f7b1eb5b0d5c40",
+      "prepared_sha256": "08488215d1de464eabb248d0bd669a558f49627598dac5a4cc60f1f69be55b14"
+    }
+  },
+  "root_apply_note": "Apply only after the final report, actual default switch and new default-entry native smoke. Historical r19/legacy/non-L2 commands remain explicit. No guide/default is modified by this generator."
+}

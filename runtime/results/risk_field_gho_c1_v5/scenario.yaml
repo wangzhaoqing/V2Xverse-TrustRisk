@@ -1,0 +1,185 @@
+Background:
+  CRAZY_LEVEL: 3
+  CRAZY_PROPORTION: 50
+  pedestrian_amount: 0
+  turn_off_light: true
+  vehicle_amount: 0
+Scenario1:
+  ControlLoss:
+    abort_distance_to_intersection: 10
+    distance:
+    - 14
+    - 48
+    - 74
+    dynamic_mean_for_steer: 0.001
+    dynamic_mean_for_throttle: 0.045
+    ego_vehicle_max_steer: 0.0
+    ego_vehicle_max_throttle: 1.0
+    ego_vehicle_target_velocity: 15
+    end_distance: 30
+    no_of_jitter: 10
+    noise_mean: 0
+    noise_std: 0.01
+    proportion: 1.0
+    start_distance: 20
+    trigger_dist: 2
+  CutIn:
+    catch_distance: 40
+    delta_velocity: 10
+    proportion: 0.0
+    trigger_distance: 30
+    velocity: 40
+  FreeRide:
+    proportion: 0.0
+Scenario10:
+  FreeRide:
+    proportion: 0.0
+  NoSignalJunctionCrossingRoute:
+    ego_distance_to_drive: 20
+    ego_expected_driven_distance: 50
+    ego_max_velocity_allowed: 20
+    proportion: 1.0
+  SignalJunctionCrossingRoute:
+    ego_distance_to_drive: 20
+    ego_expected_driven_distance: 50
+    ego_max_velocity_allowed: 20
+    proportion: 0.0
+Scenario2:
+  ChangeLane:
+    change_lane_velocity: 15
+    fast_vehicle_distance: 20
+    fast_vehicle_velocity: 70
+    max_brake: 1
+    proportion: 0.3
+    slow_vehicle_distance: 100
+    slow_vehicle_velocity: 0
+    trigger_distance: 30
+  CutIn:
+    catch_distance: 40
+    delta_velocity: 10
+    proportion: 0.0
+    trigger_distance: 30
+    velocity: 40
+  FollowLeadingVehicle:
+    first_vehicle_location: 25
+    first_vehicle_speed: 10
+    other_actor_max_brake: 1.0
+    other_actor_stop_in_front_intersection: 20
+    proportion: 0.4
+    trigger_distance: 20
+  FollowLeadingVehicleWithObstacle:
+    first_actor_location: 25
+    first_actor_speed: 10
+    other_actor_max_brake: 1.0
+    proportion: 0.3
+    second_actor_location: 66
+    second_actor_speed: 1.5
+    second_head_distance: 41
+  FreeRide:
+    proportion: 0.0
+Scenario3:
+  ConstructionSetupCrossing:
+    proportion: 0.0
+    start_distance: 40
+  DynamicObjectCrossing:
+    adversary_type: false
+    ego_vehicle_distance_driven: 40
+    num_lane_changes: 1
+    number_of_attempts: 500
+    other_actor_max_brake: 1.0
+    other_actor_target_velocity: 3
+    proportion: 0.9
+    time_to_reach: 10
+    trigger_distance: 10
+    walker_yaw: 0
+  FreeRide:
+    proportion: 0.1
+  StationaryObjectCrossing:
+    ego_vehicle_distance_driven: 40
+    other_actor_target_velocity: 15
+    proportion: 0.0
+    start_distance: 40
+Scenario4:
+  FreeRide:
+    proportion: 0.1
+  VehicleTurningLeft:
+    number_of_attempts: 100
+    other_actor_target_velocity: 10
+    proportion: 0.2
+  VehicleTurningRight:
+    number_of_attempts: 100
+    other_actor_target_velocity: 3
+    pass_distance: 30
+    proportion: 0.2
+  VehicleTurningRoute:
+    number_of_attempts: 100
+    other_actor_target_velocity: 10
+    pass_distance: 30
+    proportion: 0.5
+Scenario5:
+  CutIn:
+    catch_distance: 40
+    delta_velocity: 10
+    propoton: 0.0
+    trigger_distance: 30
+    velocity: 40
+  FreeRide:
+    proportion: 0.0
+  OtherLeadingVehicle:
+    ego_vehicle_drive_distance: 140
+    first_vehicle_location: 35
+    first_vehicle_speed: 55
+    other_actor_max_brake: 1.0
+    proportion: 1.0
+    second_vehicle_location: 36
+    second_vehicle_speed: 45
+Scenario6:
+  FreeRide:
+    proportion: 0.0
+  ManeuverOppositeDirection:
+    ego_vehicle_drive_distance: 32
+    first_vehicle_location: 8
+    opposite_speed: 5.56
+    proportion: 1.0
+    second_vehicle_location: 16
+    source_gap: 40
+    start_distance: 7.2
+Scenario7:
+  FreeRide:
+    proportion: 0.0
+  NoSignalJunctionCrossingRoute:
+    ego_distance_to_drive: 20
+    ego_expected_driven_distance: 50
+    ego_max_velocity_allowed: 20
+    proportion: 0.0
+  SignalJunctionCrossingRoute:
+    ego_distance_to_drive: 20
+    ego_expected_driven_distance: 50
+    ego_max_velocity_allowed: 20
+    proportion: 1.0
+Scenario8:
+  FreeRide:
+    proportion: 0.0
+  NoSignalJunctionCrossingRoute:
+    ego_distance_to_drive: 20
+    ego_expected_driven_distance: 50
+    ego_max_velocity_allowed: 20
+    proportion: 0.0
+  SignalJunctionCrossingRoute:
+    ego_distance_to_drive: 20
+    ego_expected_driven_distance: 50
+    ego_max_velocity_allowed: 20
+    proportion: 1.0
+Scenario9:
+  FreeRide:
+    proportion: 0.0
+  NoSignalJunctionCrossingRoute:
+    ego_distance_to_drive: 20
+    ego_expected_driven_distance: 50
+    ego_max_velocity_allowed: 20
+    proportion: 0.0
+  SignalJunctionCrossingRoute:
+    ego_distance_to_drive: 20
+    ego_expected_driven_distance: 50
+    ego_max_velocity_allowed: 20
+    proportion: 1.0

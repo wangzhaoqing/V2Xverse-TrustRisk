@@ -1,0 +1,43 @@
+{
+  "status": "NATIVE_TERMINAL_TRIAGE_PENDING_FULL_AUDIT",
+  "condition": "RTV_Q07/C1",
+  "method": "P22",
+  "outcome": "Failed - Agent got blocked",
+  "route_pct": 96.93635070333211,
+  "infractions": {
+    "collisions_layout": 0,
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "outside_route_lanes": 0,
+    "red_light": 0,
+    "route_dev": 0,
+    "route_timeout": 0,
+    "stop_infraction": 1,
+    "vehicle_blocked": 1
+  },
+  "native_record": "results/results_driving_risk_field_RTV_Q07_C1_f248e1b116/v2x_final/town05_short_collab/r0_repeat0/ego_vehicle_0/results.json",
+  "native_record_sha256": "630915fac8965f6d421c3872ad9bef0d04e0149025c528e146a39e9a6234e3b8",
+  "evaluator_stdout_sha256": "facdcf0c30927002e825d836860138d676a14e8da12e6ea2ed47643b99aa875e",
+  "terminal_field_frame_sha256": "005bc400ad208b32c21dafbc59ec4e89a355373fe0c352faec4fa1a8536fc801",
+  "terminal_decision": {
+    "step": 1224,
+    "gate": "field_emergency",
+    "native_reason": "l3_release_to_l0_planner:l3_normal_recovery_shadow:l3_shadow_best_admissible_moving",
+    "original_risk_level": 0,
+    "applied_risk_level": 3,
+    "candidate_rejections": {
+      "driving_surface": 137,
+      "road": 24,
+      "execution_prefix": 112
+    },
+    "prefix_outcomes": [
+      {
+        "road": false,
+        "contact": true,
+        "roi": true,
+        "count": 112
+      }
+    ],
+    "published_goal_remaining_m": 1.7820630153623296
+  }
+}

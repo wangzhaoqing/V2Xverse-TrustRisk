@@ -1,0 +1,2215 @@
+{
+  "candidate_id": "GHO_LAYOUT_01",
+  "conflict_xy": [
+    210.6242191223222,
+    -21.13478440069343
+  ],
+  "executed_case_files_checked": 2406,
+  "near_executed_layouts": [
+    {
+      "file": "results/trustrisk_event_fix_20261011_154315/CUT_M0_C0_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_event_fix_20261011_154315/CUT_M0_C1_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_event_fix_20261011_154315/CUT_M1_C0_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_event_fix_20261011_154315/CUT_M1_C1_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_event_fix_20261011_154315/CUT_M2_C0_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_event_fix_20261011_154315/CUT_M2_C1_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_event_fix_20261011_154315/CUT_O_CV_C0_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_event_fix_20261011_154315/CUT_O_CV_C1_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q01_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q01_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q02_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q02_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q03_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q03_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q04_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q04_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q05_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q05_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q06_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q06_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q07_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q07",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q07_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q07",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q08_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q08",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q08_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q08",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q09_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q09",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q09_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q09",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q10_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q10",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r2_20261018_023251/CUT_Q10_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q10",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q01_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q01_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q01_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q01_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q01_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q02_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q02_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q02_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q02_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q02_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q03_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q03_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q03_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q03_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q03_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q11_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q11_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q11_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q11_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q11_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q11_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q12_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q12_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q12_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q12_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q12_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q12_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q13_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q13_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q13_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q13_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q04_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q10_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q10",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q13_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q01_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q01_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q02_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q02_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q03_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q03_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q04_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q04_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q05_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q05_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q06_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q06_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q07_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q07",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q07_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q07",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q08_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q08",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q09_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q09",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q09_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q09",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q10_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q10",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q10_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q10",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/prior_screen/CUT_Q08_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q08",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q04_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q04_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q04_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q04_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q05_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q05_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q05_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q05_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q05_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q06_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q06_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q06_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q06_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q06_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q07_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q07",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q08_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q08",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q09_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q09",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q13_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q14_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q14_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q14_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q14_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q14_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r3_20261018_145052/CUT_Q14_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_closeout_r2_20261022_144726/physical_R3A_F01/probe/case.json",
+      "candidate_id": null,
+      "distance_m": 5.6474516026610475
+    },
+    {
+      "file": "results/trustrisk_closeout_r2_20261022_144726/physical_R3A_F02/probe/case.json",
+      "candidate_id": null,
+      "distance_m": 5.6474516026610475
+    },
+    {
+      "file": "results/trustrisk_closeout_r2_20261022_144726/physical_R3A_F03/probe/case.json",
+      "candidate_id": null,
+      "distance_m": 5.6474516026610475
+    },
+    {
+      "file": "results/trustrisk_closeout_r2_20261022_144726/physical_R3A_F04/probe/case.json",
+      "candidate_id": null,
+      "distance_m": 5.6474516026610475
+    },
+    {
+      "file": "results/trustrisk_closeout_r2_20261022_144726/physical_R3B_F01/probe/case.json",
+      "candidate_id": null,
+      "distance_m": 5.6474516026610475
+    },
+    {
+      "file": "results/trustrisk_closeout_r2_20261022_144726/physical_R3B_F02/probe/case.json",
+      "candidate_id": null,
+      "distance_m": 5.6474516026610475
+    },
+    {
+      "file": "results/trustrisk_closeout_r2_20261022_144726/physical_R3B_F03/probe/case.json",
+      "candidate_id": null,
+      "distance_m": 5.6474516026610475
+    },
+    {
+      "file": "results/trustrisk_closeout_r2_20261022_144726/physical_R3B_F04/probe/case.json",
+      "candidate_id": null,
+      "distance_m": 5.6474516026610475
+    },
+    {
+      "file": "results/trustrisk_closeout_r2_20261022_144726/physical_R3B_F05/probe/case.json",
+      "candidate_id": null,
+      "distance_m": 5.6474516026610475
+    },
+    {
+      "file": "results/trustrisk_closeout_r2_20261022_144726/physical_R3A_F05/probe/case.json",
+      "candidate_id": null,
+      "distance_m": 5.6474516026610475
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q01_r0/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q01_r1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q01_r2/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q02_r0/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q02_r1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q02_r2/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q03_r0/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q03_r1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q03_r2/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q11_r0/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q11_r1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q11_r2/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q12_r0/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q12_r1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q12_r2/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q13_r0/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q13_r1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q13_r2/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q14_r0/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q14_r1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_v2_release_20261022_185218/risk_CUT_Q14_r2/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q01_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q01_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q01_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q01_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q01_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q02_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q02_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q02_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q02_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q02_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q03_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q03_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q03_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q03_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q03_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q11_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q11_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q11_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q11_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q11_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q12_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q12_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q12_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q12_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q12_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q12_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q13_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q13_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q13_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q13_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q13_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q04_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q11_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q13_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q01_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q01_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q02_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q02_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q03_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q03_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q04_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q04_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q05_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q05_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q06_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q06_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q07_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q07",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q07_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q07",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q08_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q08",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q08_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q08",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q09_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q09",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q10_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q10",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q10_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q10",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/prior_screen/CUT_Q09_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q09",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q04_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q04_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q04_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q04_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q05_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q05_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q05_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q05_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q05_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q06_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q06_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q06_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q06_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q06_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q07_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q07",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q08_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q08",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q09_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q09",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q10_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q10",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q14_r0_coast_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q14_r0_reference_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q14_r1_coast_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q14_r1_reference_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q14_r2_coast_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_candidates_r4_20261018_154857/prior_screen/CUT_Q14_r2_reference_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_input_20261010_001239/CUT_C0_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_input_20261010_001239/CUT_C1_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_B_M1_C0_T0_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_B_M1_C0_T1_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_B_M1_C0_T2_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_B_M1_C0_T3_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_B_M1_C0_T4_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_B_M1_C0_T5_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_B_M2_C0_T0_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_L_M1_C0_T0_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_L_M1_C0_T1_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_L_M1_C0_T2_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_L_M1_C0_T3_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_L_M1_C0_T4_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_L_M1_C0_T5_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r2_20261017_021423/cell_CUT_L_M2_C0_T0_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_B_M0_C0_T0_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_B_M0_C1_T0_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_B_M1_C1_T0_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_B_M1_C1_T1_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_B_M2_C1_T0_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_B_O_CV_C0_T0_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_B_O_CV_C1_T0_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_B_M1_C0_T0_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_B_M1_C0_T1_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_B_M1_C0_T2_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_B_M1_C0_T3_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_B_M1_C0_T4_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_B_M1_C0_T5_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_B_M2_C0_T0_a1/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_L_M1_C0_T0_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_L_M1_C0_T1_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_L_M1_C0_T2_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_L_M1_C0_T3_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_L_M1_C0_T4_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_L_M1_C0_T5_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/prior_suite/cell_CUT_L_M2_C0_T0_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_H_M0_C0_T0_a1/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_L_M0_C1_T0_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3A_M1_C0_T4_a1/site.json",
+      "candidate_id": "R3A",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3B_M1_C0_T5_a1/site.json",
+      "candidate_id": "R3B",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3A_M0_C0_T0_a1/site.json",
+      "candidate_id": "R3A",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3A_M1_C0_T0_a1/site.json",
+      "candidate_id": "R3A",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3A_M1_C0_T1_a1/site.json",
+      "candidate_id": "R3A",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3A_M1_C0_T2_a1/site.json",
+      "candidate_id": "R3A",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3A_M1_C0_T3_a1/site.json",
+      "candidate_id": "R3A",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3A_M1_C0_T5_a1/site.json",
+      "candidate_id": "R3A",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3A_M2_C0_T0_a1/site.json",
+      "candidate_id": "R3A",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3B_M0_C0_T0_a1/site.json",
+      "candidate_id": "R3B",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3B_M1_C0_T0_a1/site.json",
+      "candidate_id": "R3B",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3B_M1_C0_T1_a1/site.json",
+      "candidate_id": "R3B",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3B_M1_C0_T2_a1/site.json",
+      "candidate_id": "R3B",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3B_M1_C0_T3_a1/site.json",
+      "candidate_id": "R3B",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3B_M1_C0_T4_a1/site.json",
+      "candidate_id": "R3B",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_R3B_M2_C0_T0_a1/site.json",
+      "candidate_id": "R3B",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_L_M1_C1_T0_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_L_M1_C1_T1_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_L_M2_C1_T0_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_L_O_CV_C0_T0_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_L_O_CV_C1_T0_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_H_M0_C1_T0_a1/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_H_M1_C0_T0_a1/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_H_M1_C1_T0_a1/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_H_M2_C0_T0_a1/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_H_M2_C1_T0_a1/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_H_O_CV_C0_T0_a1/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_H_O_CV_C1_T0_a1/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_joint_development_r3_20261017_131310/cell_CUT_L_M0_C0_T0_a1/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q01_C0_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q01_C1_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q02_C0_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q02_C1_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q03_C0_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q03_C1_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q11_C0_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q11_C1_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q01_C0/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q01_C1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q02_C0/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q02_C1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q03_C0/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q03_C1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q11_C0/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q11_C1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q12_C0/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q12_C1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q13_C0/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q13_C1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q14_C0/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/prior_input/CUT_Q14_C1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q12_C0_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q12_C1_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q13_C0_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q13_C1_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q14_C0_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_information_reference_20261019_183436/CUT_Q14_C1_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_four_family_v2_motion_r2_20261008_213825/CUT_coast/case.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_four_family_v2_motion_r2_20261008_213825/CUT_reference/case.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_four_family_v2_motion_r3_20261008_215838/CUT_coast/case.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_four_family_v2_motion_r3_20261008_215838/CUT_reference/case.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_input_gate_20261012_212630/CUT_B_M2_C0_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_input_gate_20261012_212630/CUT_B_M2_C1_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_input_gate_20261012_212630/CUT_H_M2_C0_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_input_gate_20261012_212630/CUT_H_M2_C1_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_input_gate_20261012_212630/CUT_L_M2_C0_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_input_gate_20261012_212630/CUT_L_M2_C1_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_m0_20261010_114228/CUT_M0_C0_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_m0_20261010_114228/CUT_M0_C1_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_m0_pair_20261013_021831/CUT_B_M0_C0_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_m0_pair_20261013_021831/CUT_B_M0_C1_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_m0_pair_20261013_021831/CUT_H_M0_C0_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_m0_pair_20261013_021831/CUT_H_M0_C1_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_m0_pair_20261013_021831/CUT_L_M0_C0_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_m0_pair_20261013_021831/CUT_L_M0_C1_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_matrix_20261011_023431/CUT_M0_C0_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_matrix_20261011_023431/CUT_M0_C1_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_matrix_20261011_023431/CUT_M1_C0_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_matrix_20261011_023431/CUT_M1_C1_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_matrix_20261011_023431/CUT_M2_C0_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_matrix_20261011_023431/CUT_M2_C1_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_matrix_20261011_023431/CUT_O_CV_C0_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_matrix_20261011_023431/CUT_O_CV_C1_attempt01/site.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q01_C0_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q01_C1_a1/site.json",
+      "candidate_id": "CUT_Q01",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q02_C0_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q02_C1_a1/site.json",
+      "candidate_id": "CUT_Q02",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q03_C0_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q03_C1_a1/site.json",
+      "candidate_id": "CUT_Q03",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q04_C0_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q04_C1_a1/site.json",
+      "candidate_id": "CUT_Q04",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q13_C0_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q05_C0_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q05_C1_a1/site.json",
+      "candidate_id": "CUT_Q05",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q06_C0_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q06_C1_a1/site.json",
+      "candidate_id": "CUT_Q06",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q11_C0_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q11_C1_a1/site.json",
+      "candidate_id": "CUT_Q11",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q12_C0_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q12_C1_a1/site.json",
+      "candidate_id": "CUT_Q12",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q13_C1_a1/site.json",
+      "candidate_id": "CUT_Q13",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q14_C0_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_qualification_20261018_210248/CUT_Q14_C1_a1/site.json",
+      "candidate_id": "CUT_Q14",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_recovery_methods_r2_20261015_174605/R3A_M0_attempt01/site.json",
+      "candidate_id": "R3A",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_recovery_methods_r2_20261015_174605/R3A_M1_attempt01/site.json",
+      "candidate_id": "R3A",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_recovery_methods_r2_20261015_174605/R3A_M2_attempt01/site.json",
+      "candidate_id": "R3A",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_recovery_methods_r2_20261015_174605/R3B_M0_attempt01/site.json",
+      "candidate_id": "R3B",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_recovery_methods_r2_20261015_174605/R3B_M1_attempt01/site.json",
+      "candidate_id": "R3B",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_recovery_methods_r2_20261015_174605/R3B_M2_attempt01/site.json",
+      "candidate_id": "R3B",
+      "distance_m": 5.000005950638615
+    },
+    {
+      "file": "results/trustrisk_recovery_six_physics_20261015_044728/R3A/case.json",
+      "candidate_id": null,
+      "distance_m": 5.647451602661053
+    },
+    {
+      "file": "results/trustrisk_recovery_six_physics_20261015_044728/R3B/case.json",
+      "candidate_id": null,
+      "distance_m": 5.647451602661053
+    },
+    {
+      "file": "results/trustrisk_recovery_surface_fix_20261015_163446/R3A/case.json",
+      "candidate_id": null,
+      "distance_m": 5.647451602661053
+    },
+    {
+      "file": "results/trustrisk_five_complete_methods_20261013_101708/CUT_B_M1_C0_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_complete_methods_20261013_101708/CUT_B_M1_C1_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_complete_methods_20261013_101708/CUT_B_O_CV_C0_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_complete_methods_20261013_101708/CUT_B_O_CV_C1_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_complete_methods_20261013_101708/CUT_H_M1_C0_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_complete_methods_20261013_101708/CUT_H_M1_C1_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_complete_methods_20261013_101708/CUT_H_O_CV_C0_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_complete_methods_20261013_101708/CUT_H_O_CV_C1_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_complete_methods_20261013_101708/CUT_L_M1_C0_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_complete_methods_20261013_101708/CUT_L_M1_C1_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_complete_methods_20261013_101708/CUT_L_O_CV_C0_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_complete_methods_20261013_101708/CUT_L_O_CV_C1_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_B_r0_coast/case.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_B_r0_reference/case.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_B_r1_coast/case.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_B_r1_reference/case.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_B_r2_coast/case.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_B_r2_reference/case.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_H_r0_coast/case.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_H_r0_reference/case.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_H_r1_coast/case.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_H_r1_reference/case.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_H_r2_coast/case.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_H_r2_reference/case.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_L_r0_coast/case.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_L_r0_reference/case.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_L_r1_coast/case.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_L_r1_reference/case.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_L_r2_coast/case.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r2_20261012_023211/CUT_L_r2_reference/case.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_B_r0_coast/case.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_B_r0_reference/case.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_B_r1_coast/case.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_B_r1_reference/case.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_B_r2_coast/case.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_B_r2_reference/case.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_H_r0_coast/case.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_H_r0_reference/case.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_H_r1_coast/case.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_H_r1_reference/case.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_H_r2_coast/case.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_H_r2_reference/case.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_L_r0_coast/case.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_L_r0_reference/case.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_L_r1_coast/case.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_L_r1_reference/case.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_L_r2_coast/case.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_completion_r3_20261012_150150/CUT_L_r2_reference/case.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_conflict_20261010_010929/CUT_coast/case.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_conflict_20261010_010929/CUT_reference/case.json",
+      "candidate_id": null,
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_20261013_153204/CUT_B_M2_C0_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_20261013_153204/CUT_B_M2_C1_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_20261013_153204/CUT_B_O_CV_C0_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_20261013_153204/CUT_B_O_CV_C1_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_20261013_153204/CUT_H_M2_C0_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_20261013_153204/CUT_H_M2_C1_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_20261013_153204/CUT_H_O_CV_C0_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_20261013_153204/CUT_H_O_CV_C1_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_20261013_153204/CUT_L_M2_C0_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_20261013_153204/CUT_L_M2_C1_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_20261013_153204/CUT_L_O_CV_C0_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_20261013_153204/CUT_L_O_CV_C1_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_r2_20261013_202838/CUT_B_M2_C0_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_r2_20261013_202838/CUT_B_M2_C1_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_r2_20261013_202838/CUT_B_O_CV_C0_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_r2_20261013_202838/CUT_B_O_CV_C1_attempt01/site.json",
+      "candidate_id": "CUT_B",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_r2_20261013_202838/CUT_H_M2_C0_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_r2_20261013_202838/CUT_H_M2_C1_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_r2_20261013_202838/CUT_H_O_CV_C0_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_r2_20261013_202838/CUT_H_O_CV_C1_attempt01/site.json",
+      "candidate_id": "CUT_H",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_r2_20261013_202838/CUT_L_M2_C0_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_r2_20261013_202838/CUT_L_M2_C1_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_r2_20261013_202838/CUT_L_O_CV_C0_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    },
+    {
+      "file": "results/trustrisk_five_revision_r2_20261013_202838/CUT_L_O_CV_C1_attempt01/site.json",
+      "candidate_id": "CUT_L",
+      "distance_m": 14.999999999611576
+    }
+  ],
+  "unlocated_executed_cases": [],
+  "errors": [],
+  "eligible_for_reserved_probe": false,
+  "scope": "Project results directory only; histories outside this tree are not certified unseen",
+  "new_geometry_inserted_into_formal_50": false
+}

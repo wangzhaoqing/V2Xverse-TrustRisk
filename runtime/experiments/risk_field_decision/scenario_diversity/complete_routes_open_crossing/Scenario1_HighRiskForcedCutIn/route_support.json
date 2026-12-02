@@ -1,0 +1,16 @@
+{
+  "protocol": "COMPLETE_INTERACTION_V2",
+  "source_route": "simulation/leaderboard/data/evaluation_routes/town05_short_r305.xml",
+  "source_route_id": "305",
+  "required_post_event_m": 80.0,
+  "original_post_event_m": 30.070009469985962,
+  "actual_post_event_m": 80.0,
+  "completion": "Actual behavior SUCCESS plus three seconds; native safety/blocked/timeout criteria remain active",
+  "public_route_extension": [],
+  "approach_correction": "Original approach crossed lanes/backtracked into guardrail before the event. Separate corrected native approach; original collisions retained.",
+  "original_prepared_files": {
+    "prepared/Scenario1_HighRiskForcedCutIn/route.xml": "03b47291d04f429ff2d30f67ec106818eca6d6c3bb3bccfb00e39868fb3de5e3",
+    "prepared/Scenario1_HighRiskForcedCutIn/scenarios.json": "a34c9f10cf193ae8b76831e690cd34d45ec4c36e634a4176c63d4efd1a861283",
+    "prepared/Scenario1_HighRiskForcedCutIn/scenario.yaml": "9cf670c553625983aea3c3a2334e7743ded115e4e1cdbb28257f079ae9222c79"
+  }
+}

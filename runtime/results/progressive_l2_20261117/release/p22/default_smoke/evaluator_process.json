@@ -1,0 +1,18 @@
+{
+  "command": [
+    "bash",
+    "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/release/p22/default_smoke/eval_research.sh",
+    "0",
+    "41000",
+    "risk_field_GHO_Q09_C1_ece61d92eb",
+    "0",
+    "codriving_local_8_10",
+    ""
+  ],
+  "cwd": "/home/wangzhaoqing/V2Xverse/runtime",
+  "result_root": "/home/wangzhaoqing/V2Xverse/runtime/results/results_driving_risk_field_GHO_Q09_C1_ece61d92eb",
+  "python_unbuffered": true,
+  "status": "EXITED",
+  "returncode": 0,
+  "stdout_sha256": "321a8498b54a929107aa309545cb83ce723b50f62a7b9560d58cf6f9b277dbf2"
+}

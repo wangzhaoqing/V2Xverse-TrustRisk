@@ -1,0 +1,37 @@
+{
+  "GHO_Q12_C0": {
+    "p4_s": 37.65000056102872,
+    "identity": {
+      "site_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+      "route_sha256": "fc145ddea1b95f1b80228c9ac50f259e14301a7babe446429476a407510433f1",
+      "model_hashes": [
+        "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+        "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+      ]
+    },
+    "frozen_m2_s": 74.1500011049211
+  },
+  "GHO_Q12_C1": {
+    "p4_s": 44.65000066533685,
+    "identity": {
+      "site_sha256": "5ab8518a6bce7a05ddbb9628a01c269a6a657ee994e8408b41644d06db73a397",
+      "route_sha256": "fc145ddea1b95f1b80228c9ac50f259e14301a7babe446429476a407510433f1",
+      "model_hashes": [
+        "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+        "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+      ]
+    },
+    "frozen_m2_s": 71.35000106319785
+  },
+  "RTV_Q08_C0": {
+    "p4_s": 32.600000485777855,
+    "identity": {
+      "site_sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+      "route_sha256": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+      "model_hashes": [
+        "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+        "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+      ]
+    }
+  }
+}

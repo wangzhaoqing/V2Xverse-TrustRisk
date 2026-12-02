@@ -1,0 +1,25 @@
+{
+  "diagnostic_probe_modified_derived_outputs": [
+    "campaign_formal_endpoint.json",
+    "campaign_recovery_task.json",
+    "campaign_recovery_availability.json"
+  ],
+  "preprobe_individual_sha256_available": false,
+  "authoritative_original_measurement_sha256": "351ce5b0acac8fbce8acdf3b71c1b62ce4a361788536ef3e590c2646b59044bc",
+  "restoration": "Original embedded formal/task and canonical serialisation checked. Same raw scenario and false evidence flag re-evaluated by frozen endpoint implementation. Availability output did not change content.",
+  "restored_sidecar_sha256": {
+    "campaign_formal_endpoint.json": "df4bb23bc2548a0890ddb350254f471f9b8487a03a5049ad98fcd0907a2fe50b",
+    "campaign_recovery_task.json": "df9f02a281005d14376c9aae88b5b933d4134f176ac5517a49352934b126370f",
+    "campaign_recovery_availability.json": "1dbea194d7c7d1370f5b11c7b53065ccf11b1268fae50b47fae5c22c6753fc67"
+  },
+  "files": {
+    "host_memory.json": "b0e69b40f5b245bc8f13290fd9156e50ab3040d289bf4d84aa68c55684e0d0ec",
+    "comparison.json": "13149fade69be9a966b87a216af758484a5378563b4373830e18c91296540f66",
+    "run/campaign_recovery_task.json": "df9f02a281005d14376c9aae88b5b933d4134f176ac5517a49352934b126370f",
+    "run/measurement.json": "351ce5b0acac8fbce8acdf3b71c1b62ce4a361788536ef3e590c2646b59044bc",
+    "run/campaign_recovery_availability.json": "1dbea194d7c7d1370f5b11c7b53065ccf11b1268fae50b47fae5c22c6753fc67",
+    "run/field_audit.json": "f4eaab29c3af66994cbcf0bbc836ef9e76b2ee1683fff96fb61191d0dba515c0",
+    "run/campaign_formal_endpoint.json": "df4bb23bc2548a0890ddb350254f471f9b8487a03a5049ad98fcd0907a2fe50b",
+    "run/bev_capture/alignment_audit.json": "3ba69cd3a27732fa28bf126f2c44a2517c0d0f4ae5c008e598ea5802e6a684a1"
+  }
+}

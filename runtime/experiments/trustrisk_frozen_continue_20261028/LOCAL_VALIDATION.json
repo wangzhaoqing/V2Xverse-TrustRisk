@@ -1,0 +1,10 @@
+{
+  "unit_tests_expected": 8,
+  "python37_parse": true,
+  "actual_frozen400_gate_validated": true,
+  "real50_formal_endpoints_and_completion_replayed": true,
+  "real51_attempt_accounting_verified": true,
+  "new_carla_runs": 0,
+  "new_model_runs": 0,
+  "original_frozen_package_modified": false
+}

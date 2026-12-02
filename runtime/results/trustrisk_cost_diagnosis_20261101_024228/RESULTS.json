@@ -1,0 +1,4427 @@
+[
+  {
+    "job": {
+      "job_id": "GHO_Q06_M2_C0",
+      "candidate_id": "GHO_Q06",
+      "family": "GHO",
+      "method": "M2",
+      "condition": "C0",
+      "case_file": "cases/GHO_Q06.json",
+      "case_sha256": "21ba336ebf697c4767d5fefcdad50f7cbbeefb915c26a63f06ee91939b07c4c5",
+      "risk_label": "BOUNDARY",
+      "held_out_layout": false,
+      "condition_reference_feasible": true,
+      "profile_only": true
+    },
+    "costs": {
+      "active_calls": 283,
+      "coverage": {
+        "full_calls": 291,
+        "active_calls": 283,
+        "staging_calls_excluded": 8,
+        "raw_context_phase_disagreement_steps": [],
+        "phase_basis": "Same-frame scene.staging and actual control.provider; raw ticks<=40 context retained unchanged",
+        "full_step_coverage_verified": true
+      },
+      "top_self": [
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1209,
+          "function": "_current_waypoint_and_transform",
+          "calls": 566,
+          "self_ms": 46153.334,
+          "cumulative_ms": 46153.334
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 96,
+          "function": "validate_road",
+          "calls": 1654,
+          "self_ms": 23704.421999999995,
+          "cumulative_ms": 24769.658999999996
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.core._multiarray_umath.implement_array_function>",
+          "calls": 4079124,
+          "self_ms": 2106.774999999999,
+          "cumulative_ms": 8758.293000000005
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 918,
+          "function": "_project_point_to_path",
+          "calls": 45757,
+          "self_ms": 1979.9989999999993,
+          "cumulative_ms": 5101.287000000001
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 2316,
+          "function": "norm",
+          "calls": 996771,
+          "self_ms": 1585.1790000000008,
+          "cumulative_ms": 3330.0380000000005
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4666,
+          "function": "step",
+          "calls": 283,
+          "self_ms": 1015.1820000000004,
+          "cumulative_ms": 88515.96199999996
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 585447,
+          "self_ms": 732.9049999999996,
+          "cumulative_ms": 732.9049999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 14,
+          "function": "box_gap",
+          "calls": 18520,
+          "self_ms": 709.4350000000001,
+          "cumulative_ms": 2706.872000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 33,
+          "function": "path_yaws",
+          "calls": 23457,
+          "self_ms": 677.2080000000004,
+          "cumulative_ms": 2991.06
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "calls": 2360089,
+          "self_ms": 598.5839999999996,
+          "cumulative_ms": 598.5839999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1234,
+          "function": "_update_passive_lane_topology_snapshot",
+          "calls": 283,
+          "self_ms": 414.2599999999997,
+          "cumulative_ms": 23240.680000000008
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "dot",
+          "calls": 1484919,
+          "self_ms": 381.2160000000003,
+          "cumulative_ms": 1369.2120000000004
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1141,
+          "function": "diff",
+          "calls": 127405,
+          "self_ms": 378.8569999999997,
+          "cumulative_ms": 455.47200000000004
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 73,
+          "function": "_wrapreduction",
+          "calls": 510414,
+          "self_ms": 307.6570000000002,
+          "cumulative_ms": 1065.7619999999995
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "norm",
+          "calls": 996771,
+          "self_ms": 302.4199999999999,
+          "cumulative_ms": 4002.1250000000014
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 2092,
+          "function": "sum",
+          "calls": 438411,
+          "self_ms": 235.97400000000005,
+          "cumulative_ms": 1108.9830000000002
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1471,
+          "function": "unwrap",
+          "calls": 23457,
+          "self_ms": 231.71599999999995,
+          "cumulative_ms": 499.7789999999998
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 16,
+          "function": "asarray",
+          "calls": 1402326,
+          "self_ms": 223.92999999999995,
+          "cumulative_ms": 515.6329999999999
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 357,
+          "function": "stack",
+          "calls": 131926,
+          "self_ms": 221.44299999999998,
+          "cumulative_ms": 772.108
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'ravel' of 'numpy.ndarray' objects>",
+          "calls": 940571,
+          "self_ms": 206.32,
+          "cumulative_ms": 206.32
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2168,
+          "function": "_risk_against_actor",
+          "calls": 3704,
+          "self_ms": 199.63599999999997,
+          "cumulative_ms": 14412.990999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5382,
+          "function": "_physical_clearances",
+          "calls": 3704,
+          "self_ms": 189.43500000000006,
+          "cumulative_ms": 2933.4460000000017
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method posix.open>",
+          "calls": 633,
+          "self_ms": 185.64399999999995,
+          "cumulative_ms": 185.902
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/index_tricks.py",
+          "line": 318,
+          "function": "__getitem__",
+          "calls": 37877,
+          "self_ms": 183.57700000000003,
+          "cumulative_ms": 479.46400000000006
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 121,
+          "function": "isComplexType",
+          "calls": 929459,
+          "self_ms": 141.80199999999996,
+          "cumulative_ms": 190.02799999999988
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "sum",
+          "calls": 438411,
+          "self_ms": 138.39599999999993,
+          "cumulative_ms": 1386.387000000001
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/function_base.py",
+          "line": 26,
+          "function": "linspace",
+          "calls": 13150,
+          "self_ms": 131.111,
+          "cumulative_ms": 326.1719999999999
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/json/encoder.py",
+          "line": 333,
+          "function": "_iterencode_dict",
+          "calls": 1405196,
+          "self_ms": 128.04699999999997,
+          "cumulative_ms": 206.12900000000002
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.issubclass>",
+          "calls": 2007312,
+          "self_ms": 125.6399999999999,
+          "cumulative_ms": 125.6399999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4455,
+          "function": "_json_safe",
+          "calls": 203100,
+          "self_ms": 123.177,
+          "cumulative_ms": 200.334
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5425,
+          "function": "_base__risk_against_actor",
+          "calls": 3704,
+          "self_ms": 120.47499999999992,
+          "cumulative_ms": 6108.8679999999995
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.isinstance>",
+          "calls": 2208623,
+          "self_ms": 116.57000000000002,
+          "cumulative_ms": 116.57000000000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 8,
+          "function": "axes",
+          "calls": 37040,
+          "self_ms": 115.91199999999995,
+          "cumulative_ms": 625.4209999999996
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.getattr>",
+          "calls": 464666,
+          "self_ms": 110.47000000000003,
+          "cumulative_ms": 110.47000000000003
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "concatenate",
+          "calls": 286989,
+          "self_ms": 105.32500000000003,
+          "cumulative_ms": 532.0360000000002
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 74,
+          "function": "<dictcomp>",
+          "calls": 510414,
+          "self_ms": 102.84000000000009,
+          "cumulative_ms": 102.84000000000009
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 729,
+          "function": "_arc_length",
+          "calls": 50694,
+          "self_ms": 101.73700000000004,
+          "cumulative_ms": 864.2509999999997
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 88,
+          "function": "asanyarray",
+          "calls": 607410,
+          "self_ms": 90.877,
+          "cumulative_ms": 207.79600000000008
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'cumsum' of 'numpy.ndarray' objects>",
+          "calls": 83213,
+          "self_ms": 87.83999999999997,
+          "cumulative_ms": 87.83999999999997
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/multiarray.py",
+          "line": 707,
+          "function": "dot",
+          "calls": 1484919,
+          "self_ms": 86.60300000000002,
+          "cumulative_ms": 86.60300000000002
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.max>",
+          "calls": 725606,
+          "self_ms": 82.118,
+          "cumulative_ms": 82.49799999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1964,
+          "function": "_point_in_occupancy_corridor",
+          "calls": 8717,
+          "self_ms": 80.93100000000008,
+          "cumulative_ms": 1446.5579999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1177,
+          "function": "_make_carla_location",
+          "calls": 113488,
+          "self_ms": 78.47799999999992,
+          "cumulative_ms": 78.47799999999992
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 83,
+          "function": "atleast_2d",
+          "calls": 62788,
+          "self_ms": 77.06000000000003,
+          "cumulative_ms": 131.37100000000007
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 2312,
+          "function": "_norm_dispatcher",
+          "calls": 996771,
+          "self_ms": 74.13299999999998,
+          "cumulative_ms": 74.13299999999998
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.core._multiarray_umath.interp>",
+          "calls": 73674,
+          "self_ms": 71.21999999999997,
+          "cumulative_ms": 71.21999999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 20,
+          "function": "sample_polyline",
+          "calls": 9062,
+          "self_ms": 66.38399999999997,
+          "cumulative_ms": 918.604
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.zeros>",
+          "calls": 108481,
+          "self_ms": 65.45800000000003,
+          "cumulative_ms": 65.45800000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 27,
+          "function": "<listcomp>",
+          "calls": 9062,
+          "self_ms": 65.01199999999997,
+          "cumulative_ms": 138.0459999999999
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'append' of 'list' objects>",
+          "calls": 973692,
+          "self_ms": 60.795999999999964,
+          "cumulative_ms": 60.795999999999964
+        }
+      ],
+      "top_cumulative": [
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/GHO_Q06_M2_C0/speed_probe.py",
+          "line": 25,
+          "function": "wrapped",
+          "calls": 283,
+          "self_ms": 3.155999999999991,
+          "cumulative_ms": 88532.65899999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4666,
+          "function": "step",
+          "calls": 283,
+          "self_ms": 1015.1820000000004,
+          "cumulative_ms": 88515.96199999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 6236,
+          "function": "_base_step",
+          "calls": 283,
+          "self_ms": 9.434000000000001,
+          "cumulative_ms": 63992.34799999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1209,
+          "function": "_current_waypoint_and_transform",
+          "calls": 566,
+          "self_ms": 46153.334,
+          "cumulative_ms": 46153.334
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2271,
+          "function": "_evaluate_candidate",
+          "calls": 1516,
+          "self_ms": 27.536999999999974,
+          "cumulative_ms": 39274.675
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/GHO_Q06_M2_C0/recovery_candidate.py",
+          "line": 63,
+          "function": "evaluate",
+          "calls": 283,
+          "self_ms": 5.610999999999998,
+          "cumulative_ms": 35750.119
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2370,
+          "function": "_evaluate_all",
+          "calls": 283,
+          "self_ms": 1.4149999999999967,
+          "cumulative_ms": 35062.12600000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5754,
+          "function": "_base__evaluate_all",
+          "calls": 283,
+          "self_ms": 1.9929999999999934,
+          "cumulative_ms": 35059.51
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 96,
+          "function": "validate_road",
+          "calls": 1654,
+          "self_ms": 23704.421999999995,
+          "cumulative_ms": 24769.658999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 30,
+          "function": "connected_reference",
+          "calls": 283,
+          "self_ms": 29.706000000000042,
+          "cumulative_ms": 23454.573000000008
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1234,
+          "function": "_update_passive_lane_topology_snapshot",
+          "calls": 283,
+          "self_ms": 414.2599999999997,
+          "cumulative_ms": 23240.680000000008
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5643,
+          "function": "_base__evaluate_candidate",
+          "calls": 1516,
+          "self_ms": 22.677,
+          "cumulative_ms": 14459.448000000004
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2168,
+          "function": "_risk_against_actor",
+          "calls": 3704,
+          "self_ms": 199.63599999999997,
+          "cumulative_ms": 14412.990999999996
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.core._multiarray_umath.implement_array_function>",
+          "calls": 4079124,
+          "self_ms": 2106.774999999999,
+          "cumulative_ms": 8758.293000000005
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5425,
+          "function": "_base__risk_against_actor",
+          "calls": 3704,
+          "self_ms": 120.47499999999992,
+          "cumulative_ms": 6108.8679999999995
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 918,
+          "function": "_project_point_to_path",
+          "calls": 45757,
+          "self_ms": 1979.9989999999993,
+          "cumulative_ms": 5101.287000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1931,
+          "function": "_actor_relevance",
+          "calls": 3704,
+          "self_ms": 49.84100000000006,
+          "cumulative_ms": 4019.394999999999
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "norm",
+          "calls": 996771,
+          "self_ms": 302.4199999999999,
+          "cumulative_ms": 4002.1250000000014
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/GHO_Q06_M2_C0/recovery_candidate.py",
+          "line": 127,
+          "function": "make",
+          "calls": 283,
+          "self_ms": 1.807999999999994,
+          "cumulative_ms": 3702.0489999999995
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4556,
+          "function": "_make_result",
+          "calls": 283,
+          "self_ms": 6.184999999999992,
+          "cumulative_ms": 3626.7250000000004
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 2316,
+          "function": "norm",
+          "calls": 996771,
+          "self_ms": 1585.1790000000008,
+          "cumulative_ms": 3330.0380000000005
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 33,
+          "function": "path_yaws",
+          "calls": 23457,
+          "self_ms": 677.2080000000004,
+          "cumulative_ms": 2991.06
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5382,
+          "function": "_physical_clearances",
+          "calls": 3704,
+          "self_ms": 189.43500000000006,
+          "cumulative_ms": 2933.4460000000017
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 14,
+          "function": "box_gap",
+          "calls": 18520,
+          "self_ms": 709.4350000000001,
+          "cumulative_ms": 2706.872000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1964,
+          "function": "_point_in_occupancy_corridor",
+          "calls": 8717,
+          "self_ms": 80.93100000000008,
+          "cumulative_ms": 1446.5579999999998
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "sum",
+          "calls": 438411,
+          "self_ms": 138.39599999999993,
+          "cumulative_ms": 1386.387000000001
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "dot",
+          "calls": 1484919,
+          "self_ms": 381.2160000000003,
+          "cumulative_ms": 1369.2120000000004
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 2092,
+          "function": "sum",
+          "calls": 438411,
+          "self_ms": 235.97400000000005,
+          "cumulative_ms": 1108.9830000000002
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 73,
+          "function": "_wrapreduction",
+          "calls": 510414,
+          "self_ms": 307.6570000000002,
+          "cumulative_ms": 1065.7619999999995
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "stack",
+          "calls": 131926,
+          "self_ms": 46.406,
+          "cumulative_ms": 989.8020000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 20,
+          "function": "sample_polyline",
+          "calls": 9062,
+          "self_ms": 66.38399999999997,
+          "cumulative_ms": 918.604
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 729,
+          "function": "_arc_length",
+          "calls": 50694,
+          "self_ms": 101.73700000000004,
+          "cumulative_ms": 864.2509999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2082,
+          "function": "_time_to_clear_occupancy_path",
+          "calls": 3704,
+          "self_ms": 4.679999999999995,
+          "cumulative_ms": 829.6480000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4373,
+          "function": "_takeover_execution",
+          "calls": 71,
+          "self_ms": 0.20400000000000013,
+          "cumulative_ms": 828.7480000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4610,
+          "function": "_emergency_stop_candidate",
+          "calls": 71,
+          "self_ms": 0.5990000000000004,
+          "cumulative_ms": 826.815
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 357,
+          "function": "stack",
+          "calls": 131926,
+          "self_ms": 221.44299999999998,
+          "cumulative_ms": 772.108
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 585447,
+          "self_ms": 732.9049999999996,
+          "cumulative_ms": 732.9049999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 8,
+          "function": "axes",
+          "calls": 37040,
+          "self_ms": 115.91199999999995,
+          "cumulative_ms": 625.4209999999996
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "calls": 2360089,
+          "self_ms": 598.5839999999996,
+          "cumulative_ms": 598.5839999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 6155,
+          "function": "_base__make_result",
+          "calls": 283,
+          "self_ms": 3.1969999999999916,
+          "cumulative_ms": 596.541
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4535,
+          "function": "_record_and_maybe_dump",
+          "calls": 283,
+          "self_ms": 1.257999999999998,
+          "cumulative_ms": 577.146
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "diff",
+          "calls": 127405,
+          "self_ms": 47.15999999999998,
+          "cumulative_ms": 569.2270000000001
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "concatenate",
+          "calls": 286989,
+          "self_ms": 105.32500000000003,
+          "cumulative_ms": 532.0360000000002
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "unwrap",
+          "calls": 23457,
+          "self_ms": 9.037999999999995,
+          "cumulative_ms": 525.418
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 16,
+          "function": "asarray",
+          "calls": 1402326,
+          "self_ms": 223.92999999999995,
+          "cumulative_ms": 515.6329999999999
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1471,
+          "function": "unwrap",
+          "calls": 23457,
+          "self_ms": 231.71599999999995,
+          "cumulative_ms": 499.7789999999998
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/index_tricks.py",
+          "line": 318,
+          "function": "__getitem__",
+          "calls": 37877,
+          "self_ms": 183.57700000000003,
+          "cumulative_ms": 479.46400000000006
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1141,
+          "function": "diff",
+          "calls": 127405,
+          "self_ms": 378.8569999999997,
+          "cumulative_ms": 455.47200000000004
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1878,
+          "function": "_combine_path_profile",
+          "calls": 1233,
+          "self_ms": 53.84699999999997,
+          "cumulative_ms": 443.6790000000001
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "vstack",
+          "calls": 62788,
+          "self_ms": 24.159999999999975,
+          "cumulative_ms": 429.8969999999997
+        }
+      ],
+      "exclusive_groups_ms": {
+        "BUILTIN_FILE_IO": 252.23500000000058,
+        "OTHER_SELF": 13038.141000001873,
+        "ROAD_POLICY_PYTHON_SELF": 23946.544000000016,
+        "DECISION_PYTHON_SELF": 51255.719999992885,
+        "RECOVERY_ADAPTER_PYTHON_SELF": 40.08400000000003
+      },
+      "scope": "Diagnostic profiled calls only, category heuristic plus raw function names. Do not sum cumulative costs or substitute for unprofiled P95."
+    },
+    "endpoint": {
+      "version": "FORMAL_ENDPOINT_V1",
+      "errors": [],
+      "endpoint_complete": true,
+      "outcome": "ROUTE_COMPLETED",
+      "collision": false,
+      "diagnostic_callback_contact": false,
+      "route_completed": true,
+      "route_completion_percent": 100.0,
+      "blocked": false,
+      "timed_out": false,
+      "active_duration_s": 56.70000084489584,
+      "raw_native_scores": [
+        {
+          "score_composed": 100.0,
+          "score_penalty": 1.0,
+          "score_route": 100.0
+        }
+      ],
+      "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+      "scenario_qualified": false,
+      "formal_run": false,
+      "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+    },
+    "completion": {
+      "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+      "safe_event_completed": true,
+      "clearance_time": 42.97771843522787,
+      "tail_m": 40.020093139401965,
+      "tail_s": 20.750000309199095,
+      "tail_required": "20m OR 10s",
+      "total_stopped_s": 22.90000034123659,
+      "event_duration_s": 56.70000084489584,
+      "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+      "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+      "errors": [],
+      "post_event_gate_reached": true,
+      "outside_driving_sample_frames": [],
+      "event_exposed": true
+    }
+  },
+  {
+    "job": {
+      "job_id": "ULT_Q07_M2_C0",
+      "candidate_id": "ULT_Q07",
+      "family": "ULT",
+      "method": "M2",
+      "condition": "C0",
+      "case_file": "cases/ULT_Q07.json",
+      "case_sha256": "9fc05a8b35d51d6b9b0e9e3ee85094f7d20ab4b05e4c8fd652a5bff4930ad924",
+      "risk_label": "BOUNDARY",
+      "held_out_layout": false,
+      "condition_reference_feasible": true,
+      "profile_only": true
+    },
+    "costs": {
+      "active_calls": 181,
+      "coverage": {
+        "full_calls": 189,
+        "active_calls": 181,
+        "staging_calls_excluded": 8,
+        "raw_context_phase_disagreement_steps": [],
+        "phase_basis": "Same-frame scene.staging and actual control.provider; raw ticks<=40 context retained unchanged",
+        "full_step_coverage_verified": true
+      },
+      "top_self": [
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1209,
+          "function": "_current_waypoint_and_transform",
+          "calls": 362,
+          "self_ms": 29477.267999999993,
+          "cumulative_ms": 29477.267999999993
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 96,
+          "function": "validate_road",
+          "calls": 905,
+          "self_ms": 16404.193999999996,
+          "cumulative_ms": 17067.913999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1989,
+          "function": "_keep_path_lane_topology",
+          "calls": 40,
+          "self_ms": 639.045,
+          "cumulative_ms": 639.7870000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4666,
+          "function": "step",
+          "calls": 181,
+          "self_ms": 630.3219999999997,
+          "cumulative_ms": 52214.045999999995
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.core._multiarray_umath.implement_array_function>",
+          "calls": 1099474,
+          "self_ms": 563.3069999999998,
+          "cumulative_ms": 2261.7580000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 918,
+          "function": "_project_point_to_path",
+          "calls": 10252,
+          "self_ms": 450.1039999999999,
+          "cumulative_ms": 1154.8329999999994
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 2316,
+          "function": "norm",
+          "calls": 257997,
+          "self_ms": 420.20299999999986,
+          "cumulative_ms": 869.9819999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1234,
+          "function": "_update_passive_lane_topology_snapshot",
+          "calls": 181,
+          "self_ms": 203.3380000000001,
+          "cumulative_ms": 14770.462999999998
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "calls": 679771,
+          "self_ms": 203.15500000000003,
+          "cumulative_ms": 203.15500000000003
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 134860,
+          "self_ms": 185.03899999999996,
+          "cumulative_ms": 185.03899999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 33,
+          "function": "path_yaws",
+          "calls": 5579,
+          "self_ms": 176.76299999999998,
+          "cumulative_ms": 741.001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 14,
+          "function": "box_gap",
+          "calls": 4035,
+          "self_ms": 157.06199999999995,
+          "cumulative_ms": 601.0429999999998
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "dot",
+          "calls": 456741,
+          "self_ms": 117.04300000000002,
+          "cumulative_ms": 404.8400000000001
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method posix.open>",
+          "calls": 365,
+          "self_ms": 105.13800000000002,
+          "cumulative_ms": 105.28200000000004
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1141,
+          "function": "diff",
+          "calls": 32088,
+          "self_ms": 101.16000000000004,
+          "cumulative_ms": 120.24099999999997
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "norm",
+          "calls": 257997,
+          "self_ms": 79.08300000000004,
+          "cumulative_ms": 1045.605
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 73,
+          "function": "_wrapreduction",
+          "calls": 115639,
+          "self_ms": 72.701,
+          "cumulative_ms": 256.469
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.getattr>",
+          "calls": 229949,
+          "self_ms": 62.046000000000014,
+          "cumulative_ms": 62.046000000000014
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4455,
+          "function": "_json_safe",
+          "calls": 101799,
+          "self_ms": 56.96999999999997,
+          "cumulative_ms": 96.29300000000003
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1471,
+          "function": "unwrap",
+          "calls": 5579,
+          "self_ms": 56.12,
+          "cumulative_ms": 121.169
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'ravel' of 'numpy.ndarray' objects>",
+          "calls": 243057,
+          "self_ms": 55.753,
+          "cumulative_ms": 55.753
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 357,
+          "function": "stack",
+          "calls": 30920,
+          "self_ms": 54.384000000000015,
+          "cumulative_ms": 183.15900000000005
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 16,
+          "function": "asarray",
+          "calls": 357980,
+          "self_ms": 54.004999999999995,
+          "cumulative_ms": 133.54500000000002
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 2092,
+          "function": "sum",
+          "calls": 95872,
+          "self_ms": 51.887,
+          "cumulative_ms": 246.55300000000008
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1177,
+          "function": "_make_carla_location",
+          "calls": 69180,
+          "self_ms": 49.907999999999994,
+          "cumulative_ms": 49.907999999999994
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/index_tricks.py",
+          "line": 318,
+          "function": "__getitem__",
+          "calls": 9784,
+          "self_ms": 48.76400000000001,
+          "cumulative_ms": 127.54400000000008
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 6236,
+          "function": "_base_step",
+          "calls": 181,
+          "self_ms": 46.16499999999999,
+          "cumulative_ms": 36563.574
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2168,
+          "function": "_risk_against_actor",
+          "calls": 820,
+          "self_ms": 45.620999999999995,
+          "cumulative_ms": 3935.995
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1878,
+          "function": "_combine_path_profile",
+          "calls": 724,
+          "self_ms": 44.906,
+          "cumulative_ms": 254.07999999999993
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5382,
+          "function": "_physical_clearances",
+          "calls": 820,
+          "self_ms": 42.942999999999984,
+          "cumulative_ms": 664.7739999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5425,
+          "function": "_base__risk_against_actor",
+          "calls": 820,
+          "self_ms": 38.33300000000001,
+          "cumulative_ms": 2060.4189999999994
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.isinstance>",
+          "calls": 772362,
+          "self_ms": 38.05300000000001,
+          "cumulative_ms": 38.05300000000001
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/function_base.py",
+          "line": 26,
+          "function": "linspace",
+          "calls": 3481,
+          "self_ms": 36.95200000000001,
+          "cumulative_ms": 92.13400000000003
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 121,
+          "function": "isComplexType",
+          "calls": 240597,
+          "self_ms": 36.737,
+          "cumulative_ms": 49.57099999999999
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.issubclass>",
+          "calls": 520198,
+          "self_ms": 33.423,
+          "cumulative_ms": 33.423
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 990,
+          "function": "_lane_type_is_driving",
+          "calls": 72622,
+          "self_ms": 32.890999999999984,
+          "cumulative_ms": 78.86099999999999
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "sum",
+          "calls": 95872,
+          "self_ms": 29.686999999999994,
+          "cumulative_ms": 306.562
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 10,
+          "function": "xy",
+          "calls": 54538,
+          "self_ms": 28.302999999999997,
+          "cumulative_ms": 54.47199999999999
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/multiarray.py",
+          "line": 707,
+          "function": "dot",
+          "calls": 456741,
+          "self_ms": 26.537000000000003,
+          "cumulative_ms": 26.537000000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 8,
+          "function": "axes",
+          "calls": 8070,
+          "self_ms": 25.844,
+          "cumulative_ms": 136.70999999999995
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 729,
+          "function": "_arc_length",
+          "calls": 11796,
+          "self_ms": 24.336000000000002,
+          "cumulative_ms": 209.61199999999994
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 53,
+          "function": "bounded_progress",
+          "calls": 2172,
+          "self_ms": 24.29799999999998,
+          "cumulative_ms": 26.208000000000016
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 74,
+          "function": "<dictcomp>",
+          "calls": 115639,
+          "self_ms": 24.27199999999999,
+          "cumulative_ms": 24.27199999999999
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "concatenate",
+          "calls": 69359,
+          "self_ms": 23.96899999999999,
+          "cumulative_ms": 129.53199999999995
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2271,
+          "function": "_evaluate_candidate",
+          "calls": 905,
+          "self_ms": 23.738999999999997,
+          "cumulative_ms": 21080.544999999987
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'cumsum' of 'numpy.ndarray' objects>",
+          "calls": 19855,
+          "self_ms": 22.880999999999986,
+          "cumulative_ms": 22.880999999999986
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/json/encoder.py",
+          "line": 333,
+          "function": "_iterencode_dict",
+          "calls": 254825,
+          "self_ms": 22.555,
+          "cumulative_ms": 35.149
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 958,
+          "function": "_local_to_world",
+          "calls": 1091,
+          "self_ms": 22.141999999999978,
+          "cumulative_ms": 30.041000000000007
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 83,
+          "function": "atleast_2d",
+          "calls": 16039,
+          "self_ms": 20.787999999999997,
+          "cumulative_ms": 35.18700000000002
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 88,
+          "function": "asanyarray",
+          "calls": 147208,
+          "self_ms": 20.780999999999995,
+          "cumulative_ms": 50.02199999999997
+        }
+      ],
+      "top_cumulative": [
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/ULT_Q07_M2_C0/speed_probe.py",
+          "line": 25,
+          "function": "wrapped",
+          "calls": 181,
+          "self_ms": 2.1069999999999967,
+          "cumulative_ms": 52225.15900000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4666,
+          "function": "step",
+          "calls": 181,
+          "self_ms": 630.3219999999997,
+          "cumulative_ms": 52214.045999999995
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 6236,
+          "function": "_base_step",
+          "calls": 181,
+          "self_ms": 46.16499999999999,
+          "cumulative_ms": 36563.574
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1209,
+          "function": "_current_waypoint_and_transform",
+          "calls": 362,
+          "self_ms": 29477.267999999993,
+          "cumulative_ms": 29477.267999999993
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2271,
+          "function": "_evaluate_candidate",
+          "calls": 905,
+          "self_ms": 23.738999999999997,
+          "cumulative_ms": 21080.544999999987
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/ULT_Q07_M2_C0/recovery_candidate.py",
+          "line": 63,
+          "function": "evaluate",
+          "calls": 181,
+          "self_ms": 3.2469999999999968,
+          "cumulative_ms": 20026.75499999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2370,
+          "function": "_evaluate_all",
+          "calls": 181,
+          "self_ms": 0.9820000000000008,
+          "cumulative_ms": 19890.834
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5754,
+          "function": "_base__evaluate_all",
+          "calls": 181,
+          "self_ms": 1.4599999999999975,
+          "cumulative_ms": 19889.124999999993
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 96,
+          "function": "validate_road",
+          "calls": 905,
+          "self_ms": 16404.193999999996,
+          "cumulative_ms": 17067.913999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 30,
+          "function": "connected_reference",
+          "calls": 181,
+          "self_ms": 18.09600000000001,
+          "cumulative_ms": 14987.708000000004
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1234,
+          "function": "_update_passive_lane_topology_snapshot",
+          "calls": 181,
+          "self_ms": 203.3380000000001,
+          "cumulative_ms": 14770.462999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5643,
+          "function": "_base__evaluate_candidate",
+          "calls": 905,
+          "self_ms": 7.072999999999998,
+          "cumulative_ms": 3956.9210000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2168,
+          "function": "_risk_against_actor",
+          "calls": 820,
+          "self_ms": 45.620999999999995,
+          "cumulative_ms": 3935.995
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.core._multiarray_umath.implement_array_function>",
+          "calls": 1099474,
+          "self_ms": 563.3069999999998,
+          "cumulative_ms": 2261.7580000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5425,
+          "function": "_base__risk_against_actor",
+          "calls": 820,
+          "self_ms": 38.33300000000001,
+          "cumulative_ms": 2060.4189999999994
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/ULT_Q07_M2_C0/recovery_candidate.py",
+          "line": 127,
+          "function": "make",
+          "calls": 181,
+          "self_ms": 1.1569999999999996,
+          "cumulative_ms": 1447.585999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4556,
+          "function": "_make_result",
+          "calls": 181,
+          "self_ms": 3.4239999999999964,
+          "cumulative_ms": 1404.7870000000005
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 918,
+          "function": "_project_point_to_path",
+          "calls": 10252,
+          "self_ms": 450.1039999999999,
+          "cumulative_ms": 1154.8329999999994
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "norm",
+          "calls": 257997,
+          "self_ms": 79.08300000000004,
+          "cumulative_ms": 1045.605
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1931,
+          "function": "_actor_relevance",
+          "calls": 820,
+          "self_ms": 11.516999999999996,
+          "cumulative_ms": 910.3100000000001
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 2316,
+          "function": "norm",
+          "calls": 257997,
+          "self_ms": 420.20299999999986,
+          "cumulative_ms": 869.9819999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 33,
+          "function": "path_yaws",
+          "calls": 5579,
+          "self_ms": 176.76299999999998,
+          "cumulative_ms": 741.001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2035,
+          "function": "_vehicle_keep_path_occupancy",
+          "calls": 160,
+          "self_ms": 8.677999999999997,
+          "cumulative_ms": 674.858
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5382,
+          "function": "_physical_clearances",
+          "calls": 820,
+          "self_ms": 42.942999999999984,
+          "cumulative_ms": 664.7739999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1989,
+          "function": "_keep_path_lane_topology",
+          "calls": 40,
+          "self_ms": 639.045,
+          "cumulative_ms": 639.7870000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 14,
+          "function": "box_gap",
+          "calls": 4035,
+          "self_ms": 157.06199999999995,
+          "cumulative_ms": 601.0429999999998
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "dot",
+          "calls": 456741,
+          "self_ms": 117.04300000000002,
+          "cumulative_ms": 404.8400000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1964,
+          "function": "_point_in_occupancy_corridor",
+          "calls": 2070,
+          "self_ms": 19.601,
+          "cumulative_ms": 332.3789999999999
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "sum",
+          "calls": 95872,
+          "self_ms": 29.686999999999994,
+          "cumulative_ms": 306.562
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 20,
+          "function": "sample_polyline",
+          "calls": 2480,
+          "self_ms": 19.777999999999995,
+          "cumulative_ms": 268.55499999999995
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1814,
+          "function": "_generate_keep_trajectory_candidates",
+          "calls": 181,
+          "self_ms": 0.6030000000000004,
+          "cumulative_ms": 261.80299999999994
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 73,
+          "function": "_wrapreduction",
+          "calls": 115639,
+          "self_ms": 72.701,
+          "cumulative_ms": 256.469
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1816,
+          "function": "<listcomp>",
+          "calls": 181,
+          "self_ms": 1.249999999999999,
+          "cumulative_ms": 255.32999999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1878,
+          "function": "_combine_path_profile",
+          "calls": 724,
+          "self_ms": 44.906,
+          "cumulative_ms": 254.07999999999993
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 2092,
+          "function": "sum",
+          "calls": 95872,
+          "self_ms": 51.887,
+          "cumulative_ms": 246.55300000000008
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "stack",
+          "calls": 30920,
+          "self_ms": 11.780999999999999,
+          "cumulative_ms": 235.057
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 729,
+          "function": "_arc_length",
+          "calls": 11796,
+          "self_ms": 24.336000000000002,
+          "cumulative_ms": 209.61199999999994
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "calls": 679771,
+          "self_ms": 203.15500000000003,
+          "cumulative_ms": 203.15500000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2082,
+          "function": "_time_to_clear_occupancy_path",
+          "calls": 820,
+          "self_ms": 1.2650000000000008,
+          "cumulative_ms": 200.24399999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 6155,
+          "function": "_base__make_result",
+          "calls": 181,
+          "self_ms": 2.1189999999999967,
+          "cumulative_ms": 197.9930000000001
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 134860,
+          "self_ms": 185.03899999999996,
+          "cumulative_ms": 185.03899999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4535,
+          "function": "_record_and_maybe_dump",
+          "calls": 181,
+          "self_ms": 0.9600000000000007,
+          "cumulative_ms": 183.85799999999992
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 357,
+          "function": "stack",
+          "calls": 30920,
+          "self_ms": 54.384000000000015,
+          "cumulative_ms": 183.15900000000005
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/ULT_Q07_M2_C0/recovery_candidate.py",
+          "line": 56,
+          "function": "write",
+          "calls": 364,
+          "self_ms": 18.369000000000003,
+          "cumulative_ms": 171.6800000000001
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "diff",
+          "calls": 32088,
+          "self_ms": 12.165,
+          "cumulative_ms": 149.41899999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 8,
+          "function": "axes",
+          "calls": 8070,
+          "self_ms": 25.844,
+          "cumulative_ms": 136.70999999999995
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 16,
+          "function": "asarray",
+          "calls": 357980,
+          "self_ms": 54.004999999999995,
+          "cumulative_ms": 133.54500000000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4472,
+          "function": "_debug_frame",
+          "calls": 181,
+          "self_ms": 1.6949999999999972,
+          "cumulative_ms": 129.90099999999995
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "concatenate",
+          "calls": 69359,
+          "self_ms": 23.96899999999999,
+          "cumulative_ms": 129.53199999999995
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/index_tricks.py",
+          "line": 318,
+          "function": "__getitem__",
+          "calls": 9784,
+          "self_ms": 48.76400000000001,
+          "cumulative_ms": 127.54400000000008
+        }
+      ],
+      "exclusive_groups_ms": {
+        "BUILTIN_FILE_IO": 127.52699999999997,
+        "OTHER_SELF": 3479.9510000000387,
+        "DECISION_PYTHON_SELF": 32083.87200000273,
+        "ROAD_POLICY_PYTHON_SELF": 16510.314000000017,
+        "RECOVERY_ADAPTER_PYTHON_SELF": 23.562000000000076
+      },
+      "scope": "Diagnostic profiled calls only, category heuristic plus raw function names. Do not sum cumulative costs or substitute for unprofiled P95."
+    },
+    "endpoint": {
+      "version": "FORMAL_ENDPOINT_V1",
+      "errors": [],
+      "endpoint_complete": true,
+      "outcome": "ROUTE_COMPLETED",
+      "collision": false,
+      "diagnostic_callback_contact": false,
+      "route_completed": true,
+      "route_completion_percent": 100.0,
+      "blocked": false,
+      "timed_out": false,
+      "active_duration_s": 36.25000054016709,
+      "raw_native_scores": [
+        {
+          "score_composed": 100.0,
+          "score_penalty": 1.0,
+          "score_route": 100.0
+        }
+      ],
+      "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+      "scenario_qualified": false,
+      "formal_run": false,
+      "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+    },
+    "completion": {
+      "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+      "safe_event_completed": true,
+      "clearance_time": 25.22920662909746,
+      "tail_m": 49.93959587673041,
+      "tail_s": 16.300000242888927,
+      "tail_required": "20m OR 10s",
+      "total_stopped_s": 2.1500000320374966,
+      "event_duration_s": 36.25000054016709,
+      "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+      "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+      "errors": [],
+      "post_event_gate_reached": true,
+      "outside_driving_sample_frames": [],
+      "event_exposed": true
+    }
+  },
+  {
+    "job": {
+      "job_id": "IVI_Q01_M2_C0",
+      "candidate_id": "IVI_Q01",
+      "family": "IVI",
+      "method": "M2",
+      "condition": "C0",
+      "case_file": "cases/IVI_Q01.json",
+      "case_sha256": "8e35af9b1f1d28d5a8e19cd0f9dc6fd3a83c0c4b1fceeaf254756682aa918c58",
+      "risk_label": "BOUNDARY",
+      "held_out_layout": false,
+      "condition_reference_feasible": true,
+      "profile_only": true
+    },
+    "costs": {
+      "active_calls": 107,
+      "coverage": {
+        "full_calls": 149,
+        "active_calls": 107,
+        "staging_calls_excluded": 42,
+        "raw_context_phase_disagreement_steps": [
+          44,
+          48,
+          52,
+          56,
+          60,
+          64,
+          68,
+          72,
+          76,
+          80,
+          84,
+          88,
+          92,
+          96,
+          100,
+          104,
+          108,
+          112,
+          116,
+          120,
+          124,
+          128,
+          132,
+          136,
+          140,
+          144,
+          148,
+          152,
+          156,
+          160,
+          164,
+          168,
+          172,
+          176
+        ],
+        "phase_basis": "Same-frame scene.staging and actual control.provider; raw ticks<=40 context retained unchanged",
+        "full_step_coverage_verified": true
+      },
+      "top_self": [
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1209,
+          "function": "_current_waypoint_and_transform",
+          "calls": 214,
+          "self_ms": 17403.333000000006,
+          "cumulative_ms": 17403.333000000006
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 96,
+          "function": "validate_road",
+          "calls": 535,
+          "self_ms": 9466.064999999999,
+          "cumulative_ms": 9899.332999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1989,
+          "function": "_keep_path_lane_topology",
+          "calls": 25,
+          "self_ms": 401.543,
+          "cumulative_ms": 401.992
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4666,
+          "function": "step",
+          "calls": 107,
+          "self_ms": 385.39799999999997,
+          "cumulative_ms": 30486.02399999999
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.core._multiarray_umath.implement_array_function>",
+          "calls": 621918,
+          "self_ms": 318.7599999999999,
+          "cumulative_ms": 1255.4409999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 918,
+          "function": "_project_point_to_path",
+          "calls": 5385,
+          "self_ms": 248.54899999999998,
+          "cumulative_ms": 618.6559999999997
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 2316,
+          "function": "norm",
+          "calls": 144854,
+          "self_ms": 238.12800000000001,
+          "cumulative_ms": 490.3479999999998
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "calls": 393339,
+          "self_ms": 118.79899999999998,
+          "cumulative_ms": 118.79899999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1234,
+          "function": "_update_passive_lane_topology_snapshot",
+          "calls": 107,
+          "self_ms": 109.681,
+          "cumulative_ms": 8696.887999999997
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 72468,
+          "self_ms": 100.63600000000007,
+          "cumulative_ms": 100.63600000000007
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 33,
+          "function": "path_yaws",
+          "calls": 3023,
+          "self_ms": 98.99900000000001,
+          "cumulative_ms": 414.328
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 14,
+          "function": "box_gap",
+          "calls": 2155,
+          "self_ms": 84.45600000000002,
+          "cumulative_ms": 323.299
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "dot",
+          "calls": 269052,
+          "self_ms": 68.052,
+          "cumulative_ms": 236.19899999999998
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method posix.open>",
+          "calls": 214,
+          "self_ms": 65.07800000000002,
+          "cumulative_ms": 65.16
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1141,
+          "function": "diff",
+          "calls": 17417,
+          "self_ms": 55.08599999999998,
+          "cumulative_ms": 65.49600000000004
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "norm",
+          "calls": 144854,
+          "self_ms": 43.059,
+          "cumulative_ms": 587.7119999999998
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.getattr>",
+          "calls": 151132,
+          "self_ms": 40.864999999999995,
+          "cumulative_ms": 40.864999999999995
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 73,
+          "function": "_wrapreduction",
+          "calls": 62106,
+          "self_ms": 40.01100000000001,
+          "cumulative_ms": 140.18699999999995
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 6236,
+          "function": "_base_step",
+          "calls": 107,
+          "self_ms": 35.730999999999995,
+          "cumulative_ms": 21219.272999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1177,
+          "function": "_make_carla_location",
+          "calls": 47375,
+          "self_ms": 32.669999999999995,
+          "cumulative_ms": 32.669999999999995
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'ravel' of 'numpy.ndarray' objects>",
+          "calls": 136799,
+          "self_ms": 31.6,
+          "cumulative_ms": 31.6
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4455,
+          "function": "_json_safe",
+          "calls": 59266,
+          "self_ms": 31.374000000000006,
+          "cumulative_ms": 54.122
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1471,
+          "function": "unwrap",
+          "calls": 3023,
+          "self_ms": 30.267999999999997,
+          "cumulative_ms": 65.99700000000001
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 16,
+          "function": "asarray",
+          "calls": 198854,
+          "self_ms": 30.117999999999995,
+          "cumulative_ms": 73.01999999999997
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 357,
+          "function": "stack",
+          "calls": 16718,
+          "self_ms": 29.06199999999999,
+          "cumulative_ms": 98.76499999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1878,
+          "function": "_combine_path_profile",
+          "calls": 428,
+          "self_ms": 27.992999999999995,
+          "cumulative_ms": 151.64500000000004
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/index_tricks.py",
+          "line": 318,
+          "function": "__getitem__",
+          "calls": 5368,
+          "self_ms": 27.279999999999994,
+          "cumulative_ms": 70.254
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 2092,
+          "function": "sum",
+          "calls": 51125,
+          "self_ms": 27.063999999999993,
+          "cumulative_ms": 132.641
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2168,
+          "function": "_risk_against_actor",
+          "calls": 440,
+          "self_ms": 24.44,
+          "cumulative_ms": 2175.3289999999993
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5382,
+          "function": "_physical_clearances",
+          "calls": 440,
+          "self_ms": 23.113000000000007,
+          "cumulative_ms": 356.155
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 990,
+          "function": "_lane_type_is_driving",
+          "calls": 49546,
+          "self_ms": 21.60000000000001,
+          "cumulative_ms": 51.90799999999998
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/function_base.py",
+          "line": 26,
+          "function": "linspace",
+          "calls": 1917,
+          "self_ms": 20.410999999999998,
+          "cumulative_ms": 51.60500000000002
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 121,
+          "function": "isComplexType",
+          "calls": 135479,
+          "self_ms": 20.172000000000004,
+          "cumulative_ms": 27.402
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.isinstance>",
+          "calls": 413187,
+          "self_ms": 20.076999999999998,
+          "cumulative_ms": 20.076999999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 10,
+          "function": "xy",
+          "calls": 37112,
+          "self_ms": 19.311,
+          "cumulative_ms": 36.53899999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5425,
+          "function": "_base__risk_against_actor",
+          "calls": 440,
+          "self_ms": 19.179,
+          "cumulative_ms": 1158.6
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.issubclass>",
+          "calls": 292241,
+          "self_ms": 18.905999999999988,
+          "cumulative_ms": 18.905999999999988
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2271,
+          "function": "_evaluate_candidate",
+          "calls": 535,
+          "self_ms": 17.072999999999997,
+          "cumulative_ms": 12123.341999999997
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "sum",
+          "calls": 51125,
+          "self_ms": 16.108999999999995,
+          "cumulative_ms": 165.165
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/multiarray.py",
+          "line": 707,
+          "function": "dot",
+          "calls": 269052,
+          "self_ms": 15.344000000000001,
+          "cumulative_ms": 15.344000000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 8,
+          "function": "axes",
+          "calls": 4310,
+          "self_ms": 14.060999999999993,
+          "cumulative_ms": 73.13300000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 53,
+          "function": "bounded_progress",
+          "calls": 1284,
+          "self_ms": 14.005000000000006,
+          "cumulative_ms": 15.098000000000003
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 74,
+          "function": "<dictcomp>",
+          "calls": 62106,
+          "self_ms": 13.2,
+          "cumulative_ms": 13.2
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "concatenate",
+          "calls": 37427,
+          "self_ms": 13.148999999999997,
+          "cumulative_ms": 70.49500000000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 958,
+          "function": "_local_to_world",
+          "calls": 646,
+          "self_ms": 13.007999999999994,
+          "cumulative_ms": 17.657000000000004
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 729,
+          "function": "_arc_length",
+          "calls": 6253,
+          "self_ms": 12.632999999999996,
+          "cumulative_ms": 111.64899999999996
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'cumsum' of 'numpy.ndarray' objects>",
+          "calls": 10646,
+          "self_ms": 12.481,
+          "cumulative_ms": 12.481
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 119,
+          "function": "_finite_or_none",
+          "calls": 20350,
+          "self_ms": 11.971999999999994,
+          "cumulative_ms": 11.971999999999994
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 15,
+          "function": "forward",
+          "calls": 15399,
+          "self_ms": 11.441999999999997,
+          "cumulative_ms": 21.354
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.max>",
+          "calls": 98266,
+          "self_ms": 11.398000000000003,
+          "cumulative_ms": 11.424000000000003
+        }
+      ],
+      "top_cumulative": [
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/IVI_Q01_M2_C0/speed_probe.py",
+          "line": 25,
+          "function": "wrapped",
+          "calls": 107,
+          "self_ms": 1.2089999999999996,
+          "cumulative_ms": 30492.55499999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4666,
+          "function": "step",
+          "calls": 107,
+          "self_ms": 385.39799999999997,
+          "cumulative_ms": 30486.02399999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 6236,
+          "function": "_base_step",
+          "calls": 107,
+          "self_ms": 35.730999999999995,
+          "cumulative_ms": 21219.272999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1209,
+          "function": "_current_waypoint_and_transform",
+          "calls": 214,
+          "self_ms": 17403.333000000006,
+          "cumulative_ms": 17403.333000000006
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2271,
+          "function": "_evaluate_candidate",
+          "calls": 535,
+          "self_ms": 17.072999999999997,
+          "cumulative_ms": 12123.341999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/IVI_Q01_M2_C0/recovery_candidate.py",
+          "line": 63,
+          "function": "evaluate",
+          "calls": 107,
+          "self_ms": 1.8819999999999981,
+          "cumulative_ms": 11573.583999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2370,
+          "function": "_evaluate_all",
+          "calls": 107,
+          "self_ms": 0.6020000000000004,
+          "cumulative_ms": 11489.720000000005
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5754,
+          "function": "_base__evaluate_all",
+          "calls": 107,
+          "self_ms": 0.8210000000000006,
+          "cumulative_ms": 11488.700000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 96,
+          "function": "validate_road",
+          "calls": 535,
+          "self_ms": 9466.064999999999,
+          "cumulative_ms": 9899.332999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 30,
+          "function": "connected_reference",
+          "calls": 107,
+          "self_ms": 11.034,
+          "cumulative_ms": 8862.446000000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1234,
+          "function": "_update_passive_lane_topology_snapshot",
+          "calls": 107,
+          "self_ms": 109.681,
+          "cumulative_ms": 8696.887999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5643,
+          "function": "_base__evaluate_candidate",
+          "calls": 535,
+          "self_ms": 3.6389999999999976,
+          "cumulative_ms": 2187.7170000000006
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2168,
+          "function": "_risk_against_actor",
+          "calls": 440,
+          "self_ms": 24.44,
+          "cumulative_ms": 2175.3289999999993
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.core._multiarray_umath.implement_array_function>",
+          "calls": 621918,
+          "self_ms": 318.7599999999999,
+          "cumulative_ms": 1255.4409999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5425,
+          "function": "_base__risk_against_actor",
+          "calls": 440,
+          "self_ms": 19.179,
+          "cumulative_ms": 1158.6
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/IVI_Q01_M2_C0/recovery_candidate.py",
+          "line": 127,
+          "function": "make",
+          "calls": 107,
+          "self_ms": 0.5970000000000004,
+          "cumulative_ms": 750.779
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4556,
+          "function": "_make_result",
+          "calls": 107,
+          "self_ms": 2.0259999999999985,
+          "cumulative_ms": 727.0729999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 918,
+          "function": "_project_point_to_path",
+          "calls": 5385,
+          "self_ms": 248.54899999999998,
+          "cumulative_ms": 618.6559999999997
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "norm",
+          "calls": 144854,
+          "self_ms": 43.059,
+          "cumulative_ms": 587.7119999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1931,
+          "function": "_actor_relevance",
+          "calls": 440,
+          "self_ms": 6.206000000000002,
+          "cumulative_ms": 501.6830000000001
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 2316,
+          "function": "norm",
+          "calls": 144854,
+          "self_ms": 238.12800000000001,
+          "cumulative_ms": 490.3479999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2035,
+          "function": "_vehicle_keep_path_occupancy",
+          "calls": 180,
+          "self_ms": 5.701,
+          "cumulative_ms": 438.36000000000007
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 33,
+          "function": "path_yaws",
+          "calls": 3023,
+          "self_ms": 98.99900000000001,
+          "cumulative_ms": 414.328
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1989,
+          "function": "_keep_path_lane_topology",
+          "calls": 25,
+          "self_ms": 401.543,
+          "cumulative_ms": 401.992
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5382,
+          "function": "_physical_clearances",
+          "calls": 440,
+          "self_ms": 23.113000000000007,
+          "cumulative_ms": 356.155
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 14,
+          "function": "box_gap",
+          "calls": 2155,
+          "self_ms": 84.45600000000002,
+          "cumulative_ms": 323.299
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "dot",
+          "calls": 269052,
+          "self_ms": 68.052,
+          "cumulative_ms": 236.19899999999998
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "sum",
+          "calls": 51125,
+          "self_ms": 16.108999999999995,
+          "cumulative_ms": 165.165
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1964,
+          "function": "_point_in_occupancy_corridor",
+          "calls": 985,
+          "self_ms": 9.503999999999994,
+          "cumulative_ms": 161.09999999999994
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1814,
+          "function": "_generate_keep_trajectory_candidates",
+          "calls": 107,
+          "self_ms": 0.33000000000000024,
+          "cumulative_ms": 156.19499999999994
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1816,
+          "function": "<listcomp>",
+          "calls": 107,
+          "self_ms": 0.7700000000000006,
+          "cumulative_ms": 152.415
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1878,
+          "function": "_combine_path_profile",
+          "calls": 428,
+          "self_ms": 27.992999999999995,
+          "cumulative_ms": 151.64500000000004
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 20,
+          "function": "sample_polyline",
+          "calls": 1370,
+          "self_ms": 11.013999999999996,
+          "cumulative_ms": 148.34000000000003
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 73,
+          "function": "_wrapreduction",
+          "calls": 62106,
+          "self_ms": 40.01100000000001,
+          "cumulative_ms": 140.18699999999995
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 2092,
+          "function": "sum",
+          "calls": 51125,
+          "self_ms": 27.063999999999993,
+          "cumulative_ms": 132.641
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "stack",
+          "calls": 16718,
+          "self_ms": 6.164999999999998,
+          "cumulative_ms": 126.58600000000003
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "calls": 393339,
+          "self_ms": 118.79899999999998,
+          "cumulative_ms": 118.79899999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 729,
+          "function": "_arc_length",
+          "calls": 6253,
+          "self_ms": 12.632999999999996,
+          "cumulative_ms": 111.64899999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/IVI_Q01_M2_C0/recovery_candidate.py",
+          "line": 56,
+          "function": "write",
+          "calls": 214,
+          "self_ms": 10.631000000000002,
+          "cumulative_ms": 103.32100000000001
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 72468,
+          "self_ms": 100.63600000000007,
+          "cumulative_ms": 100.63600000000007
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 357,
+          "function": "stack",
+          "calls": 16718,
+          "self_ms": 29.06199999999999,
+          "cumulative_ms": 98.76499999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2082,
+          "function": "_time_to_clear_occupancy_path",
+          "calls": 440,
+          "self_ms": 0.5510000000000003,
+          "cumulative_ms": 89.05399999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 6155,
+          "function": "_base__make_result",
+          "calls": 107,
+          "self_ms": 1.2409999999999999,
+          "cumulative_ms": 83.46600000000002
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "diff",
+          "calls": 17417,
+          "self_ms": 6.639999999999995,
+          "cumulative_ms": 81.36599999999999
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/pathlib.py",
+          "line": 1199,
+          "function": "open",
+          "calls": 214,
+          "self_ms": 0.3070000000000002,
+          "cumulative_ms": 77.01799999999997
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method io.open>",
+          "calls": 214,
+          "self_ms": 9.415000000000001,
+          "cumulative_ms": 76.71099999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4535,
+          "function": "_record_and_maybe_dump",
+          "calls": 107,
+          "self_ms": 0.5600000000000004,
+          "cumulative_ms": 75.15899999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4472,
+          "function": "_debug_frame",
+          "calls": 107,
+          "self_ms": 1.0080000000000007,
+          "cumulative_ms": 73.98500000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 8,
+          "function": "axes",
+          "calls": 4310,
+          "self_ms": 14.060999999999993,
+          "cumulative_ms": 73.13300000000001
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 16,
+          "function": "asarray",
+          "calls": 198854,
+          "self_ms": 30.117999999999995,
+          "cumulative_ms": 73.01999999999997
+        }
+      ],
+      "exclusive_groups_ms": {
+        "BUILTIN_FILE_IO": 74.61000000000003,
+        "OTHER_SELF": 1921.2229999998995,
+        "ROAD_POLICY_PYTHON_SELF": 9530.690999999999,
+        "DECISION_PYTHON_SELF": 18952.44600000106,
+        "RECOVERY_ADAPTER_PYTHON_SELF": 13.622000000000002
+      },
+      "scope": "Diagnostic profiled calls only, category heuristic plus raw function names. Do not sum cumulative costs or substitute for unprofiled P95."
+    },
+    "endpoint": {
+      "version": "FORMAL_ENDPOINT_V1",
+      "errors": [],
+      "endpoint_complete": true,
+      "outcome": "ROUTE_COMPLETED",
+      "collision": false,
+      "diagnostic_callback_contact": false,
+      "route_completed": true,
+      "route_completion_percent": 100.0,
+      "blocked": false,
+      "timed_out": false,
+      "active_duration_s": 21.40000031888485,
+      "raw_native_scores": [
+        {
+          "score_composed": 100.0,
+          "score_penalty": 1.0,
+          "score_route": 100.0
+        }
+      ],
+      "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+      "scenario_qualified": false,
+      "formal_run": false,
+      "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+    },
+    "completion": {
+      "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+      "safe_event_completed": true,
+      "clearance_time": 20.62061182782054,
+      "tail_m": 53.34898403446398,
+      "tail_s": 12.90000019222498,
+      "tail_required": "20m OR 10s",
+      "total_stopped_s": 1.600000023841858,
+      "event_duration_s": 21.40000031888485,
+      "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+      "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+      "errors": [],
+      "post_event_gate_reached": true,
+      "outside_driving_sample_frames": [],
+      "event_exposed": true
+    }
+  },
+  {
+    "job": {
+      "job_id": "CUT_Q01_M2_C0",
+      "candidate_id": "CUT_Q01",
+      "family": "CUT",
+      "method": "M2",
+      "condition": "C0",
+      "case_file": "cases/CUT_Q01.json",
+      "case_sha256": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+      "risk_label": "BOUNDARY",
+      "held_out_layout": false,
+      "condition_reference_feasible": true,
+      "profile_only": true
+    },
+    "costs": {
+      "active_calls": 136,
+      "coverage": {
+        "full_calls": 144,
+        "active_calls": 136,
+        "staging_calls_excluded": 8,
+        "raw_context_phase_disagreement_steps": [],
+        "phase_basis": "Same-frame scene.staging and actual control.provider; raw ticks<=40 context retained unchanged",
+        "full_step_coverage_verified": true
+      },
+      "top_self": [
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1209,
+          "function": "_current_waypoint_and_transform",
+          "calls": 272,
+          "self_ms": 22126.522999999994,
+          "cumulative_ms": 22126.522999999994
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 96,
+          "function": "validate_road",
+          "calls": 695,
+          "self_ms": 11520.716000000004,
+          "cumulative_ms": 12136.346
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1989,
+          "function": "_keep_path_lane_topology",
+          "calls": 505,
+          "self_ms": 8989.820999999994,
+          "cumulative_ms": 9000.007999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 918,
+          "function": "_project_point_to_path",
+          "calls": 21520,
+          "self_ms": 1132.647,
+          "cumulative_ms": 2735.4889999999996
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.core._multiarray_umath.implement_array_function>",
+          "calls": 1790908,
+          "self_ms": 938.363,
+          "cumulative_ms": 3569.117
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 2316,
+          "function": "norm",
+          "calls": 461304,
+          "self_ms": 733.6719999999998,
+          "cumulative_ms": 1543.2810000000006
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4666,
+          "function": "step",
+          "calls": 136,
+          "self_ms": 481.78499999999997,
+          "cumulative_ms": 50683.903
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 197268,
+          "self_ms": 266.15399999999994,
+          "cumulative_ms": 266.15399999999994
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 33,
+          "function": "path_yaws",
+          "calls": 7369,
+          "self_ms": 262.285,
+          "cumulative_ms": 1091.2380000000005
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "calls": 1031140,
+          "self_ms": 256.7680000000001,
+          "cumulative_ms": 256.7680000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 14,
+          "function": "box_gap",
+          "calls": 5675,
+          "self_ms": 224.07900000000004,
+          "cumulative_ms": 848.7240000000002
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "dot",
+          "calls": 774376,
+          "self_ms": 197.55499999999995,
+          "cumulative_ms": 716.7590000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1234,
+          "function": "_update_passive_lane_topology_snapshot",
+          "calls": 136,
+          "self_ms": 193.46999999999997,
+          "cumulative_ms": 11132.875000000007
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1141,
+          "function": "diff",
+          "calls": 48101,
+          "self_ms": 147.532,
+          "cumulative_ms": 176.859
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "norm",
+          "calls": 461304,
+          "self_ms": 135.91000000000003,
+          "cumulative_ms": 1848.8099999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2035,
+          "function": "_vehicle_keep_path_occupancy",
+          "calls": 695,
+          "self_ms": 115.09600000000002,
+          "cumulative_ms": 9235.206000000002
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 73,
+          "function": "_wrapreduction",
+          "calls": 165960,
+          "self_ms": 104.95799999999997,
+          "cumulative_ms": 369.6350000000001
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 16,
+          "function": "asarray",
+          "calls": 620244,
+          "self_ms": 100.78999999999998,
+          "cumulative_ms": 221.09999999999997
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'ravel' of 'numpy.ndarray' objects>",
+          "calls": 435807,
+          "self_ms": 96.84700000000001,
+          "cumulative_ms": 96.84700000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1964,
+          "function": "_point_in_occupancy_corridor",
+          "calls": 10170,
+          "self_ms": 87.39499999999998,
+          "cumulative_ms": 1695.1940000000004
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method posix.open>",
+          "calls": 272,
+          "self_ms": 78.87500000000001,
+          "cumulative_ms": 78.98300000000002
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 2092,
+          "function": "sum",
+          "calls": 141830,
+          "self_ms": 76.27199999999999,
+          "cumulative_ms": 378.621
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1471,
+          "function": "unwrap",
+          "calls": 7369,
+          "self_ms": 73.92199999999997,
+          "cumulative_ms": 160.84000000000003
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 357,
+          "function": "stack",
+          "calls": 41234,
+          "self_ms": 71.40500000000002,
+          "cumulative_ms": 250.22699999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2168,
+          "function": "_risk_against_actor",
+          "calls": 1135,
+          "self_ms": 64.72200000000001,
+          "cumulative_ms": 15122.949999999999
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 121,
+          "function": "isComplexType",
+          "calls": 432402,
+          "self_ms": 63.78199999999999,
+          "cumulative_ms": 86.42899999999996
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.getattr>",
+          "calls": 259209,
+          "self_ms": 62.099999999999994,
+          "cumulative_ms": 62.099999999999994
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/index_tricks.py",
+          "line": 318,
+          "function": "__getitem__",
+          "calls": 12164,
+          "self_ms": 60.281999999999975,
+          "cumulative_ms": 156.78400000000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5382,
+          "function": "_physical_clearances",
+          "calls": 1135,
+          "self_ms": 60.13100000000001,
+          "cumulative_ms": 920.6579999999997
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.issubclass>",
+          "calls": 920015,
+          "self_ms": 57.934000000000005,
+          "cumulative_ms": 57.934000000000005
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5425,
+          "function": "_base__risk_against_actor",
+          "calls": 1135,
+          "self_ms": 54.421000000000014,
+          "cumulative_ms": 12379.947000000007
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1177,
+          "function": "_make_carla_location",
+          "calls": 74938,
+          "self_ms": 50.39799999999997,
+          "cumulative_ms": 50.39799999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4455,
+          "function": "_json_safe",
+          "calls": 86978,
+          "self_ms": 49.61999999999999,
+          "cumulative_ms": 83.38199999999995
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.max>",
+          "calls": 455917,
+          "self_ms": 49.549999999999976,
+          "cumulative_ms": 49.56999999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 729,
+          "function": "_arc_length",
+          "calls": 23214,
+          "self_ms": 46.671,
+          "cumulative_ms": 403.92099999999994
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "sum",
+          "calls": 141830,
+          "self_ms": 45.22899999999999,
+          "cumulative_ms": 469.36000000000007
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/function_base.py",
+          "line": 26,
+          "function": "linspace",
+          "calls": 4236,
+          "self_ms": 44.40400000000001,
+          "cumulative_ms": 109.64900000000004
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/multiarray.py",
+          "line": 707,
+          "function": "dot",
+          "calls": 774376,
+          "self_ms": 44.27000000000001,
+          "cumulative_ms": 44.27000000000001
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.isinstance>",
+          "calls": 736853,
+          "self_ms": 40.509,
+          "cumulative_ms": 40.509
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "concatenate",
+          "calls": 105316,
+          "self_ms": 35.951999999999984,
+          "cumulative_ms": 199.44000000000005
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'cumsum' of 'numpy.ndarray' objects>",
+          "calls": 33548,
+          "self_ms": 35.543000000000006,
+          "cumulative_ms": 35.543000000000006
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 8,
+          "function": "axes",
+          "calls": 11350,
+          "self_ms": 35.304,
+          "cumulative_ms": 192.567
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 83,
+          "function": "atleast_2d",
+          "calls": 27569,
+          "self_ms": 35.29499999999999,
+          "cumulative_ms": 61.26
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 74,
+          "function": "<dictcomp>",
+          "calls": 165960,
+          "self_ms": 34.97,
+          "cumulative_ms": 34.97
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 2312,
+          "function": "_norm_dispatcher",
+          "calls": 461304,
+          "self_ms": 34.44500000000001,
+          "cumulative_ms": 34.44500000000001
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 88,
+          "function": "asanyarray",
+          "calls": 221374,
+          "self_ms": 33.745,
+          "cumulative_ms": 74.28299999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 990,
+          "function": "_lane_type_is_driving",
+          "calls": 76676,
+          "self_ms": 31.575000000000003,
+          "cumulative_ms": 76.00799999999998
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.min>",
+          "calls": 236577,
+          "self_ms": 30.49800000000001,
+          "cumulative_ms": 31.23099999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 10,
+          "function": "xy",
+          "calls": 57680,
+          "self_ms": 29.529999999999998,
+          "cumulative_ms": 55.666
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.zeros>",
+          "calls": 41754,
+          "self_ms": 27.529999999999994,
+          "cumulative_ms": 27.529999999999994
+        }
+      ],
+      "top_cumulative": [
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/CUT_Q01_M2_C0/speed_probe.py",
+          "line": 25,
+          "function": "wrapped",
+          "calls": 136,
+          "self_ms": 1.4769999999999992,
+          "cumulative_ms": 50692.059
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4666,
+          "function": "step",
+          "calls": 136,
+          "self_ms": 481.78499999999997,
+          "cumulative_ms": 50683.903
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 6236,
+          "function": "_base_step",
+          "calls": 136,
+          "self_ms": 4.1679999999999975,
+          "cumulative_ms": 38928.424
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2271,
+          "function": "_evaluate_candidate",
+          "calls": 695,
+          "self_ms": 12.812000000000003,
+          "cumulative_ms": 27308.945000000014
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/CUT_Q01_M2_C0/recovery_candidate.py",
+          "line": 63,
+          "function": "evaluate",
+          "calls": 136,
+          "self_ms": 2.3629999999999964,
+          "cumulative_ms": 25973.11999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2370,
+          "function": "_evaluate_all",
+          "calls": 136,
+          "self_ms": 0.8870000000000007,
+          "cumulative_ms": 25872.53599999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5754,
+          "function": "_base__evaluate_all",
+          "calls": 136,
+          "self_ms": 1.0090000000000006,
+          "cumulative_ms": 24573.863000000005
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1209,
+          "function": "_current_waypoint_and_transform",
+          "calls": 272,
+          "self_ms": 22126.522999999994,
+          "cumulative_ms": 22126.522999999994
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5643,
+          "function": "_base__evaluate_candidate",
+          "calls": 695,
+          "self_ms": 5.858000000000001,
+          "cumulative_ms": 15138.099
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2168,
+          "function": "_risk_against_actor",
+          "calls": 1135,
+          "self_ms": 64.72200000000001,
+          "cumulative_ms": 15122.949999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5425,
+          "function": "_base__risk_against_actor",
+          "calls": 1135,
+          "self_ms": 54.421000000000014,
+          "cumulative_ms": 12379.947000000007
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 96,
+          "function": "validate_road",
+          "calls": 695,
+          "self_ms": 11520.716000000004,
+          "cumulative_ms": 12136.346
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 30,
+          "function": "connected_reference",
+          "calls": 136,
+          "self_ms": 14.168000000000003,
+          "cumulative_ms": 11247.999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1234,
+          "function": "_update_passive_lane_topology_snapshot",
+          "calls": 136,
+          "self_ms": 193.46999999999997,
+          "cumulative_ms": 11132.875000000007
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2035,
+          "function": "_vehicle_keep_path_occupancy",
+          "calls": 695,
+          "self_ms": 115.09600000000002,
+          "cumulative_ms": 9235.206000000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1989,
+          "function": "_keep_path_lane_topology",
+          "calls": 505,
+          "self_ms": 8989.820999999994,
+          "cumulative_ms": 9000.007999999996
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.core._multiarray_umath.implement_array_function>",
+          "calls": 1790908,
+          "self_ms": 938.363,
+          "cumulative_ms": 3569.117
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 918,
+          "function": "_project_point_to_path",
+          "calls": 21520,
+          "self_ms": 1132.647,
+          "cumulative_ms": 2735.4889999999996
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "norm",
+          "calls": 461304,
+          "self_ms": 135.91000000000003,
+          "cumulative_ms": 1848.8099999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1964,
+          "function": "_point_in_occupancy_corridor",
+          "calls": 10170,
+          "self_ms": 87.39499999999998,
+          "cumulative_ms": 1695.1940000000004
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/CUT_Q01_M2_C0/recovery_candidate.py",
+          "line": 127,
+          "function": "make",
+          "calls": 136,
+          "self_ms": 0.8410000000000006,
+          "cumulative_ms": 1611.4960000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4556,
+          "function": "_make_result",
+          "calls": 136,
+          "self_ms": 2.706999999999997,
+          "cumulative_ms": 1578.198
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 2316,
+          "function": "norm",
+          "calls": 461304,
+          "self_ms": 733.6719999999998,
+          "cumulative_ms": 1543.2810000000006
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2082,
+          "function": "_time_to_clear_occupancy_path",
+          "calls": 1135,
+          "self_ms": 9.742,
+          "cumulative_ms": 1511.6009999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1931,
+          "function": "_actor_relevance",
+          "calls": 1135,
+          "self_ms": 15.629000000000007,
+          "cumulative_ms": 1337.9969999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 33,
+          "function": "path_yaws",
+          "calls": 7369,
+          "self_ms": 262.285,
+          "cumulative_ms": 1091.2380000000005
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5382,
+          "function": "_physical_clearances",
+          "calls": 1135,
+          "self_ms": 60.13100000000001,
+          "cumulative_ms": 920.6579999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 14,
+          "function": "box_gap",
+          "calls": 5675,
+          "self_ms": 224.07900000000004,
+          "cumulative_ms": 848.7240000000002
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "dot",
+          "calls": 774376,
+          "self_ms": 197.55499999999995,
+          "cumulative_ms": 716.7590000000001
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "sum",
+          "calls": 141830,
+          "self_ms": 45.22899999999999,
+          "cumulative_ms": 469.36000000000007
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 729,
+          "function": "_arc_length",
+          "calls": 23214,
+          "self_ms": 46.671,
+          "cumulative_ms": 403.92099999999994
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 2092,
+          "function": "sum",
+          "calls": 141830,
+          "self_ms": 76.27199999999999,
+          "cumulative_ms": 378.621
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 73,
+          "function": "_wrapreduction",
+          "calls": 165960,
+          "self_ms": 104.95799999999997,
+          "cumulative_ms": 369.6350000000001
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "stack",
+          "calls": 41234,
+          "self_ms": 15.100000000000001,
+          "cumulative_ms": 318.4890000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 20,
+          "function": "sample_polyline",
+          "calls": 2965,
+          "self_ms": 21.77399999999999,
+          "cumulative_ms": 305.42600000000004
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 197268,
+          "self_ms": 266.15399999999994,
+          "cumulative_ms": 266.15399999999994
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "calls": 1031140,
+          "self_ms": 256.7680000000001,
+          "cumulative_ms": 256.7680000000001
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 357,
+          "function": "stack",
+          "calls": 41234,
+          "self_ms": 71.40500000000002,
+          "cumulative_ms": 250.22699999999998
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 16,
+          "function": "asarray",
+          "calls": 620244,
+          "self_ms": 100.78999999999998,
+          "cumulative_ms": 221.09999999999997
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "diff",
+          "calls": 48101,
+          "self_ms": 17.546999999999997,
+          "cumulative_ms": 219.73599999999996
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "concatenate",
+          "calls": 105316,
+          "self_ms": 35.951999999999984,
+          "cumulative_ms": 199.44000000000005
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1814,
+          "function": "_generate_keep_trajectory_candidates",
+          "calls": 136,
+          "self_ms": 0.46300000000000036,
+          "cumulative_ms": 198.23900000000006
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1878,
+          "function": "_combine_path_profile",
+          "calls": 559,
+          "self_ms": 24.321999999999992,
+          "cumulative_ms": 196.975
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "vstack",
+          "calls": 27569,
+          "self_ms": 10.660000000000002,
+          "cumulative_ms": 195.05399999999995
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1816,
+          "function": "<listcomp>",
+          "calls": 136,
+          "self_ms": 0.9810000000000008,
+          "cumulative_ms": 193.4430000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 8,
+          "function": "axes",
+          "calls": 11350,
+          "self_ms": 35.304,
+          "cumulative_ms": 192.567
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1141,
+          "function": "diff",
+          "calls": 48101,
+          "self_ms": 147.532,
+          "cumulative_ms": 176.859
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "unwrap",
+          "calls": 7369,
+          "self_ms": 3.031999999999997,
+          "cumulative_ms": 169.156
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1471,
+          "function": "unwrap",
+          "calls": 7369,
+          "self_ms": 73.92199999999997,
+          "cumulative_ms": 160.84000000000003
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 224,
+          "function": "vstack",
+          "calls": 27569,
+          "self_ms": 25.601000000000006,
+          "cumulative_ms": 159.08099999999996
+        }
+      ],
+      "exclusive_groups_ms": {
+        "BUILTIN_FILE_IO": 91.85900000000002,
+        "OTHER_SELF": 5167.240000000303,
+        "DECISION_PYTHON_SELF": 33788.19100000159,
+        "ROAD_POLICY_PYTHON_SELF": 11627.03100000002,
+        "RECOVERY_ADAPTER_PYTHON_SELF": 17.774
+      },
+      "scope": "Diagnostic profiled calls only, category heuristic plus raw function names. Do not sum cumulative costs or substitute for unprofiled P95."
+    },
+    "endpoint": {
+      "version": "FORMAL_ENDPOINT_V1",
+      "errors": [],
+      "endpoint_complete": true,
+      "outcome": "ROUTE_COMPLETED",
+      "collision": false,
+      "diagnostic_callback_contact": false,
+      "route_completed": true,
+      "route_completion_percent": 100.0,
+      "blocked": false,
+      "timed_out": false,
+      "active_duration_s": 27.3000004068017,
+      "raw_native_scores": [
+        {
+          "score_composed": 100.0,
+          "score_penalty": 1.0,
+          "score_route": 100.0
+        }
+      ],
+      "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+      "scenario_qualified": false,
+      "formal_run": false,
+      "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+    },
+    "completion": {
+      "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+      "safe_event_completed": true,
+      "clearance_time": 14.810393426567316,
+      "tail_m": 66.95155279687408,
+      "tail_s": 17.75000026449561,
+      "tail_required": "20m OR 10s",
+      "total_stopped_s": 1.5000000223517418,
+      "event_duration_s": 27.3000004068017,
+      "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+      "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+      "errors": [],
+      "post_event_gate_reached": true,
+      "outside_driving_sample_frames": [],
+      "event_exposed": true
+    }
+  },
+  {
+    "job": {
+      "job_id": "RTV_Q04_M2_C0",
+      "candidate_id": "RTV_Q04",
+      "family": "RTV",
+      "method": "M2",
+      "condition": "C0",
+      "case_file": "cases/RTV_Q04.json",
+      "case_sha256": "2a969f024b2fa71b0ab190556bd5580374de2a12291769eea3a984b9fb453e76",
+      "risk_label": "BOUNDARY",
+      "held_out_layout": false,
+      "condition_reference_feasible": true,
+      "profile_only": true
+    },
+    "costs": {
+      "active_calls": 233,
+      "coverage": {
+        "full_calls": 241,
+        "active_calls": 233,
+        "staging_calls_excluded": 8,
+        "raw_context_phase_disagreement_steps": [],
+        "phase_basis": "Same-frame scene.staging and actual control.provider; raw ticks<=40 context retained unchanged",
+        "full_step_coverage_verified": true
+      },
+      "top_self": [
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1209,
+          "function": "_current_waypoint_and_transform",
+          "calls": 466,
+          "self_ms": 38132.50600000002,
+          "cumulative_ms": 38132.50600000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 96,
+          "function": "validate_road",
+          "calls": 2024,
+          "self_ms": 19870.742999999988,
+          "cumulative_ms": 20768.61299999999
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.core._multiarray_umath.implement_array_function>",
+          "calls": 1946167,
+          "self_ms": 1007.6820000000001,
+          "cumulative_ms": 4274.446000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 918,
+          "function": "_project_point_to_path",
+          "calls": 20417,
+          "self_ms": 890.9009999999996,
+          "cumulative_ms": 2276.289999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4666,
+          "function": "step",
+          "calls": 233,
+          "self_ms": 850.3569999999993,
+          "cumulative_ms": 68036.76200000002
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 2316,
+          "function": "norm",
+          "calls": 457706,
+          "self_ms": 746.3719999999996,
+          "cumulative_ms": 1561.1279999999986
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 272319,
+          "self_ms": 361.2169999999998,
+          "cumulative_ms": 361.2169999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 14,
+          "function": "box_gap",
+          "calls": 8315,
+          "self_ms": 331.151,
+          "cumulative_ms": 1240.6760000000013
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "calls": 1180886,
+          "self_ms": 328.952,
+          "cumulative_ms": 328.952
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 33,
+          "function": "path_yaws",
+          "calls": 11224,
+          "self_ms": 298.36300000000017,
+          "cumulative_ms": 1340.8389999999997
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1141,
+          "function": "diff",
+          "calls": 63951,
+          "self_ms": 204.16699999999986,
+          "cumulative_ms": 243.0330000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 6236,
+          "function": "_base_step",
+          "calls": 233,
+          "self_ms": 188.49999999999997,
+          "cumulative_ms": 47748.094999999994
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "dot",
+          "calls": 708253,
+          "self_ms": 183.13100000000003,
+          "cumulative_ms": 648.6459999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1570,
+          "function": "_build_lane_change_path",
+          "calls": 2,
+          "self_ms": 153.949,
+          "cumulative_ms": 154.546
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 73,
+          "function": "_wrapreduction",
+          "calls": 235114,
+          "self_ms": 149.57800000000003,
+          "cumulative_ms": 518.231
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "norm",
+          "calls": 457706,
+          "self_ms": 139.534,
+          "cumulative_ms": 1871.834
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method posix.open>",
+          "calls": 472,
+          "self_ms": 133.92899999999995,
+          "cumulative_ms": 134.12300000000005
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/function_base.py",
+          "line": 1471,
+          "function": "unwrap",
+          "calls": 11224,
+          "self_ms": 115.60600000000017,
+          "cumulative_ms": 247.22700000000015
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 357,
+          "function": "stack",
+          "calls": 62934,
+          "self_ms": 109.87099999999985,
+          "cumulative_ms": 366.356
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 16,
+          "function": "asarray",
+          "calls": 657568,
+          "self_ms": 109.4769999999999,
+          "cumulative_ms": 256.472
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 2092,
+          "function": "sum",
+          "calls": 196875,
+          "self_ms": 106.06899999999999,
+          "cumulative_ms": 510.03999999999974
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/index_tricks.py",
+          "line": 318,
+          "function": "__getitem__",
+          "calls": 20241,
+          "self_ms": 101.99299999999998,
+          "cumulative_ms": 262.9599999999999
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'ravel' of 'numpy.ndarray' objects>",
+          "calls": 429222,
+          "self_ms": 97.51400000000001,
+          "cumulative_ms": 97.51400000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1234,
+          "function": "_update_passive_lane_topology_snapshot",
+          "calls": 233,
+          "self_ms": 97.0930000000001,
+          "cumulative_ms": 18931.959000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2168,
+          "function": "_risk_against_actor",
+          "calls": 1670,
+          "self_ms": 93.17500000000005,
+          "cumulative_ms": 6489.113000000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5382,
+          "function": "_physical_clearances",
+          "calls": 1670,
+          "self_ms": 87.88000000000001,
+          "cumulative_ms": 1345.6689999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4455,
+          "function": "_json_safe",
+          "calls": 138878,
+          "self_ms": 79.71800000000002,
+          "cumulative_ms": 134.45500000000004
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/function_base.py",
+          "line": 26,
+          "function": "linspace",
+          "calls": 7530,
+          "self_ms": 78.4899999999999,
+          "cumulative_ms": 194.78400000000008
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.getattr>",
+          "calls": 295406,
+          "self_ms": 76.27199999999999,
+          "cumulative_ms": 76.27199999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5425,
+          "function": "_base__risk_against_actor",
+          "calls": 1670,
+          "self_ms": 75.51399999999997,
+          "cumulative_ms": 2781.998
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.isinstance>",
+          "calls": 1322000,
+          "self_ms": 68.06500000000004,
+          "cumulative_ms": 68.06500000000004
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1878,
+          "function": "_combine_path_profile",
+          "calls": 1239,
+          "self_ms": 65.78599999999996,
+          "cumulative_ms": 430.82800000000003
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "sum",
+          "calls": 196875,
+          "self_ms": 63.78200000000002,
+          "cumulative_ms": 636.8410000000002
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 121,
+          "function": "isComplexType",
+          "calls": 424212,
+          "self_ms": 63.43800000000002,
+          "cumulative_ms": 86.21699999999993
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1177,
+          "function": "_make_carla_location",
+          "calls": 78010,
+          "self_ms": 59.373999999999974,
+          "cumulative_ms": 59.373999999999974
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method builtins.issubclass>",
+          "calls": 925056,
+          "self_ms": 59.297000000000004,
+          "cumulative_ms": 59.297000000000004
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 74,
+          "function": "<dictcomp>",
+          "calls": 235114,
+          "self_ms": 53.821999999999996,
+          "cumulative_ms": 53.821999999999996
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 8,
+          "function": "axes",
+          "calls": 16630,
+          "self_ms": 52.42999999999997,
+          "cumulative_ms": 281.007
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "concatenate",
+          "calls": 140303,
+          "self_ms": 48.98500000000002,
+          "cumulative_ms": 254.76600000000013
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'cumsum' of 'numpy.ndarray' objects>",
+          "calls": 39878,
+          "self_ms": 46.79200000000002,
+          "cumulative_ms": 46.79200000000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 729,
+          "function": "_arc_length",
+          "calls": 23328,
+          "self_ms": 46.539000000000016,
+          "cumulative_ms": 416.3830000000002
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/json/encoder.py",
+          "line": 333,
+          "function": "_iterencode_dict",
+          "calls": 508116,
+          "self_ms": 45.388999999999996,
+          "cumulative_ms": 70.586
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 88,
+          "function": "asanyarray",
+          "calls": 298403,
+          "self_ms": 45.05300000000005,
+          "cumulative_ms": 103.48500000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 53,
+          "function": "bounded_progress",
+          "calls": 3717,
+          "self_ms": 42.88600000000002,
+          "cumulative_ms": 46.15999999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 958,
+          "function": "_local_to_world",
+          "calls": 2259,
+          "self_ms": 42.47700000000001,
+          "cumulative_ms": 57.51299999999995
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/multiarray.py",
+          "line": 707,
+          "function": "dot",
+          "calls": 708253,
+          "self_ms": 42.43099999999999,
+          "cumulative_ms": 42.43099999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1964,
+          "function": "_point_in_occupancy_corridor",
+          "calls": 4284,
+          "self_ms": 41.439,
+          "cumulative_ms": 717.6850000000003
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 83,
+          "function": "atleast_2d",
+          "calls": 32130,
+          "self_ms": 40.95599999999996,
+          "cumulative_ms": 69.29400000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 20,
+          "function": "sample_polyline",
+          "calls": 5326,
+          "self_ms": 39.60099999999999,
+          "cumulative_ms": 556.2370000000005
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 27,
+          "function": "<listcomp>",
+          "calls": 5326,
+          "self_ms": 37.235,
+          "cumulative_ms": 79.23499999999991
+        }
+      ],
+      "top_cumulative": [
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/RTV_Q04_M2_C0/speed_probe.py",
+          "line": 25,
+          "function": "wrapped",
+          "calls": 233,
+          "self_ms": 2.7079999999999957,
+          "cumulative_ms": 68051.09400000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4666,
+          "function": "step",
+          "calls": 233,
+          "self_ms": 850.3569999999993,
+          "cumulative_ms": 68036.76200000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 6236,
+          "function": "_base_step",
+          "calls": 233,
+          "self_ms": 188.49999999999997,
+          "cumulative_ms": 47748.094999999994
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1209,
+          "function": "_current_waypoint_and_transform",
+          "calls": 466,
+          "self_ms": 38132.50600000002,
+          "cumulative_ms": 38132.50600000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2271,
+          "function": "_evaluate_candidate",
+          "calls": 1472,
+          "self_ms": 24.06600000000001,
+          "cumulative_ms": 27200.94799999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/RTV_Q04_M2_C0/recovery_candidate.py",
+          "line": 63,
+          "function": "evaluate",
+          "calls": 234,
+          "self_ms": 7.080999999999994,
+          "cumulative_ms": 25627.80799999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2370,
+          "function": "_evaluate_all",
+          "calls": 234,
+          "self_ms": 1.282999999999998,
+          "cumulative_ms": 24152.494999999995
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5754,
+          "function": "_base__evaluate_all",
+          "calls": 234,
+          "self_ms": 1.8759999999999954,
+          "cumulative_ms": 24120.408999999992
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 96,
+          "function": "validate_road",
+          "calls": 2024,
+          "self_ms": 19870.742999999988,
+          "cumulative_ms": 20768.61299999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 30,
+          "function": "connected_reference",
+          "calls": 233,
+          "self_ms": 25.074000000000026,
+          "cumulative_ms": 19395.324999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1234,
+          "function": "_update_passive_lane_topology_snapshot",
+          "calls": 233,
+          "self_ms": 97.0930000000001,
+          "cumulative_ms": 18931.959000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5643,
+          "function": "_base__evaluate_candidate",
+          "calls": 1472,
+          "self_ms": 10.217999999999995,
+          "cumulative_ms": 6518.940999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2168,
+          "function": "_risk_against_actor",
+          "calls": 1670,
+          "self_ms": 93.17500000000005,
+          "cumulative_ms": 6489.113000000002
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.core._multiarray_umath.implement_array_function>",
+          "calls": 1946167,
+          "self_ms": 1007.6820000000001,
+          "cumulative_ms": 4274.446000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5425,
+          "function": "_base__risk_against_actor",
+          "calls": 1670,
+          "self_ms": 75.51399999999997,
+          "cumulative_ms": 2781.998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 918,
+          "function": "_project_point_to_path",
+          "calls": 20417,
+          "self_ms": 890.9009999999996,
+          "cumulative_ms": 2276.289999999999
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "norm",
+          "calls": 457706,
+          "self_ms": 139.534,
+          "cumulative_ms": 1871.834
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1931,
+          "function": "_actor_relevance",
+          "calls": 1670,
+          "self_ms": 22.80300000000002,
+          "cumulative_ms": 1735.743999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/RTV_Q04_M2_C0/recovery_candidate.py",
+          "line": 127,
+          "function": "make",
+          "calls": 233,
+          "self_ms": 1.4759999999999973,
+          "cumulative_ms": 1642.0229999999992
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4556,
+          "function": "_make_result",
+          "calls": 233,
+          "self_ms": 5.546999999999998,
+          "cumulative_ms": 1584.997999999999
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/linalg/linalg.py",
+          "line": 2316,
+          "function": "norm",
+          "calls": 457706,
+          "self_ms": 746.3719999999996,
+          "cumulative_ms": 1561.1279999999986
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 5382,
+          "function": "_physical_clearances",
+          "calls": 1670,
+          "self_ms": 87.88000000000001,
+          "cumulative_ms": 1345.6689999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 33,
+          "function": "path_yaws",
+          "calls": 11224,
+          "self_ms": 298.36300000000017,
+          "cumulative_ms": 1340.8389999999997
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 14,
+          "function": "box_gap",
+          "calls": 8315,
+          "self_ms": 331.151,
+          "cumulative_ms": 1240.6760000000013
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4373,
+          "function": "_takeover_execution",
+          "calls": 162,
+          "self_ms": 0.46200000000000035,
+          "cumulative_ms": 827.8720000000004
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4610,
+          "function": "_emergency_stop_candidate",
+          "calls": 162,
+          "self_ms": 1.2789999999999992,
+          "cumulative_ms": 824.9169999999999
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1964,
+          "function": "_point_in_occupancy_corridor",
+          "calls": 4284,
+          "self_ms": 41.439,
+          "cumulative_ms": 717.6850000000003
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "dot",
+          "calls": 708253,
+          "self_ms": 183.13100000000003,
+          "cumulative_ms": 648.6459999999997
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "sum",
+          "calls": 196875,
+          "self_ms": 63.78200000000002,
+          "cumulative_ms": 636.8410000000002
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/road_policy.py",
+          "line": 20,
+          "function": "sample_polyline",
+          "calls": 5326,
+          "self_ms": 39.60099999999999,
+          "cumulative_ms": 556.2370000000005
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 73,
+          "function": "_wrapreduction",
+          "calls": 235114,
+          "self_ms": 149.57800000000003,
+          "cumulative_ms": 518.231
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/fromnumeric.py",
+          "line": 2092,
+          "function": "sum",
+          "calls": 196875,
+          "self_ms": 106.06899999999999,
+          "cumulative_ms": 510.03999999999974
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "stack",
+          "calls": 62934,
+          "self_ms": 23.061999999999998,
+          "cumulative_ms": 469.8659999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 2082,
+          "function": "_time_to_clear_occupancy_path",
+          "calls": 1670,
+          "self_ms": 2.5529999999999924,
+          "cumulative_ms": 432.0480000000001
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1878,
+          "function": "_combine_path_profile",
+          "calls": 1239,
+          "self_ms": 65.78599999999996,
+          "cumulative_ms": 430.82800000000003
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 729,
+          "function": "_arc_length",
+          "calls": 23328,
+          "self_ms": 46.539000000000016,
+          "cumulative_ms": 416.3830000000002
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/shape_base.py",
+          "line": 357,
+          "function": "stack",
+          "calls": 62934,
+          "self_ms": 109.87099999999985,
+          "cumulative_ms": 366.356
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 272319,
+          "self_ms": 361.2169999999998,
+          "cumulative_ms": 361.2169999999998
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1814,
+          "function": "_generate_keep_trajectory_candidates",
+          "calls": 233,
+          "self_ms": 0.7640000000000006,
+          "cumulative_ms": 347.74199999999973
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 1816,
+          "function": "<listcomp>",
+          "calls": 233,
+          "self_ms": 1.675999999999997,
+          "cumulative_ms": 339.039
+        },
+        {
+          "filename": "<builtin>",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "calls": 1180886,
+          "self_ms": 328.952,
+          "cumulative_ms": 328.952
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 6155,
+          "function": "_base__make_result",
+          "calls": 233,
+          "self_ms": 2.6089999999999964,
+          "cumulative_ms": 307.7330000000002
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "diff",
+          "calls": 63951,
+          "self_ms": 24.591000000000005,
+          "cumulative_ms": 302.22299999999984
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py",
+          "line": 4535,
+          "function": "_record_and_maybe_dump",
+          "calls": 233,
+          "self_ms": 0.9270000000000007,
+          "cumulative_ms": 290.03299999999984
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/simulation/leaderboard/team_code/trustrisk/physical_geometry.py",
+          "line": 8,
+          "function": "axes",
+          "calls": 16630,
+          "self_ms": 52.42999999999997,
+          "cumulative_ms": 281.007
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/lib/index_tricks.py",
+          "line": 318,
+          "function": "__getitem__",
+          "calls": 20241,
+          "self_ms": 101.99299999999998,
+          "cumulative_ms": 262.9599999999999
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "unwrap",
+          "calls": 11224,
+          "self_ms": 4.285999999999997,
+          "cumulative_ms": 259.5220000000003
+        },
+        {
+          "filename": "/home/ubuntu/anaconda3/envs/v2xverse/lib/python3.7/site-packages/numpy/core/_asarray.py",
+          "line": 16,
+          "function": "asarray",
+          "calls": 657568,
+          "self_ms": 109.4769999999999,
+          "cumulative_ms": 256.472
+        },
+        {
+          "filename": "<__array_function__ internals>",
+          "line": 2,
+          "function": "concatenate",
+          "calls": 140303,
+          "self_ms": 48.98500000000002,
+          "cumulative_ms": 254.76600000000013
+        },
+        {
+          "filename": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_cost_diagnosis_20261101_024228/RTV_Q04_M2_C0/recovery_candidate.py",
+          "line": 56,
+          "function": "write",
+          "calls": 470,
+          "self_ms": 28.138,
+          "cumulative_ms": 253.63800000000003
+        }
+      ],
+      "exclusive_groups_ms": {
+        "BUILTIN_FILE_IO": 165.99999999999972,
+        "OTHER_SELF": 6456.912000000769,
+        "ROAD_POLICY_PYTHON_SELF": 20031.66800000002,
+        "DECISION_PYTHON_SELF": 41358.09199999882,
+        "RECOVERY_ADAPTER_PYTHON_SELF": 38.48200000000001
+      },
+      "scope": "Diagnostic profiled calls only, category heuristic plus raw function names. Do not sum cumulative costs or substitute for unprofiled P95."
+    },
+    "endpoint": {
+      "version": "FORMAL_ENDPOINT_V1",
+      "errors": [],
+      "endpoint_complete": true,
+      "outcome": "EVALUATOR_BLOCKED",
+      "collision": false,
+      "diagnostic_callback_contact": false,
+      "route_completed": false,
+      "route_completion_percent": 54.196849354480015,
+      "blocked": true,
+      "timed_out": false,
+      "active_duration_s": 46.60000069439411,
+      "raw_native_scores": [
+        {
+          "score_composed": 54.196849354480015,
+          "score_penalty": 1.0,
+          "score_route": 54.196849354480015
+        }
+      ],
+      "terminal_protocol": "NATIVE_CRITERIA_BENCHMARK_TERMINAL_V1",
+      "scenario_qualified": false,
+      "formal_run": false,
+      "scope": "Native criterion events under benchmark termination; independent of scenario qualification"
+    },
+    "completion": {
+      "version": "PRESCRIBED_EVENT_COMPLETION_V1",
+      "safe_event_completed": false,
+      "clearance_time": 21.18913735821843,
+      "tail_m": 1.4417483160107878,
+      "tail_s": 30.70000045746565,
+      "tail_required": "20m OR 10s",
+      "total_stopped_s": 33.45000049844384,
+      "event_duration_s": 46.60000069439411,
+      "stop_metric_scope": "Left-sample integration at speed<0.1m/s; total stopping, not automatically needless",
+      "scope": "Declared route/priority ODD and sampled body/road evidence; no global safety proof",
+      "errors": [],
+      "post_event_gate_reached": false,
+      "outside_driving_sample_frames": [],
+      "event_exposed": true
+    }
+  }
+]

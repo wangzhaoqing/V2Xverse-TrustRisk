@@ -1,0 +1,91 @@
+{
+  "scope": "Offline ordering witness. Previously unexamined paths still require all native certificates.",
+  "source": "p24_tracking_envelope_20261127/cells/RTV_Q08/C1/P24_attempt_1/field_frames.jsonl",
+  "observations": [
+    {
+      "step": 512,
+      "p24_selected": {
+        "path": "field_progressive_offset_+0.00_d16.0+cap_4.71",
+        "original_gate": "accepted",
+        "base_cost": -13.635559303177866,
+        "centering_cost": 0.5034150479300685,
+        "combined_cost": -13.132144255247796
+      },
+      "proposed_first": {
+        "path": "field_progressive_offset_+0.00_d6.0+cap_4.71",
+        "original_gate": "ranked",
+        "base_cost": -13.559427094162082,
+        "centering_cost": 0.058986541691524945,
+        "combined_cost": -13.500440552470558
+      }
+    },
+    {
+      "step": 524,
+      "p24_selected": {
+        "path": "field_progressive_offset_+0.19_d12.0+cap_3.61",
+        "original_gate": "accepted",
+        "base_cost": -10.314265048827075,
+        "centering_cost": 0.16286797277474252,
+        "combined_cost": -10.151397076052332
+      },
+      "proposed_first": {
+        "path": "field_progressive_offset_+0.19_d12.0+cap_3.61",
+        "original_gate": "accepted",
+        "base_cost": -10.314265048827075,
+        "centering_cost": 0.16286797277474252,
+        "combined_cost": -10.151397076052332
+      }
+    },
+    {
+      "step": 540,
+      "p24_selected": {
+        "path": "field_progressive_offset_+0.00_d16.0+cap_3.04",
+        "original_gate": "accepted",
+        "base_cost": -8.410026069332538,
+        "centering_cost": 1.1578719002765059,
+        "combined_cost": -7.252154169056032
+      },
+      "proposed_first": {
+        "path": "field_progressive_offset_+0.00_d6.0+cap_2.90",
+        "original_gate": "ranked",
+        "base_cost": -7.938159103696663,
+        "centering_cost": 0.20096443392700816,
+        "combined_cost": -7.737194669769655
+      }
+    },
+    {
+      "step": 556,
+      "p24_selected": {
+        "path": "field_progressive_offset_+0.00_d16.0+cap_2.37",
+        "original_gate": "accepted",
+        "base_cost": -6.896092469256233,
+        "centering_cost": 1.280245757499995,
+        "combined_cost": -5.615846711756238
+      },
+      "proposed_first": {
+        "path": "field_progressive_offset_+0.00_d6.0+cap_2.37",
+        "original_gate": "ranked",
+        "base_cost": -6.69039069964505,
+        "centering_cost": 0.3326982954406516,
+        "combined_cost": -6.357692404204399
+      }
+    },
+    {
+      "step": 580,
+      "p24_selected": {
+        "path": "field_progressive_offset_+0.00_d16.0+cap_4.84",
+        "original_gate": "accepted",
+        "base_cost": -6.994780211855485,
+        "centering_cost": 1.4059021813368369,
+        "combined_cost": -5.588878030518648
+      },
+      "proposed_first": {
+        "path": "field_progressive_offset_+0.00_d6.0+cap_3.19",
+        "original_gate": "ranked",
+        "base_cost": -6.56648185696133,
+        "centering_cost": 0.4550007877717522,
+        "combined_cost": -6.111481069189578
+      }
+    }
+  ]
+}

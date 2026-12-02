@@ -1,0 +1,46 @@
+{
+  "objective": "Use the same occupancy field to choose actual TrustRisk L2 paths and improve matched V2Xverse closed-loop results",
+  "current_revision": "r11",
+  "state": "R3C0 r11 completed safely in44.90s vs46.15s baseline; pending bypass acceleration fixed. R3C1 baseline running, then all development r11 cases and conditional held-out validation.",
+  "baseline": "policies/baseline: previous L2 planner, with adaptive bypass for R3A in both arms",
+  "prior_probe": "probe_r1_rtv: Completed, 4 field trajectories actually controlled, 32.85 s vs previous 32.60 s; not promoted",
+  "development_cases": [
+    "RTV_Q08",
+    "GHO_Q09",
+    "CUT_Q01",
+    "IVI_Q01",
+    "ULT_Q01",
+    "R3A_F01"
+  ],
+  "validation_cases": [
+    "RTV_Q01",
+    "GHO_Q12",
+    "CUT_Q06",
+    "IVI_Q09",
+    "ULT_Q08",
+    "R1A_F01",
+    "R2A_F01",
+    "R3A_F02"
+  ],
+  "conditions": [
+    "C0",
+    "C1"
+  ],
+  "planned_native_runs": 56,
+  "driver": "experiments/risk_field_decision/field_campaign.py",
+  "smoke_pid": 1180392,
+  "server_port": 41000,
+  "execution_env": {
+    "FAST_EVAL": "1",
+    "CUDA_LAUNCH_BLOCKING": "0",
+    "OMP_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "notes": "Original project CARLA only. External CARLA 0.9.15 port 2000 is a different job; do not touch. Two initial simultaneous debug-kernel performance trials were interrupted before interaction and retained as unaccepted. Single sequential async-kernel mode gives ~1 s inference and is identical in both arms. Do not claim improved outcome before matched experiments pass. r2 RTV C0 slower by 0.65 s. r3 removed avoidable soft-risk braking but still +0.15 s. r4 also allows speed search on uncommitted native recovery paths; active lane/return ownership still capped. Baseline C1 completed and was measured after stopping the r2 driver. r5 GHO_Q09/C0 failed blocked (63.8%, 0 collision/offroad), actual field selections13. r6 retains risk-ranked continuation candidates in the native safety/release pool after L2 activation; requires three fresh same-path safe observations, stricter .18 occupancy and 1.5 m/s pool speed, no state/counter/control override.",
+  "gate_log": "r10_gate.log",
+  "next": "Development acceptance automatically starts 8 held-out instances x C0/C1 paired validation; full report also requires held-out measurable gain.",
+  "completed_main_cells": 12,
+  "workflow_script": "run_r11_sequence.sh",
+  "workflow_log": "r11_workflow.log"
+}

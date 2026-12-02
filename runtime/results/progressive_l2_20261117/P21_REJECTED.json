@@ -1,0 +1,71 @@
+{
+  "revision": "p21",
+  "status": "REJECTED_PRIOR_COMMAND_BODY_COVERAGE",
+  "passed": [
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ]
+  ],
+  "failed": [
+    "GHO_Q08",
+    "C1"
+  ],
+  "unrun": [
+    [
+      "R2A_F01",
+      "C1"
+    ]
+  ],
+  "checks": {
+    "execution_exit": false,
+    "evidence": false,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "native": {
+    "native_status": "Completed",
+    "route_pct": 100.0,
+    "game_s": 32.600000485777855,
+    "wall_s": 495.90827894210815,
+    "stationary_after_staging_s": 4.2,
+    "longest_stop_s": 2.35,
+    "field_selected": 43,
+    "task_complete": false,
+    "safe": true
+  },
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "checked_ticks": 204,
+  "violations": 2,
+  "maximum_outside_m": 0.0065996102455287975,
+  "numeric_allowance_m": 0.001,
+  "evidence": "diagnostics/p21_gho_q08_prefix_cause.json",
+  "evidence_sha256": "ffd08b58f7e795a7ce08af01256eb24c3ec9377575ae59ffdf729edb5cda0f19",
+  "reason": "At decision 496 the returned command switched from 0.75 throttle to 0.375 brake. The physical car continued accelerating for the first two ticks. The model allowed at most coasting once current throttle went to zero. The front-left corner advanced beyond the prior forward face at +0.15s and +0.20s.",
+  "counted_as_success": false,
+  "default_changed": false,
+  "next_revision": "p22",
+  "archived_progress": "progress_p21_final_stopped.json"
+}

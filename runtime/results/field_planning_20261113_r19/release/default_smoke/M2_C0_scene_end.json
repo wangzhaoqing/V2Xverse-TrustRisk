@@ -1,0 +1,89 @@
+{
+  "owned_ids": [
+    44586,
+    44587,
+    44584,
+    44585
+  ],
+  "ego_id": 44579,
+  "cleanup_errors": [],
+  "removal_verification": "DEFERRED_TO_RUNNER_AFTER_EVALUATOR",
+  "collision_events": [],
+  "terminal": null,
+  "final_scene": {
+    "online_contract_sha256": null,
+    "arrival_gate_reason": null,
+    "estimated_ego_arrival_s": null,
+    "frame": 2987470,
+    "t": 51.54254199191928,
+    "elapsed": 47.85000071302056,
+    "staging": false,
+    "active": true,
+    "target_motion_commanded": true,
+    "trigger_time": 18.592541500926018,
+    "trigger_reason": "DISTANCE",
+    "ego": {
+      "id": 44579,
+      "type_id": "vehicle.lincoln.mkz2017",
+      "x": 209.82586279130737,
+      "y": -89.483163634492,
+      "z": 0.7530048739850771,
+      "yaw": -90.75083923339844,
+      "ex": 2.4508416652679443,
+      "ey": 1.0641621351242065,
+      "ez": 0.7553732395172119,
+      "pitch": -0.11209022998809814,
+      "roll": 0.0011403202079236507,
+      "speed": 3.1968227291457594,
+      "vx": -0.04226846992969513,
+      "vy": -3.196542978286743,
+      "transform": {
+        "x": 209.825927734375,
+        "y": -89.47771453857422,
+        "z": 0.03415370732545853,
+        "yaw": -90.75083923339844,
+        "pitch": -0.11209022998809814,
+        "roll": 0.0011403202079236507
+      }
+    },
+    "target": {
+      "id": 44584,
+      "type_id": "walker.pedestrian.0001",
+      "x": 200.8535919189453,
+      "y": -59.15998458862305,
+      "z": 0.9514999389648438,
+      "yaw": 179.3407745361328,
+      "ex": 0.3400000035762787,
+      "ey": 0.3400000035762787,
+      "ez": 0.9300000071525574,
+      "pitch": 0.0,
+      "roll": 0.0,
+      "speed": 0.0,
+      "vx": 0.0,
+      "vy": 0.0,
+      "transform": {
+        "x": 200.8535919189453,
+        "y": -59.15998458862305,
+        "z": 0.9514999389648438,
+        "yaw": 179.3407745361328,
+        "pitch": 0.0,
+        "roll": 0.0
+      }
+    },
+    "ego_s": 110.42098681252214,
+    "target_s": 12.825902192730123,
+    "ego_error_m": 0.00014746678817970603,
+    "target_error_m": 1.5937578539243422e-05,
+    "target_path_completed": true,
+    "target_control": {
+      "direction": [
+        0.0,
+        0.0
+      ],
+      "speed": 0.0
+    },
+    "sampled_obb_overlap": false,
+    "control_authority": "METHOD"
+  },
+  "G0_G1": "NOT_APPROVED"
+}

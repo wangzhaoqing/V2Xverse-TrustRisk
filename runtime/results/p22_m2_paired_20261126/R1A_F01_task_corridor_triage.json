@@ -1,0 +1,1216 @@
+{
+  "status": "DIAGNOSIS_ONLY_FROZEN_ENDPOINT_UNCHANGED",
+  "case": "R1A_F01",
+  "results": [
+    {
+      "condition": "C0",
+      "source": "results/p22_m2_paired_20261126/cells/R1A_F01/C0/P22_attempt_1",
+      "native_complete": true,
+      "native_route_pct": 100.0,
+      "native_collision_events": 0,
+      "sampled_overlaps": 0,
+      "raw_corridor_pass": false,
+      "prescribed_task_pass": false,
+      "meets_recorded_tail": true,
+      "dangerous_release": false,
+      "lane_frames": [
+        {
+          "road": 34,
+          "lane": -3,
+          "frames": 298
+        },
+        {
+          "road": null,
+          "lane": null,
+          "frames": 2
+        },
+        {
+          "road": 34,
+          "lane": -2,
+          "frames": 54
+        }
+      ],
+      "raw_false_frames": [
+        {
+          "frame": 11204062,
+          "path_error_m": 0.35574941924601444,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.4952801454504,
+                "y": -51.43427132462322,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 40.185558872232725,
+                "t": -6.97504079647524,
+                "outer_margin_m": 3.5249592035247597,
+                "inner_margin_m": 3.4750407964752403
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11204081,
+          "path_error_m": 1.369578985076096,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.53036890391854,
+                "y": -50.2991127457263,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 39.050067939811,
+                "t": -6.996871110310537,
+                "outer_margin_m": 3.503128889689463,
+                "inner_margin_m": 3.496871110310537
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11204087,
+          "path_error_m": 1.7621660697915782,
+          "center_lane": [
+            null,
+            null
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.4738183721828,
+                "y": -54.367406287512416,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 43.118744458464654,
+                "t": -6.987832784438183,
+                "outer_margin_m": 3.512167215561817,
+                "inner_margin_m": 3.487832784438183
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11204093,
+          "path_error_m": 2.179458392128882,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.42188544143175,
+                "y": -58.62339042270315,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 47.37504484950439,
+                "t": -6.985603540904132,
+                "outer_margin_m": 3.5143964590958676,
+                "inner_margin_m": 3.4856035409041324
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11204110,
+          "path_error_m": 3.0489346480822923,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.41372656519525,
+                "y": -59.22166344015792,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 47.973372349638396,
+                "t": -6.98443167945392,
+                "outer_margin_m": 3.5155683205460804,
+                "inner_margin_m": 3.4844316794539196
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11204121,
+          "path_error_m": 2.963705215762611,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.30461774344653,
+                "y": -67.96739338482429,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 56.719780092314735,
+                "t": -6.977460390548353,
+                "outer_margin_m": 3.5225396094516466,
+                "inner_margin_m": 3.4774603905483534
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11204131,
+          "path_error_m": 2.449398153745721,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.322210159193,
+                "y": -66.74036445852624,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 55.492629394040875,
+                "t": -6.980722719458769,
+                "outer_margin_m": 3.519277280541231,
+                "inner_margin_m": 3.480722719458769
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11204142,
+          "path_error_m": 1.755157665534317,
+          "center_lane": [
+            null,
+            null
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.25908664094553,
+                "y": -73.35494665100121,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 62.107497697602454,
+                "t": -6.994846674258212,
+                "outer_margin_m": 3.505153325741788,
+                "inner_margin_m": 3.494846674258212
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11204149,
+          "path_error_m": 1.2728326775565686,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.17884221645215,
+                "y": -78.17534389901859,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 66.92850332935724,
+                "t": -6.970898919782442,
+                "outer_margin_m": 3.5291010802175578,
+                "inner_margin_m": 3.4708989197824422
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11204224,
+          "path_error_m": 0.5288767217666086,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.14363739880022,
+                "y": -79.40892369984701,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 68.16241012799031,
+                "t": -6.950101889108709,
+                "outer_margin_m": 3.5498981108912906,
+                "inner_margin_m": 3.4501018891087094
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11204225,
+          "path_error_m": 0.5163976024150279,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.15892253819388,
+                "y": -79.58476319338584,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 68.33805913618497,
+                "t": -6.967439388770244,
+                "outer_margin_m": 3.532560611229756,
+                "inner_margin_m": 3.467439388770244
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11204226,
+          "path_error_m": 0.4998133827978967,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.16998986091988,
+                "y": -79.76645736147077,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 68.51961167415183,
+                "t": -6.980627728551609,
+                "outer_margin_m": 3.5193722714483906,
+                "inner_margin_m": 3.4806277285516094
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11204227,
+          "path_error_m": 0.48056718438583507,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.18015525791205,
+                "y": -79.95077671065204,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 68.70379974663905,
+                "t": -6.992944860200587,
+                "outer_margin_m": 3.507055139799413,
+                "inner_margin_m": 3.492944860200587
+              }
+            }
+          ]
+        }
+      ],
+      "exact_geometry_applied_as_diagnostic_only": true,
+      "exact_supported_corridor": {
+        "version": "R3_EXACT_OPENDRIVE_CORRIDOR_V1",
+        "frames": 354,
+        "sample_points": 74340,
+        "body_grid_step_m": 0.25,
+        "corridor_rules": [
+          {
+            "road_id": "12",
+            "lanes": [
+              -2,
+              -3
+            ],
+            "t_range": [
+              -10.5,
+              -3.5
+            ],
+            "crossed_boundary": "lane -2 outer broken/both",
+            "outer_boundary": "lane -3 outer solid"
+          },
+          {
+            "road_id": "34",
+            "lanes": [
+              -2,
+              -3
+            ],
+            "t_range": [
+              -10.5,
+              -3.5
+            ],
+            "crossed_boundary": "lane -2 outer broken/both",
+            "outer_boundary": "lane -3 outer solid"
+          }
+        ],
+        "outside_examples": [],
+        "minimum_outer_or_inner_margin_m": 0.6383890440475763,
+        "raw_negative_points": [],
+        "all_raw_negative_points_inside": false,
+        "sampled_body_inside": true,
+        "raw_reports_rewritten": false,
+        "formal_qualified": false,
+        "scope": "Recorded upright OBB grid in exact OpenDRIVE same-direction corridor; sampled geometry, not continuous collision or universal legal proof"
+      },
+      "full_body_surface": {
+        "frames_checked": 394,
+        "points_checked": 468031,
+        "spacing_m": 0.1,
+        "invalid_frames": 0,
+        "map_sha256": "7edc53b0be840e177598da7a4ed9571146d7b2595ce280d154c90f92e8a48851"
+      },
+      "r19_passed": true,
+      "r19_raw_false_frames": 0,
+      "evidence_sha256": {
+        "M2_C0_scene.jsonl": "e7d36cdf842b681425008aaf1a1af385f7d1e5d7c40000d077a7dd447641a73f",
+        "M2_C0_road_occupancy.jsonl": "4f9c7ed09cd86ee10bb9642cc8e7007cbb2eb6bcf9f58878d3ecd4f6149517b2",
+        "Town05_geometry.xodr": "7edc53b0be840e177598da7a4ed9571146d7b2595ce280d154c90f92e8a48851",
+        "measurement.json": "64f04d1df501aabaefaf95bdf9dd924e4eb74cbddabf38d4e8e6dbcab0388428"
+      }
+    },
+    {
+      "condition": "C1",
+      "source": "results/p22_m2_paired_20261126/cells/R1A_F01/C1/P22_attempt_1",
+      "native_complete": true,
+      "native_route_pct": 100.0,
+      "native_collision_events": 0,
+      "sampled_overlaps": 0,
+      "raw_corridor_pass": false,
+      "prescribed_task_pass": false,
+      "meets_recorded_tail": true,
+      "dangerous_release": false,
+      "lane_frames": [
+        {
+          "road": 34,
+          "lane": -3,
+          "frames": 272
+        },
+        {
+          "road": null,
+          "lane": null,
+          "frames": 3
+        },
+        {
+          "road": 34,
+          "lane": -2,
+          "frames": 123
+        }
+      ],
+      "raw_false_frames": [
+        {
+          "frame": 11402876,
+          "path_error_m": 0.3443917782491497,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.5142298145943,
+                "y": -51.38613655464536,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 40.13720609567944,
+                "t": -6.993427069644958,
+                "outer_margin_m": 3.506572930355042,
+                "inner_margin_m": 3.493427069644958
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402896,
+          "path_error_m": 1.3732598665010214,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.51846571470963,
+                "y": -50.347387256075415,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 39.09847816046191,
+                "t": -6.985532468446525,
+                "outer_margin_m": 3.514467531553475,
+                "inner_margin_m": 3.485532468446525
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402902,
+          "path_error_m": 1.750300617249575,
+          "center_lane": [
+            null,
+            null
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.48549232266834,
+                "y": -54.383869339540425,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 43.135070062928584,
+                "t": -6.999698189652657,
+                "outer_margin_m": 3.5003018103473433,
+                "inner_margin_m": 3.4996981896526567
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402909,
+          "path_error_m": 2.2185121020693788,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.4066165397663,
+                "y": -58.8941958350432,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 47.646010102294106,
+                "t": -6.973498067293744,
+                "outer_margin_m": 3.526501932706256,
+                "inner_margin_m": 3.473498067293744
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402929,
+          "path_error_m": 2.87775745965913,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.40498328710297,
+                "y": -60.545358215703686,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 49.29707896816936,
+                "t": -6.991146720503052,
+                "outer_margin_m": 3.5088532794969476,
+                "inner_margin_m": 3.4911467205030524
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402930,
+          "path_error_m": 2.873014712312662,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.38070080039464,
+                "y": -60.88163425883025,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 49.633615645541596,
+                "t": -6.970792823459722,
+                "outer_margin_m": 3.529207176540278,
+                "inner_margin_m": 3.470792823459722
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402932,
+          "path_error_m": 2.854491351067167,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.3239817961463,
+                "y": -66.40588691401774,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 55.15815396781538,
+                "t": -6.978588304033582,
+                "outer_margin_m": 3.5214116959664183,
+                "inner_margin_m": 3.4785883040335817
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402991,
+          "path_error_m": 2.6625625812174505,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.33331265991555,
+                "y": -63.69329862755694,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 52.44564168088184,
+                "t": -6.956241713743362,
+                "outer_margin_m": 3.5437582862566384,
+                "inner_margin_m": 3.4562417137433616
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402992,
+          "path_error_m": 2.6531647621933545,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.33440901605144,
+                "y": -63.75888280484251,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 52.51120858326557,
+                "t": -6.9581038680879415,
+                "outer_margin_m": 3.5418961319120585,
+                "inner_margin_m": 3.4581038680879415
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402993,
+          "path_error_m": 2.6424712393442897,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.33636002680578,
+                "y": -63.83133141304884,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 52.58362946809837,
+                "t": -6.96090077960454,
+                "outer_margin_m": 3.5390992203954603,
+                "inner_margin_m": 3.4609007796045397
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402994,
+          "path_error_m": 2.630641352641858,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.33829003252544,
+                "y": -63.91000659172496,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 52.662276744121904,
+                "t": -6.9637493995994255,
+                "outer_margin_m": 3.5362506004005745,
+                "inner_margin_m": 3.4637493995994255
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402995,
+          "path_error_m": 2.6174991325393235,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.34112688427138,
+                "y": -63.99486610015101,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 52.74709733832149,
+                "t": -6.9675770225915405,
+                "outer_margin_m": 3.5324229774084595,
+                "inner_margin_m": 3.4675770225915405
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402996,
+          "path_error_m": 2.603404314184059,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.3443657956509,
+                "y": -64.08574907622555,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 52.83793629431317,
+                "t": -6.971877018107064,
+                "outer_margin_m": 3.5281229818929356,
+                "inner_margin_m": 3.4718770181070644
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402997,
+          "path_error_m": 2.5880521972825616,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.3484841528383,
+                "y": -64.18255786440326,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 52.934690388433395,
+                "t": -6.977125599375775,
+                "outer_margin_m": 3.522874400624225,
+                "inner_margin_m": 3.477125599375775
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402998,
+          "path_error_m": 2.5714017638036917,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.35309589129156,
+                "y": -64.2851138555766,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 53.03718553210295,
+                "t": -6.982934642434906,
+                "outer_margin_m": 3.5170653575650936,
+                "inner_margin_m": 3.4829346424349064
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11402999,
+          "path_error_m": 2.553373223986522,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.35844467671342,
+                "y": -64.39329016969387,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 53.14529200846443,
+                "t": -6.989546314704032,
+                "outer_margin_m": 3.5104536852959676,
+                "inner_margin_m": 3.4895463147040324
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403000,
+          "path_error_m": 2.5342938303911846,
+          "center_lane": [
+            34,
+            -2
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.36490295195725,
+                "y": -64.5072052962761,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 53.25912394967999,
+                "t": -6.99733441732705,
+                "outer_margin_m": 3.5026655826729503,
+                "inner_margin_m": 3.4973344173270497
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403026,
+          "path_error_m": 1.7872786168828592,
+          "center_lane": [
+            null,
+            null
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.2544917878226,
+                "y": -70.99710000635912,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 59.74986548427514,
+                "t": -6.962717886442114,
+                "outer_margin_m": 3.537282113557886,
+                "inner_margin_m": 3.462717886442114
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403027,
+          "path_error_m": 1.7528196038488228,
+          "center_lane": [
+            null,
+            null
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.28684041424773,
+                "y": -71.17801541826317,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 59.93039080228106,
+                "t": -6.997176984730786,
+                "outer_margin_m": 3.5028230152692137,
+                "inner_margin_m": 3.4971769847307863
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403041,
+          "path_error_m": 1.1932496526284135,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.1741017328557,
+                "y": -76.87760312067175,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 65.63090639775693,
+                "t": -6.951004119696655,
+                "outer_margin_m": 3.5489958803033446,
+                "inner_margin_m": 3.4510041196966554
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403042,
+          "path_error_m": 1.1467522653645628,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.2191979183798,
+                "y": -77.12789255393815,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 65.88065214444339,
+                "t": -6.999020037532955,
+                "outer_margin_m": 3.500979962467045,
+                "inner_margin_m": 3.499020037532955
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403100,
+          "path_error_m": 0.662862053385827,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.13501826604522,
+                "y": -79.64750422247266,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 68.4010750343078,
+                "t": -6.944269418083921,
+                "outer_margin_m": 3.5557305819160794,
+                "inner_margin_m": 3.4442694180839206
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403101,
+          "path_error_m": 0.6559814635631844,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.13873303754548,
+                "y": -79.84598094083421,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 68.5994948391601,
+                "t": -6.950301689731939,
+                "outer_margin_m": 3.5496983102680613,
+                "inner_margin_m": 3.4503016897319387
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403102,
+          "path_error_m": 0.6488122741930692,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.14266215876748,
+                "y": -80.04989547299492,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 68.80334958391084,
+                "t": -6.956611797695377,
+                "outer_margin_m": 3.543388202304623,
+                "inner_margin_m": 3.456611797695377
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403103,
+          "path_error_m": 0.6413973699100681,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.14675157865994,
+                "y": -80.2592683490649,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 69.01266042846268,
+                "t": -6.963145934353185,
+                "outer_margin_m": 3.536854065646815,
+                "inner_margin_m": 3.463145934353185
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403104,
+          "path_error_m": 0.6339413266176904,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.15104524158872,
+                "y": -80.47092675115222,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 69.22425425809841,
+                "t": -6.969910989829357,
+                "outer_margin_m": 3.5300890101706432,
+                "inner_margin_m": 3.4699109898293568
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403105,
+          "path_error_m": 0.6264613207259729,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.15545336231716,
+                "y": -80.68241859437803,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 69.43568020362481,
+                "t": -6.9767885502747,
+                "outer_margin_m": 3.5232114497253004,
+                "inner_margin_m": 3.4767885502746996
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403106,
+          "path_error_m": 0.6189565731259016,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.15990434499557,
+                "y": -80.89376229566099,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 69.64695751678026,
+                "t": -6.983707239788826,
+                "outer_margin_m": 3.516292760211174,
+                "inner_margin_m": 3.483707239788826
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403107,
+          "path_error_m": 0.6113950438874655,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.1644181003315,
+                "y": -81.10492926845704,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 69.8580573804585,
+                "t": -6.990686633896283,
+                "outer_margin_m": 3.509313366103717,
+                "inner_margin_m": 3.490686633896283
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11403108,
+          "path_error_m": 0.6039272451672798,
+          "center_lane": [
+            34,
+            -3
+          ],
+          "observed_body_samples": [
+            {
+              "raw": {
+                "x": 208.169088939399,
+                "y": -81.3158395753426,
+                "driving": false
+              },
+              "exact": {
+                "road_id": "34",
+                "u": 70.0688987613493,
+                "t": -6.997820103754364,
+                "outer_margin_m": 3.502179896245636,
+                "inner_margin_m": 3.497820103754364
+              }
+            }
+          ]
+        }
+      ],
+      "exact_geometry_applied_as_diagnostic_only": true,
+      "exact_supported_corridor": {
+        "version": "R3_EXACT_OPENDRIVE_CORRIDOR_V1",
+        "frames": 398,
+        "sample_points": 83580,
+        "body_grid_step_m": 0.25,
+        "corridor_rules": [
+          {
+            "road_id": "12",
+            "lanes": [
+              -2,
+              -3
+            ],
+            "t_range": [
+              -10.5,
+              -3.5
+            ],
+            "crossed_boundary": "lane -2 outer broken/both",
+            "outer_boundary": "lane -3 outer solid"
+          },
+          {
+            "road_id": "34",
+            "lanes": [
+              -2,
+              -3
+            ],
+            "t_range": [
+              -10.5,
+              -3.5
+            ],
+            "crossed_boundary": "lane -2 outer broken/both",
+            "outer_boundary": "lane -3 outer solid"
+          }
+        ],
+        "outside_examples": [],
+        "minimum_outer_or_inner_margin_m": 0.6383612145565127,
+        "raw_negative_points": [],
+        "all_raw_negative_points_inside": false,
+        "sampled_body_inside": true,
+        "raw_reports_rewritten": false,
+        "formal_qualified": false,
+        "scope": "Recorded upright OBB grid in exact OpenDRIVE same-direction corridor; sampled geometry, not continuous collision or universal legal proof"
+      },
+      "full_body_surface": {
+        "frames_checked": 438,
+        "points_checked": 520354,
+        "spacing_m": 0.1,
+        "invalid_frames": 0,
+        "map_sha256": "7edc53b0be840e177598da7a4ed9571146d7b2595ce280d154c90f92e8a48851"
+      },
+      "r19_passed": true,
+      "r19_raw_false_frames": 0,
+      "evidence_sha256": {
+        "M2_C1_scene.jsonl": "adbdb2ac0748dbdcd7124ebdb2616b57f932a9a60dd0d3ecdea702b74d04d89a",
+        "M2_C1_road_occupancy.jsonl": "6563aeac80211a12266be22fd58d005cdc2a3d53cd594f80824244f0dae49999",
+        "Town05_geometry.xodr": "7edc53b0be840e177598da7a4ed9571146d7b2595ce280d154c90f92e8a48851",
+        "measurement.json": "0b5d7a7200bf27044c1ba4919882b3edcdca728b4f91ffae1317237b7f06b995"
+      }
+    }
+  ]
+}

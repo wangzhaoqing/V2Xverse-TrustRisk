@@ -1,0 +1,18 @@
+{
+  "command": [
+    "bash",
+    "/home/wangzhaoqing/V2Xverse/results/local_m2_20261105_221418/eval_bridge.sh",
+    "0",
+    "41000",
+    "five_methods_e4423f434eee4b43bc4c1483d05322c9_M2_C0",
+    "0",
+    "codriving_local_8_10",
+    ""
+  ],
+  "cwd": "/home/wangzhaoqing/V2Xverse",
+  "result_root": "/home/wangzhaoqing/V2Xverse/results/results_driving_five_methods_e4423f434eee4b43bc4c1483d05322c9_M2_C0",
+  "python_unbuffered": true,
+  "status": "EXITED",
+  "returncode": 0,
+  "stdout_sha256": "ccf0041f5757f30a0a7d291831a3417c9c114a0276557abe6b225ab04a3791b8"
+}

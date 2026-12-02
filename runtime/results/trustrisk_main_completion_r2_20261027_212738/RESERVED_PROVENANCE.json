@@ -1,0 +1,9 @@
+{
+  "source": "/media/ubuntu/D0DA6771DA6752B0/V2Xverse/results/trustrisk_main_completion_20261023_130834",
+  "geometry_sha256": "b80e7bbe1447739f72e4f777802835d401013e5b0e407e95e28f8507d78a7645",
+  "history_selected_before_first_probe": true,
+  "prior_invalid_initialization_retained": true,
+  "new_layout_search": false,
+  "method_results_used": false,
+  "scope": "Same reserved geometry; raw shoulder query gaps checked against exact pinned OpenDRIVE, no actor relocation"
+}

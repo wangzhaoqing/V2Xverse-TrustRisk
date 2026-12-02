@@ -1,0 +1,40 @@
+{
+  "revision": "p16",
+  "reason": "Retain .75 throttle, lawful neighbour resolver and bounded terminal recovery. Add independent hard complete effective-body Driving coverage at every dense pose of the full two-second reachable geometry, even when the native initial-straddling recovery returns True. Preserve all original native/guard diagnostics and all four other road gates. Retest unsafe RTV counterexample first.",
+  "cells": [
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ],
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ]
+  ],
+  "scope": "6 known instances / 7 predeclared conditions; development and regression, not independent new validation.",
+  "acceptance": {
+    "safety": "All seven fresh source-identical conditions pass actual collision/offroad/task/evidence/BEV/prior-body checks. Every selected moving or actual NAV handoff trajectory additionally passes the independent complete effective-body Driving surface certificate; no native straddling exception can override it.",
+    "efficiency": "All six paired completed-route total time must not exceed P12 205.50s; CUT should improve over P12 33.30s, and RTV should not regress from P12 34.95s. Also disclose per-case r19 differences; r19 CUT28.55/RTV32.60 are improvement goals, not fabricated success gates.",
+    "fallback": "P12 accepted archived milestone; never mix revisions."
+  }
+}

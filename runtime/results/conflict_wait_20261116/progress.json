@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE",
+  "revision": "r20a",
+  "passed": [
+    {
+      "case": "GHO_Q09",
+      "condition": "C0"
+    },
+    {
+      "case": "GHO_Q08",
+      "condition": "C1"
+    },
+    {
+      "case": "RTV_Q08",
+      "condition": "C0"
+    },
+    {
+      "case": "R3A_F01",
+      "condition": "C0"
+    },
+    {
+      "case": "R2A_F01",
+      "condition": "C1"
+    },
+    {
+      "case": "CUT_Q01",
+      "condition": "C1"
+    }
+  ],
+  "remaining": [],
+  "required_work_remaining": []
+}

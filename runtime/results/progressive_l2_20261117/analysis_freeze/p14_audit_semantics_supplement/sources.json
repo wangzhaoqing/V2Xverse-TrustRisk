@@ -1,0 +1,9 @@
+{
+  "sources": {
+    "experiments/risk_field_decision/progressive_audit.py": "7a17c0f9d846bca146702d9a2160caf34451ffb3764e9152c6f6f37498eccae8",
+    "experiments/risk_field_decision/test_progressive_audit.py": "51694d65f695b5c25cf232b5218e9d8b6788ee6bdb1087672da341bf2b8f1569",
+    "results/progressive_l2_20261117/p14_post_adapter_audit_checks.log": "27a4aeba48a51bf06bb69d359794343c04ce040eed1eaa710ced5b5bb6fa8744"
+  },
+  "scope": "After-trial archive of pre-measurement auditor semantic fix for v2 null lookup reconciliation; not claimed as pretrial freeze. Frozen policy31 unchanged. P14 failed due independent terminal evidence issue, not accepted.",
+  "original_pretrial_preserved": true
+}

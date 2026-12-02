@@ -1,0 +1,2 @@
+cd /media/ubuntu/D0DA6771DA6752B0/V2Xverse && tar --keep-old-files -xzf trustrisk_frozen_continue_20261028.tar.gz && python trustrisk_frozen_continue_20261028/verify_package.py
+cd /media/ubuntu/D0DA6771DA6752B0/V2Xverse && export RUN="$PWD/results/trustrisk_frozen_continue_$(date +%Y%m%d_%H%M%S)" && env -u LD_LIBRARY_PATH python trustrisk_frozen_continue_20261028/run_continue.py --root "$PWD" --package "$PWD/trustrisk_main_completion_20261028_r4" --parent-run "$PWD/results/trustrisk_main_completion_r4_20261028_021930" --out "$RUN" --port 41000 --execute --exclusive-world

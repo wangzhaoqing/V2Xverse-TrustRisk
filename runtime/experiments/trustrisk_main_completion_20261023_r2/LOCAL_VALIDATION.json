@@ -1,0 +1,10 @@
+{
+  "python37_parsed_files": 257,
+  "unit_tests_expected": 54,
+  "actual_carla_runs": 0,
+  "actual_gpu_runs": 0,
+  "actual_formal_runs": 0,
+  "actual_parent_physics_reanalysed": 4,
+  "actual_new_parent_online_traces_recomputed": 2,
+  "server_qualification": "PENDING"
+}

@@ -1,0 +1,104 @@
+{
+  "scope": "Recorded timed candidate waypoints only. Full road horizons, body, collision and control still require native certification.",
+  "step": 972,
+  "original_native_reasons": {
+    "opposes_lane_direction": 214
+  },
+  "first_sample_corrected_reasons": {
+    "sampled_driving_and_boundaries": 199,
+    "opposes_lane_direction": 15
+  },
+  "downstream_native_road_ok": 199,
+  "passing_examples": [
+    {
+      "path": "field_progressive_offset_-0.50_d6.0+cap_0.30",
+      "shift_m": -0.502,
+      "speed_mps": 0.3,
+      "last_local_xy": [
+        -0.001891244319267571,
+        0.509992241859436
+      ]
+    },
+    {
+      "path": "field_progressive_offset_-0.50_d6.0+cap_0.60",
+      "shift_m": -0.502,
+      "speed_mps": 0.6,
+      "last_local_xy": [
+        -0.01279706321656704,
+        0.9598425626754761
+      ]
+    },
+    {
+      "path": "field_progressive_offset_-0.50_d9.0+cap_0.30",
+      "shift_m": -0.502,
+      "speed_mps": 0.3,
+      "last_local_xy": [
+        0.00016257613606285304,
+        0.5099998712539673
+      ]
+    },
+    {
+      "path": "field_progressive_offset_-0.50_d9.0+cap_0.60",
+      "shift_m": -0.502,
+      "speed_mps": 0.6,
+      "last_local_xy": [
+        -0.001814235933125019,
+        0.9599941372871399
+      ]
+    },
+    {
+      "path": "field_progressive_offset_-0.50_d9.0+cap_2.00",
+      "shift_m": -0.502,
+      "speed_mps": 2.0,
+      "last_local_xy": [
+        -0.0285146776586771,
+        2.266329526901245
+      ]
+    },
+    {
+      "path": "field_progressive_offset_-0.50_d12.0+cap_0.30",
+      "shift_m": -0.502,
+      "speed_mps": 0.3,
+      "last_local_xy": [
+        0.0007024910300970078,
+        0.5099994540214539
+      ]
+    },
+    {
+      "path": "field_progressive_offset_-0.50_d12.0+cap_0.60",
+      "shift_m": -0.502,
+      "speed_mps": 0.6,
+      "last_local_xy": [
+        0.0012062137247994542,
+        0.9599990844726562
+      ]
+    },
+    {
+      "path": "field_progressive_offset_-0.50_d12.0+cap_2.00",
+      "shift_m": -0.502,
+      "speed_mps": 2.0,
+      "last_local_xy": [
+        0.0003127246745862067,
+        2.2666592597961426
+      ]
+    },
+    {
+      "path": "field_progressive_offset_-0.50_d16.0+cap_0.30",
+      "shift_m": -0.502,
+      "speed_mps": 0.3,
+      "last_local_xy": [
+        0.0009476770064793527,
+        0.5099989175796509
+      ]
+    },
+    {
+      "path": "field_progressive_offset_-0.50_d16.0+cap_0.60",
+      "shift_m": -0.502,
+      "speed_mps": 0.6,
+      "last_local_xy": [
+        0.002610692987218499,
+        0.9599958062171936
+      ]
+    }
+  ]
+}

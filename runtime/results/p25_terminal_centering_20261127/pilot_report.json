@@ -1,0 +1,229 @@
+{
+  "method": "P25",
+  "planned": 6,
+  "measured": 6,
+  "results": [
+    {
+      "method": "P25",
+      "case": "RTV_Q08",
+      "condition": "C1",
+      "identity": {
+        "site_sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+        "route_sha256": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ]
+      },
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "native_full_passage": true,
+      "safe_full_passage": true,
+      "safe_hold": false,
+      "collision_events": 0,
+      "collision_by_type": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "offroad_frames": 0,
+      "stop_s": 4.5,
+      "stop_count": 3,
+      "game_s": 31.600000470876694,
+      "wall_s": 1378.580374956131,
+      "failed_safety_checks": [],
+      "returncode": 0,
+      "source": "cells/RTV_Q08/C1/P25_attempt_1",
+      "data_sha256": {
+        "native_execution": "74ac4372698e4b72280561dd92a0d641b567417ef5f76e1ee4d6255a119fdc93",
+        "trajectory": "fc70da46117108fa7c26288e3242fa1b721ce16710ced8e72ea1a7f563ade195"
+      }
+    },
+    {
+      "method": "P25",
+      "case": "RTV_Q07",
+      "condition": "C0",
+      "identity": {
+        "site_sha256": "d4aec4eb32013f2272fc9cd4e65f2376073014e4bab1a22c5b8f7d1bb926e725",
+        "route_sha256": "5dcf7c27cb57653932b762d59c8f5fb7564541508d35a0ee4c1599323032710d",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ]
+      },
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "native_full_passage": true,
+      "safe_full_passage": true,
+      "safe_hold": false,
+      "collision_events": 0,
+      "collision_by_type": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "offroad_frames": 0,
+      "stop_s": 4.3,
+      "stop_count": 2,
+      "game_s": 28.90000043064356,
+      "wall_s": 501.2279920578003,
+      "failed_safety_checks": [],
+      "returncode": 0,
+      "source": "cells/RTV_Q07/C0/P25_attempt_1",
+      "data_sha256": {
+        "native_execution": "315b000c39134a24bc26e2a3b7bc18fdd277daba0b9d138c735f42e740d525f0",
+        "trajectory": "f1340af5c997581a92c86b0d9cc054de1a6f8b15905b44b3f68f2340494c869c"
+      }
+    },
+    {
+      "method": "P25",
+      "case": "RTV_Q07",
+      "condition": "C1",
+      "identity": {
+        "site_sha256": "d4aec4eb32013f2272fc9cd4e65f2376073014e4bab1a22c5b8f7d1bb926e725",
+        "route_sha256": "5dcf7c27cb57653932b762d59c8f5fb7564541508d35a0ee4c1599323032710d",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ]
+      },
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "native_full_passage": true,
+      "safe_full_passage": true,
+      "safe_hold": false,
+      "collision_events": 0,
+      "collision_by_type": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "offroad_frames": 0,
+      "stop_s": 3.85,
+      "stop_count": 2,
+      "game_s": 28.800000429153442,
+      "wall_s": 963.8269453048706,
+      "failed_safety_checks": [],
+      "returncode": 0,
+      "source": "cells/RTV_Q07/C1/P25_attempt_1",
+      "data_sha256": {
+        "native_execution": "bb79740a74d9f0e5736701c500dbddd3cd45bce09352d85656b20fc04fb3b679",
+        "trajectory": "3858a0e0b1cd99e86da6487bf36885d8cc5163f4262f5f8cbf4ea9d9325765b9"
+      }
+    },
+    {
+      "method": "P25",
+      "case": "RTV_Q08",
+      "condition": "C0",
+      "identity": {
+        "site_sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+        "route_sha256": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ]
+      },
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "native_full_passage": true,
+      "safe_full_passage": true,
+      "safe_hold": false,
+      "collision_events": 0,
+      "collision_by_type": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "offroad_frames": 0,
+      "stop_s": 4.35,
+      "stop_count": 3,
+      "game_s": 28.450000423938036,
+      "wall_s": 843.4012036323547,
+      "failed_safety_checks": [],
+      "returncode": 0,
+      "source": "cells/RTV_Q08/C0/P25_attempt_1",
+      "data_sha256": {
+        "native_execution": "b551f39cebaf0e9379d6917290ad853b2ac36ce696686ef2c4f50b57df90733d",
+        "trajectory": "680ca290ab0e8236462e5d91465ba3d1d47bb35e437e9b1538d18938da79d967"
+      }
+    },
+    {
+      "method": "P25",
+      "case": "R1A_F01",
+      "condition": "C1",
+      "identity": {
+        "site_sha256": "da334778f82269cad1e47046406e340235736daf2de006f0aac5e0b72bf06549",
+        "route_sha256": "080fbba560b744ad1f645d1790c53be5c2bd72e63a2265f70060b6b857163170",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ]
+      },
+      "native_status": "Completed",
+      "route_pct": 100.0,
+      "native_full_passage": true,
+      "safe_full_passage": true,
+      "safe_hold": false,
+      "collision_events": 0,
+      "collision_by_type": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "offroad_frames": 0,
+      "stop_s": 2.0,
+      "stop_count": 2,
+      "game_s": 21.250000316649675,
+      "wall_s": 235.22863745689392,
+      "failed_safety_checks": [],
+      "returncode": 0,
+      "source": "cells/R1A_F01/C1/P25_attempt_1",
+      "data_sha256": {
+        "native_execution": "f893727394fe9ffda5e7b3e3b73b738eb45edf284499834be80ead4bc2f63cfc",
+        "trajectory": "6b6c3307a60b40baa51cd2b0ac9b0ab28f304575f265a5b7724f3f2ccb2068f7"
+      }
+    },
+    {
+      "method": "P25",
+      "case": "R2A_F02",
+      "condition": "C1",
+      "identity": {
+        "site_sha256": "878c1256b2b487867a5add34b7798c8557e3e7af07346552f3aa0abd472ea1b1",
+        "route_sha256": "467b649cbcab90184b7adf257e1d84881d7a27c79e16857b91a07748fed87841",
+        "model_hashes": [
+          "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+          "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+        ]
+      },
+      "native_status": "Failed - Agent got blocked",
+      "route_pct": 38.6258654028679,
+      "native_full_passage": false,
+      "safe_full_passage": false,
+      "safe_hold": true,
+      "collision_events": 0,
+      "collision_by_type": {
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "collisions_layout": 0
+      },
+      "overlap_frames": 0,
+      "offroad_frames": 0,
+      "stop_s": 32.4,
+      "stop_count": 3,
+      "game_s": 41.30000061541796,
+      "wall_s": 376.55298948287964,
+      "failed_safety_checks": [],
+      "returncode": 3,
+      "source": "cells/R2A_F02/C1/P25_attempt_1",
+      "data_sha256": {
+        "native_execution": "9dde1e19b73836b3c9224696fc0f1675f67b2e47dd1362bbb9d8c0345b84f984",
+        "trajectory": "afde7437cb88758cfbe33bc4975d3aa083455f5db2aead01defb50ebce691267"
+      }
+    }
+  ]
+}

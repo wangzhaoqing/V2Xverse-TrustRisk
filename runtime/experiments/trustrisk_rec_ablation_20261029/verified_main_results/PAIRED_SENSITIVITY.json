@@ -1,0 +1,154 @@
+[
+  {
+    "method": "M2",
+    "comparator": "M0",
+    "condition": "C0",
+    "metric": "collision",
+    "family_macro_difference_bounds": [
+      -0.4,
+      -0.38
+    ],
+    "paired_bootstrap_sensitivity_envelope_95": [
+      -0.5,
+      -0.27999999999999997
+    ],
+    "missing_values_in_comparison": 1,
+    "physical_instances": 50,
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen-layout sensitivity; bounded unknown endpoints are not filled in the data. No completed400/400-valid or zero-population-risk claim. No post-hoc stopping or threshold selection."
+  },
+  {
+    "method": "M2",
+    "comparator": "M0",
+    "condition": "C0",
+    "metric": "safe_event_completion",
+    "family_macro_difference_bounds": [
+      0.52,
+      0.54
+    ],
+    "paired_bootstrap_sensitivity_envelope_95": [
+      0.4,
+      0.6599999999999999
+    ],
+    "missing_values_in_comparison": 1,
+    "physical_instances": 50,
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen-layout sensitivity; bounded unknown endpoints are not filled in the data. No completed400/400-valid or zero-population-risk claim. No post-hoc stopping or threshold selection."
+  },
+  {
+    "method": "M2",
+    "comparator": "M0",
+    "condition": "C1",
+    "metric": "collision",
+    "family_macro_difference_bounds": [
+      -0.45999999999999996,
+      -0.45999999999999996
+    ],
+    "paired_bootstrap_sensitivity_envelope_95": [
+      -0.58,
+      -0.33999999999999997
+    ],
+    "missing_values_in_comparison": 0,
+    "physical_instances": 50,
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen-layout sensitivity; bounded unknown endpoints are not filled in the data. No completed400/400-valid or zero-population-risk claim. No post-hoc stopping or threshold selection."
+  },
+  {
+    "method": "M2",
+    "comparator": "M0",
+    "condition": "C1",
+    "metric": "safe_event_completion",
+    "family_macro_difference_bounds": [
+      0.6,
+      0.6
+    ],
+    "paired_bootstrap_sensitivity_envelope_95": [
+      0.48,
+      0.7
+    ],
+    "missing_values_in_comparison": 0,
+    "physical_instances": 50,
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen-layout sensitivity; bounded unknown endpoints are not filled in the data. No completed400/400-valid or zero-population-risk claim. No post-hoc stopping or threshold selection."
+  },
+  {
+    "method": "M2",
+    "comparator": "M1",
+    "condition": "C0",
+    "metric": "collision",
+    "family_macro_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "paired_bootstrap_sensitivity_envelope_95": [
+      0.0,
+      0.0
+    ],
+    "missing_values_in_comparison": 0,
+    "physical_instances": 50,
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen-layout sensitivity; bounded unknown endpoints are not filled in the data. No completed400/400-valid or zero-population-risk claim. No post-hoc stopping or threshold selection."
+  },
+  {
+    "method": "M2",
+    "comparator": "M1",
+    "condition": "C0",
+    "metric": "safe_event_completion",
+    "family_macro_difference_bounds": [
+      0.02,
+      0.02
+    ],
+    "paired_bootstrap_sensitivity_envelope_95": [
+      -0.04,
+      0.08
+    ],
+    "missing_values_in_comparison": 0,
+    "physical_instances": 50,
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen-layout sensitivity; bounded unknown endpoints are not filled in the data. No completed400/400-valid or zero-population-risk claim. No post-hoc stopping or threshold selection."
+  },
+  {
+    "method": "M2",
+    "comparator": "M1",
+    "condition": "C1",
+    "metric": "collision",
+    "family_macro_difference_bounds": [
+      -0.02,
+      -0.02
+    ],
+    "paired_bootstrap_sensitivity_envelope_95": [
+      -0.06,
+      0.0
+    ],
+    "missing_values_in_comparison": 0,
+    "physical_instances": 50,
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen-layout sensitivity; bounded unknown endpoints are not filled in the data. No completed400/400-valid or zero-population-risk claim. No post-hoc stopping or threshold selection."
+  },
+  {
+    "method": "M2",
+    "comparator": "M1",
+    "condition": "C1",
+    "metric": "safe_event_completion",
+    "family_macro_difference_bounds": [
+      0.08,
+      0.08
+    ],
+    "paired_bootstrap_sensitivity_envelope_95": [
+      0.02,
+      0.13999999999999999
+    ],
+    "missing_values_in_comparison": 0,
+    "physical_instances": 50,
+    "replicates": 2000,
+    "seed": 20261020,
+    "scope": "Conditional frozen-layout sensitivity; bounded unknown endpoints are not filled in the data. No completed400/400-valid or zero-population-risk claim. No post-hoc stopping or threshold selection."
+  }
+]

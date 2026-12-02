@@ -1,0 +1,40 @@
+{
+  "revision": "p15",
+  "reason": "Keep P14 throttle .75 and pinned legal-neighbour resolver. Fix terminal reference exhaustion using only fixed published navigation route and unique legal public-map continuation; no new navigation/goal/future truth, no weakened gate.",
+  "cells": [
+    [
+      "CUT_Q01",
+      "C1"
+    ],
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ]
+  ],
+  "scope": "6 known instances / 7 predeclared conditions; development and regression, not independent new validation.",
+  "acceptance": {
+    "safety": "All seven fresh source-identical conditions pass collision, road, prior-body tube, task and evidence gates.",
+    "efficiency": "All six paired completed-route total time must not exceed P12 205.50s; CUT should improve over P12 33.30s, and RTV should not regress from P12 34.95s. Also disclose per-case r19 differences; r19 CUT28.55/RTV32.60 are improvement goals, not fabricated success gates.",
+    "fallback": "P12 accepted archived milestone; never mix revisions."
+  }
+}

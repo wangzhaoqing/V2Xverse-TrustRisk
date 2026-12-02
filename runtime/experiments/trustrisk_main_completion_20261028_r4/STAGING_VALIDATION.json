@@ -1,0 +1,15 @@
+{
+  "stages": [
+    {
+      "role": "method",
+      "generated_agent_sha256_lf": "655cfde8a12fafc8cda30007c6b6e8f5f91319f187b118e53786299068def42e",
+      "real_source_staging_succeeded": true
+    },
+    {
+      "role": "reference",
+      "generated_agent_sha256_lf": "c83d4fce52f8e3576fc408a753a142f1c9a24da07ccd1a0c636242338a4b5801",
+      "real_source_staging_succeeded": true
+    }
+  ],
+  "method_agent_version_unchanged": true
+}

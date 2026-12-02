@@ -1,0 +1,37 @@
+{
+  "revision": "p22",
+  "status": "TRIALS_COMPLETE",
+  "passed": [
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ]
+  ],
+  "remaining": [],
+  "audit_recovery": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/analysis_freeze/p22_r2_junction_reaudit/recovery.json",
+  "original_failed_comparison_sha256": "13149fade69be9a966b87a216af758484a5378563b4373830e18c91296540f66"
+}

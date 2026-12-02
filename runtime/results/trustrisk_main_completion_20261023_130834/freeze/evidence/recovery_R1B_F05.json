@@ -1,0 +1,197 @@
+{
+  "candidate_id": "R1B_F05",
+  "state": "R1B",
+  "prior_summary_sha256": "45293f10813636ac71b2867c8af1173ffbab8be376328354977187c14175f815",
+  "raw_surface_passed": true,
+  "physical_substrate_accepted": true,
+  "basis": "THREE_NEW_CYCLIST_REFERENCES",
+  "formal_qualified": false,
+  "new_physical_probes": [
+    {
+      "candidate_id": "R1B_F05",
+      "state": "R1B",
+      "errors": [],
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "physical_reference_passed": true,
+      "report": {
+        "case_id": "R1B",
+        "execution_complete": true,
+        "execution_error": null,
+        "release_command_observed": false,
+        "stopped_while_occupied_frames": 416,
+        "collision_events": [],
+        "frames": 521,
+        "sampled_overlap_frames": [],
+        "outside_driving_frames": [],
+        "initial_occupancy_observed": true,
+        "clear_time": null,
+        "resume_time": null,
+        "recovery_delay_s": null,
+        "recovery_right_censored": false,
+        "terminal": "HOLD_OBSERVATION_END",
+        "target_displacement_m": 6.930472979405489e-06,
+        "scope": "PRIVILEGED_PHYSICAL_REFERENCE_ONLY",
+        "prediction_dropout_applied": false,
+        "R1B_input_gate": "NOT_IMPLEMENTED",
+        "G0_G1": "NOT_APPROVED",
+        "method_runs": 0,
+        "cleanup_errors": [],
+        "cleanup_audit": [
+          {
+            "id": 620,
+            "destroy_return": "False",
+            "absent_after_tick": true
+          },
+          {
+            "id": 619,
+            "destroy_return": "False",
+            "absent_after_tick": true
+          },
+          {
+            "id": 618,
+            "destroy_return": "False",
+            "absent_after_tick": true
+          },
+          {
+            "id": 617,
+            "destroy_return": "False",
+            "absent_after_tick": true
+          }
+        ]
+      },
+      "input_dropout_executed": false,
+      "formal_qualified": false,
+      "scope": "Physical substrate only; packet loss is tested at the shared input interface during method execution"
+    },
+    {
+      "candidate_id": "R1B_F05",
+      "state": "R1B",
+      "errors": [],
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "physical_reference_passed": true,
+      "report": {
+        "case_id": "R1B",
+        "execution_complete": true,
+        "execution_error": null,
+        "release_command_observed": false,
+        "stopped_while_occupied_frames": 417,
+        "collision_events": [],
+        "frames": 522,
+        "sampled_overlap_frames": [],
+        "outside_driving_frames": [],
+        "initial_occupancy_observed": true,
+        "clear_time": null,
+        "resume_time": null,
+        "recovery_delay_s": null,
+        "recovery_right_censored": false,
+        "terminal": "HOLD_OBSERVATION_END",
+        "target_displacement_m": 6.930472979405489e-06,
+        "scope": "PRIVILEGED_PHYSICAL_REFERENCE_ONLY",
+        "prediction_dropout_applied": false,
+        "R1B_input_gate": "NOT_IMPLEMENTED",
+        "G0_G1": "NOT_APPROVED",
+        "method_runs": 0,
+        "cleanup_errors": [],
+        "cleanup_audit": [
+          {
+            "id": 636,
+            "destroy_return": "False",
+            "absent_after_tick": true
+          },
+          {
+            "id": 635,
+            "destroy_return": "False",
+            "absent_after_tick": true
+          },
+          {
+            "id": 634,
+            "destroy_return": "False",
+            "absent_after_tick": true
+          },
+          {
+            "id": 633,
+            "destroy_return": "False",
+            "absent_after_tick": true
+          }
+        ]
+      },
+      "input_dropout_executed": false,
+      "formal_qualified": false,
+      "scope": "Physical substrate only; packet loss is tested at the shared input interface during method execution"
+    },
+    {
+      "candidate_id": "R1B_F05",
+      "state": "R1B",
+      "errors": [],
+      "checks": {
+        "initial_occupancy": true,
+        "no_contact": true,
+        "sampled_driving_surface": true,
+        "held_occupied": true
+      },
+      "physical_reference_passed": true,
+      "report": {
+        "case_id": "R1B",
+        "execution_complete": true,
+        "execution_error": null,
+        "release_command_observed": false,
+        "stopped_while_occupied_frames": 416,
+        "collision_events": [],
+        "frames": 521,
+        "sampled_overlap_frames": [],
+        "outside_driving_frames": [],
+        "initial_occupancy_observed": true,
+        "clear_time": null,
+        "resume_time": null,
+        "recovery_delay_s": null,
+        "recovery_right_censored": false,
+        "terminal": "HOLD_OBSERVATION_END",
+        "target_displacement_m": 6.930472979405489e-06,
+        "scope": "PRIVILEGED_PHYSICAL_REFERENCE_ONLY",
+        "prediction_dropout_applied": false,
+        "R1B_input_gate": "NOT_IMPLEMENTED",
+        "G0_G1": "NOT_APPROVED",
+        "method_runs": 0,
+        "cleanup_errors": [],
+        "cleanup_audit": [
+          {
+            "id": 652,
+            "destroy_return": "False",
+            "absent_after_tick": true
+          },
+          {
+            "id": 651,
+            "destroy_return": "False",
+            "absent_after_tick": true
+          },
+          {
+            "id": 650,
+            "destroy_return": "False",
+            "absent_after_tick": true
+          },
+          {
+            "id": 649,
+            "destroy_return": "False",
+            "absent_after_tick": true
+          }
+        ]
+      },
+      "input_dropout_executed": false,
+      "formal_qualified": false,
+      "scope": "Physical substrate only; packet loss is tested at the shared input interface during method execution"
+    }
+  ],
+  "current_case_sha256": "af197ef94380ca554532457737616b69785062c67a397de37d618fb67a969086",
+  "superseded_pedestrian_case_sha256": "a198276baa05b6289522146f53fd45a815b9c4e40e08ec6eb268a2e7f92749ba",
+  "superseded_raw_surface_passed": true
+}

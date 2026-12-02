@@ -1,0 +1,3589 @@
+{
+  "schema": "ACTUAL_TRAJECTORY_PAIRED_METRICS_V1",
+  "status": "PAIRED_FULL_ROUTE_METRICS_AVAILABLE",
+  "revision": "p12",
+  "scope": "实际轨迹指标来自双方scene的50ms自车状态，区间统一为首次staging=False至最后记录，各自保留完整通行和等待。路径使用actor参考点XY；驾驶速度、加减速使用实测vx/vy，不使用规划器命令速度。曲率和车身转向率仅统计双端水平车速至少0.5m/s、移动至少0.02m的区间。steer表示实际下发控制指令，不能解释为实测轮胎角。不输出jerk；不预设轨迹更短或更平滑。仅双方审核通过且安全完整通行的同场景配对进入汇总；规定安全等待和未完成条件保留记录但不进入完整通行比较。",
+  "definitions": {
+    "interval": "First scene row with staging=False through final scene row; all following rows must remain released.",
+    "duration": "Last recorded world timestamp minus first released timestamp; differs from native game_s that includes startup.",
+    "path_length": "Sum of Euclidean XY displacements of ego.transform (actor reference point), every 0.05 s.",
+    "planar_speed": "hypot(ego.vx, ego.vy), actual snapshot horizontal velocity; scene.speed also retained separately as 3-D speed.",
+    "tangential_acceleration": "Finite difference of actual planar speed over each consecutive 0.05 s interval, without smoothing.",
+    "lateral_acceleration": "World finite difference of actual (vx,vy), projected onto midpoint body-right direction from ego.transform.yaw.",
+    "motion_curvature": "Wrapped change of actual velocity heading atan2(vy,vx), divided by actual XY displacement; moving intervals only.",
+    "body_yaw_rate": "Wrapped body yaw change divided by dt; same moving-interval filter as curvature.",
+    "statistical_weights": "Acceleration RMS uses interval time; curvature mean/RMS use interval distance. p95_abs is the empirical 95th percentile of retained samples, not a distance-weighted percentile.",
+    "steering": "First ego returned_controls[0].steer, matched by exact scene frame, including held controls; normalized command, not wheel angle.",
+    "curvature_filter": {
+      "both_endpoint_planar_speed_at_least_mps": 0.5,
+      "interval_distance_at_least_m": 0.02
+    },
+    "source_comparison": "Actual site/navigation route SHA-256 and model-load weight hashes must match.",
+    "path_endpoint_comparison": {
+      "start_tolerance_m": 0.1,
+      "end_tolerance_m": 1.0,
+      "reason": "Full-route completion permits some final-position variation; length comparisons also disclose endpoint mismatch."
+    },
+    "jerk": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients."
+  },
+  "sources": {
+    "plan": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/plan.json",
+      "sha256": "ea7e6c4d4697045f8a0afeb3593d8bf17b61e6a8b6010255cb4342e4f760ad12",
+      "bytes": 1100
+    },
+    "analyzer": {
+      "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trajectory_metrics.py",
+      "sha256": "8cc9dea66aee050d9b8ba0cd976fe7a9e6a932ef9ab832235e36b0d762c21a3b"
+    }
+  },
+  "summary": {
+    "declared_conditions": 7,
+    "paired_safe_full_route_conditions": 6,
+    "endpoint_matched_path_length_conditions": 6,
+    "unpaired_conditions": [
+      {
+        "case": "R2A_F01",
+        "condition": "C1",
+        "baseline_status": "RECORDED_NOT_ELIGIBLE_FULL_ROUTE",
+        "candidate_status": "RECORDED_NOT_ELIGIBLE_FULL_ROUTE"
+      }
+    ],
+    "path_length_sum_m": {
+      "baseline": 587.4801716022612,
+      "candidate": 587.0779231957948
+    },
+    "post_staging_duration_sum_s": {
+      "baseline": 237.70000354200602,
+      "candidate": 192.900002874434
+    },
+    "notes": [
+      "All single-condition records retained; SAFE_HOLD and incomplete routes do not enter route-quality averages.",
+      "Path sums include only pairs with start <=0.1m and end <=1m differences. Endpoints and per-condition metrics remain visible.",
+      "Acceleration and curvature are unsmoothed snapshot differences with the stated moving filter; no jerk or smoother-trajectory conclusion is inferred."
+    ],
+    "pooled_tangential_acceleration_rms_mps2": {
+      "baseline": 3.6502133378616506,
+      "candidate": 2.622406656187583
+    },
+    "pooled_lateral_acceleration_rms_mps2": {
+      "baseline": 0.5779548912828111,
+      "candidate": 0.39557908588885543
+    },
+    "pooled_moving_path_curvature_rms_inv_m": {
+      "baseline": 0.13900973059762767,
+      "candidate": 0.06479424199200393
+    }
+  },
+  "conditions": [
+    {
+      "condition": "C1",
+      "baseline": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C1/r19",
+        "condition": "C1",
+        "present": true,
+        "status": "AUDITED_SAFE_FULL_ROUTE",
+        "safe_full_route": true,
+        "metrics": {
+          "interval": {
+            "first_frame": 2771355,
+            "last_frame": 2772188,
+            "first_world_t": 4.255523853003979,
+            "last_world_t": 45.90552447363734,
+            "released_rows": 834,
+            "excluded_staging_rows": 40,
+            "duration_s": 41.650000620633364
+          },
+          "path_length_m": 110.45884944490662,
+          "start_xy": [
+            210.95741271972656,
+            20.92898178100586
+          ],
+          "end_xy": [
+            209.82577514648438,
+            -89.50069427490234
+          ],
+          "planar_speed_mps": {
+            "count": 834,
+            "min": 0.0,
+            "max": 6.614225891337129,
+            "mean": 2.6505644242323685,
+            "rms": 3.4575777086817423,
+            "mean_abs": 2.6505644242323685,
+            "p95_abs": 6.177567850726074,
+            "time_mean": 2.6514792405136,
+            "moving_time_mean": 3.813099825451568
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 834,
+            "min": 0.0,
+            "max": 6.614225891337333,
+            "mean": 2.650604987807715,
+            "rms": 3.457578296088475,
+            "mean_abs": 2.650604987807715,
+            "p95_abs": 6.177567852193754
+          },
+          "tangential_acceleration_mps2": {
+            "count": 833,
+            "min": -12.805010392347901,
+            "max": 9.299916643486581,
+            "mean": 0.09068535096402898,
+            "rms": 3.356610349180548,
+            "mean_abs": 2.1244750319309667,
+            "p95_abs": 8.413841159649142,
+            "maximum_acceleration": 9.299916643486581,
+            "maximum_braking": 12.805010392347901,
+            "p95_acceleration": 3.920543655232362,
+            "p95_braking": 11.59012959912952
+          },
+          "lateral_acceleration_mps2": {
+            "count": 833,
+            "min": -3.277211785327298,
+            "max": 5.6647572629787755,
+            "mean": -0.0055958750552740555,
+            "rms": 0.5658725559744313,
+            "mean_abs": 0.1542619767409215,
+            "p95_abs": 0.6779508488084174
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 574,
+            "min": -4.074942000753996,
+            "max": 1.5194523113483644,
+            "mean": 0.0031468797849538844,
+            "rms": 0.14369727480404718,
+            "mean_abs": 0.020996404591535744,
+            "p95_abs": 0.16947433450476368,
+            "moving_intervals": 574,
+            "excluded_low_speed_or_short_intervals": 259,
+            "measured_path_support_m": 109.48199918270842,
+            "heading_total_variation_rad": 2.2987283503303315
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 574,
+            "min": -6.530914209322483,
+            "max": 9.898681493123181,
+            "mean": -0.06262749236354323,
+            "rms": 1.9287648300165001,
+            "mean_abs": 0.9222566154834038,
+            "p95_abs": 5.6276702042272895,
+            "body_heading_total_variation_deg": 26.46876525878902
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 834,
+              "min": -0.14095333218574524,
+              "max": 0.1473844349384308,
+              "mean": 0.01462836806797577,
+              "rms": 0.053740471184989924,
+              "mean_abs": 0.03295315674950561,
+              "p95_abs": 0.11180586367845535
+            },
+            "change_per_tick": {
+              "count": 833,
+              "min": -0.23247140645980835,
+              "max": 0.2284208983182907,
+              "mean": 1.8131724806974272e-07,
+              "rms": 0.030938933445171648,
+              "mean_abs": 0.005990622861845202,
+              "p95_abs": 0.014171364530920966
+            },
+            "rate_per_s": {
+              "count": 833,
+              "min": -4.64942805991429,
+              "max": 4.568417898291083,
+              "mean": 3.6263449073581042e-06,
+              "rms": 0.6187786596829125,
+              "mean_abs": 0.11981245545155933,
+              "p95_abs": 0.28342728639502357
+            },
+            "total_variation": 4.990188843917053,
+            "total_variation_per_path_m": 0.045176904059696925,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 834,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 110.43411201298791,
+            "path_position_velocity_difference_m": 0.024737431918708808,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.0061750295516327285
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "0747b38549d1c6e4074d13a28b18490939b155cbc65d8aa110de34725891bb50",
+            "bytes": 1403847,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C1/r19/M2_C1_applied_control.jsonl",
+            "sha256": "aca5d1ccd1559c8098ea182e52ee58f97066002670cbdf551040ea50972bb50b",
+            "bytes": 519220,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C1/r19/measurement.json",
+            "sha256": "699b44d119954f52eb68de0d834bc96067331372117bf0cbe7b9fee963c37494",
+            "bytes": 2655
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C1/r19/site.json",
+            "sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+            "bytes": 24351
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C1/r19/navigation_route.json",
+            "sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+            "bytes": 22975
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C1/r19/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C1/r19/M2_C1_scene_end.json",
+            "sha256": "033630ca28a365f26d9f5731eade3712f649d39fbef3f4d0122b68cfe9d82c39",
+            "bytes": 2303
+          }
+        },
+        "case": "GHO_Q09",
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "prescribed_safe_hold": false,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+          "route_sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C1/run",
+        "condition": "C1",
+        "present": true,
+        "status": "AUDITED_SAFE_FULL_ROUTE",
+        "safe_full_route": true,
+        "metrics": {
+          "interval": {
+            "first_frame": 1522773,
+            "last_frame": 1523435,
+            "first_world_t": 3.758976723998785,
+            "last_world_t": 36.85897721722722,
+            "released_rows": 663,
+            "excluded_staging_rows": 40,
+            "duration_s": 33.100000493228436
+          },
+          "path_length_m": 110.54384605562782,
+          "start_xy": [
+            210.95741271972656,
+            20.92898178100586
+          ],
+          "end_xy": [
+            209.8245849609375,
+            -89.6058120727539
+          ],
+          "planar_speed_mps": {
+            "count": 663,
+            "min": 0.0,
+            "max": 6.6130351658128435,
+            "mean": 3.3372097386981503,
+            "rms": 3.784404739155298,
+            "mean_abs": 3.3372097386981503,
+            "p95_abs": 5.986483216898234,
+            "time_mean": 3.3384691059513605,
+            "moving_time_mean": 3.6634736068586347
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 663,
+            "min": 0.0,
+            "max": 6.6130351658885225,
+            "mean": 3.3372609661554584,
+            "rms": 3.7844057057860967,
+            "mean_abs": 3.3372609661554584,
+            "p95_abs": 5.986483236088937
+          },
+          "tangential_acceleration_mps2": {
+            "count": 662,
+            "min": -12.880700037356329,
+            "max": 9.299916643486581,
+            "mean": 0.15126940059020616,
+            "rms": 3.3751922209074894,
+            "mean_abs": 2.1584184057914584,
+            "p95_abs": 9.123753874331436,
+            "maximum_acceleration": 9.299916643486581,
+            "maximum_braking": 12.880700037356329,
+            "p95_acceleration": 3.5291391273246946,
+            "p95_braking": 12.177909627212525
+          },
+          "lateral_acceleration_mps2": {
+            "count": 662,
+            "min": -0.2019219328584849,
+            "max": 0.12008474501839367,
+            "mean": -0.0038637069491156647,
+            "rms": 0.02957411048293863,
+            "mean_abs": 0.011782384368473163,
+            "p95_abs": 0.07533939937434976
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 601,
+            "min": -0.025961916463838417,
+            "max": 0.03521433771749971,
+            "mean": -0.00017279817027533585,
+            "rms": 0.0019503400626143233,
+            "mean_abs": 0.0007968815122944855,
+            "p95_abs": 0.004281995229022139,
+            "moving_intervals": 601,
+            "excluded_low_speed_or_short_intervals": 61,
+            "measured_path_support_m": 110.13606421404279,
+            "heading_total_variation_rad": 0.08776539340904899
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 601,
+            "min": -1.4205932405502895,
+            "max": 0.7542419321204659,
+            "mean": -0.03852856875369181,
+            "rms": 0.28809638493454154,
+            "mean_abs": 0.13135989179063273,
+            "p95_abs": 0.7608032113193786,
+            "body_heading_total_variation_deg": 3.947364807128832
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 663,
+              "min": -0.009059669449925423,
+              "max": 0.00690462114289403,
+              "mean": -3.494987231705215e-05,
+              "rms": 0.002249607019696435,
+              "mean_abs": 0.0011310530075715017,
+              "p95_abs": 0.006450627464801073
+            },
+            "change_per_tick": {
+              "count": 662,
+              "min": -0.0027751586167141795,
+              "max": 0.0026338567258790135,
+              "mean": 1.0849563567802447e-08,
+              "rms": 0.00033235526137007294,
+              "mean_abs": 7.891503173510127e-05,
+              "p95_abs": 0.00042838147892325487
+            },
+            "rate_per_s": {
+              "count": 662,
+              "min": -0.055503171507221886,
+              "max": 0.05267713373262981,
+              "mean": 2.1699126812262708e-07,
+              "rms": 0.006647105128351874,
+              "mean_abs": 0.0015783006111835135,
+              "p95_abs": 0.00856762945079747
+            },
+            "total_variation": 0.05224175100863704,
+            "total_variation_per_path_m": 0.00047258850558128736,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 663,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 110.50332905361793,
+            "path_position_velocity_difference_m": 0.04051700200989217,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.0061750295516327285
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C1/run/M2_C1_scene.jsonl",
+            "sha256": "6e242b1a7f997cf11afbb091ebd79ed25d7302f7284d56db8cca5b81b290d717",
+            "bytes": 1129480,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C1/run/M2_C1_applied_control.jsonl",
+            "sha256": "c6b21bcd208ec8675080983f2374f703dc0f7a93574e4b79585665572ec12bbc",
+            "bytes": 419849,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C1/run/measurement.json",
+            "sha256": "9c5af8b0e4ec0a34ae3b0b5210a401a6ab20cf64cea66ce0dc69c7a93816d1e0",
+            "bytes": 375095
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C1/run/site.json",
+            "sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+            "bytes": 24351
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C1/run/navigation_route.json",
+            "sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+            "bytes": 22975
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C1/run/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C1/run/M2_C1_scene_end.json",
+            "sha256": "431585260cb942415709049dcbeb2c6d4701d093df04ca6be1dd8910dfcff040",
+            "bytes": 2289
+          }
+        },
+        "case": "GHO_Q09",
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "prescribed_safe_hold": false,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+          "route_sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "identity_matched": true,
+      "paired_safe_full_route": true,
+      "path_length_comparable": true,
+      "deltas": {
+        "path_length_m": {
+          "baseline": 110.45884944490662,
+          "candidate": 110.54384605562782,
+          "delta": 0.08499661072120546,
+          "change_percent": 0.07694866563281444,
+          "eligible_for_comparison": true
+        },
+        "post_staging_duration_s": {
+          "baseline": 41.650000620633364,
+          "candidate": 33.100000493228436,
+          "delta": -8.550000127404928,
+          "change_percent": -20.52821128451381,
+          "eligible_for_comparison": true
+        },
+        "actual_planar_mean_speed_mps": {
+          "baseline": 2.6514792405136,
+          "candidate": 3.3384691059513605,
+          "delta": 0.6869898654377606,
+          "change_percent": 25.90968297774372,
+          "eligible_for_comparison": true
+        },
+        "actual_planar_peak_speed_mps": {
+          "baseline": 6.614225891337129,
+          "candidate": 6.6130351658128435,
+          "delta": -0.001190725524285341,
+          "change_percent": -0.01800249256447284,
+          "eligible_for_comparison": true
+        },
+        "tangential_acceleration_rms_mps2": {
+          "baseline": 3.356610349180548,
+          "candidate": 3.3751922209074894,
+          "delta": 0.01858187172694148,
+          "change_percent": 0.5535903722479363,
+          "eligible_for_comparison": true
+        },
+        "maximum_acceleration_mps2": {
+          "baseline": 9.299916643486581,
+          "candidate": 9.299916643486581,
+          "delta": 0.0,
+          "change_percent": 0.0,
+          "eligible_for_comparison": true
+        },
+        "maximum_braking_mps2": {
+          "baseline": 12.805010392347901,
+          "candidate": 12.880700037356329,
+          "delta": 0.07568964500842768,
+          "change_percent": 0.5910939756336164,
+          "eligible_for_comparison": true
+        },
+        "lateral_acceleration_rms_mps2": {
+          "baseline": 0.5658725559744313,
+          "candidate": 0.02957411048293863,
+          "delta": -0.5362984454914926,
+          "change_percent": -94.77371535857361,
+          "eligible_for_comparison": true
+        },
+        "lateral_acceleration_p95_abs_mps2": {
+          "baseline": 0.6779508488084174,
+          "candidate": 0.07533939937434976,
+          "delta": -0.6026114494340676,
+          "change_percent": -88.8871885761677,
+          "eligible_for_comparison": true
+        },
+        "moving_path_curvature_rms_inv_m": {
+          "baseline": 0.14369727480404718,
+          "candidate": 0.0019503400626143233,
+          "delta": -0.14174693474143285,
+          "change_percent": -98.6427438757806,
+          "eligible_for_comparison": true
+        },
+        "moving_path_curvature_p95_abs_inv_m": {
+          "baseline": 0.16947433450476368,
+          "candidate": 0.004281995229022139,
+          "delta": -0.16519233927574153,
+          "change_percent": -97.4733665474864,
+          "eligible_for_comparison": true
+        },
+        "moving_body_yaw_rate_rms_deg_s": {
+          "baseline": 1.9287648300165001,
+          "candidate": 0.28809638493454154,
+          "delta": -1.6406684450819586,
+          "change_percent": -85.06316682827129,
+          "eligible_for_comparison": true
+        },
+        "steering_command_total_variation": {
+          "baseline": 4.990188843917053,
+          "candidate": 0.05224175100863704,
+          "delta": -4.937947092908416,
+          "change_percent": -98.95311074104302,
+          "eligible_for_comparison": true
+        },
+        "steering_command_total_variation_per_m": {
+          "baseline": 0.045176904059696925,
+          "candidate": 0.00047258850558128736,
+          "delta": -0.04470431555411564,
+          "change_percent": -98.95391568896176,
+          "eligible_for_comparison": true
+        },
+        "steering_command_rate_rms_per_s": {
+          "baseline": 0.6187786596829125,
+          "candidate": 0.006647105128351874,
+          "delta": -0.6121315545545606,
+          "change_percent": -98.9257701402052,
+          "eligible_for_comparison": true
+        }
+      },
+      "no_trajectory_quality_improvement_claim_inferred": true,
+      "endpoints": {
+        "start_distance_m": 0.0,
+        "end_distance_m": 0.1051245355128761,
+        "start_tolerance_m": 0.1,
+        "end_tolerance_m": 1.0
+      },
+      "case": "GHO_Q09",
+      "split": "development"
+    },
+    {
+      "condition": "C0",
+      "baseline": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19",
+        "condition": "C0",
+        "present": true,
+        "status": "AUDITED_SAFE_FULL_ROUTE",
+        "safe_full_route": true,
+        "metrics": {
+          "interval": {
+            "first_frame": 2787074,
+            "last_frame": 2788085,
+            "first_world_t": 3.7550085578113794,
+            "last_world_t": 54.30500931106508,
+            "released_rows": 1012,
+            "excluded_staging_rows": 40,
+            "duration_s": 50.5500007532537
+          },
+          "path_length_m": 80.26570644543335,
+          "start_xy": [
+            211.00721740722656,
+            3.3619225025177
+          ],
+          "end_xy": [
+            209.98944091796875,
+            -75.49969482421875
+          ],
+          "planar_speed_mps": {
+            "count": 1012,
+            "min": 0.0,
+            "max": 6.598990896416582,
+            "mean": 1.5904005558820162,
+            "rms": 2.2216627886031093,
+            "mean_abs": 1.5904005558820162,
+            "p95_abs": 4.9006235201412665,
+            "time_mean": 1.58986639547552,
+            "moving_time_mean": 2.3014831102918882
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 1012,
+            "min": 0.0,
+            "max": 6.5989908966349375,
+            "mean": 1.5904338279665757,
+            "rms": 2.2216632061965695,
+            "mean_abs": 1.5904338279665757,
+            "p95_abs": 4.900623520141407
+          },
+          "tangential_acceleration_mps2": {
+            "count": 1011,
+            "min": -12.719482061283466,
+            "max": 9.299860918676586,
+            "mean": 0.08429027478156327,
+            "rms": 4.447922560707185,
+            "mean_abs": 3.202767032887405,
+            "p95_abs": 11.231120967378992,
+            "maximum_acceleration": 9.299860918676586,
+            "maximum_braking": 12.719482061283466,
+            "p95_acceleration": 4.385851718792079,
+            "p95_braking": 11.954493196744327
+          },
+          "lateral_acceleration_mps2": {
+            "count": 1011,
+            "min": -4.43060533898014,
+            "max": 3.0639192181066366,
+            "mean": -3.615753378241378e-05,
+            "rms": 0.5624353914510645,
+            "mean_abs": 0.3316912062508431,
+            "p95_abs": 1.172724109673232
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 667,
+            "min": -0.9501426312589374,
+            "max": 3.0571065815236813,
+            "mean": 0.013859111702085074,
+            "rms": 0.18080285268504986,
+            "mean_abs": 0.05081464433106692,
+            "p95_abs": 0.3437405906148486,
+            "moving_intervals": 667,
+            "excluded_low_speed_or_short_intervals": 344,
+            "measured_path_support_m": 76.81474512944101,
+            "heading_total_variation_rad": 3.9033139531341
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 667,
+            "min": -13.952636510839392,
+            "max": 12.228240784581999,
+            "mean": 0.00036488408083992416,
+            "rms": 4.3765459924017796,
+            "mean_abs": 3.0303696119343706,
+            "p95_abs": 9.278198103931539,
+            "body_heading_total_variation_deg": 101.06282806396473
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 1012,
+              "min": -0.2580525577068329,
+              "max": 0.7969381213188171,
+              "mean": 0.008861699544365685,
+              "rms": 0.15917214871319946,
+              "mean_abs": 0.10903260144860102,
+              "p95_abs": 0.24999013543128967
+            },
+            "change_per_tick": {
+              "count": 1011,
+              "min": -0.6679496914148331,
+              "max": 0.6124270409345627,
+              "mean": -5.122420399216705e-07,
+              "rms": 0.056478796188756654,
+              "mean_abs": 0.008764426150272722,
+              "p95_abs": 0.028748590499162674
+            },
+            "rate_per_s": {
+              "count": 1011,
+              "min": -13.358993629232144,
+              "max": 12.248540636173775,
+              "mean": -1.0244840645773387e-05,
+              "rms": 1.1295759069431404,
+              "mean_abs": 0.17528852039345194,
+              "p95_abs": 0.574971801415506
+            },
+            "total_variation": 8.860834837925722,
+            "total_variation_per_path_m": 0.11039378123395127,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 1012,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 80.36774748886027,
+            "path_position_velocity_difference_m": -0.10204104342692233,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.00617445317105175
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "fb4dc79b3090fad8a0578910316aebf3b37e13e8daf382e1c7771a01e4b7e7f6",
+            "bytes": 1786025,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/M2_C0_applied_control.jsonl",
+            "sha256": "d9c8c0ed558fcb9fdd323fd50883f76726b0f946b29fd8e1af23bd045d2aba75",
+            "bytes": 623006,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/measurement.json",
+            "sha256": "f92cb12070b25bd0e13978208769ca162ab388d038c2b194ebce96012cd9e7af",
+            "bytes": 5895
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/site.json",
+            "sha256": "b94bc2d22f48a6b03d819d6057f0e295b50ee8acb7713d7cc54cf44062778367",
+            "bytes": 89322
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/navigation_route.json",
+            "sha256": "fb0143058cd9cbf4c8b4bf40f69775a759d762c0598a4ee83f23f0bdc25d9fab",
+            "bytes": 26226
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R3A_F01/C0/r19/M2_C0_scene_end.json",
+            "sha256": "0c70be880de3a567b0290db8c732cc1b85869810324c22e8f8fd0ebd7d403023",
+            "bytes": 2385
+          }
+        },
+        "case": "R3A_F01",
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "prescribed_safe_hold": false,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "b94bc2d22f48a6b03d819d6057f0e295b50ee8acb7713d7cc54cf44062778367",
+          "route_sha256": "fb0143058cd9cbf4c8b4bf40f69775a759d762c0598a4ee83f23f0bdc25d9fab",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R3A_F01/C0/run",
+        "condition": "C0",
+        "present": true,
+        "status": "AUDITED_SAFE_FULL_ROUTE",
+        "safe_full_route": true,
+        "metrics": {
+          "interval": {
+            "first_frame": 1508297,
+            "last_frame": 1508880,
+            "first_world_t": 3.754341058433056,
+            "last_world_t": 32.904341492801905,
+            "released_rows": 584,
+            "excluded_staging_rows": 40,
+            "duration_s": 29.15000043436885
+          },
+          "path_length_m": 80.00754183809866,
+          "start_xy": [
+            211.00721740722656,
+            3.3619225025177
+          ],
+          "end_xy": [
+            209.98524475097656,
+            -75.77900695800781
+          ],
+          "planar_speed_mps": {
+            "count": 584,
+            "min": 0.0,
+            "max": 5.449158991097549,
+            "mean": 2.7448362384142695,
+            "rms": 2.892242251165387,
+            "mean_abs": 2.7448362384142695,
+            "p95_abs": 4.520257234695612,
+            "time_mean": 2.7448709841138674,
+            "moving_time_mean": 2.8818054899844654
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 584,
+            "min": 0.0,
+            "max": 5.4491592602063434,
+            "mean": 2.744893634318205,
+            "rms": 2.8922423921730007,
+            "mean_abs": 2.744893634318205,
+            "p95_abs": 4.520257234695693
+          },
+          "tangential_acceleration_mps2": {
+            "count": 583,
+            "min": -12.65967611663072,
+            "max": 9.299860918676586,
+            "mean": 0.1869351255539881,
+            "rms": 1.8478965822993827,
+            "mean_abs": 0.699425994372923,
+            "p95_abs": 3.2511973664480163,
+            "maximum_acceleration": 9.299860918676586,
+            "maximum_braking": 12.65967611663072,
+            "p95_acceleration": 2.6624024397807435,
+            "p95_braking": 12.452462025808142
+          },
+          "lateral_acceleration_mps2": {
+            "count": 583,
+            "min": -3.217252975174082,
+            "max": 2.5430365422570422,
+            "mean": 0.003983002453826626,
+            "rms": 0.34909608497391936,
+            "mean_abs": 0.15601267641169814,
+            "p95_abs": 0.6140370010945551
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 555,
+            "min": -0.6846794768150116,
+            "max": 0.3284290627547497,
+            "mean": 8.211435625105682e-05,
+            "rms": 0.05494823572933985,
+            "mean_abs": 0.02099771896206316,
+            "p95_abs": 0.08967836716329547,
+            "moving_intervals": 555,
+            "excluded_low_speed_or_short_intervals": 28,
+            "measured_path_support_m": 79.95834674595307,
+            "heading_total_variation_rad": 1.67894289364272
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 555,
+            "min": -16.064147709844335,
+            "max": 12.717284966747652,
+            "mean": 0.011231843248314055,
+            "rms": 4.367839433026575,
+            "mean_abs": 2.443216648295515,
+            "p95_abs": 11.876907171653128,
+            "body_heading_total_variation_deg": 67.79926300048828
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 584,
+              "min": -0.31808358430862427,
+              "max": 0.20645524561405182,
+              "mean": -0.001265908670562841,
+              "rms": 0.07371781820426623,
+              "mean_abs": 0.03866220769539299,
+              "p95_abs": 0.19389654695987701
+            },
+            "change_per_tick": {
+              "count": 583,
+              "min": -0.11933240294456482,
+              "max": 0.07114769518375397,
+              "mean": 9.995707075908704e-07,
+              "rms": 0.010139654833727443,
+              "mean_abs": 0.0021812437419894614,
+              "p95_abs": 0.012508695072028776
+            },
+            "rate_per_s": {
+              "count": 583,
+              "min": -2.3866480233274694,
+              "max": 1.422953882471414,
+              "mean": 1.9991413853922126e-05,
+              "rms": 0.20279309365269627,
+              "mean_abs": 0.04362487418972795,
+              "p95_abs": 0.25017389771269394
+            },
+            "total_variation": 1.2716651015798561,
+            "total_variation_per_path_m": 0.015894315365333523,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 584,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 80.01299037920569,
+            "path_position_velocity_difference_m": -0.005448541107028859,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.00617445317105175
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R3A_F01/C0/run/M2_C0_scene.jsonl",
+            "sha256": "2800d582b3fe6c88dbed84cb8bb239e85b3353271f8742d64e843391659c61ae",
+            "bytes": 1055367,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R3A_F01/C0/run/M2_C0_applied_control.jsonl",
+            "sha256": "5107ae80c80370fe550fa9b31a4993d4d0d2c8ad27b6510ed80bcd89264dfb8f",
+            "bytes": 376280,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R3A_F01/C0/run/measurement.json",
+            "sha256": "d26a6164ff06224294fda98228c5e66b291169cc4fc9330bf1e17dd29a1853f3",
+            "bytes": 1100764
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R3A_F01/C0/run/site.json",
+            "sha256": "b94bc2d22f48a6b03d819d6057f0e295b50ee8acb7713d7cc54cf44062778367",
+            "bytes": 89322
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R3A_F01/C0/run/navigation_route.json",
+            "sha256": "fb0143058cd9cbf4c8b4bf40f69775a759d762c0598a4ee83f23f0bdc25d9fab",
+            "bytes": 26226
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R3A_F01/C0/run/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R3A_F01/C0/run/M2_C0_scene_end.json",
+            "sha256": "e07ceb019a3b98937a6637d917396c9599bb993b2ec74915b12a3a7267e34bab",
+            "bytes": 2372
+          }
+        },
+        "case": "R3A_F01",
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "prescribed_safe_hold": false,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "b94bc2d22f48a6b03d819d6057f0e295b50ee8acb7713d7cc54cf44062778367",
+          "route_sha256": "fb0143058cd9cbf4c8b4bf40f69775a759d762c0598a4ee83f23f0bdc25d9fab",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "identity_matched": true,
+      "paired_safe_full_route": true,
+      "path_length_comparable": true,
+      "deltas": {
+        "path_length_m": {
+          "baseline": 80.26570644543335,
+          "candidate": 80.00754183809866,
+          "delta": -0.2581646073346917,
+          "change_percent": -0.3216374947253464,
+          "eligible_for_comparison": true
+        },
+        "post_staging_duration_s": {
+          "baseline": 50.5500007532537,
+          "candidate": 29.15000043436885,
+          "delta": -21.40000031888485,
+          "change_percent": -42.33432245301682,
+          "eligible_for_comparison": true
+        },
+        "actual_planar_mean_speed_mps": {
+          "baseline": 1.58986639547552,
+          "candidate": 2.7448709841138674,
+          "delta": 1.1550045886383475,
+          "change_percent": 72.64790248572379,
+          "eligible_for_comparison": true
+        },
+        "actual_planar_peak_speed_mps": {
+          "baseline": 6.598990896416582,
+          "candidate": 5.449158991097549,
+          "delta": -1.1498319053190338,
+          "change_percent": -17.424359623581566,
+          "eligible_for_comparison": true
+        },
+        "tangential_acceleration_rms_mps2": {
+          "baseline": 4.447922560707185,
+          "candidate": 1.8478965822993827,
+          "delta": -2.6000259784078024,
+          "change_percent": -58.45483915067125,
+          "eligible_for_comparison": true
+        },
+        "maximum_acceleration_mps2": {
+          "baseline": 9.299860918676586,
+          "candidate": 9.299860918676586,
+          "delta": 0.0,
+          "change_percent": 0.0,
+          "eligible_for_comparison": true
+        },
+        "maximum_braking_mps2": {
+          "baseline": 12.719482061283466,
+          "candidate": 12.65967611663072,
+          "delta": -0.059805944652746135,
+          "change_percent": -0.47019166633197607,
+          "eligible_for_comparison": true
+        },
+        "lateral_acceleration_rms_mps2": {
+          "baseline": 0.5624353914510645,
+          "candidate": 0.34909608497391936,
+          "delta": -0.2133393064771451,
+          "change_percent": -37.93134459884128,
+          "eligible_for_comparison": true
+        },
+        "lateral_acceleration_p95_abs_mps2": {
+          "baseline": 1.172724109673232,
+          "candidate": 0.6140370010945551,
+          "delta": -0.5586871085786769,
+          "change_percent": -47.64011449669518,
+          "eligible_for_comparison": true
+        },
+        "moving_path_curvature_rms_inv_m": {
+          "baseline": 0.18080285268504986,
+          "candidate": 0.05494823572933985,
+          "delta": -0.12585461695571,
+          "change_percent": -69.6087562152257,
+          "eligible_for_comparison": true
+        },
+        "moving_path_curvature_p95_abs_inv_m": {
+          "baseline": 0.3437405906148486,
+          "candidate": 0.08967836716329547,
+          "delta": -0.2540622234515531,
+          "change_percent": -73.91103360738171,
+          "eligible_for_comparison": true
+        },
+        "moving_body_yaw_rate_rms_deg_s": {
+          "baseline": 4.3765459924017796,
+          "candidate": 4.367839433026575,
+          "delta": -0.008706559375204925,
+          "change_percent": -0.19893677320701464,
+          "eligible_for_comparison": true
+        },
+        "steering_command_total_variation": {
+          "baseline": 8.860834837925722,
+          "candidate": 1.2716651015798561,
+          "delta": -7.589169736345866,
+          "change_percent": -85.64847302946066,
+          "eligible_for_comparison": true
+        },
+        "steering_command_total_variation_per_m": {
+          "baseline": 0.11039378123395127,
+          "candidate": 0.015894315365333523,
+          "delta": -0.09449946586861775,
+          "change_percent": -85.60216419107014,
+          "eligible_for_comparison": true
+        },
+        "steering_command_rate_rms_per_s": {
+          "baseline": 1.1295759069431404,
+          "candidate": 0.20279309365269627,
+          "delta": -0.9267828132904441,
+          "change_percent": -82.0469706899561,
+          "eligible_for_comparison": true
+        }
+      },
+      "no_trajectory_quality_improvement_claim_inferred": true,
+      "endpoints": {
+        "start_distance_m": 0.0,
+        "end_distance_m": 0.279343651975887,
+        "start_tolerance_m": 0.1,
+        "end_tolerance_m": 1.0
+      },
+      "case": "R3A_F01",
+      "split": "development"
+    },
+    {
+      "condition": "C0",
+      "baseline": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C0/r19",
+        "condition": "C0",
+        "present": true,
+        "status": "AUDITED_SAFE_FULL_ROUTE",
+        "safe_full_route": true,
+        "metrics": {
+          "interval": {
+            "first_frame": 2768299,
+            "last_frame": 2769256,
+            "first_world_t": 3.769864086061716,
+            "last_world_t": 51.61986479908228,
+            "released_rows": 958,
+            "excluded_staging_rows": 40,
+            "duration_s": 47.85000071302056
+          },
+          "path_length_m": 110.48605935781057,
+          "start_xy": [
+            210.95741271972656,
+            20.92898178100586
+          ],
+          "end_xy": [
+            209.825927734375,
+            -89.47771453857422
+          ],
+          "planar_speed_mps": {
+            "count": 958,
+            "min": 0.0,
+            "max": 6.726816220078036,
+            "mean": 2.3084766760275097,
+            "rms": 3.1699394423621605,
+            "mean_abs": 2.3084766760275097,
+            "p95_abs": 5.952593107272897,
+            "time_mean": 2.309218646207314,
+            "moving_time_mean": 3.583924280933751
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 958,
+            "min": 0.0,
+            "max": 6.7268162201062704,
+            "mean": 2.3085120713288094,
+            "rms": 3.1699401452814255,
+            "mean_abs": 2.3085120713288094,
+            "p95_abs": 5.952593107281079
+          },
+          "tangential_acceleration_mps2": {
+            "count": 957,
+            "min": -12.734516644893702,
+            "max": 9.299916643486581,
+            "mean": 0.06680924514677168,
+            "rms": 3.5256496665950934,
+            "mean_abs": 2.2151069399876193,
+            "p95_abs": 9.393344709147694,
+            "maximum_acceleration": 9.299916643486581,
+            "maximum_braking": 12.734516644893702,
+            "p95_acceleration": 3.9250921334876696,
+            "p95_braking": 11.59876638018034
+          },
+          "lateral_acceleration_mps2": {
+            "count": 957,
+            "min": -3.6021896038460444,
+            "max": 4.829537269100269,
+            "mean": -0.007371090134723951,
+            "rms": 0.6708640302599528,
+            "mean_abs": 0.22813518983168396,
+            "p95_abs": 1.181409295459725
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 607,
+            "min": -3.5386264977754527,
+            "max": 2.9771735695500783,
+            "mean": 0.013922424948918362,
+            "rms": 0.20666265540986084,
+            "mean_abs": 0.039404941715940445,
+            "p95_abs": 0.7929826408185683,
+            "moving_intervals": 607,
+            "excluded_low_speed_or_short_intervals": 350,
+            "measured_path_support_m": 108.82296536002877,
+            "heading_total_variation_rad": 4.28816260736774
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 607,
+            "min": -10.443115078760522,
+            "max": 11.869048895402956,
+            "mean": -0.07878663198599596,
+            "rms": 2.7537444160765716,
+            "mean_abs": 1.3401253766082626,
+            "p95_abs": 7.28204334852029,
+            "body_heading_total_variation_deg": 40.6728057861328
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 958,
+              "min": -0.1653500348329544,
+              "max": 0.36526814103126526,
+              "mean": 0.04034583960694742,
+              "rms": 0.12069365552945534,
+              "mean_abs": 0.06955310577718274,
+              "p95_abs": 0.3010527551174164
+            },
+            "change_per_tick": {
+              "count": 957,
+              "min": -0.30543017387390137,
+              "max": 0.40536610782146454,
+              "mean": -2.98678196914097e-07,
+              "rms": 0.048891201105755386,
+              "mean_abs": 0.010175394748241313,
+              "p95_abs": 0.027995825558900775
+            },
+            "rate_per_s": {
+              "count": 957,
+              "min": -6.108603386452744,
+              "max": 8.10732203562078,
+              "mean": -5.9735638492677415e-06,
+              "rms": 0.9778240075443946,
+              "mean_abs": 0.20350789193232235,
+              "p95_abs": 0.5599165028346094
+            },
+            "total_variation": 9.737852774066937,
+            "total_variation_per_path_m": 0.08813648373982433,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 958,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 110.49611386754036,
+            "path_position_velocity_difference_m": -0.010054509729783945,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.0061750295516327285
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "88acf1982606d4012198a62dafc45f0bd2585210f918d6e720e7e8d374eae80c",
+            "bytes": 1602021,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C0/r19/M2_C0_applied_control.jsonl",
+            "sha256": "663ce71e7d6af0df92c8cd5fd7a44ae1ef9b6297804e4bb88043c3dcce390e0c",
+            "bytes": 591378,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C0/r19/measurement.json",
+            "sha256": "478600ce5e8377c29b456466d8afa54b01c8859f65980b037f8ad91a8feb5d91",
+            "bytes": 2971
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C0/r19/site.json",
+            "sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+            "bytes": 24351
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C0/r19/navigation_route.json",
+            "sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+            "bytes": 22975
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C0/r19/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q09/C0/r19/M2_C0_scene_end.json",
+            "sha256": "b01ce1d0a87b566ef46cd46a027fabf65a387dc1f4bd0d04bd5fb8977b0e15ac",
+            "bytes": 2298
+          }
+        },
+        "case": "GHO_Q09",
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "prescribed_safe_hold": false,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+          "route_sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C0/run",
+        "condition": "C0",
+        "present": true,
+        "status": "AUDITED_SAFE_FULL_ROUTE",
+        "safe_full_route": true,
+        "metrics": {
+          "interval": {
+            "first_frame": 1527488,
+            "last_frame": 1528153,
+            "first_world_t": 3.9133286960422993,
+            "last_world_t": 37.16332919150591,
+            "released_rows": 666,
+            "excluded_staging_rows": 40,
+            "duration_s": 33.25000049546361
+          },
+          "path_length_m": 110.60848811618254,
+          "start_xy": [
+            210.95741271972656,
+            20.92898178100586
+          ],
+          "end_xy": [
+            209.82493591308594,
+            -89.52872467041016
+          ],
+          "planar_speed_mps": {
+            "count": 666,
+            "min": 0.0,
+            "max": 6.6130351658128435,
+            "mean": 3.32430511974911,
+            "rms": 3.620379459314374,
+            "mean_abs": 3.32430511974911,
+            "p95_abs": 5.737697767476653,
+            "time_mean": 3.3262712966738697,
+            "moving_time_mean": 3.4711343003676673
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 666,
+            "min": 0.0,
+            "max": 6.6130351658885225,
+            "mean": 3.32435578588857,
+            "rms": 3.6203800157763366,
+            "mean_abs": 3.32435578588857,
+            "p95_abs": 5.73769778638768
+          },
+          "tangential_acceleration_mps2": {
+            "count": 665,
+            "min": -12.734516644893702,
+            "max": 9.299916643486581,
+            "mean": 0.12131112389361222,
+            "rms": 2.561201068665343,
+            "mean_abs": 1.387947889632726,
+            "p95_abs": 5.2861013044602645,
+            "maximum_acceleration": 9.299916643486581,
+            "maximum_braking": 12.734516644893702,
+            "p95_acceleration": 2.5451843905845735,
+            "p95_braking": 11.54677140420913
+          },
+          "lateral_acceleration_mps2": {
+            "count": 665,
+            "min": -5.678299514391732,
+            "max": 5.997510864482633,
+            "mean": -0.015813632654783895,
+            "rms": 0.5123401867221512,
+            "mean_abs": 0.12009494490943466,
+            "p95_abs": 0.28329224266838293
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 637,
+            "min": -0.6157088876325566,
+            "max": 0.7416126673892933,
+            "mean": -0.0002001192984669397,
+            "rms": 0.057190320340160763,
+            "mean_abs": 0.012535673719293141,
+            "p95_abs": 0.06715694345642499,
+            "moving_intervals": 637,
+            "excluded_low_speed_or_short_intervals": 28,
+            "measured_path_support_m": 110.55928445862352,
+            "heading_total_variation_rad": 1.3859351166118214
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 637,
+            "min": -18.059386937925566,
+            "max": 5.780792150187648,
+            "mean": -0.0418311192194365,
+            "rms": 2.7460375355640467,
+            "mean_abs": 1.2202901373917105,
+            "p95_abs": 5.59024039521459,
+            "body_heading_total_variation_deg": 38.866241455078104
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 666,
+              "min": -0.2966398596763611,
+              "max": 0.1647554486989975,
+              "mean": 0.004386515626420801,
+              "rms": 0.05204292007234158,
+              "mean_abs": 0.021713738661290064,
+              "p95_abs": 0.15000933408737183
+            },
+            "change_per_tick": {
+              "count": 665,
+              "min": -0.29987199511379004,
+              "max": 0.18868993129581213,
+              "mean": 2.5892926071931543e-06,
+              "rms": 0.016408962503888302,
+              "mean_abs": 0.002129762661698272,
+              "p95_abs": 0.0034699879819527117
+            },
+            "rate_per_s": {
+              "count": 665,
+              "min": -5.9974398129069835,
+              "max": 3.773798569682262,
+              "mean": 5.178585137219377e-05,
+              "rms": 0.3281792451875142,
+              "mean_abs": 0.042595252599246715,
+              "p95_abs": 0.06939975860491725
+            },
+            "total_variation": 1.416292170029351,
+            "total_variation_per_path_m": 0.01280455229205995,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 666,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 110.59852226245255,
+            "path_position_velocity_difference_m": 0.009965853729994478,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.0061750295516327285
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C0/run/M2_C0_scene.jsonl",
+            "sha256": "137b86c48aa50b1744bc2ca59bceb3000d17973a1f65d395a11c309638f7eee7",
+            "bytes": 1132063,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C0/run/M2_C0_applied_control.jsonl",
+            "sha256": "f954c50b86d76d45c27273c473380e72c38a3bc4768f3f36ce1961befb51935d",
+            "bytes": 423289,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C0/run/measurement.json",
+            "sha256": "4f6c8d60b83a1a051b0ad6fcfcee27fa1fdaf573940c775c86ca4572c3eb4582",
+            "bytes": 850218
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C0/run/site.json",
+            "sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+            "bytes": 24351
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C0/run/navigation_route.json",
+            "sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+            "bytes": 22975
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C0/run/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q09/C0/run/M2_C0_scene_end.json",
+            "sha256": "3bc66fdb3508e4e8afbd4fbe7a2831cb5dfe9d0830fc647f19edf03e7a39c4f3",
+            "bytes": 2292
+          }
+        },
+        "case": "GHO_Q09",
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "prescribed_safe_hold": false,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+          "route_sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "identity_matched": true,
+      "paired_safe_full_route": true,
+      "path_length_comparable": true,
+      "deltas": {
+        "path_length_m": {
+          "baseline": 110.48605935781057,
+          "candidate": 110.60848811618254,
+          "delta": 0.1224287583719672,
+          "change_percent": 0.11080923610053972,
+          "eligible_for_comparison": true
+        },
+        "post_staging_duration_s": {
+          "baseline": 47.85000071302056,
+          "candidate": 33.25000049546361,
+          "delta": -14.600000217556953,
+          "change_percent": -30.51201671891327,
+          "eligible_for_comparison": true
+        },
+        "actual_planar_mean_speed_mps": {
+          "baseline": 2.309218646207314,
+          "candidate": 3.3262712966738697,
+          "delta": 1.0170526504665558,
+          "change_percent": 44.04315079202112,
+          "eligible_for_comparison": true
+        },
+        "actual_planar_peak_speed_mps": {
+          "baseline": 6.726816220078036,
+          "candidate": 6.6130351658128435,
+          "delta": -0.1137810542651927,
+          "change_percent": -1.6914547765640164,
+          "eligible_for_comparison": true
+        },
+        "tangential_acceleration_rms_mps2": {
+          "baseline": 3.5256496665950934,
+          "candidate": 2.561201068665343,
+          "delta": -0.9644485979297506,
+          "change_percent": -27.355202278539757,
+          "eligible_for_comparison": true
+        },
+        "maximum_acceleration_mps2": {
+          "baseline": 9.299916643486581,
+          "candidate": 9.299916643486581,
+          "delta": 0.0,
+          "change_percent": 0.0,
+          "eligible_for_comparison": true
+        },
+        "maximum_braking_mps2": {
+          "baseline": 12.734516644893702,
+          "candidate": 12.734516644893702,
+          "delta": 0.0,
+          "change_percent": 0.0,
+          "eligible_for_comparison": true
+        },
+        "lateral_acceleration_rms_mps2": {
+          "baseline": 0.6708640302599528,
+          "candidate": 0.5123401867221512,
+          "delta": -0.15852384353780158,
+          "change_percent": -23.629802223317185,
+          "eligible_for_comparison": true
+        },
+        "lateral_acceleration_p95_abs_mps2": {
+          "baseline": 1.181409295459725,
+          "candidate": 0.28329224266838293,
+          "delta": -0.8981170527913421,
+          "change_percent": -76.02082159357441,
+          "eligible_for_comparison": true
+        },
+        "moving_path_curvature_rms_inv_m": {
+          "baseline": 0.20666265540986084,
+          "candidate": 0.057190320340160763,
+          "delta": -0.1494723350697001,
+          "change_percent": -72.32672723248481,
+          "eligible_for_comparison": true
+        },
+        "moving_path_curvature_p95_abs_inv_m": {
+          "baseline": 0.7929826408185683,
+          "candidate": 0.06715694345642499,
+          "delta": -0.7258256973621433,
+          "change_percent": -91.53109538600981,
+          "eligible_for_comparison": true
+        },
+        "moving_body_yaw_rate_rms_deg_s": {
+          "baseline": 2.7537444160765716,
+          "candidate": 2.7460375355640467,
+          "delta": -0.007706880512524883,
+          "change_percent": -0.279869129013266,
+          "eligible_for_comparison": true
+        },
+        "steering_command_total_variation": {
+          "baseline": 9.737852774066937,
+          "candidate": 1.416292170029351,
+          "delta": -8.321560604037586,
+          "change_percent": -85.45580629642393,
+          "eligible_for_comparison": true
+        },
+        "steering_command_total_variation_per_m": {
+          "baseline": 0.08813648373982433,
+          "candidate": 0.01280455229205995,
+          "delta": -0.07533193144776437,
+          "change_percent": -85.47190476777072,
+          "eligible_for_comparison": true
+        },
+        "steering_command_rate_rms_per_s": {
+          "baseline": 0.9778240075443946,
+          "candidate": 0.3281792451875142,
+          "delta": -0.6496447623568804,
+          "change_percent": -66.43780039603759,
+          "eligible_for_comparison": true
+        }
+      },
+      "no_trajectory_quality_improvement_claim_inferred": true,
+      "endpoints": {
+        "start_distance_m": 0.0,
+        "end_distance_m": 0.05101977321969554,
+        "start_tolerance_m": 0.1,
+        "end_tolerance_m": 1.0
+      },
+      "case": "GHO_Q09",
+      "split": "regressions"
+    },
+    {
+      "condition": "C1",
+      "baseline": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q08/C1/r19",
+        "condition": "C1",
+        "present": true,
+        "status": "AUDITED_SAFE_FULL_ROUTE",
+        "safe_full_route": true,
+        "metrics": {
+          "interval": {
+            "first_frame": 2873925,
+            "last_frame": 2874739,
+            "first_world_t": 3.826518092304468,
+            "last_world_t": 44.52651869878173,
+            "released_rows": 815,
+            "excluded_staging_rows": 40,
+            "duration_s": 40.70000060647726
+          },
+          "path_length_m": 110.45525061182082,
+          "start_xy": [
+            210.95741271972656,
+            20.92898178100586
+          ],
+          "end_xy": [
+            209.8260498046875,
+            -89.47689056396484
+          ],
+          "planar_speed_mps": {
+            "count": 815,
+            "min": 0.0,
+            "max": 6.825737900958693,
+            "mean": 2.7125654503753323,
+            "rms": 3.4783637511790957,
+            "mean_abs": 2.7125654503753323,
+            "p95_abs": 5.98388359805237,
+            "time_mean": 2.7134956095252614,
+            "moving_time_mean": 3.7623939130968704
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 815,
+            "min": 0.0,
+            "max": 6.825737900958835,
+            "mean": 2.712607000906274,
+            "rms": 3.478364424049875,
+            "mean_abs": 2.712607000906274,
+            "p95_abs": 5.983883635665801
+          },
+          "tangential_acceleration_mps2": {
+            "count": 814,
+            "min": -12.891503574250578,
+            "max": 9.299916643486581,
+            "mean": 0.09608923209804848,
+            "rms": 3.4038947615741257,
+            "mean_abs": 2.1351110806077545,
+            "p95_abs": 9.291664654611171,
+            "maximum_acceleration": 9.299916643486581,
+            "maximum_braking": 12.891503574250578,
+            "p95_acceleration": 3.743346109518627,
+            "p95_braking": 11.730432249186517
+          },
+          "lateral_acceleration_mps2": {
+            "count": 814,
+            "min": -3.778316884494598,
+            "max": 5.585122785439525,
+            "mean": -0.007263022037235421,
+            "rms": 0.5554330417943026,
+            "mean_abs": 0.16269636470384854,
+            "p95_abs": 0.778905498188246
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 582,
+            "min": -2.045173495463015,
+            "max": 1.2873841842156089,
+            "mean": 0.004095414064073073,
+            "rms": 0.11421173693988707,
+            "mean_abs": 0.02098397325433381,
+            "p95_abs": 0.15733484512394016,
+            "moving_intervals": 582,
+            "excluded_low_speed_or_short_intervals": 232,
+            "measured_path_support_m": 109.5211661174003,
+            "heading_total_variation_rad": 2.298189220590978
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 582,
+            "min": -8.410949581698333,
+            "max": 13.281097214205609,
+            "mean": -0.04287588573419311,
+            "rms": 2.4735187073201663,
+            "mean_abs": 1.134481249287055,
+            "p95_abs": 6.022697358985088,
+            "body_heading_total_variation_deg": 33.01340484619136
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 815,
+              "min": -0.13804316520690918,
+              "max": 0.2751557528972626,
+              "mean": 0.00925471827751909,
+              "rms": 0.051604896499407124,
+              "mean_abs": 0.02789432268003228,
+              "p95_abs": 0.10030074417591095
+            },
+            "change_per_tick": {
+              "count": 814,
+              "min": -0.27988958125934005,
+              "max": 0.2731081326492131,
+              "mean": -4.351637623654976e-08,
+              "rms": 0.02803755847149164,
+              "mean_abs": 0.005378908069609499,
+              "p95_abs": 0.014775798283517314
+            },
+            "rate_per_s": {
+              "count": 814,
+              "min": -5.597791541773207,
+              "max": 5.462162571591697,
+              "mean": -8.703275117614227e-07,
+              "rms": 0.5607511610739894,
+              "mean_abs": 0.10757815978915049,
+              "p95_abs": 0.2955159612668153
+            },
+            "total_variation": 4.378431168662132,
+            "total_variation_per_path_m": 0.03963986450992269,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 815,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 110.43927295335152,
+            "path_position_velocity_difference_m": 0.01597765846929633,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.0061750295516327285
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q08/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "a47592bbab3c1565f5b4b226c68203689163b8f12c1c6c522fba8420471f5bea",
+            "bytes": 1372241,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q08/C1/r19/M2_C1_applied_control.jsonl",
+            "sha256": "d7e27bd760ecb3d91c369438d56a072add839f52b1fe995ee87fbd8deabe55b0",
+            "bytes": 508089,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q08/C1/r19/measurement.json",
+            "sha256": "dabc2db05b13b485b4d2b822758b6e9bcef456591b49798e2057d8e54b1006f8",
+            "bytes": 2711
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q08/C1/r19/site.json",
+            "sha256": "796034709f5358b05d78e4ff40b231125382290d0568b03c49988edac20c020a",
+            "bytes": 24351
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q08/C1/r19/navigation_route.json",
+            "sha256": "d90b3a166c5011bb7cb2016955e0127d7d699ca4eb1ff8802bc0c6d89e8bfa30",
+            "bytes": 22975
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q08/C1/r19/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/GHO_Q08/C1/r19/M2_C1_scene_end.json",
+            "sha256": "3f28dafb6b0853c1595100ddc4a72cc09d4879863a734a7601ef8d7e09a13c63",
+            "bytes": 2301
+          }
+        },
+        "case": "GHO_Q08",
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "prescribed_safe_hold": false,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "796034709f5358b05d78e4ff40b231125382290d0568b03c49988edac20c020a",
+          "route_sha256": "d90b3a166c5011bb7cb2016955e0127d7d699ca4eb1ff8802bc0c6d89e8bfa30",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q08/C1/run",
+        "condition": "C1",
+        "present": true,
+        "status": "AUDITED_SAFE_FULL_ROUTE",
+        "safe_full_route": true,
+        "metrics": {
+          "interval": {
+            "first_frame": 1534130,
+            "last_frame": 1534797,
+            "first_world_t": 3.8497902117669582,
+            "last_world_t": 37.199790708720684,
+            "released_rows": 668,
+            "excluded_staging_rows": 40,
+            "duration_s": 33.350000496953726
+          },
+          "path_length_m": 110.47013451974007,
+          "start_xy": [
+            210.95741271972656,
+            20.92898178100586
+          ],
+          "end_xy": [
+            209.82562255859375,
+            -89.51759338378906
+          ],
+          "planar_speed_mps": {
+            "count": 668,
+            "min": 0.0,
+            "max": 6.6130351658128435,
+            "mean": 3.309691263461207,
+            "rms": 3.7405178722011256,
+            "mean_abs": 3.309691263461207,
+            "p95_abs": 6.091297716330938,
+            "time_mean": 3.3119382591868027,
+            "moving_time_mean": 3.6345419336313762
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 668,
+            "min": 0.0,
+            "max": 6.6130351658885225,
+            "mean": 3.3097419032005555,
+            "rms": 3.7405185725206707,
+            "mean_abs": 3.3097419032005555,
+            "p95_abs": 6.091297723471083
+          },
+          "tangential_acceleration_mps2": {
+            "count": 667,
+            "min": -12.734516644893702,
+            "max": 9.299916643486581,
+            "mean": 0.10860240404821322,
+            "rms": 2.7057737868043246,
+            "mean_abs": 1.5068931982109344,
+            "p95_abs": 5.87755464622393,
+            "maximum_acceleration": 9.299916643486581,
+            "maximum_braking": 12.734516644893702,
+            "p95_acceleration": 2.6460822868958562,
+            "p95_braking": 11.27698813866885
+          },
+          "lateral_acceleration_mps2": {
+            "count": 667,
+            "min": -3.1006560002666945,
+            "max": 3.067261504732069,
+            "mean": -0.0046453964073713385,
+            "rms": 0.270337126868456,
+            "mean_abs": 0.060469663151777264,
+            "p95_abs": 0.15968227000681523
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 605,
+            "min": -1.0052179088467772,
+            "max": 0.5442159931397966,
+            "mean": -0.003134198889169284,
+            "rms": 0.05225530833592153,
+            "mean_abs": 0.005999868150058624,
+            "p95_abs": 0.025915487763217393,
+            "moving_intervals": 605,
+            "excluded_low_speed_or_short_intervals": 62,
+            "measured_path_support_m": 109.96319678110515,
+            "heading_total_variation_rad": 0.6597646820455818
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 605,
+            "min": -12.927245901118964,
+            "max": 2.3680114393231726,
+            "mean": -0.012014593780808014,
+            "rms": 1.180061323561215,
+            "mean_abs": 0.44882050152809,
+            "p95_abs": 1.3615112101806508,
+            "body_heading_total_variation_deg": 13.576820373535108
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 668,
+              "min": -0.4025212228298187,
+              "max": 0.09027028828859329,
+              "mean": -0.006458671563966719,
+              "rms": 0.0587692411358994,
+              "mean_abs": 0.01785313515405593,
+              "p95_abs": 0.08802597969770432
+            },
+            "change_per_tick": {
+              "count": 667,
+              "min": -0.2593397721648216,
+              "max": 0.11523586511611938,
+              "mean": -1.6669922491194851e-07,
+              "rms": 0.01307236864944352,
+              "mean_abs": 0.0016299278430054985,
+              "p95_abs": 0.002173103345558046
+            },
+            "rate_per_s": {
+              "count": 667,
+              "min": -5.186795366007159,
+              "max": 2.304717267979424,
+              "mean": -3.3339844485587306e-06,
+              "rms": 0.26144736909300104,
+              "mean_abs": 0.03259855637435363,
+              "p95_abs": 0.04346206626352567
+            },
+            "total_variation": 1.0871618712846676,
+            "total_variation_per_path_m": 0.009841228817281842,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 668,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 110.45314258975993,
+            "path_position_velocity_difference_m": 0.016991929980136433,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.0061750295516327285
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q08/C1/run/M2_C1_scene.jsonl",
+            "sha256": "71342a7279dfdc47f4a8f7f8013b60690a606090f45b1ad9e4214edd415a3999",
+            "bytes": 1135980,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q08/C1/run/M2_C1_applied_control.jsonl",
+            "sha256": "1e8d4fc0e8dafe58c9cbc8e0bf0c7f0042e969e25914967ad8d5416e2f814510",
+            "bytes": 424461,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q08/C1/run/measurement.json",
+            "sha256": "0b694bc819992b4c027676bc625278663c2d68d1fe3a1b8cf498faa7fad42cc5",
+            "bytes": 802567
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q08/C1/run/site.json",
+            "sha256": "796034709f5358b05d78e4ff40b231125382290d0568b03c49988edac20c020a",
+            "bytes": 24351
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q08/C1/run/navigation_route.json",
+            "sha256": "d90b3a166c5011bb7cb2016955e0127d7d699ca4eb1ff8802bc0c6d89e8bfa30",
+            "bytes": 22975
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q08/C1/run/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/GHO_Q08/C1/run/M2_C1_scene_end.json",
+            "sha256": "f598b56b43b79564369c2d827ca3a902118f8bfc50490457622872ad69eac87c",
+            "bytes": 2292
+          }
+        },
+        "case": "GHO_Q08",
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "prescribed_safe_hold": false,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "796034709f5358b05d78e4ff40b231125382290d0568b03c49988edac20c020a",
+          "route_sha256": "d90b3a166c5011bb7cb2016955e0127d7d699ca4eb1ff8802bc0c6d89e8bfa30",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "identity_matched": true,
+      "paired_safe_full_route": true,
+      "path_length_comparable": true,
+      "deltas": {
+        "path_length_m": {
+          "baseline": 110.45525061182082,
+          "candidate": 110.47013451974007,
+          "delta": 0.014883907919255535,
+          "change_percent": 0.013475056945511099,
+          "eligible_for_comparison": true
+        },
+        "post_staging_duration_s": {
+          "baseline": 40.70000060647726,
+          "candidate": 33.350000496953726,
+          "delta": -7.350000109523535,
+          "change_percent": -18.058968058968063,
+          "eligible_for_comparison": true
+        },
+        "actual_planar_mean_speed_mps": {
+          "baseline": 2.7134956095252614,
+          "candidate": 3.3119382591868027,
+          "delta": 0.5984426496615414,
+          "change_percent": 22.054306908063936,
+          "eligible_for_comparison": true
+        },
+        "actual_planar_peak_speed_mps": {
+          "baseline": 6.825737900958693,
+          "candidate": 6.6130351658128435,
+          "delta": -0.21270273514584925,
+          "change_percent": -3.116186678014321,
+          "eligible_for_comparison": true
+        },
+        "tangential_acceleration_rms_mps2": {
+          "baseline": 3.4038947615741257,
+          "candidate": 2.7057737868043246,
+          "delta": -0.6981209747698012,
+          "change_percent": -20.50947587013402,
+          "eligible_for_comparison": true
+        },
+        "maximum_acceleration_mps2": {
+          "baseline": 9.299916643486581,
+          "candidate": 9.299916643486581,
+          "delta": 0.0,
+          "change_percent": 0.0,
+          "eligible_for_comparison": true
+        },
+        "maximum_braking_mps2": {
+          "baseline": 12.891503574250578,
+          "candidate": 12.734516644893702,
+          "delta": -0.15698692935687575,
+          "change_percent": -1.2177550000485593,
+          "eligible_for_comparison": true
+        },
+        "lateral_acceleration_rms_mps2": {
+          "baseline": 0.5554330417943026,
+          "candidate": 0.270337126868456,
+          "delta": -0.2850959149258466,
+          "change_percent": -51.32858391082685,
+          "eligible_for_comparison": true
+        },
+        "lateral_acceleration_p95_abs_mps2": {
+          "baseline": 0.778905498188246,
+          "candidate": 0.15968227000681523,
+          "delta": -0.6192232281814307,
+          "change_percent": -79.49914715222319,
+          "eligible_for_comparison": true
+        },
+        "moving_path_curvature_rms_inv_m": {
+          "baseline": 0.11421173693988707,
+          "candidate": 0.05225530833592153,
+          "delta": -0.06195642860396554,
+          "change_percent": -54.24698920092161,
+          "eligible_for_comparison": true
+        },
+        "moving_path_curvature_p95_abs_inv_m": {
+          "baseline": 0.15733484512394016,
+          "candidate": 0.025915487763217393,
+          "delta": -0.13141935736072277,
+          "change_percent": -83.52844994838713,
+          "eligible_for_comparison": true
+        },
+        "moving_body_yaw_rate_rms_deg_s": {
+          "baseline": 2.4735187073201663,
+          "candidate": 1.180061323561215,
+          "delta": -1.2934573837589514,
+          "change_percent": -52.29220138627111,
+          "eligible_for_comparison": true
+        },
+        "steering_command_total_variation": {
+          "baseline": 4.378431168662132,
+          "candidate": 1.0871618712846676,
+          "delta": -3.2912692973774647,
+          "change_percent": -75.17005910551154,
+          "eligible_for_comparison": true
+        },
+        "steering_command_total_variation_per_m": {
+          "baseline": 0.03963986450992269,
+          "candidate": 0.009841228817281842,
+          "delta": -0.02979863569264085,
+          "change_percent": -75.17340450339235,
+          "eligible_for_comparison": true
+        },
+        "steering_command_rate_rms_per_s": {
+          "baseline": 0.5607511610739894,
+          "candidate": 0.26144736909300104,
+          "delta": -0.29930379198098833,
+          "change_percent": -53.37550998695054,
+          "eligible_for_comparison": true
+        }
+      },
+      "no_trajectory_quality_improvement_claim_inferred": true,
+      "endpoints": {
+        "start_distance_m": 0.0,
+        "end_distance_m": 0.04070506210371677,
+        "start_tolerance_m": 0.1,
+        "end_tolerance_m": 1.0
+      },
+      "case": "GHO_Q08",
+      "split": "regressions"
+    },
+    {
+      "condition": "C0",
+      "baseline": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/RTV_Q08/C0/r19",
+        "condition": "C0",
+        "present": true,
+        "status": "AUDITED_SAFE_FULL_ROUTE",
+        "safe_full_route": true,
+        "metrics": {
+          "interval": {
+            "first_frame": 2793085,
+            "last_frame": 2793695,
+            "first_world_t": 3.765148129314184,
+            "last_world_t": 34.2651485837996,
+            "released_rows": 611,
+            "excluded_staging_rows": 40,
+            "duration_s": 30.500000454485416
+          },
+          "path_length_m": 76.4583518856554,
+          "start_xy": [
+            -239.11582946777344,
+            94.79312133789062
+          ],
+          "end_xy": [
+            -192.97825622558594,
+            129.92694091796875
+          ],
+          "planar_speed_mps": {
+            "count": 611,
+            "min": 0.0,
+            "max": 6.59075554560687,
+            "mean": 2.5105724215311978,
+            "rms": 3.204844588085214,
+            "mean_abs": 2.5105724215311978,
+            "p95_abs": 5.534371736337987,
+            "time_mean": 2.5113540904206886,
+            "moving_time_mean": 3.507441581986973
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 611,
+            "min": 0.0,
+            "max": 6.590755545745057,
+            "mean": 2.510654029176495,
+            "rms": 3.2048591149723746,
+            "mean_abs": 2.510654029176495,
+            "p95_abs": 5.534371992552956
+          },
+          "tangential_acceleration_mps2": {
+            "count": 610,
+            "min": -12.723015136534498,
+            "max": 9.299893167134966,
+            "mean": 0.13336094220565783,
+            "rms": 3.251343733560256,
+            "mean_abs": 1.9592641500568646,
+            "p95_abs": 8.058718696649223,
+            "maximum_acceleration": 9.299893167134966,
+            "maximum_braking": 12.723015136534498,
+            "p95_acceleration": 3.692564492243692,
+            "p95_braking": 11.917465280680773
+          },
+          "lateral_acceleration_mps2": {
+            "count": 610,
+            "min": -3.6900908549897062,
+            "max": 3.654293047684701,
+            "mean": 0.09296908928522937,
+            "rms": 0.7233793696768197,
+            "mean_abs": 0.3463243870889052,
+            "p95_abs": 1.8757901625670241
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 434,
+            "min": -0.3785010573569673,
+            "max": 0.7770979878401555,
+            "mean": 0.01636145901384244,
+            "rms": 0.06837309336115063,
+            "mean_abs": 0.03192525162735502,
+            "p95_abs": 0.1903280381135261,
+            "moving_intervals": 434,
+            "excluded_low_speed_or_short_intervals": 176,
+            "measured_path_support_m": 75.98187085710768,
+            "heading_total_variation_rad": 2.4257403462303553
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 434,
+            "min": -8.618163934079224,
+            "max": 30.533141634864368,
+            "mean": 3.242162674902407,
+            "rms": 9.530100135244238,
+            "mean_abs": 5.178814200157211,
+            "p95_abs": 25.625289535145694,
+            "body_heading_total_variation_deg": 112.38026981800796
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 611,
+              "min": -0.08196807652711868,
+              "max": 0.3658967614173889,
+              "mean": 0.10800775677064271,
+              "rms": 0.20011180486302294,
+              "mean_abs": 0.12235828453093948,
+              "p95_abs": 0.35877305269241333
+            },
+            "change_per_tick": {
+              "count": 610,
+              "min": -0.10698571056127548,
+              "max": 0.10024648159742355,
+              "mean": -0.00012840265866185797,
+              "rms": 0.009856341942279198,
+              "mean_abs": 0.0016765404150695102,
+              "p95_abs": 0.004464623890817138
+            },
+            "rate_per_s": {
+              "count": 610,
+              "min": -2.1397141793412837,
+              "max": 2.004929602072692,
+              "mean": -0.002568053134970186,
+              "rms": 0.19712683590816518,
+              "mean_abs": 0.03353080780174223,
+              "p95_abs": 0.08929247648578117
+            },
+            "total_variation": 1.0226896531924012,
+            "total_variation_per_path_m": 0.013375774234865129,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 611,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 76.5963008992048,
+            "path_position_velocity_difference_m": -0.13794901354940237,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.006175679686743042
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/RTV_Q08/C0/r19/M2_C0_scene.jsonl",
+            "sha256": "67a8e96a48e07e3c4d343791622e3668d059ac33ad2a67159005606c212ba62e",
+            "bytes": 1173152,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/RTV_Q08/C0/r19/M2_C0_applied_control.jsonl",
+            "sha256": "c41b7c6b1d0baf9dc42a12cd7efacd97880ad6f738360a6bd8e90ab2c6090011",
+            "bytes": 386967,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/RTV_Q08/C0/r19/measurement.json",
+            "sha256": "988de691d673378f565b147ea0fed81b94492900cc871df970c84599d569494a",
+            "bytes": 2195
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/RTV_Q08/C0/r19/site.json",
+            "sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+            "bytes": 42987
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/RTV_Q08/C0/r19/navigation_route.json",
+            "sha256": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+            "bytes": 26389
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/RTV_Q08/C0/r19/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/RTV_Q08/C0/r19/M2_C0_scene_end.json",
+            "sha256": "1ba65ff2c939b2b02461a0f5a88050d4529c74e0943a53e9d25c2f0f009fb89c",
+            "bytes": 2443
+          }
+        },
+        "case": "RTV_Q08",
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "prescribed_safe_hold": false,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+          "route_sha256": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/RTV_Q08/C0/run",
+        "condition": "C0",
+        "present": true,
+        "status": "AUDITED_SAFE_FULL_ROUTE",
+        "safe_full_route": true,
+        "metrics": {
+          "interval": {
+            "first_frame": 1516837,
+            "last_frame": 1517494,
+            "first_world_t": 3.851532284170389,
+            "last_world_t": 36.701532773673534,
+            "released_rows": 658,
+            "excluded_staging_rows": 40,
+            "duration_s": 32.850000489503145
+          },
+          "path_length_m": 75.92716588589056,
+          "start_xy": [
+            -239.11582946777344,
+            94.79312133789062
+          ],
+          "end_xy": [
+            -192.98948669433594,
+            129.8878631591797
+          ],
+          "planar_speed_mps": {
+            "count": 658,
+            "min": 0.0,
+            "max": 6.18632572497888,
+            "mean": 2.3149208051974832,
+            "rms": 2.989702309829519,
+            "mean_abs": 2.3149208051974832,
+            "p95_abs": 5.5859789613259405,
+            "time_mean": 2.315256745036308,
+            "moving_time_mean": 2.9685826155331556
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 658,
+            "min": 0.0,
+            "max": 6.186325728381999,
+            "mean": 2.3149868910620337,
+            "rms": 2.9897163505611934,
+            "mean_abs": 2.3149868910620337,
+            "p95_abs": 5.5859790440733015
+          },
+          "tangential_acceleration_mps2": {
+            "count": 657,
+            "min": -12.723015136534498,
+            "max": 9.299893167134966,
+            "mean": 0.1275012663551511,
+            "rms": 2.693549204345335,
+            "mean_abs": 1.4922155184137378,
+            "p95_abs": 5.254308256458372,
+            "maximum_acceleration": 9.299893167134966,
+            "maximum_braking": 12.723015136534498,
+            "p95_acceleration": 3.3647737656015715,
+            "p95_braking": 11.286386371821639
+          },
+          "lateral_acceleration_mps2": {
+            "count": 657,
+            "min": -3.700476898738946,
+            "max": 3.654293047684701,
+            "mean": 0.027664359883249657,
+            "rms": 0.510376360116251,
+            "mean_abs": 0.2332842268428948,
+            "p95_abs": 0.8751170474477745
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 508,
+            "min": -1.98189523085884,
+            "max": 1.4403275594424585,
+            "mean": 0.015995686249363417,
+            "rms": 0.13819785975736235,
+            "mean_abs": 0.04409029618106219,
+            "p95_abs": 0.4702456870861923,
+            "moving_intervals": 508,
+            "excluded_low_speed_or_short_intervals": 149,
+            "measured_path_support_m": 75.28154071071656,
+            "heading_total_variation_rad": 3.319185426902184
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 508,
+            "min": -9.209747177217249,
+            "max": 22.160339025253975,
+            "mean": 2.6694193850215657,
+            "rms": 6.100178097342803,
+            "mean_abs": 4.1223664234425454,
+            "p95_abs": 10.978217915025091,
+            "body_heading_total_variation_deg": 104.70810871571302
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 658,
+              "min": -0.07993553578853607,
+              "max": 0.5035000443458557,
+              "mean": 0.13137405613115521,
+              "rms": 0.2294361159948636,
+              "mean_abs": 0.14389378851207227,
+              "p95_abs": 0.4670892655849457
+            },
+            "change_per_tick": {
+              "count": 657,
+              "min": -0.15987321734428406,
+              "max": 0.16301600635051727,
+              "mean": -0.00011713149612897063,
+              "rms": 0.018587605190365643,
+              "mean_abs": 0.004782834471404303,
+              "p95_abs": 0.0308434695005416
+            },
+            "rate_per_s": {
+              "count": 657,
+              "min": -3.1974642992397504,
+              "max": 3.2603200784277906,
+              "mean": -0.002342629887671507,
+              "rms": 0.37175209826777494,
+              "mean_abs": 0.09565668800269034,
+              "p95_abs": 0.6168693808187619
+            },
+            "total_variation": 3.1423222477126274,
+            "total_variation_per_path_m": 0.041386007380219636,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 658,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 76.05618520776818,
+            "path_position_velocity_difference_m": -0.129019321877621,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.006175679686743042
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/RTV_Q08/C0/run/M2_C0_scene.jsonl",
+            "sha256": "23320be75ed6b56371094e6481810bbb36efd2d684bc0f46012e6a118272cba7",
+            "bytes": 1254277,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/RTV_Q08/C0/run/M2_C0_applied_control.jsonl",
+            "sha256": "64658536aebc6198c077d0f03faae92e3fd509af859ee4bdb2ab730e64e2e0b2",
+            "bytes": 417864,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/RTV_Q08/C0/run/measurement.json",
+            "sha256": "57d286a8c011e947c826e02cf7a471bdf16a369a695ccc1c57ea72427be93de6",
+            "bytes": 718366
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/RTV_Q08/C0/run/site.json",
+            "sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+            "bytes": 42987
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/RTV_Q08/C0/run/navigation_route.json",
+            "sha256": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+            "bytes": 26389
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/RTV_Q08/C0/run/M2_C0_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/RTV_Q08/C0/run/M2_C0_scene_end.json",
+            "sha256": "9f3febd777492765f32341bf9c750673189f425ee5f6c5954bfb237c683fcc8d",
+            "bytes": 2438
+          }
+        },
+        "case": "RTV_Q08",
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "prescribed_safe_hold": false,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "ac68f9458519afc25c7139ce6c9885d3fcd4b57198b76c3aa294b479d3beb189",
+          "route_sha256": "2bfcae5fd88e64ce48f4ed628b116d330cde10e246259b336d08d9b7bfcedd9b",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "identity_matched": true,
+      "paired_safe_full_route": true,
+      "path_length_comparable": true,
+      "deltas": {
+        "path_length_m": {
+          "baseline": 76.4583518856554,
+          "candidate": 75.92716588589056,
+          "delta": -0.531185999764844,
+          "change_percent": -0.6947390136779807,
+          "eligible_for_comparison": true
+        },
+        "post_staging_duration_s": {
+          "baseline": 30.500000454485416,
+          "candidate": 32.850000489503145,
+          "delta": 2.350000035017729,
+          "change_percent": 7.704918032786878,
+          "eligible_for_comparison": true
+        },
+        "actual_planar_mean_speed_mps": {
+          "baseline": 2.5113540904206886,
+          "candidate": 2.315256745036308,
+          "delta": -0.19609734538438062,
+          "change_percent": -7.8084307638008665,
+          "eligible_for_comparison": true
+        },
+        "actual_planar_peak_speed_mps": {
+          "baseline": 6.59075554560687,
+          "candidate": 6.18632572497888,
+          "delta": -0.40442982062798993,
+          "change_percent": -6.136319543782298,
+          "eligible_for_comparison": true
+        },
+        "tangential_acceleration_rms_mps2": {
+          "baseline": 3.251343733560256,
+          "candidate": 2.693549204345335,
+          "delta": -0.5577945292149211,
+          "change_percent": -17.1558154081768,
+          "eligible_for_comparison": true
+        },
+        "maximum_acceleration_mps2": {
+          "baseline": 9.299893167134966,
+          "candidate": 9.299893167134966,
+          "delta": 0.0,
+          "change_percent": 0.0,
+          "eligible_for_comparison": true
+        },
+        "maximum_braking_mps2": {
+          "baseline": 12.723015136534498,
+          "candidate": 12.723015136534498,
+          "delta": 0.0,
+          "change_percent": 0.0,
+          "eligible_for_comparison": true
+        },
+        "lateral_acceleration_rms_mps2": {
+          "baseline": 0.7233793696768197,
+          "candidate": 0.510376360116251,
+          "delta": -0.21300300956056872,
+          "change_percent": -29.445546623168273,
+          "eligible_for_comparison": true
+        },
+        "lateral_acceleration_p95_abs_mps2": {
+          "baseline": 1.8757901625670241,
+          "candidate": 0.8751170474477745,
+          "delta": -1.0006731151192496,
+          "change_percent": -53.34675141647111,
+          "eligible_for_comparison": true
+        },
+        "moving_path_curvature_rms_inv_m": {
+          "baseline": 0.06837309336115063,
+          "candidate": 0.13819785975736235,
+          "delta": 0.06982476639621171,
+          "change_percent": 102.12316419178707,
+          "eligible_for_comparison": true
+        },
+        "moving_path_curvature_p95_abs_inv_m": {
+          "baseline": 0.1903280381135261,
+          "candidate": 0.4702456870861923,
+          "delta": 0.2799176489726662,
+          "change_percent": 147.0711576429438,
+          "eligible_for_comparison": true
+        },
+        "moving_body_yaw_rate_rms_deg_s": {
+          "baseline": 9.530100135244238,
+          "candidate": 6.100178097342803,
+          "delta": -3.4299220379014352,
+          "change_percent": -35.990409221587186,
+          "eligible_for_comparison": true
+        },
+        "steering_command_total_variation": {
+          "baseline": 1.0226896531924012,
+          "candidate": 3.1423222477126274,
+          "delta": 2.119632594520226,
+          "change_percent": 207.26058857676287,
+          "eligible_for_comparison": true
+        },
+        "steering_command_total_variation_per_m": {
+          "baseline": 0.013375774234865129,
+          "candidate": 0.041386007380219636,
+          "delta": 0.02801023314535451,
+          "change_percent": 209.41018182217354,
+          "eligible_for_comparison": true
+        },
+        "steering_command_rate_rms_per_s": {
+          "baseline": 0.19712683590816518,
+          "candidate": 0.37175209826777494,
+          "delta": 0.17462526235960976,
+          "change_percent": 88.5852306993665,
+          "eligible_for_comparison": true
+        }
+      },
+      "no_trajectory_quality_improvement_claim_inferred": true,
+      "endpoints": {
+        "start_distance_m": 0.0,
+        "end_distance_m": 0.04065949655764171,
+        "start_tolerance_m": 0.1,
+        "end_tolerance_m": 1.0
+      },
+      "case": "RTV_Q08",
+      "split": "regressions"
+    },
+    {
+      "condition": "C1",
+      "baseline": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R2A_F01/C1/r19",
+        "condition": "C1",
+        "present": true,
+        "status": "RECORDED_NOT_ELIGIBLE_FULL_ROUTE",
+        "safe_full_route": false,
+        "metrics": {
+          "interval": {
+            "first_frame": 2843237,
+            "last_frame": 2844041,
+            "first_world_t": 4.173603052273393,
+            "last_world_t": 44.37360365130007,
+            "released_rows": 805,
+            "excluded_staging_rows": 40,
+            "duration_s": 40.20000059902668
+          },
+          "path_length_m": 23.299440145512904,
+          "start_xy": [
+            -221.61585998535156,
+            94.81314086914062
+          ],
+          "end_xy": [
+            -198.50453186035156,
+            95.82268524169922
+          ],
+          "planar_speed_mps": {
+            "count": 805,
+            "min": 0.0,
+            "max": 5.5367459973631865,
+            "mean": 0.5791424578479965,
+            "rms": 1.4389447071501311,
+            "mean_abs": 0.5791424578479965,
+            "p95_abs": 4.177967831921807,
+            "time_mean": 0.5798627638034928,
+            "moving_time_mean": 3.393650855071827
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 805,
+            "min": 0.0,
+            "max": 5.536746275852526,
+            "mean": 0.5792171952255307,
+            "rms": 1.4389640264037076,
+            "mean_abs": 0.5792171952255307,
+            "p95_abs": 4.177967831921815
+          },
+          "tangential_acceleration_mps2": {
+            "count": 804,
+            "min": -12.676973174602592,
+            "max": 9.299894357794438,
+            "mean": 8.19384511141076e-07,
+            "rms": 2.39903669227889,
+            "mean_abs": 1.1271588532667547,
+            "p95_abs": 6.581493244303916,
+            "maximum_acceleration": 9.299894357794438,
+            "maximum_braking": 12.676973174602592,
+            "p95_acceleration": 3.0230062518624985,
+            "p95_braking": 7.535272386392146
+          },
+          "lateral_acceleration_mps2": {
+            "count": 804,
+            "min": -2.165218362889967,
+            "max": 2.98035110289012,
+            "mean": 0.012595468280104468,
+            "rms": 0.4548291865612855,
+            "mean_abs": 0.1874930755337408,
+            "p95_abs": 0.852061920824845
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 128,
+            "min": -0.0011160620486961265,
+            "max": 0.48974845834584657,
+            "mean": 0.01789327510704512,
+            "rms": 0.06148797173615242,
+            "mean_abs": 0.017925211048374353,
+            "p95_abs": 0.16568287650750976,
+            "moving_intervals": 128,
+            "excluded_low_speed_or_short_intervals": 676,
+            "measured_path_support_m": 21.721149747503627,
+            "heading_total_variation_rad": 0.38935619343734584
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 128,
+            "min": -0.23973762631807297,
+            "max": 15.506896741585479,
+            "mean": 1.4763033420351768,
+            "rms": 3.9208330612896685,
+            "mean_abs": 1.4813665958802538,
+            "p95_abs": 11.290818523007351,
+            "body_heading_total_variation_deg": 9.480746354907751
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 805,
+              "min": -3.307412771391682e-05,
+              "max": 0.3471238613128662,
+              "mean": 0.25756389270647945,
+              "rms": 0.29455780650225255,
+              "mean_abs": 0.257567022670067,
+              "p95_abs": 0.3471176326274872
+            },
+            "change_per_tick": {
+              "count": 804,
+              "min": -0.0011485815048217773,
+              "max": 0.07631674408912659,
+              "mean": 0.0004317373111473387,
+              "rms": 0.004742419919275945,
+              "mean_abs": 0.00045154611248153514,
+              "p95_abs": 0.0004062473773956292
+            },
+            "rate_per_s": {
+              "count": 804,
+              "min": -0.022971629754131587,
+              "max": 1.52633485903837,
+              "mean": 0.008634746094279031,
+              "rms": 0.09484839697216764,
+              "mean_abs": 0.009030922115059478,
+              "p95_abs": 0.008124947426841432
+            },
+            "total_variation": 0.36304307443515427,
+            "total_variation_per_path_m": 0.015581622226449527,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 805,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 23.310483452253678,
+            "path_position_velocity_difference_m": -0.011043306740774028,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.006175679686743061
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R2A_F01/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "2f13956d916bc38c1292e8ac144a16c7417d1d5a218da23be9d804cf10b7b52b",
+            "bytes": 1462367,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R2A_F01/C1/r19/M2_C1_applied_control.jsonl",
+            "sha256": "fd83e18a3bfbc02569d77e06c5ba10aca50e25a3f3127dda3afe8f64d2b7fa27",
+            "bytes": 499337,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R2A_F01/C1/r19/measurement.json",
+            "sha256": "d42bc18454f5db7c2fc12da236373528f5abe172e607337ac9395499aebbd280",
+            "bytes": 3824
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R2A_F01/C1/r19/site.json",
+            "sha256": "6cc4a956d4baadc5eebb5c64182a49ee66f8dab55bf4cff891c9e69b30e8bdf8",
+            "bytes": 54681
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R2A_F01/C1/r19/navigation_route.json",
+            "sha256": "5cfa0f3f04bef2f80288879e53dad540ab7bc9409145489087b58009d0266bfb",
+            "bytes": 19864
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R2A_F01/C1/r19/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/R2A_F01/C1/r19/M2_C1_scene_end.json",
+            "sha256": "60b15a7da8333dbba9e30f5b18dd968db589dc33a1a2332bfd1b7e980f90d386",
+            "bytes": 2409
+          }
+        },
+        "case": "R2A_F01",
+        "native_status": "Failed - Agent got blocked",
+        "route_pct": 38.625864888102434,
+        "prescribed_safe_hold": true,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "6cc4a956d4baadc5eebb5c64182a49ee66f8dab55bf4cff891c9e69b30e8bdf8",
+          "route_sha256": "5cfa0f3f04bef2f80288879e53dad540ab7bc9409145489087b58009d0266bfb",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R2A_F01/C1/run",
+        "condition": "C1",
+        "present": true,
+        "status": "RECORDED_NOT_ELIGIBLE_FULL_ROUTE",
+        "safe_full_route": false,
+        "metrics": {
+          "interval": {
+            "first_frame": 1543141,
+            "last_frame": 1544001,
+            "first_world_t": 3.8914319183677435,
+            "last_world_t": 46.891432559117675,
+            "released_rows": 861,
+            "excluded_staging_rows": 40,
+            "duration_s": 43.00000064074993
+          },
+          "path_length_m": 22.912366512970586,
+          "start_xy": [
+            -221.61585998535156,
+            94.81314086914062
+          ],
+          "end_xy": [
+            -198.86862182617188,
+            95.70040130615234
+          ],
+          "planar_speed_mps": {
+            "count": 861,
+            "min": 0.0,
+            "max": 5.5367459973631865,
+            "mean": 0.5335923205492262,
+            "rms": 1.3904523512941642,
+            "mean_abs": 0.5335923205492262,
+            "p95_abs": 4.1704097489400525,
+            "time_mean": 0.5342127647462984,
+            "moving_time_mean": 3.3936954599774998
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 861,
+            "min": 0.0,
+            "max": 5.536746275852526,
+            "mean": 0.5336510258151017,
+            "rms": 1.3904710272718566,
+            "mean_abs": 0.5336510258151017,
+            "p95_abs": 4.170409748940072
+          },
+          "tangential_acceleration_mps2": {
+            "count": 860,
+            "min": -12.676973174602592,
+            "max": 9.299894357794438,
+            "mean": 4.795845129631281e-07,
+            "rms": 1.8311643994495208,
+            "mean_abs": 0.730371314664551,
+            "p95_abs": 3.3568821358010887,
+            "maximum_acceleration": 9.299894357794438,
+            "maximum_braking": 12.676973174602592,
+            "p95_acceleration": 2.7796926287391814,
+            "p95_braking": 5.5306501392588245
+          },
+          "lateral_acceleration_mps2": {
+            "count": 860,
+            "min": -2.3283382200606955,
+            "max": 2.951786063680034,
+            "mean": 0.010758048519415274,
+            "rms": 0.32860128392482313,
+            "mean_abs": 0.17486625510727855,
+            "p95_abs": 0.44488938828088026
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 128,
+            "min": -0.0011160620486961265,
+            "max": 0.6714529211226875,
+            "mean": 0.018060423945888294,
+            "rms": 0.07671039599926702,
+            "mean_abs": 0.01809235725617583,
+            "p95_abs": 0.10417361584069564,
+            "moving_intervals": 128,
+            "excluded_low_speed_or_short_intervals": 732,
+            "measured_path_support_m": 21.722939391303225,
+            "heading_total_variation_rad": 0.39301918012171266
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 128,
+            "min": -0.23973762631807297,
+            "max": 12.801942634553562,
+            "mean": 1.3296040944767507,
+            "rms": 3.430615139580424,
+            "mean_abs": 1.3346673483218274,
+            "p95_abs": 10.653938611538134,
+            "body_heading_total_variation_deg": 8.541871156543493
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 861,
+              "min": -3.307412771391682e-05,
+              "max": 0.5389611124992371,
+              "mean": 0.3480701031653468,
+              "rms": 0.39551012276364117,
+              "mean_abs": 0.3480730295540668,
+              "p95_abs": 0.4651666581630707
+            },
+            "change_per_tick": {
+              "count": 860,
+              "min": -0.038180649280548096,
+              "max": 0.16942329704761505,
+              "mean": 0.0005408914629803147,
+              "rms": 0.007753273180934305,
+              "mean_abs": 0.0008744487289150552,
+              "p95_abs": 0.0009290993213653557
+            },
+            "rate_per_s": {
+              "count": 860,
+              "min": -0.763612974232242,
+              "max": 3.3884658904602247,
+              "mean": 0.01081782909840808,
+              "rms": 0.15506546130803062,
+              "mean_abs": 0.01748897431769508,
+              "p95_abs": 0.01858198615041394
+            },
+            "total_variation": 0.7520259068669475,
+            "total_variation_per_path_m": 0.032821834725855537,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 861,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 22.971149226387624,
+            "path_position_velocity_difference_m": -0.058782713417038224,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.006175679686743061
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R2A_F01/C1/run/M2_C1_scene.jsonl",
+            "sha256": "dc157088b9e27219936cc2df369098e1ae767fc5086c4e41370c646f0f185e7b",
+            "bytes": 1562139,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R2A_F01/C1/run/M2_C1_applied_control.jsonl",
+            "sha256": "c552da8730517a7400d91e9b35f24ecad713093525bd57869f87512ed9009d34",
+            "bytes": 536697,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R2A_F01/C1/run/measurement.json",
+            "sha256": "00c245d8fb99e6af620ce7bec0258dacb68c3d95e8ebdf8e6bec72ac95a707b0",
+            "bytes": 1423638
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R2A_F01/C1/run/site.json",
+            "sha256": "6cc4a956d4baadc5eebb5c64182a49ee66f8dab55bf4cff891c9e69b30e8bdf8",
+            "bytes": 54681
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R2A_F01/C1/run/navigation_route.json",
+            "sha256": "5cfa0f3f04bef2f80288879e53dad540ab7bc9409145489087b58009d0266bfb",
+            "bytes": 19864
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R2A_F01/C1/run/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/R2A_F01/C1/run/M2_C1_scene_end.json",
+            "sha256": "9b3fa8f1cc3a3ab45344e45835133d9ce87165dffa4b5798578f348ef860b325",
+            "bytes": 2413
+          }
+        },
+        "case": "R2A_F01",
+        "native_status": "Failed - Agent got blocked",
+        "route_pct": 38.625864888102434,
+        "prescribed_safe_hold": true,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "6cc4a956d4baadc5eebb5c64182a49ee66f8dab55bf4cff891c9e69b30e8bdf8",
+          "route_sha256": "5cfa0f3f04bef2f80288879e53dad540ab7bc9409145489087b58009d0266bfb",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "identity_matched": true,
+      "paired_safe_full_route": false,
+      "path_length_comparable": false,
+      "deltas": null,
+      "no_trajectory_quality_improvement_claim_inferred": true,
+      "case": "R2A_F01",
+      "split": "regressions"
+    },
+    {
+      "condition": "C1",
+      "baseline": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/CUT_Q01/C1/r19",
+        "condition": "C1",
+        "present": true,
+        "status": "AUDITED_SAFE_FULL_ROUTE",
+        "safe_full_route": true,
+        "metrics": {
+          "interval": {
+            "first_frame": 2776365,
+            "last_frame": 2776894,
+            "first_world_t": 4.204368645325303,
+            "last_world_t": 30.654369039461017,
+            "released_rows": 530,
+            "excluded_staging_rows": 40,
+            "duration_s": 26.450000394135714
+          },
+          "path_length_m": 99.35595385663439,
+          "start_xy": [
+            211.0393829345703,
+            13.861495971679688
+          ],
+          "end_xy": [
+            209.87266540527344,
+            -85.48619079589844
+          ],
+          "planar_speed_mps": {
+            "count": 530,
+            "min": 0.0,
+            "max": 6.1888924520748745,
+            "mean": 3.7515877808713567,
+            "rms": 4.0515527936416875,
+            "mean_abs": 3.7515877808713567,
+            "p95_abs": 5.611094236321345,
+            "time_mean": 3.755286374736476,
+            "moving_time_mean": 4.029976435453875
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 530,
+            "min": 0.0,
+            "max": 6.18889245207501,
+            "mean": 3.751651797473806,
+            "rms": 4.0515538342710915,
+            "mean_abs": 3.751651797473806,
+            "p95_abs": 5.611094285716343
+          },
+          "tangential_acceleration_mps2": {
+            "count": 529,
+            "min": -12.732118640402131,
+            "max": 9.299894743938614,
+            "mean": 0.1357301776540648,
+            "rms": 3.4179793652265276,
+            "mean_abs": 2.231148780168126,
+            "p95_abs": 7.376848194239104,
+            "maximum_acceleration": 9.299894743938614,
+            "maximum_braking": 12.732118640402131,
+            "p95_acceleration": 3.4370599975249845,
+            "p95_braking": 12.559339939752546
+          },
+          "lateral_acceleration_mps2": {
+            "count": 529,
+            "min": -0.13051900332176666,
+            "max": 0.1948513481761479,
+            "mean": -0.0035887711388501884,
+            "rms": 0.027792488983869143,
+            "mean_abs": 0.011362180491765576,
+            "p95_abs": 0.07269099480017918
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 492,
+            "min": -0.028014763953377132,
+            "max": 0.009944019752230422,
+            "mean": -0.00020701269636088051,
+            "rms": 0.0015951088720843425,
+            "mean_abs": 0.000674531268212086,
+            "p95_abs": 0.003297624990273817,
+            "moving_intervals": 492,
+            "excluded_low_speed_or_short_intervals": 37,
+            "measured_path_support_m": 99.16199254122665,
+            "heading_total_variation_rad": 0.06688786458727103
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 492,
+            "min": -0.9233093124133784,
+            "max": 2.5198363882328847,
+            "mean": -0.05051155325201953,
+            "rms": 0.3007365888720161,
+            "mean_abs": 0.12896839973123433,
+            "p95_abs": 0.8378448361480779,
+            "body_heading_total_variation_deg": 3.172622680664126
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 530,
+              "min": -0.008439299650490284,
+              "max": 0.004210385028272867,
+              "mean": -0.0006596568563110232,
+              "rms": 0.0025717792453817086,
+              "mean_abs": 0.0012900243925514586,
+              "p95_abs": 0.007417428307235241
+            },
+            "change_per_tick": {
+              "count": 529,
+              "min": -0.0027889928314834833,
+              "max": 0.0025044349022209644,
+              "mean": 2.641575611222866e-07,
+              "rms": 0.0003193188453865584,
+              "mean_abs": 7.258514064996525e-05,
+              "p95_abs": 0.00035356692969798915
+            },
+            "rate_per_s": {
+              "count": 529,
+              "min": -0.055779855798485045,
+              "max": 0.05008869729803954,
+              "mean": 5.283151143720646e-06,
+              "rms": 0.006386376812566738,
+              "mean_abs": 0.0014517027913672476,
+              "p95_abs": 0.007071338488588628
+            },
+            "total_variation": 0.038397539403831615,
+            "total_variation_per_path_m": 0.000386464403122105,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 530,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 99.32732609187227,
+            "path_position_velocity_difference_m": 0.028627764762120478,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.006175029582989976
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/CUT_Q01/C1/r19/M2_C1_scene.jsonl",
+            "sha256": "ba4fb7d195b0aa4ee755c36a3d57b216ecfb9e458bea07f8efb7c91d15da0307",
+            "bytes": 983460,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/CUT_Q01/C1/r19/M2_C1_applied_control.jsonl",
+            "sha256": "dc3c927b7e06bf3a5babaeae3f5d0e3d8851d81fbcafa7d569f98335370b1434",
+            "bytes": 340184,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/CUT_Q01/C1/r19/measurement.json",
+            "sha256": "634d832d59161b8d8865b40471a85eec597ae974dc6c315f471f140e54ac843d",
+            "bytes": 2149
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/CUT_Q01/C1/r19/site.json",
+            "sha256": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+            "bytes": 54886
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/CUT_Q01/C1/r19/navigation_route.json",
+            "sha256": "aacd4de3b7b4136a0423a8fa21ac7ee6807cf7d7a386fe18c527462e9b7092f2",
+            "bytes": 32762
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/CUT_Q01/C1/r19/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/field_planning_20261113_r19/CUT_Q01/C1/r19/M2_C1_scene_end.json",
+            "sha256": "66892142d4b3a2c80918eba93306fb9d2600f7aef3e592831030c32298a78c86",
+            "bytes": 2418
+          }
+        },
+        "case": "CUT_Q01",
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "prescribed_safe_hold": false,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+          "route_sha256": "aacd4de3b7b4136a0423a8fa21ac7ee6807cf7d7a386fe18c527462e9b7092f2",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "candidate": {
+        "folder": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/CUT_Q01/C1/run",
+        "condition": "C1",
+        "present": true,
+        "status": "AUDITED_SAFE_FULL_ROUTE",
+        "safe_full_route": true,
+        "metrics": {
+          "interval": {
+            "first_frame": 1550029,
+            "last_frame": 1550653,
+            "first_world_t": 3.908699844032526,
+            "last_world_t": 35.108700308948755,
+            "released_rows": 625,
+            "excluded_staging_rows": 40,
+            "duration_s": 31.20000046491623
+          },
+          "path_length_m": 99.52074678025522,
+          "start_xy": [
+            211.0393829345703,
+            13.861495971679688
+          ],
+          "end_xy": [
+            209.87806701660156,
+            -85.52742004394531
+          ],
+          "planar_speed_mps": {
+            "count": 625,
+            "min": 0.0,
+            "max": 5.695353984168737,
+            "mean": 3.1874623359105483,
+            "rms": 3.3931194820845896,
+            "mean_abs": 3.1874623359105483,
+            "p95_abs": 5.03529091356569,
+            "time_mean": 3.18921327503364,
+            "moving_time_mean": 3.3837666058410596
+          },
+          "snapshot_3d_speed_mps": {
+            "count": 625,
+            "min": 0.0,
+            "max": 5.695354072450692,
+            "mean": 3.1875162427822743,
+            "rms": 3.393120010332941,
+            "mean_abs": 3.1875162427822743,
+            "p95_abs": 5.035291155504285
+          },
+          "tangential_acceleration_mps2": {
+            "count": 624,
+            "min": -12.732118640402131,
+            "max": 9.299894743938614,
+            "mean": 0.1342869417875162,
+            "rms": 2.1879407901337085,
+            "mean_abs": 1.074230991040686,
+            "p95_abs": 3.8203962626002244,
+            "maximum_acceleration": 9.299894743938614,
+            "maximum_braking": 12.732118640402131,
+            "p95_acceleration": 3.365261736554207,
+            "p95_braking": 5.482433618361362
+          },
+          "lateral_acceleration_mps2": {
+            "count": 624,
+            "min": -5.00782752271482,
+            "max": 3.12431129054535,
+            "mean": -0.00888390324200668,
+            "rms": 0.46965839540686366,
+            "mean_abs": 0.15289638822702872,
+            "p95_abs": 0.7047677129924177
+          },
+          "moving_motion_curvature_inv_m": {
+            "count": 587,
+            "min": -0.33455558120707707,
+            "max": 0.1888862385288616,
+            "mean": -0.0001743691111047913,
+            "rms": 0.0340938594315562,
+            "mean_abs": 0.013414940335352949,
+            "p95_abs": 0.06519385080226364,
+            "moving_intervals": 587,
+            "excluded_low_speed_or_short_intervals": 37,
+            "measured_path_support_m": 99.32678546484749,
+            "heading_total_variation_rad": 1.3324629007133315
+          },
+          "moving_body_yaw_rate_deg_s": {
+            "count": 587,
+            "min": -17.871246071588157,
+            "max": 9.339446882315666,
+            "mean": -0.024924594696205414,
+            "rms": 3.211148802870939,
+            "mean_abs": 1.5006387152279113,
+            "p95_abs": 7.744277838702729,
+            "body_heading_total_variation_deg": 44.04374694824216
+          },
+          "applied_steering": {
+            "normalized_command": {
+              "count": 625,
+              "min": -0.1787061095237732,
+              "max": 0.10628122836351395,
+              "mean": 0.0003201697876967955,
+              "rms": 0.03688372944833927,
+              "mean_abs": 0.01804871048469213,
+              "p95_abs": 0.09900261461734769
+            },
+            "change_per_tick": {
+              "count": 624,
+              "min": -0.10892199400404934,
+              "max": 0.09260410070419312,
+              "mean": -1.9318207752150603e-05,
+              "rms": 0.009338750194961394,
+              "mean_abs": 0.0018733887616702142,
+              "p95_abs": 0.008854530006647111
+            },
+            "rate_per_s": {
+              "count": 624,
+              "min": -2.1784398476197033,
+              "max": 1.8520819864856901,
+              "mean": -0.00038636414928573757,
+              "rms": 0.1867750011160635,
+              "mean_abs": 0.03746777467509093,
+              "p95_abs": 0.17709059749408668
+            },
+            "total_variation": 1.1689945872822136,
+            "total_variation_per_path_m": 0.011746240106732605,
+            "actual_tire_angle_measured": false
+          },
+          "control_quality": {
+            "available": true,
+            "matched_frames": 625,
+            "missing_frames": []
+          },
+          "jerk": null,
+          "jerk_omitted_reason": "Omitted: no independently established velocity/pose noise model; second differentiation at 50ms would amplify quantization and actuation transients.",
+          "diagnostics": {
+            "path_from_actual_velocity_integral_m": 99.50345566376657,
+            "path_position_velocity_difference_m": 0.017291116488650005,
+            "position_velocity_consistent_within_2percent_or_0p2m": true,
+            "max_clock_error_s": 7.450580569168253e-10,
+            "max_3d_minus_planar_speed_mps": 0.006175029582989976
+          }
+        },
+        "sources": {
+          "scene": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/CUT_Q01/C1/run/M2_C1_scene.jsonl",
+            "sha256": "f6a1589e325b836f75e2419be2986041ff825e593b99969aab80be8543bf778a",
+            "bytes": 1146888,
+            "partial_last_line": false
+          },
+          "controls": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/CUT_Q01/C1/run/M2_C1_applied_control.jsonl",
+            "sha256": "657689b0dee383a078d6efe477c4210a182f767d06af5c37c85b57eaba5e71f6",
+            "bytes": 399519,
+            "partial_last_line": false
+          },
+          "measurement": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/CUT_Q01/C1/run/measurement.json",
+            "sha256": "cea010206dd41b9147e0ae7bb857c7bca47b832a5888f857c542bba07b319c56",
+            "bytes": 877090
+          },
+          "site": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/CUT_Q01/C1/run/site.json",
+            "sha256": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+            "bytes": 54886
+          },
+          "route": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/CUT_Q01/C1/run/navigation_route.json",
+            "sha256": "aacd4de3b7b4136a0423a8fa21ac7ee6807cf7d7a386fe18c527462e9b7092f2",
+            "bytes": 32762
+          },
+          "model_loads": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/CUT_Q01/C1/run/M2_C1_model_loads.jsonl",
+            "sha256": "5652792c1c0faef024ae84bc3d41dc474b26ed2e453127422c521c63f4a9d799",
+            "bytes": 725,
+            "partial_last_line": false
+          },
+          "scene_end": {
+            "path": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trials/p12/CUT_Q01/C1/run/M2_C1_scene_end.json",
+            "sha256": "77325132795ddaede2fba1f72c600a6e3376f22d1eae008bfa301e6904c4e27a",
+            "bytes": 2397
+          }
+        },
+        "case": "CUT_Q01",
+        "native_status": "Completed",
+        "route_pct": 100.0,
+        "prescribed_safe_hold": false,
+        "recorded_measurement": true,
+        "identity": {
+          "site_sha256": "5d6fb9f9dc6c96587d2071199ef10ac98f326a52b492dd312d9b2e75b7dbfac6",
+          "route_sha256": "aacd4de3b7b4136a0423a8fa21ac7ee6807cf7d7a386fe18c527462e9b7092f2",
+          "model_hashes": [
+            "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+            "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+          ]
+        },
+        "data_quality": {
+          "complete_scene_end": true,
+          "clean_jsonl_snapshot": true,
+          "position_velocity_consistent": true,
+          "actual_controls_complete": true
+        }
+      },
+      "identity_matched": true,
+      "paired_safe_full_route": true,
+      "path_length_comparable": true,
+      "deltas": {
+        "path_length_m": {
+          "baseline": 99.35595385663439,
+          "candidate": 99.52074678025522,
+          "delta": 0.16479292362083697,
+          "change_percent": 0.16586114593457602,
+          "eligible_for_comparison": true
+        },
+        "post_staging_duration_s": {
+          "baseline": 26.450000394135714,
+          "candidate": 31.20000046491623,
+          "delta": 4.750000070780516,
+          "change_percent": 17.95841209829867,
+          "eligible_for_comparison": true
+        },
+        "actual_planar_mean_speed_mps": {
+          "baseline": 3.755286374736476,
+          "candidate": 3.18921327503364,
+          "delta": -0.566073099702836,
+          "change_percent": -15.074032795769398,
+          "eligible_for_comparison": true
+        },
+        "actual_planar_peak_speed_mps": {
+          "baseline": 6.1888924520748745,
+          "candidate": 5.695353984168737,
+          "delta": -0.49353846790613787,
+          "change_percent": -7.974584656753492,
+          "eligible_for_comparison": true
+        },
+        "tangential_acceleration_rms_mps2": {
+          "baseline": 3.4179793652265276,
+          "candidate": 2.1879407901337085,
+          "delta": -1.230038575092819,
+          "change_percent": -35.98730254509006,
+          "eligible_for_comparison": true
+        },
+        "maximum_acceleration_mps2": {
+          "baseline": 9.299894743938614,
+          "candidate": 9.299894743938614,
+          "delta": 0.0,
+          "change_percent": 0.0,
+          "eligible_for_comparison": true
+        },
+        "maximum_braking_mps2": {
+          "baseline": 12.732118640402131,
+          "candidate": 12.732118640402131,
+          "delta": 0.0,
+          "change_percent": 0.0,
+          "eligible_for_comparison": true
+        },
+        "lateral_acceleration_rms_mps2": {
+          "baseline": 0.027792488983869143,
+          "candidate": 0.46965839540686366,
+          "delta": 0.4418659064229945,
+          "change_percent": 1589.875259748974,
+          "eligible_for_comparison": true
+        },
+        "lateral_acceleration_p95_abs_mps2": {
+          "baseline": 0.07269099480017918,
+          "candidate": 0.7047677129924177,
+          "delta": 0.6320767181922385,
+          "change_percent": 869.5392323763886,
+          "eligible_for_comparison": true
+        },
+        "moving_path_curvature_rms_inv_m": {
+          "baseline": 0.0015951088720843425,
+          "candidate": 0.0340938594315562,
+          "delta": 0.03249875055947186,
+          "change_percent": 2037.400150436469,
+          "eligible_for_comparison": true
+        },
+        "moving_path_curvature_p95_abs_inv_m": {
+          "baseline": 0.003297624990273817,
+          "candidate": 0.06519385080226364,
+          "delta": 0.06189622581198982,
+          "change_percent": 1876.99407890678,
+          "eligible_for_comparison": true
+        },
+        "moving_body_yaw_rate_rms_deg_s": {
+          "baseline": 0.3007365888720161,
+          "candidate": 3.211148802870939,
+          "delta": 2.910412213998923,
+          "change_percent": 967.7612640733589,
+          "eligible_for_comparison": true
+        },
+        "steering_command_total_variation": {
+          "baseline": 0.038397539403831615,
+          "candidate": 1.1689945872822136,
+          "delta": 1.130597047878382,
+          "change_percent": 2944.4518201746073,
+          "eligible_for_comparison": true
+        },
+        "steering_command_total_variation_per_m": {
+          "baseline": 0.000386464403122105,
+          "candidate": 0.011746240106732605,
+          "delta": 0.0113597757036105,
+          "change_percent": 2939.410618892455,
+          "eligible_for_comparison": true
+        },
+        "steering_command_rate_rms_per_s": {
+          "baseline": 0.006386376812566738,
+          "candidate": 0.1867750011160635,
+          "delta": 0.18038862430349675,
+          "change_percent": 2824.5847308686607,
+          "eligible_for_comparison": true
+        }
+      },
+      "no_trajectory_quality_improvement_claim_inferred": true,
+      "endpoints": {
+        "start_distance_m": 0.0,
+        "end_distance_m": 0.04158158606223281,
+        "start_tolerance_m": 0.1,
+        "end_tolerance_m": 1.0
+      },
+      "case": "CUT_Q01",
+      "split": "regressions"
+    }
+  ],
+  "completed_condition_quality_reports": [
+    "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trajectory_quality/p12/GHO_Q09/C1/actual_8cc9dea66aee.json",
+    "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trajectory_quality/p12/R3A_F01/C0/actual_8cc9dea66aee.json",
+    "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trajectory_quality/p12/GHO_Q09/C0/actual_8cc9dea66aee.json",
+    "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trajectory_quality/p12/GHO_Q08/C1/actual_8cc9dea66aee.json",
+    "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trajectory_quality/p12/RTV_Q08/C0/actual_8cc9dea66aee.json",
+    "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trajectory_quality/p12/R2A_F01/C1/actual_8cc9dea66aee.json",
+    "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/trajectory_quality/p12/CUT_Q01/C1/actual_8cc9dea66aee.json"
+  ]
+}

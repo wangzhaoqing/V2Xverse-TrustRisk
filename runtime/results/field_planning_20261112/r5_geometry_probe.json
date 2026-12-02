@@ -1,0 +1,2502 @@
+{
+  "step": 1060,
+  "cell": "results/field_planning_20261112/GHO_Q09/C0/r5",
+  "scope": "Offline pose/geometry diagnostic, fused-only potential; not dual-source or closed-loop validation",
+  "candidates": [
+    {
+      "path": "field_keep+cap_0.35",
+      "speed": 0.35,
+      "shift": 0.0,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 3,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        }
+      ],
+      "min_clearance": 0.36147398887459625,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5027989633277813,
+        0.7587457569798538
+      ]
+    },
+    {
+      "path": "field_keep+cap_0.55",
+      "speed": 0.55,
+      "shift": 0.0,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 4,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        }
+      ],
+      "min_clearance": -0.1018092580469733,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5913922785134254,
+        0.932173981374627
+      ]
+    },
+    {
+      "path": "field_keep+cap_0.80",
+      "speed": 0.8,
+      "shift": 0.0,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 5,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        }
+      ],
+      "min_clearance": -0.11577366082611165,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.6016097030001745,
+        0.9326573835344801
+      ]
+    },
+    {
+      "path": "field_keep+cap_1.10",
+      "speed": 1.1,
+      "shift": 0.0,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 7,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 7
+        }
+      ],
+      "min_clearance": -0.1373445877804209,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.6160153867957571,
+        0.9367311933249595
+      ]
+    },
+    {
+      "path": "field_keep+cap_1.50",
+      "speed": 1.5,
+      "shift": 0.0,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 9,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 9
+        }
+      ],
+      "min_clearance": -0.2064844610639543,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.6505064477528529,
+        0.9470938466479318
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d6.0+cap_0.35",
+      "speed": 0.35,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 3,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        }
+      ],
+      "min_clearance": 0.39433343128566756,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5013638493013663,
+        0.7360771966075512
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d6.0+cap_0.55",
+      "speed": 0.55,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 4,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        }
+      ],
+      "min_clearance": -0.2140394943999712,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5850719715000948,
+        0.9463921823552417
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d6.0+cap_0.80",
+      "speed": 0.8,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 5,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        }
+      ],
+      "min_clearance": -0.2246694946163802,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5760215577914334,
+        0.9472728812938719
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d6.0+cap_1.10",
+      "speed": 1.1,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 7,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 7
+        }
+      ],
+      "min_clearance": -0.24228939062149335,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.596117910489556,
+        0.9491253954028669
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d6.0+cap_1.50",
+      "speed": 1.5,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 9,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 9
+        }
+      ],
+      "min_clearance": -0.33789317180772793,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.6316665612593009,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d6.0+cap_0.35",
+      "speed": 0.35,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 3,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        }
+      ],
+      "min_clearance": 0.3281312725178932,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5009394417730015,
+        0.780475226021472
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d6.0+cap_0.55",
+      "speed": 0.55,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 4,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        }
+      ],
+      "min_clearance": 0.012777879743571502,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.593963700763185,
+        0.9071492696950236
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d6.0+cap_0.80",
+      "speed": 0.8,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 5,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        }
+      ],
+      "min_clearance": -0.0044525117367029965,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.6282117329791455,
+        0.905674000433626
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d6.0+cap_1.10",
+      "speed": 1.1,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 7,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 7
+        }
+      ],
+      "min_clearance": -0.029910128640925876,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.6785746581102156,
+        0.9114275146078281
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d6.0+cap_1.50",
+      "speed": 1.5,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 9,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 9
+        }
+      ],
+      "min_clearance": -0.07311743468224724,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.7373987085636932,
+        0.92519654732105
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d6.0+cap_0.35",
+      "speed": 0.35,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 3,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        }
+      ],
+      "min_clearance": 0.42371777913847364,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.49767463712322646,
+        0.7152208442797932
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d6.0+cap_0.55",
+      "speed": 0.55,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 4,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        }
+      ],
+      "min_clearance": -0.310758275708638,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5761566863691675,
+        0.9509359178838708
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d6.0+cap_0.80",
+      "speed": 0.8,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 5,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        }
+      ],
+      "min_clearance": -0.3183987935560763,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5558626320410619,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d6.0+cap_1.10",
+      "speed": 1.1,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 7,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 7
+        }
+      ],
+      "min_clearance": -0.33248198101945725,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5813359675037616,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d6.0+cap_1.50",
+      "speed": 1.5,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 9,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 9
+        }
+      ],
+      "min_clearance": -0.44772536473625485,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.6201405077034611,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d6.0+cap_0.35",
+      "speed": 0.35,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 5,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.010570212494369846,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        }
+      ],
+      "min_clearance": 0.2974864606296093,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.49722788655511463,
+        0.7989244134974552
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d6.0+cap_0.55",
+      "speed": 0.55,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 5,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.010570212494369846,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        }
+      ],
+      "min_clearance": 0.11552624574737447,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5928995420658552,
+        0.8756004178709391
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d6.0+cap_0.80",
+      "speed": 0.8,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 5,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.010570212494369846,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        }
+      ],
+      "min_clearance": 0.09548085569080922,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.64613589859142,
+        0.871049933608684
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d6.0+cap_1.10",
+      "speed": 1.1,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 5,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.010570212494369846,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 6,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.05089535707340964
+        }
+      ],
+      "min_clearance": -0.09789970390284475,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.7148164119264214,
+        0.9428412758154922
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d6.0+cap_1.50",
+      "speed": 1.5,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 5,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.010570212494369846,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 6,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.08586269711939098
+        }
+      ],
+      "min_clearance": -0.5384656607013802,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.779750778009161,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d3.0+cap_0.35",
+      "speed": 0.35,
+      "shift": -0.45,
+      "admissible": true,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 3,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        }
+      ],
+      "min_clearance": 0.5726194243118757,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.4349312035386006,
+        0.603905492917394
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d3.0+cap_0.55",
+      "speed": 0.55,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 4,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        }
+      ],
+      "min_clearance": -0.38716201061339495,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.502037153945472,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d3.0+cap_0.80",
+      "speed": 0.8,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 5,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        }
+      ],
+      "min_clearance": -0.38553670613651875,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.46249630136137665,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d3.0+cap_1.10",
+      "speed": 1.1,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 7,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 7
+        }
+      ],
+      "min_clearance": -0.38774357460467934,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.45429122505347863,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d3.0+cap_1.50",
+      "speed": 1.5,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 9,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 9
+        }
+      ],
+      "min_clearance": -0.43460817416355235,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5361785363385131,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d3.0+cap_0.35",
+      "speed": 0.35,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 3,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.05949861912313836,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        }
+      ],
+      "min_clearance": 0.144154506751193,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.45974958788384757,
+        0.8145153622552567
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d3.0+cap_0.55",
+      "speed": 0.55,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 3,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.05949861912313836,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 3,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.019655886347537788
+        }
+      ],
+      "min_clearance": -0.06707244630598766,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5955857475829159,
+        0.9425388775299383
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d3.0+cap_0.80",
+      "speed": 0.8,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 3,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.05949861912313836,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 3,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.03610411147576431
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 3,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.06404401489908151
+        }
+      ],
+      "min_clearance": -0.13989654155012166,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.6929193787620592,
+        0.950952684368638
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d3.0+cap_1.10",
+      "speed": 1.1,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 3,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.05949861912313836,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 3,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.03067733539493389
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 3,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.03815886939546487
+        }
+      ],
+      "min_clearance": -0.386338259031138,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.7683789029798476,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d3.0+cap_1.50",
+      "speed": 1.5,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 3,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.05949861912313836,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 3,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.06670183361991744
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 3,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.0395135857891844
+        }
+      ],
+      "min_clearance": -0.9111620222662243,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.8180303999590675,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d3.0+cap_0.35",
+      "speed": 0.35,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 2,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.1440246681218753,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        }
+      ],
+      "min_clearance": 0.7122805345829243,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.3039602703355787,
+        0.45741866686372384
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d3.0+cap_0.55",
+      "speed": 0.55,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 2,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.1440246681218753,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        }
+      ],
+      "min_clearance": -0.534576661827147,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.3911955582967292,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d3.0+cap_0.80",
+      "speed": 0.8,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 2,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.1440246681218753,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 2,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.07666205634984813
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 2,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.1175669134937316
+        }
+      ],
+      "min_clearance": -0.5221424014243101,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.36106141043375384,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d3.0+cap_1.10",
+      "speed": 1.1,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 2,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.1440246681218753,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 3,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.10930940507079501
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 3,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.09657670880184899
+        }
+      ],
+      "min_clearance": -0.510466615127789,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.3556829649075145,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d3.0+cap_1.50",
+      "speed": 1.5,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 2,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.1440246681218753,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 2,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.05696678258985721
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 3,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.09133332860244603
+        }
+      ],
+      "min_clearance": -0.5624078422541009,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.4510040706910955,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d3.0+cap_0.35",
+      "speed": 0.35,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 2,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.3604842054021895,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 2,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.03229221620913969
+        }
+      ],
+      "min_clearance": -0.04996168926611824,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.4163553266562373,
+        0.7691692057701999
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d3.0+cap_0.55",
+      "speed": 0.55,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 2,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.3604842054021895,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 2,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.02134634787108758
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 2,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.29084076413535964
+        }
+      ],
+      "min_clearance": -0.6005864770232809,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5629364139931157,
+        0.9472725435371485
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d3.0+cap_0.80",
+      "speed": 0.8,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 2,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.3604842054021895,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 2,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.32335959347282683
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 2,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.354010738444396
+        }
+      ],
+      "min_clearance": -0.7088732669125564,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.6874199666430101,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d3.0+cap_1.10",
+      "speed": 1.1,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 2,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.3604842054021895,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 2,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.24579217039382106
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 2,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.274457666254988
+        }
+      ],
+      "min_clearance": -1.1382618086866922,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.7645211921124588,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d3.0+cap_1.50",
+      "speed": 1.5,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 2,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.3604842054021895,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 2,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.3437311210172549
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 2,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.2831473727100713
+        }
+      ],
+      "min_clearance": -2.242380620277531,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.8171482566754881,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d4.5+cap_0.35",
+      "speed": 0.35,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 3,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        }
+      ],
+      "min_clearance": 0.43397595747692985,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.4956555485668536,
+        0.7078248303659658
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d4.5+cap_0.55",
+      "speed": 0.55,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 4,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        }
+      ],
+      "min_clearance": -0.3004168027849796,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.572364624783023,
+        0.950649958911418
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d4.5+cap_0.80",
+      "speed": 0.8,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 5,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        }
+      ],
+      "min_clearance": -0.3076370516045823,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5484366433966938,
+        0.9509415135686329
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d4.5+cap_1.10",
+      "speed": 1.1,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 7,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 7
+        }
+      ],
+      "min_clearance": -0.3211265763483604,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5630420277368571,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.45_d4.5+cap_1.50",
+      "speed": 1.5,
+      "shift": -0.45,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 9,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 9
+        }
+      ],
+      "min_clearance": -0.41945991623159806,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.599470895384622,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d4.5+cap_0.35",
+      "speed": 0.35,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 7,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.03716598054667686,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        }
+      ],
+      "min_clearance": 0.28681924680978377,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.49533733687376813,
+        0.8051390137811613
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d4.5+cap_0.55",
+      "speed": 0.55,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 7,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.03716598054667686,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        }
+      ],
+      "min_clearance": 0.10682575075700451,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5940044275253455,
+        0.880016970099641
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d4.5+cap_0.80",
+      "speed": 0.8,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 7,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.03716598054667686,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        }
+      ],
+      "min_clearance": 0.0863753621309919,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.6501887824426243,
+        0.8761846575574677
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d4.5+cap_1.10",
+      "speed": 1.1,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 7,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.03716598054667686,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 7
+        }
+      ],
+      "min_clearance": -0.005835066758596519,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.7125434061612459,
+        0.9253643376144616
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.45_d4.5+cap_1.50",
+      "speed": 1.5,
+      "shift": 0.45,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 7,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.03716598054667686,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 7,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.011562739454805238
+        }
+      ],
+      "min_clearance": -0.3154212252735993,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.7719815442867669,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d4.5+cap_0.35",
+      "speed": 0.35,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 3,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        }
+      ],
+      "min_clearance": 0.4992170716694999,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.4747216344175581,
+        0.6596595679991621
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d4.5+cap_0.55",
+      "speed": 0.55,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 4,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        }
+      ],
+      "min_clearance": -0.4607464447598658,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5483691614934336,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d4.5+cap_0.80",
+      "speed": 0.8,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 5,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        }
+      ],
+      "min_clearance": -0.46200873457769226,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5065705749353551,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d4.5+cap_1.10",
+      "speed": 1.1,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 7,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 7
+        }
+      ],
+      "min_clearance": -0.46835746828151165,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5191970714510781,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_-0.85_d4.5+cap_1.50",
+      "speed": 1.5,
+      "shift": -0.85,
+      "admissible": false,
+      "road": {
+        "ok": true,
+        "reason": "sampled_driving_and_boundaries",
+        "samples": 9,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 5
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 9
+        }
+      ],
+      "min_clearance": -0.5756981425964834,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.5544835392385006,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d4.5+cap_0.35",
+      "speed": 0.35,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 4,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.23602769278993274,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 3
+        }
+      ],
+      "min_clearance": 0.21934641401164534,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.47942357831561144,
+        0.8329795042307426
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d4.5+cap_0.55",
+      "speed": 0.55,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 4,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.23602769278993274,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        }
+      ],
+      "min_clearance": 0.03361454686905796,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.6013090405848561,
+        0.9188425181728882
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d4.5+cap_0.80",
+      "speed": 0.8,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 4,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.23602769278993274,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": true,
+          "reason": "sampled_driving_and_boundaries",
+          "samples": 4
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 4,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.05034906960483254
+        }
+      ],
+      "min_clearance": -0.03189824742925247,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.6888565195976084,
+        0.9392929673567872
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d4.5+cap_1.10",
+      "speed": 1.1,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 4,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.23602769278993274,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 4,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.011397646822913776
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 4,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.1164428416494403
+        }
+      ],
+      "min_clearance": -0.56956472010063,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.7579237065124851,
+        1.0
+      ]
+    },
+    {
+      "path": "field_field_offset_+0.85_d4.5+cap_1.50",
+      "speed": 1.5,
+      "shift": 0.85,
+      "admissible": false,
+      "road": {
+        "ok": false,
+        "reason": "body_crosses_forbidden_boundary",
+        "sample": 4,
+        "side": "right",
+        "boundary": {
+          "allowed": false,
+          "reason": "pure_solid_marking_forbids",
+          "type": "solid",
+          "lane_change": "none"
+        },
+        "excess": 0.23602769278993274,
+        "enforced": true,
+        "policy": "strict_trustrisk_generated"
+      },
+      "bounds": [
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 4,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.05348541147036712
+        },
+        {
+          "ok": false,
+          "reason": "body_crosses_forbidden_boundary",
+          "sample": 4,
+          "side": "right",
+          "boundary": {
+            "allowed": false,
+            "reason": "pure_solid_marking_forbids",
+            "type": "solid",
+            "lane_change": "none"
+          },
+          "excess": 0.12606264225492292
+        }
+      ],
+      "min_clearance": -1.1160321196009206,
+      "rejection": "physical_swept_footprint",
+      "fused_only_potential": [
+        0.8096973220037871,
+        1.0
+      ]
+    }
+  ]
+}

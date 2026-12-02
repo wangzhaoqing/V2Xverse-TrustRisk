@@ -1,0 +1,12 @@
+{
+  "scope": "FIVE_FAMILY_M2_FUNCTION_COST_DIAGNOSIS",
+  "planned": 5,
+  "attempted": 5,
+  "completed": 5,
+  "pending_unattempted": 0,
+  "error": null,
+  "automatic_retries": 0,
+  "latency_benchmark_replaced": false,
+  "controllers_optimized": false,
+  "formal_results_replaced": false
+}

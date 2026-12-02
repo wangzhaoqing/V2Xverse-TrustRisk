@@ -1,0 +1,118 @@
+{
+  "baseline": {
+    "variant": "M2",
+    "case": "GHO_Q03",
+    "condition": "C0",
+    "site_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+    "route_sha256": "dd55d10d554b92eb52c248fca882a3b886d5bfd19fefc72c851cf61a9b3a8a36",
+    "model_hashes": [
+      "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+      "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+    ],
+    "native_status": "Completed",
+    "route_pct": 100.0,
+    "collisions": {
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "collisions_layout": 0
+    },
+    "game_s": 59.400000885128975,
+    "wall_s": 378.83539962768555,
+    "stationary_after_staging_s": 23.15,
+    "overlap_frames": 0,
+    "decisions": 294,
+    "control_frames": 1188,
+    "checks": {
+      "evaluator_exit": true,
+      "method_inputs_and_controls": true,
+      "native_route_record": true,
+      "frozen_runtime_checks": true
+    }
+  },
+  "research": {
+    "variant": "M2+RiskField",
+    "case": "GHO_Q03",
+    "condition": "C0",
+    "site_sha256": "64db9bfa9f9b09e44d4a1658e3b578a18837c90869423cc28d8a6cc004571783",
+    "route_sha256": "dd55d10d554b92eb52c248fca882a3b886d5bfd19fefc72c851cf61a9b3a8a36",
+    "model_hashes": [
+      "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+      "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+    ],
+    "native_status": "Completed",
+    "route_pct": 100.0,
+    "collisions": {
+      "collisions_pedestrian": 0,
+      "collisions_vehicle": 0,
+      "collisions_layout": 0
+    },
+    "game_s": 67.55000100657344,
+    "wall_s": 464.933956861496,
+    "stationary_after_staging_s": 29.75,
+    "overlap_frames": 0,
+    "decisions": 335,
+    "control_frames": 1351,
+    "checks": {
+      "evaluator_exit": true,
+      "method_inputs_and_controls": true,
+      "native_route_record": true,
+      "measured_rsu_timing": true,
+      "applied_control_matches_navigation": true,
+      "active_agent_files": true,
+      "actual_agent_script": true,
+      "decision_steps": true,
+      "speed_and_level_match": true,
+      "navigation_longitudinal": true,
+      "dual_source_evidence": true,
+      "safety_branch_protected": true
+    },
+    "research": {
+      "dual_packets": 335,
+      "dual_local_modes": 217,
+      "corroborated_stationary_frames": 206,
+      "measured_box_frames": 227,
+      "final_level_changes": 12,
+      "associated_modes_frames": 217,
+      "risk_scored_frames": 38,
+      "alternative_comparisons": 38,
+      "changed_and_applied": 1,
+      "changes": [
+        {
+          "step": 832,
+          "initial": "keep+decel_0.70",
+          "final": "keep+controlled_stop",
+          "action": "hold",
+          "command_mps": 0.0,
+          "provider": "METHOD",
+          "returned": {
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": -0.001698305713944137,
+            "reverse": false
+          }
+        }
+      ],
+      "actions": {
+        "monitor": 169,
+        "native_protected": 123,
+        "confirmed_recovery": 5,
+        "ranked": 37,
+        "hold": 1
+      },
+      "sensor_ms_p95": 330.958647094667,
+      "policy_ms_p95": 3.274480625987053
+    },
+    "local_walker_matches_1p5m": {
+      "ego": {
+        "frames": 3,
+        "active_frames": 3,
+        "first_step": 964
+      },
+      "rsu": {
+        "frames": 2,
+        "active_frames": 0,
+        "first_step": 608
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "archive_sha256": "6015de0973bd2d36bb2bddad545171afa6a918ff32769195fd5be31d4fe97a62",
+  "archived_files_checked": 9395,
+  "raw_point_files_omitted": 4200,
+  "hash_mismatches": [],
+  "undeclared_missing": [],
+  "attempted": 100,
+  "valid": 100,
+  "unresolved": 0,
+  "references100_equal_to_original": true,
+  "original_runtime_changed_files": [
+    "prepare_methods.py"
+  ],
+  "endpoint_and_completion_replayed": 100,
+  "actual_switch_disabled_verified": 100,
+  "original_main_preserved": "399 valid + 1 unresolved; no reclassification",
+  "new_recovery90_runs": 0
+}

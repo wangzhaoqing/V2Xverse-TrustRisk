@@ -1,0 +1,12 @@
+{
+  "status": "ROAD_AND_CROSSING_EVIDENCE_COLLECTED",
+  "records": 1147,
+  "outside_driving_sample_frames": [],
+  "static_contacts": [],
+  "post_turn_gate_reached": true,
+  "cyclist_moved": true,
+  "both_crossings_recorded": true,
+  "full_joint_review_required": true,
+  "automatic_pass": false,
+  "note": "Both road tracking and cyclist interaction must be reviewed. Driving centre/corners are sampled union-of-lanes checks, not continuous containment or priority approval."
+}

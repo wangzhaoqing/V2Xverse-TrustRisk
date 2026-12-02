@@ -1,0 +1,29 @@
+{
+  "status": "REJECTED",
+  "reason": "Native vehicle collision during fallback steering handoff on R3A_F01/C0",
+  "case_result": {
+    "native_status": "Failed",
+    "route_pct": 32.913106278075105,
+    "game_s": 14.200000211596489,
+    "wall_s": 197.68992471694946,
+    "stationary_after_staging_s": 1.85,
+    "longest_stop_s": 1.35,
+    "field_selected": 18,
+    "task_complete": false,
+    "safe": false
+  },
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 1,
+    "collisions_layout": 0
+  },
+  "preserve": "trials/p2",
+  "positive_target": "GHO_Q09/C1 32.80s, stationary2.05s, zero collisions",
+  "next_revision": "p3",
+  "fixes": [
+    "Actual applied steering in emergency and matching rollout",
+    "Actual controller tracking-error execution tube",
+    "Smooth/reject native coarse geometry initial heading",
+    "Keep Gaussian tail soft and expand joint search; no case-specific branches"
+  ]
+}

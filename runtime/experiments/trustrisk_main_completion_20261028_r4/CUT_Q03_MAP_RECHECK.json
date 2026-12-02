@@ -1,0 +1,60 @@
+{
+  "map_sha256": "7edc53b0be840e177598da7a4ed9571146d7b2595ce280d154c90f92e8a48851",
+  "road_id": 34,
+  "carla_xy": [
+    208.72558983838573,
+    -32.38591015858945
+  ],
+  "opendrive_xy": [
+    208.72558983838573,
+    32.38591015858945
+  ],
+  "line_station_s": 21.135807062814006,
+  "lateral_t": -6.98289355848278,
+  "reference_line_length": 88.14695131220299,
+  "lane_bounds": [
+    {
+      "id": "-1",
+      "type": "driving",
+      "t_lower": -3.5,
+      "t_upper": 0.0,
+      "contains": false
+    },
+    {
+      "id": "-2",
+      "type": "driving",
+      "t_lower": -7.0,
+      "t_upper": -3.5,
+      "contains": true
+    },
+    {
+      "id": "-3",
+      "type": "driving",
+      "t_lower": -10.5,
+      "t_upper": -7.0,
+      "contains": false
+    },
+    {
+      "id": "-4",
+      "type": "shoulder",
+      "t_lower": -14.0,
+      "t_upper": -10.5,
+      "contains": false
+    },
+    {
+      "id": "-5",
+      "type": "shoulder",
+      "t_lower": -14.635,
+      "t_upper": -14.0,
+      "contains": false
+    },
+    {
+      "id": "-6",
+      "type": "sidewalk",
+      "t_lower": -18.634999999999998,
+      "t_upper": -14.635,
+      "contains": false
+    }
+  ],
+  "interpretation": "Point is inside driving lane -2 in exact OpenDRIVE straight-section coordinates; CARLA waypoint absence is not sufficient evidence of leaving the driving union. No claim of full-body continuous legality."
+}

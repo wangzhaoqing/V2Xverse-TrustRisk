@@ -1,0 +1,1286 @@
+[
+  {
+    "name": "left+cruise",
+    "shape": [
+      [
+        -0.23826472461223602,
+        1.6999762058258057
+      ],
+      [
+        -1.2657067775726318,
+        3.3998639583587646
+      ],
+      [
+        -2.6086153984069824,
+        5.0997185707092285
+      ],
+      [
+        -3.4077703952789307,
+        6.799633502960205
+      ],
+      [
+        -3.5010974407196045,
+        8.499622344970703
+      ],
+      [
+        -3.5012781620025635,
+        10.199623107910156
+      ],
+      [
+        -3.5014588832855225,
+        11.89962387084961
+      ],
+      [
+        -3.5016398429870605,
+        13.59962272644043
+      ],
+      [
+        -3.5018208026885986,
+        15.29962158203125
+      ],
+      [
+        -3.5020017623901367,
+        16.999622344970703
+      ]
+    ],
+    "waypoints": [
+      [
+        -0.06806215643882751,
+        0.48561131954193115
+      ],
+      [
+        -0.1402883380651474,
+        1.000932216644287
+      ],
+      [
+        -0.22057302296161652,
+        1.57374906539917
+      ],
+      [
+        -0.48015737533569336,
+        2.1001839637756348
+      ],
+      [
+        -0.7879821062088013,
+        2.609475612640381
+      ],
+      [
+        -1.0958068370819092,
+        3.118767023086548
+      ],
+      [
+        -1.430997371673584,
+        3.609088897705078
+      ],
+      [
+        -1.7998977899551392,
+        4.076043128967285
+      ],
+      [
+        -2.1687982082366943,
+        4.54299783706665
+      ],
+      [
+        -2.53769850730896,
+        5.009952068328857
+      ]
+    ],
+    "bounds": [
+      [
+        [
+          -0.0680621570215101,
+          0.4856113201064468
+        ],
+        [
+          -0.13890033397961996,
+          0.9910290460784614
+        ],
+        [
+          -0.2152905508109295,
+          1.5360595837816122
+        ],
+        [
+          -0.4565155225068264,
+          2.061068938260285
+        ],
+        [
+          -0.7643402708533049,
+          2.570360453176396
+        ],
+        [
+          -1.0721650191997836,
+          3.079651968092507
+        ],
+        [
+          -1.402664715736566,
+          3.573225406244421
+        ],
+        [
+          -1.7715651344173644,
+          4.040179797975832
+        ],
+        [
+          -2.140465553098162,
+          4.5071341897072426
+        ],
+        [
+          -2.5093659717789603,
+          4.974088581438653
+        ]
+      ],
+      [
+        [
+          -0.08022034650495176,
+          0.5723578280564152
+        ],
+        [
+          -0.16281964334892668,
+          1.1616890413999823
+        ],
+        [
+          -0.2649265086089538,
+          1.744087734983204
+        ],
+        [
+          -0.5727512569554322,
+          2.253379249899315
+        ],
+        [
+          -0.8805760053019106,
+          2.7626707648154256
+        ],
+        [
+          -1.1884007536483894,
+          3.271962279731537
+        ],
+        [
+          -1.541962843434528,
+          3.7495490675759338
+        ],
+        [
+          -1.9108632621153263,
+          4.216503459307345
+        ],
+        [
+          -2.2797636807961243,
+          4.683457851038755
+        ],
+        [
+          -2.636101152572952,
+          5.158184630627262
+        ]
+      ]
+    ],
+    "metrics": {
+      "collision_free": true,
+      "admissible_safe": false,
+      "hard_safe": false,
+      "preferred_safe": false,
+      "safety_tier": "collision_free_only",
+      "min_clearance": null,
+      "min_ttc": null,
+      "max_risk": 0.0,
+      "hard_min_clearance": null,
+      "hard_min_ttc": null,
+      "hard_warning_ttc": null,
+      "hard_admissible_ttc": null,
+      "hard_collision_ttc": null,
+      "hard_max_risk": 0.0,
+      "global_min_clearance": 2.708310381135177,
+      "global_min_ttc": null,
+      "global_max_risk": 0.12385621363283812,
+      "rear_soft_risk": 0.0,
+      "hard_violation_count": 0,
+      "relevant_actor_count": 1,
+      "critical_actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.07250091433525085,
+        "current_forward": 11.699682235717773,
+        "current_clearance": 6.848840570449829,
+        "min_clearance": 2.708310381135177,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.12385621363283812,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.08808761835098267,
+          11.742437362670898
+        ],
+        "alignment_error": 0.04550765082240105,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3546886265277864,
+        "lateral_velocity": 0.07793352007865906,
+        "forward_velocity": 0.213775634765625,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.22753825078719545,
+        "current_path_relevant": false,
+        "time_to_clear": 0.2,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "not_in_keep_occupancy",
+        "path_relevance_radius": 1.3546886265277862,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": false,
+        "blocker_candidate": false,
+        "blocker_confirmed": false,
+        "blocker_kind": "none",
+        "blocker_duration": 0.0
+      },
+      "global_critical_actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.07250091433525085,
+        "current_forward": 11.699682235717773,
+        "current_clearance": 6.848840570449829,
+        "min_clearance": 2.708310381135177,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.12385621363283812,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.08808761835098267,
+          11.742437362670898
+        ],
+        "alignment_error": 0.04550765082240105,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3546886265277864,
+        "lateral_velocity": 0.07793352007865906,
+        "forward_velocity": 0.213775634765625,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.22753825078719545,
+        "current_path_relevant": false,
+        "time_to_clear": 0.2,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "not_in_keep_occupancy",
+        "path_relevance_radius": 1.3546886265277862,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": false,
+        "blocker_candidate": false,
+        "blocker_confirmed": false,
+        "blocker_kind": "none",
+        "blocker_duration": 0.0
+      },
+      "closest_front_actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.07250091433525085,
+        "current_forward": 11.699682235717773,
+        "current_clearance": 6.848840570449829,
+        "min_clearance": 2.708310381135177,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.12385621363283812,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.08808761835098267,
+          11.742437362670898
+        ],
+        "alignment_error": 0.04550765082240105,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3546886265277864,
+        "lateral_velocity": 0.07793352007865906,
+        "forward_velocity": 0.213775634765625,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.22753825078719545,
+        "current_path_relevant": false,
+        "time_to_clear": 0.2,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "not_in_keep_occupancy",
+        "path_relevance_radius": 1.3546886265277862,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": false,
+        "blocker_candidate": false,
+        "blocker_confirmed": false,
+        "blocker_kind": "none",
+        "blocker_duration": 0.0
+      },
+      "actor_risks": [
+        {
+          "actor_id": 1,
+          "actor_type": "vehicle",
+          "region": "front",
+          "current_right": 0.07250091433525085,
+          "current_forward": 11.699682235717773,
+          "current_clearance": 6.848840570449829,
+          "min_clearance": 2.708310381135177,
+          "min_ttc": null,
+          "warning_ttc": null,
+          "admissible_ttc": null,
+          "collision_ttc": null,
+          "max_risk": 0.12385621363283812,
+          "closing": false,
+          "path_relevant": true,
+          "hard_relevant": false,
+          "hard_violation": false,
+          "rear_soft_risk": 0.0,
+          "reason": "physical_swept_footprint",
+          "current_source": "prediction_path_fallback",
+          "carla_type_id": "",
+          "current_world_xyz": [
+            null,
+            null,
+            null
+          ],
+          "prediction_first_xy": [
+            0.08808761835098267,
+            11.742437362670898
+          ],
+          "alignment_error": 0.04550765082240105,
+          "actor_radius": 1.2,
+          "combined_radius": 2.3546886265277864,
+          "lateral_velocity": 0.07793352007865906,
+          "forward_velocity": 0.213775634765625,
+          "time_to_enter": 0.0,
+          "moving_toward_corridor": false,
+          "predicted_enters_swept": true,
+          "side_vru_watch": false,
+          "swept_lateral_distance": 0.0,
+          "actor_speed": 0.22753825078719545,
+          "current_path_relevant": false,
+          "time_to_clear": 0.2,
+          "blocker_occupancy_radius": 1.0,
+          "blocker_occupancy_reason": "not_in_keep_occupancy",
+          "path_relevance_radius": 1.3546886265277862,
+          "path_relevance_reason": "fallback_vehicle_collision_radius",
+          "native_keep_path_relevant": false,
+          "route_reference_path_relevant": false,
+          "blocker_candidate": false,
+          "blocker_confirmed": false,
+          "blocker_kind": "none",
+          "blocker_duration": 0.0
+        }
+      ]
+    },
+    "road": {
+      "ok": false,
+      "reason": "body_crosses_forbidden_boundary",
+      "sample": 4,
+      "side": "right",
+      "boundary": {
+        "allowed": false,
+        "reason": "pure_solid_marking_forbids",
+        "type": "solid",
+        "lane_change": "none"
+      },
+      "excess": 0.053133814114249445,
+      "enforced": true,
+      "policy": "strict_trustrisk_generated"
+    }
+  },
+  {
+    "name": "left+decel_0.70",
+    "shape": [
+      [
+        -0.23826472461223602,
+        1.6999762058258057
+      ],
+      [
+        -1.2657067775726318,
+        3.3998639583587646
+      ],
+      [
+        -2.6086153984069824,
+        5.0997185707092285
+      ],
+      [
+        -3.4077703952789307,
+        6.799633502960205
+      ],
+      [
+        -3.5010974407196045,
+        8.499622344970703
+      ],
+      [
+        -3.5012781620025635,
+        10.199623107910156
+      ],
+      [
+        -3.5014588832855225,
+        11.89962387084961
+      ],
+      [
+        -3.5016398429870605,
+        13.59962272644043
+      ],
+      [
+        -3.5018208026885986,
+        15.29962158203125
+      ],
+      [
+        -3.5020017623901367,
+        16.999622344970703
+      ]
+    ],
+    "waypoints": [
+      [
+        -0.06806215643882751,
+        0.48561131954193115
+      ],
+      [
+        -0.1402883380651474,
+        1.000932216644287
+      ],
+      [
+        -0.22057302296161652,
+        1.57374906539917
+      ],
+      [
+        -0.48015737533569336,
+        2.1001839637756348
+      ],
+      [
+        -0.7879821062088013,
+        2.609475612640381
+      ],
+      [
+        -1.0958068370819092,
+        3.118767023086548
+      ],
+      [
+        -1.430997371673584,
+        3.609088897705078
+      ],
+      [
+        -1.7998977899551392,
+        4.076043128967285
+      ],
+      [
+        -2.1687982082366943,
+        4.54299783706665
+      ],
+      [
+        -2.53769850730896,
+        5.009952068328857
+      ]
+    ],
+    "bounds": [
+      [
+        [
+          -0.0680621570215101,
+          0.4856113201064468
+        ],
+        [
+          -0.13890033397961996,
+          0.9910290460784614
+        ],
+        [
+          -0.2152905508109295,
+          1.5360595837816122
+        ],
+        [
+          -0.4565155225068264,
+          2.061068938260285
+        ],
+        [
+          -0.7643402708533049,
+          2.570360453176396
+        ],
+        [
+          -1.0721650191997836,
+          3.079651968092507
+        ],
+        [
+          -1.402664715736566,
+          3.573225406244421
+        ],
+        [
+          -1.7715651344173644,
+          4.040179797975832
+        ],
+        [
+          -2.140465553098162,
+          4.5071341897072426
+        ],
+        [
+          -2.5093659717789603,
+          4.974088581438653
+        ]
+      ],
+      [
+        [
+          -0.08022034650495176,
+          0.5723578280564152
+        ],
+        [
+          -0.16281964334892668,
+          1.1616890413999823
+        ],
+        [
+          -0.2649265086089538,
+          1.744087734983204
+        ],
+        [
+          -0.5727512569554322,
+          2.253379249899315
+        ],
+        [
+          -0.8805760053019106,
+          2.7626707648154256
+        ],
+        [
+          -1.1884007536483894,
+          3.271962279731537
+        ],
+        [
+          -1.541962843434528,
+          3.7495490675759338
+        ],
+        [
+          -1.9108632621153263,
+          4.216503459307345
+        ],
+        [
+          -2.2797636807961243,
+          4.683457851038755
+        ],
+        [
+          -2.636101152572952,
+          5.158184630627262
+        ]
+      ]
+    ],
+    "metrics": {
+      "collision_free": true,
+      "admissible_safe": false,
+      "hard_safe": false,
+      "preferred_safe": false,
+      "safety_tier": "collision_free_only",
+      "min_clearance": null,
+      "min_ttc": null,
+      "max_risk": 0.0,
+      "hard_min_clearance": null,
+      "hard_min_ttc": null,
+      "hard_warning_ttc": null,
+      "hard_admissible_ttc": null,
+      "hard_collision_ttc": null,
+      "hard_max_risk": 0.0,
+      "global_min_clearance": 2.708310381135177,
+      "global_min_ttc": null,
+      "global_max_risk": 0.12385621363283812,
+      "rear_soft_risk": 0.0,
+      "hard_violation_count": 0,
+      "relevant_actor_count": 1,
+      "critical_actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.07250091433525085,
+        "current_forward": 11.699682235717773,
+        "current_clearance": 6.848840570449829,
+        "min_clearance": 2.708310381135177,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.12385621363283812,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.08808761835098267,
+          11.742437362670898
+        ],
+        "alignment_error": 0.04550765082240105,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3546886265277864,
+        "lateral_velocity": 0.07793352007865906,
+        "forward_velocity": 0.213775634765625,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.22753825078719545,
+        "current_path_relevant": false,
+        "time_to_clear": 0.2,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "not_in_keep_occupancy",
+        "path_relevance_radius": 1.3546886265277862,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": false,
+        "blocker_candidate": false,
+        "blocker_confirmed": false,
+        "blocker_kind": "none",
+        "blocker_duration": 0.0
+      },
+      "global_critical_actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.07250091433525085,
+        "current_forward": 11.699682235717773,
+        "current_clearance": 6.848840570449829,
+        "min_clearance": 2.708310381135177,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.12385621363283812,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.08808761835098267,
+          11.742437362670898
+        ],
+        "alignment_error": 0.04550765082240105,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3546886265277864,
+        "lateral_velocity": 0.07793352007865906,
+        "forward_velocity": 0.213775634765625,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.22753825078719545,
+        "current_path_relevant": false,
+        "time_to_clear": 0.2,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "not_in_keep_occupancy",
+        "path_relevance_radius": 1.3546886265277862,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": false,
+        "blocker_candidate": false,
+        "blocker_confirmed": false,
+        "blocker_kind": "none",
+        "blocker_duration": 0.0
+      },
+      "closest_front_actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.07250091433525085,
+        "current_forward": 11.699682235717773,
+        "current_clearance": 6.848840570449829,
+        "min_clearance": 2.708310381135177,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.12385621363283812,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.08808761835098267,
+          11.742437362670898
+        ],
+        "alignment_error": 0.04550765082240105,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3546886265277864,
+        "lateral_velocity": 0.07793352007865906,
+        "forward_velocity": 0.213775634765625,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.22753825078719545,
+        "current_path_relevant": false,
+        "time_to_clear": 0.2,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "not_in_keep_occupancy",
+        "path_relevance_radius": 1.3546886265277862,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": false,
+        "blocker_candidate": false,
+        "blocker_confirmed": false,
+        "blocker_kind": "none",
+        "blocker_duration": 0.0
+      },
+      "actor_risks": [
+        {
+          "actor_id": 1,
+          "actor_type": "vehicle",
+          "region": "front",
+          "current_right": 0.07250091433525085,
+          "current_forward": 11.699682235717773,
+          "current_clearance": 6.848840570449829,
+          "min_clearance": 2.708310381135177,
+          "min_ttc": null,
+          "warning_ttc": null,
+          "admissible_ttc": null,
+          "collision_ttc": null,
+          "max_risk": 0.12385621363283812,
+          "closing": false,
+          "path_relevant": true,
+          "hard_relevant": false,
+          "hard_violation": false,
+          "rear_soft_risk": 0.0,
+          "reason": "physical_swept_footprint",
+          "current_source": "prediction_path_fallback",
+          "carla_type_id": "",
+          "current_world_xyz": [
+            null,
+            null,
+            null
+          ],
+          "prediction_first_xy": [
+            0.08808761835098267,
+            11.742437362670898
+          ],
+          "alignment_error": 0.04550765082240105,
+          "actor_radius": 1.2,
+          "combined_radius": 2.3546886265277864,
+          "lateral_velocity": 0.07793352007865906,
+          "forward_velocity": 0.213775634765625,
+          "time_to_enter": 0.0,
+          "moving_toward_corridor": false,
+          "predicted_enters_swept": true,
+          "side_vru_watch": false,
+          "swept_lateral_distance": 0.0,
+          "actor_speed": 0.22753825078719545,
+          "current_path_relevant": false,
+          "time_to_clear": 0.2,
+          "blocker_occupancy_radius": 1.0,
+          "blocker_occupancy_reason": "not_in_keep_occupancy",
+          "path_relevance_radius": 1.3546886265277862,
+          "path_relevance_reason": "fallback_vehicle_collision_radius",
+          "native_keep_path_relevant": false,
+          "route_reference_path_relevant": false,
+          "blocker_candidate": false,
+          "blocker_confirmed": false,
+          "blocker_kind": "none",
+          "blocker_duration": 0.0
+        }
+      ]
+    },
+    "road": {
+      "ok": false,
+      "reason": "body_crosses_forbidden_boundary",
+      "sample": 4,
+      "side": "right",
+      "boundary": {
+        "allowed": false,
+        "reason": "pure_solid_marking_forbids",
+        "type": "solid",
+        "lane_change": "none"
+      },
+      "excess": 0.053133814114249445,
+      "enforced": true,
+      "policy": "strict_trustrisk_generated"
+    }
+  },
+  {
+    "name": "left+decel_0.40",
+    "shape": [
+      [
+        -0.23826472461223602,
+        1.6999762058258057
+      ],
+      [
+        -1.2657067775726318,
+        3.3998639583587646
+      ],
+      [
+        -2.6086153984069824,
+        5.0997185707092285
+      ],
+      [
+        -3.4077703952789307,
+        6.799633502960205
+      ],
+      [
+        -3.5010974407196045,
+        8.499622344970703
+      ],
+      [
+        -3.5012781620025635,
+        10.199623107910156
+      ],
+      [
+        -3.5014588832855225,
+        11.89962387084961
+      ],
+      [
+        -3.5016398429870605,
+        13.59962272644043
+      ],
+      [
+        -3.5018208026885986,
+        15.29962158203125
+      ],
+      [
+        -3.5020017623901367,
+        16.999622344970703
+      ]
+    ],
+    "waypoints": [
+      [
+        -0.06806215643882751,
+        0.48561131954193115
+      ],
+      [
+        -0.1402883380651474,
+        1.000932216644287
+      ],
+      [
+        -0.22057302296161652,
+        1.57374906539917
+      ],
+      [
+        -0.48015737533569336,
+        2.1001839637756348
+      ],
+      [
+        -0.7879821062088013,
+        2.609475612640381
+      ],
+      [
+        -1.0958068370819092,
+        3.118767023086548
+      ],
+      [
+        -1.430997371673584,
+        3.609088897705078
+      ],
+      [
+        -1.7998977899551392,
+        4.076043128967285
+      ],
+      [
+        -2.1687982082366943,
+        4.54299783706665
+      ],
+      [
+        -2.53769850730896,
+        5.009952068328857
+      ]
+    ],
+    "bounds": [
+      [
+        [
+          -0.0680621570215101,
+          0.4856113201064468
+        ],
+        [
+          -0.13890033397961996,
+          0.9910290460784614
+        ],
+        [
+          -0.2152905508109295,
+          1.5360595837816122
+        ],
+        [
+          -0.4565155225068264,
+          2.061068938260285
+        ],
+        [
+          -0.7643402708533049,
+          2.570360453176396
+        ],
+        [
+          -1.0721650191997836,
+          3.079651968092507
+        ],
+        [
+          -1.402664715736566,
+          3.573225406244421
+        ],
+        [
+          -1.7715651344173644,
+          4.040179797975832
+        ],
+        [
+          -2.140465553098162,
+          4.5071341897072426
+        ],
+        [
+          -2.5093659717789603,
+          4.974088581438653
+        ]
+      ],
+      [
+        [
+          -0.08022034650495176,
+          0.5723578280564152
+        ],
+        [
+          -0.16281964334892668,
+          1.1616890413999823
+        ],
+        [
+          -0.2649265086089538,
+          1.744087734983204
+        ],
+        [
+          -0.5727512569554322,
+          2.253379249899315
+        ],
+        [
+          -0.8805760053019106,
+          2.7626707648154256
+        ],
+        [
+          -1.1884007536483894,
+          3.271962279731537
+        ],
+        [
+          -1.541962843434528,
+          3.7495490675759338
+        ],
+        [
+          -1.9108632621153263,
+          4.216503459307345
+        ],
+        [
+          -2.2797636807961243,
+          4.683457851038755
+        ],
+        [
+          -2.636101152572952,
+          5.158184630627262
+        ]
+      ]
+    ],
+    "metrics": {
+      "collision_free": true,
+      "admissible_safe": false,
+      "hard_safe": false,
+      "preferred_safe": false,
+      "safety_tier": "collision_free_only",
+      "min_clearance": null,
+      "min_ttc": null,
+      "max_risk": 0.0,
+      "hard_min_clearance": null,
+      "hard_min_ttc": null,
+      "hard_warning_ttc": null,
+      "hard_admissible_ttc": null,
+      "hard_collision_ttc": null,
+      "hard_max_risk": 0.0,
+      "global_min_clearance": 2.708310381135177,
+      "global_min_ttc": null,
+      "global_max_risk": 0.12385621363283812,
+      "rear_soft_risk": 0.0,
+      "hard_violation_count": 0,
+      "relevant_actor_count": 1,
+      "critical_actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.07250091433525085,
+        "current_forward": 11.699682235717773,
+        "current_clearance": 6.848840570449829,
+        "min_clearance": 2.708310381135177,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.12385621363283812,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.08808761835098267,
+          11.742437362670898
+        ],
+        "alignment_error": 0.04550765082240105,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3546886265277864,
+        "lateral_velocity": 0.07793352007865906,
+        "forward_velocity": 0.213775634765625,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.22753825078719545,
+        "current_path_relevant": false,
+        "time_to_clear": 0.2,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "not_in_keep_occupancy",
+        "path_relevance_radius": 1.3546886265277862,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": false,
+        "blocker_candidate": false,
+        "blocker_confirmed": false,
+        "blocker_kind": "none",
+        "blocker_duration": 0.0
+      },
+      "global_critical_actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.07250091433525085,
+        "current_forward": 11.699682235717773,
+        "current_clearance": 6.848840570449829,
+        "min_clearance": 2.708310381135177,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.12385621363283812,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.08808761835098267,
+          11.742437362670898
+        ],
+        "alignment_error": 0.04550765082240105,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3546886265277864,
+        "lateral_velocity": 0.07793352007865906,
+        "forward_velocity": 0.213775634765625,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.22753825078719545,
+        "current_path_relevant": false,
+        "time_to_clear": 0.2,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "not_in_keep_occupancy",
+        "path_relevance_radius": 1.3546886265277862,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": false,
+        "blocker_candidate": false,
+        "blocker_confirmed": false,
+        "blocker_kind": "none",
+        "blocker_duration": 0.0
+      },
+      "closest_front_actor": {
+        "actor_id": 1,
+        "actor_type": "vehicle",
+        "region": "front",
+        "current_right": 0.07250091433525085,
+        "current_forward": 11.699682235717773,
+        "current_clearance": 6.848840570449829,
+        "min_clearance": 2.708310381135177,
+        "min_ttc": null,
+        "warning_ttc": null,
+        "admissible_ttc": null,
+        "collision_ttc": null,
+        "max_risk": 0.12385621363283812,
+        "closing": false,
+        "path_relevant": true,
+        "hard_relevant": false,
+        "hard_violation": false,
+        "rear_soft_risk": 0.0,
+        "reason": "physical_swept_footprint",
+        "current_source": "prediction_path_fallback",
+        "carla_type_id": "",
+        "current_world_xyz": [
+          null,
+          null,
+          null
+        ],
+        "prediction_first_xy": [
+          0.08808761835098267,
+          11.742437362670898
+        ],
+        "alignment_error": 0.04550765082240105,
+        "actor_radius": 1.2,
+        "combined_radius": 2.3546886265277864,
+        "lateral_velocity": 0.07793352007865906,
+        "forward_velocity": 0.213775634765625,
+        "time_to_enter": 0.0,
+        "moving_toward_corridor": false,
+        "predicted_enters_swept": true,
+        "side_vru_watch": false,
+        "swept_lateral_distance": 0.0,
+        "actor_speed": 0.22753825078719545,
+        "current_path_relevant": false,
+        "time_to_clear": 0.2,
+        "blocker_occupancy_radius": 1.0,
+        "blocker_occupancy_reason": "not_in_keep_occupancy",
+        "path_relevance_radius": 1.3546886265277862,
+        "path_relevance_reason": "fallback_vehicle_collision_radius",
+        "native_keep_path_relevant": false,
+        "route_reference_path_relevant": false,
+        "blocker_candidate": false,
+        "blocker_confirmed": false,
+        "blocker_kind": "none",
+        "blocker_duration": 0.0
+      },
+      "actor_risks": [
+        {
+          "actor_id": 1,
+          "actor_type": "vehicle",
+          "region": "front",
+          "current_right": 0.07250091433525085,
+          "current_forward": 11.699682235717773,
+          "current_clearance": 6.848840570449829,
+          "min_clearance": 2.708310381135177,
+          "min_ttc": null,
+          "warning_ttc": null,
+          "admissible_ttc": null,
+          "collision_ttc": null,
+          "max_risk": 0.12385621363283812,
+          "closing": false,
+          "path_relevant": true,
+          "hard_relevant": false,
+          "hard_violation": false,
+          "rear_soft_risk": 0.0,
+          "reason": "physical_swept_footprint",
+          "current_source": "prediction_path_fallback",
+          "carla_type_id": "",
+          "current_world_xyz": [
+            null,
+            null,
+            null
+          ],
+          "prediction_first_xy": [
+            0.08808761835098267,
+            11.742437362670898
+          ],
+          "alignment_error": 0.04550765082240105,
+          "actor_radius": 1.2,
+          "combined_radius": 2.3546886265277864,
+          "lateral_velocity": 0.07793352007865906,
+          "forward_velocity": 0.213775634765625,
+          "time_to_enter": 0.0,
+          "moving_toward_corridor": false,
+          "predicted_enters_swept": true,
+          "side_vru_watch": false,
+          "swept_lateral_distance": 0.0,
+          "actor_speed": 0.22753825078719545,
+          "current_path_relevant": false,
+          "time_to_clear": 0.2,
+          "blocker_occupancy_radius": 1.0,
+          "blocker_occupancy_reason": "not_in_keep_occupancy",
+          "path_relevance_radius": 1.3546886265277862,
+          "path_relevance_reason": "fallback_vehicle_collision_radius",
+          "native_keep_path_relevant": false,
+          "route_reference_path_relevant": false,
+          "blocker_candidate": false,
+          "blocker_confirmed": false,
+          "blocker_kind": "none",
+          "blocker_duration": 0.0
+        }
+      ]
+    },
+    "road": {
+      "ok": false,
+      "reason": "body_crosses_forbidden_boundary",
+      "sample": 4,
+      "side": "right",
+      "boundary": {
+        "allowed": false,
+        "reason": "pure_solid_marking_forbids",
+        "type": "solid",
+        "lane_change": "none"
+      },
+      "excess": 0.053133814114249445,
+      "enforced": true,
+      "policy": "strict_trustrisk_generated"
+    }
+  }
+]

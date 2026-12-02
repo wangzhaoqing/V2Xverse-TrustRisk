@@ -1,0 +1,14 @@
+{
+  "unit_tests_passed": 16,
+  "python37_parsed_files": 12,
+  "real_records_audited": 499,
+  "main_unresolved_preserved": 1,
+  "real_counts_reconciled": true,
+  "strict_unknown_preserved": true,
+  "new_carla_runs": 0,
+  "new_gpu_runs": 0,
+  "running_delay_experiment_modified": false,
+  "future_prediction_model_tested": false,
+  "future_control_adapter_installed": false,
+  "real_decision_p95_measured": false
+}

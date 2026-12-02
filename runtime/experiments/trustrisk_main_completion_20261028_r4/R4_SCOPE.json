@@ -1,0 +1,26 @@
+{
+  "pending_candidates": 2,
+  "missing_high_slots": 1,
+  "retained_high_replacements": [
+    "CUT_Q11",
+    "CUT_Q12",
+    "CUT_Q13",
+    "IVI_M20_C",
+    "IVI_Q03",
+    "IVI_Q04",
+    "RTV_Q12",
+    "ULT_Q11",
+    "ULT_Q12",
+    "ULT_Q13"
+  ],
+  "heldout_physical_reused": 8,
+  "maximum_new_qualification_cells": 29,
+  "maximum_new_physical_cells": 8,
+  "maximum_new_model_cells": 21,
+  "main_if_qualified": 400,
+  "new_recovery_runs": 0,
+  "method_retuning": false,
+  "gate_policy_changed": false,
+  "risk_threshold_changed": false,
+  "prior_IVI_slot_binding_corrected_without_new_runs": true
+}

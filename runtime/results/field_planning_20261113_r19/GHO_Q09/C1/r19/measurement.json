@@ -1,0 +1,122 @@
+{
+  "variant": "M2+L2CooperativeField",
+  "case": "GHO_Q09",
+  "condition": "C1",
+  "site_sha256": "f9f7f934a94d84f93b7995ee2bf052fd246e121ced33ed7fff8d42c151077503",
+  "route_sha256": "02a5337d7826220d0fa47a83a8b9e94222022fe96130421820b8630d534f4e77",
+  "model_hashes": [
+    "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a",
+    "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+  ],
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "game_s": 43.7500006519258,
+  "wall_s": 230.84891533851624,
+  "stationary_after_staging_s": 10.65,
+  "overlap_frames": 0,
+  "decisions": 216,
+  "control_frames": 875,
+  "checks": {
+    "evaluator_exit": true,
+    "method_inputs_and_controls": true,
+    "native_route_record": true,
+    "decision_frames": true,
+    "gate": true,
+    "staged_identity": true,
+    "dual_input": true,
+    "rsu_clock": true,
+    "controls": true,
+    "overlap_free": true,
+    "exact_fused_forecasts": true,
+    "requested_delay": true,
+    "loads_observed": true,
+    "field_emergency_brake": true,
+    "selected_control_chain": true
+  },
+  "field": {
+    "levels": {
+      "0": 135,
+      "2": 45,
+      "3": 36
+    },
+    "built": 45,
+    "searched": 30,
+    "applied": 30,
+    "applied_steps": [
+      404,
+      408,
+      412,
+      440,
+      448,
+      476,
+      480,
+      484,
+      492,
+      520,
+      524,
+      528,
+      532,
+      544,
+      552,
+      556,
+      568,
+      576,
+      580,
+      584,
+      664,
+      672,
+      688,
+      692,
+      696,
+      700,
+      704,
+      708,
+      712,
+      716
+    ],
+    "nonzero_offset_applied": 21,
+    "cooperative_forecast_frames": 45,
+    "gates": {
+      "inactive": 171,
+      "selected": 30,
+      "hold_corridor_blocked": 9,
+      "protected_protocol": 3,
+      "protected_hold": 3
+    },
+    "plan_p50_p95_ms": [
+      13.17701704101637,
+      114.67516360571602
+    ],
+    "plan_max_ms": 228.7969629978761,
+    "source_inference_p95_ms": 99.46116447099485,
+    "sensor_to_control_p50_p95_ms": [
+      573.620324023068,
+      915.0664994958788
+    ]
+  },
+  "physical_offroad": [],
+  "task": null,
+  "formal": null,
+  "scene_valid": true,
+  "evidence_ok": true,
+  "safe": true,
+  "task_complete": true,
+  "longest_stop_s": 3.8000000000000003,
+  "field_selected": 30,
+  "field_searched": 30,
+  "field_reasons": {
+    "protected_hold": 3,
+    "hold_corridor_blocked": 9,
+    "selected": 30,
+    "inactive": 171,
+    "protected_protocol": 3
+  },
+  "revision": "r19",
+  "split": "development",
+  "returncode": 0
+}

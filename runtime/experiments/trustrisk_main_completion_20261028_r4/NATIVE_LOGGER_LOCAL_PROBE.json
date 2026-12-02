@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "returncode": 0,
+  "source_sha256": "fb53cb6cb4c53a9d4e3e4478dc1e8e54f1cd78e89df88c1816051c1977464b1e",
+  "stdout_sha256": "81d27806ddf7d7326a0486299756483e51f270d234eafe24c0144d7828e5bbd6",
+  "native_sha256": "af9916fc357c0bdc96986b86cdc6009decef93dc88a43940d6733969bfb630b8",
+  "carla_started": false,
+  "scope": "Logging transport only; not algorithm mode evidence"
+}

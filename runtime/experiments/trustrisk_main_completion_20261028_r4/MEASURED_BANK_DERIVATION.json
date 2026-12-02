@@ -1,0 +1,50 @@
+[
+  {
+    "candidate_id": "ULT_H01_A",
+    "ego_coast_crossing_s": 9.870513286200662,
+    "target_measured_trip_s": 5.60207151106067,
+    "derived_release_elapsed_s": 4.368441775139992,
+    "release_ego_s": 24.775965776350333,
+    "method_scores_used": false
+  },
+  {
+    "candidate_id": "ULT_H01_B",
+    "ego_coast_crossing_s": 9.870513286200662,
+    "target_measured_trip_s": 5.60207151106067,
+    "derived_release_elapsed_s": 4.568441775139992,
+    "release_ego_s": 26.119938786362564,
+    "method_scores_used": false
+  },
+  {
+    "candidate_id": "ULT_H02_A",
+    "ego_coast_crossing_s": 9.633331371756658,
+    "target_measured_trip_s": 5.596589409947487,
+    "derived_release_elapsed_s": 4.13674196180917,
+    "release_ego_s": 23.831685448192893,
+    "method_scores_used": false
+  },
+  {
+    "candidate_id": "ULT_H02_B",
+    "ego_coast_crossing_s": 9.633331371756658,
+    "target_measured_trip_s": 5.596589409947487,
+    "derived_release_elapsed_s": 4.33674196180917,
+    "release_ego_s": 25.209909889722947,
+    "method_scores_used": false
+  },
+  {
+    "candidate_id": "ULT_H03_A",
+    "ego_coast_crossing_s": 9.432868710639289,
+    "target_measured_trip_s": 5.601090749260065,
+    "derived_release_elapsed_s": 3.931777961379224,
+    "release_ego_s": 22.86209268967003,
+    "method_scores_used": false
+  },
+  {
+    "candidate_id": "ULT_H03_B",
+    "ego_coast_crossing_s": 9.432868710639289,
+    "target_measured_trip_s": 5.601090749260065,
+    "derived_release_elapsed_s": 4.131777961379224,
+    "release_ego_s": 24.26885413036736,
+    "method_scores_used": false
+  }
+]

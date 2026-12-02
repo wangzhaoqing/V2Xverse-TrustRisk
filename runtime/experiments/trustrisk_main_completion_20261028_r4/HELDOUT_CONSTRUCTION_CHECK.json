@@ -1,0 +1,51 @@
+{
+  "samples": [
+    {
+      "x": 213.15699726899572,
+      "y": -15.325067100572586,
+      "exact_fixed_shoulder_hit": {
+        "road_id": "34",
+        "u": 4.0243786402890676,
+        "t": -11.21476725782135,
+        "outer_margin_m": 2.78523274217865,
+        "inner_margin_m": 0.7147672578213502
+      }
+    },
+    {
+      "x": 213.1046975646603,
+      "y": -19.805198647395684,
+      "exact_fixed_shoulder_hit": {
+        "road_id": "34",
+        "u": 8.50481544214771,
+        "t": -11.214788794055012,
+        "outer_margin_m": 2.7852112059449876,
+        "inner_margin_m": 0.7147887940550124
+      }
+    },
+    {
+      "x": 215.17387177594736,
+      "y": -19.82935356301315,
+      "exact_fixed_shoulder_hit": {
+        "road_id": "34",
+        "u": 8.504805495515798,
+        "t": -13.284103989114705,
+        "outer_margin_m": 0.7158960108852952,
+        "inner_margin_m": 2.784103989114705
+      }
+    },
+    {
+      "x": 215.22617148028277,
+      "y": -15.349222016190055,
+      "exact_fixed_shoulder_hit": {
+        "road_id": "34",
+        "u": 4.024368693657159,
+        "t": -13.28408245288104,
+        "outer_margin_m": 0.7159175471189592,
+        "inner_margin_m": 2.784082452881041
+      }
+    }
+  ],
+  "map_sha256": "7edc53b0be840e177598da7a4ed9571146d7b2595ce280d154c90f92e8a48851",
+  "scope": "Rigid transform of previously measured occluder footprint onto fixed OpenDRIVE shoulder lane-4; no padding, no CARLA execution or new legal/mesh approval",
+  "actual_carla_validation": false
+}

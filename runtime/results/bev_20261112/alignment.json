@@ -1,0 +1,32 @@
+{
+  "frames": 650,
+  "frame_gaps": 0,
+  "max_yaw_change_deg": 89.79099760949612,
+  "checks": [
+    {
+      "label": "approach",
+      "frame": 58816,
+      "yaw": 0.06556977331638336,
+      "ego_center_blue": true,
+      "map_match": 1.0,
+      "plan_match": 0.9929577464788732
+    },
+    {
+      "label": "turn",
+      "frame": 59185,
+      "yaw": 45.180702209472656,
+      "ego_center_blue": true,
+      "map_match": 0.9969879518072289,
+      "plan_match": 1.0
+    },
+    {
+      "label": "exit",
+      "frame": 59232,
+      "yaw": 78.36036682128906,
+      "ego_center_blue": true,
+      "map_match": 0.9970414201183432,
+      "plan_match": 1.0
+    }
+  ],
+  "initial_yaw": 0.06556977331638336
+}

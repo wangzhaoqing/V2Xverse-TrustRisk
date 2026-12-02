@@ -1,0 +1,52 @@
+{
+  "planned": 1,
+  "measured": 1,
+  "results": [
+    {
+      "case": "Scenario7_OppositeVehicleRunningRedLight",
+      "method": "M2",
+      "returncode": 0,
+      "native_records": [
+        {
+          "index": 0,
+          "infractions": {
+            "collisions_layout": [],
+            "collisions_pedestrian": [],
+            "collisions_vehicle": [],
+            "outside_route_lanes": [],
+            "red_light": [],
+            "route_dev": [],
+            "route_timeout": [],
+            "stop_infraction": [],
+            "vehicle_blocked": []
+          },
+          "meta": {
+            "duration_game": 26.80000039935112,
+            "duration_system": 155.98119831085205,
+            "route_length": 66.2819248822198
+          },
+          "route_id": "RouteScenario_138",
+          "scores": {
+            "score_composed": 100.0,
+            "score_penalty": 1.0,
+            "score_route": 100.0
+          },
+          "status": "Completed"
+        }
+      ],
+      "scenario_instantiation": [
+        [
+          {
+            "name": "OppositeVehicleRunningRedLight",
+            "actors": [
+              {
+                "id": 47037,
+                "type": "vehicle.volkswagen.t2"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

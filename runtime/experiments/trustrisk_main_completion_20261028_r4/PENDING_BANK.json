@@ -1,0 +1,18 @@
+[
+  {
+    "candidate_id": "RTV_L01_A",
+    "family": "RTV",
+    "slot": "RTV_Q11",
+    "variant": "A",
+    "file": "pending_bank/RTV_L01_A.json",
+    "sha256": "36181f778c1a2d45dd35db8064a5ab9b130e8c441df8da9005e216818f4cbd6e"
+  },
+  {
+    "candidate_id": "RTV_L01_B",
+    "family": "RTV",
+    "slot": "RTV_Q11",
+    "variant": "B",
+    "file": "pending_bank/RTV_L01_B.json",
+    "sha256": "82de709385781f6645ca64b264165861de35e67ec15fd0262f30a567466a2a82"
+  }
+]

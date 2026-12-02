@@ -1,0 +1,46 @@
+{
+  "status": "REJECTED_DEVELOPMENT_PARTIAL",
+  "revision": "p19",
+  "reason": "Actual selected464 prepared/NAV brake0.011907624036163883 was zeroed downstream by unchanged PnP brake<.05 postprocessing; actual command binding/evidence failed. Graceful development SIGINT; incomplete route cannot count as success.",
+  "failed": [
+    "RTV_Q08",
+    "C0"
+  ],
+  "checks": {
+    "execution_exit": false,
+    "evidence": false,
+    "safe": true,
+    "task": false,
+    "matched": true,
+    "bev": true
+  },
+  "candidate": {
+    "native_status": "Failed",
+    "route_pct": 58.457083837684095,
+    "game_s": 24.850000370293856,
+    "wall_s": 661.5961227416992,
+    "stationary_after_staging_s": 5.7,
+    "longest_stop_s": 2.0,
+    "field_selected": 41,
+    "task_complete": false,
+    "safe": true
+  },
+  "physical_offroad": [],
+  "collisions": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "counted_as_success": false,
+  "default_changed": false,
+  "source_count": 35,
+  "actual_command_mismatch": {
+    "step": 464,
+    "frame": 3007010,
+    "prepared_brake": 0.011907624036163883,
+    "actual_brake": 0.0,
+    "outer_source": "simulation/leaderboard/team_code/pnp_infer_action_e2e.py",
+    "source_sha256": "de1b2c313aceed81d4f2c0c1fd3994cbbba00539077776395191bfeb83878af8"
+  },
+  "next_revision": "p20: normalized final command before first-prefix model and optional preview; preserve original outer/parent source; rerun all fresh conditions"
+}

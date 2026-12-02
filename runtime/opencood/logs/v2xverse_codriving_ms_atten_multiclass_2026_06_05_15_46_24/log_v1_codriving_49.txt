@@ -1,0 +1,19 @@
+2026-06-26 17:27:19,976 :: root :: INFO     :: Using perception checkpoint: /root/private_data/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24
+2026-06-26 17:28:04,779 :: root :: INFO     :: config at ./codriving/hypes_yaml/codriving/end2end_codriving.yaml loaded
+2026-06-26 17:28:04,847 :: root :: INFO     :: Planning test sub route dir nums: 4444
+2026-06-26 17:28:08,503 :: root :: INFO     :: Rank 0 loaded checkpoint from: /root/private_data/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt
+2026-06-26 17:28:08,504 :: root :: INFO     :: Testing...
+2026-06-26 17:28:41,868 :: opencood.data_utils.datasets.basedataset.v2xverse_basedataset :: INFO     :: weather-0/data/routes_town05_29_w0_05_01_11_43_28/rsu_2000/actors_data/0026.json
+2026-06-26 17:28:41,878 :: opencood.data_utils.datasets.basedataset.v2xverse_basedataset :: INFO     :: weather-0/data/routes_town05_29_w0_05_01_11_43_28/rsu_2000/actors_data/0026.json
+2026-06-26 17:28:42,183 :: opencood.data_utils.datasets.basedataset.v2xverse_basedataset :: INFO     :: weather-0/data/routes_town05_29_w0_05_01_11_43_28/rsu_2000/actors_data/0026.json
+2026-06-26 17:28:42,283 :: opencood.data_utils.datasets.basedataset.v2xverse_basedataset :: INFO     :: weather-0/data/routes_town05_29_w0_05_01_11_43_28/rsu_2000/actors_data/0026.json
+2026-06-26 17:28:42,328 :: opencood.data_utils.datasets.basedataset.v2xverse_basedataset :: INFO     :: weather-0/data/routes_town05_29_w0_05_01_11_43_28/rsu_2000/actors_data/0027.json
+2026-06-26 17:28:42,464 :: opencood.data_utils.datasets.basedataset.v2xverse_basedataset :: INFO     :: weather-0/data/routes_town05_29_w0_05_01_11_43_28/rsu_2000/actors_data/0028.json
+2026-06-26 17:28:43,474 :: opencood.data_utils.datasets.basedataset.v2xverse_basedataset :: INFO     :: weather-0/data/routes_town05_29_w0_05_01_11_43_28/rsu_2000/actors_data/0030.json
+2026-06-26 17:28:44,308 :: opencood.data_utils.datasets.basedataset.v2xverse_basedataset :: INFO     :: weather-0/data/routes_town05_29_w0_05_01_11_43_28/rsu_2000/actors_data/0029.json
+2026-06-26 20:42:54,489 :: root :: INFO     :: Using perception checkpoint: /root/private_data/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24
+2026-06-26 20:43:39,452 :: root :: INFO     :: config at ./codriving/hypes_yaml/codriving/end2end_codriving.yaml loaded
+2026-06-26 20:43:39,486 :: root :: INFO     :: Planning test sub route dir nums: 3560
+2026-06-26 20:43:44,029 :: root :: INFO     :: Rank 0 loaded checkpoint from: /root/private_data/V2Xverse/opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt
+2026-06-26 20:43:44,029 :: root :: INFO     :: Testing...
+2026-06-26 21:43:19,518 :: root :: INFO     :: average ADE: 0.6991305351257324, average FDE: 1.5534690618515015

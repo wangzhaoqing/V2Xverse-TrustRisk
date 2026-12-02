@@ -1,0 +1,72 @@
+{
+  "real_source_staging": true,
+  "generated_agent_sha256_lf": "655cfde8a12fafc8cda30007c6b6e8f5f91319f187b118e53786299068def42e",
+  "checks": [
+    {
+      "method": "M1",
+      "delay_s": 0.2,
+      "actual_backend_receipt_check": true,
+      "verified_staged_modules": [
+        "m1_baseline.py",
+        "M1_CONFIG.json",
+        "recovery_candidate.py",
+        "navigation_control.py",
+        "common_input.py",
+        "bridge_runtime.py",
+        "online_contract.py",
+        "rsu_delay.py",
+        "native_terminal.py"
+      ]
+    },
+    {
+      "method": "M1",
+      "delay_s": 0.6,
+      "actual_backend_receipt_check": true,
+      "verified_staged_modules": [
+        "m1_baseline.py",
+        "M1_CONFIG.json",
+        "recovery_candidate.py",
+        "navigation_control.py",
+        "common_input.py",
+        "bridge_runtime.py",
+        "online_contract.py",
+        "rsu_delay.py",
+        "native_terminal.py"
+      ]
+    },
+    {
+      "method": "M2",
+      "delay_s": 0.2,
+      "actual_backend_receipt_check": true,
+      "verified_staged_modules": [
+        "m1_baseline.py",
+        "M1_CONFIG.json",
+        "recovery_candidate.py",
+        "navigation_control.py",
+        "common_input.py",
+        "bridge_runtime.py",
+        "online_contract.py",
+        "rsu_delay.py",
+        "native_terminal.py"
+      ]
+    },
+    {
+      "method": "M2",
+      "delay_s": 0.6,
+      "actual_backend_receipt_check": true,
+      "verified_staged_modules": [
+        "m1_baseline.py",
+        "M1_CONFIG.json",
+        "recovery_candidate.py",
+        "navigation_control.py",
+        "common_input.py",
+        "bridge_runtime.py",
+        "online_contract.py",
+        "rsu_delay.py",
+        "native_terminal.py"
+      ]
+    }
+  ],
+  "new_carla_runs": 0,
+  "new_gpu_runs": 0
+}

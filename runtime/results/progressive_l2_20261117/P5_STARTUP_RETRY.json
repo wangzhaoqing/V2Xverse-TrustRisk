@@ -1,0 +1,6 @@
+{
+  "stage": "before_simulation",
+  "reason": "Snapshot creation used system Python without NumPy; retried with absolute conda Python",
+  "preserved": "/home/wangzhaoqing/V2Xverse/runtime/results/progressive_l2_20261117/infrastructure_attempts/p5_missing_snapshot",
+  "same_policy_source": true
+}

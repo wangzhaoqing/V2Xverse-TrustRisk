@@ -1,0 +1,12 @@
+Background:
+  CRAZY_LEVEL: 3
+  CRAZY_PROPORTION: 50
+  pedestrian_amount: 100
+  turn_off_light: true
+  vehicle_amount: 70
+Scenario4:
+  VehicleTurningRoute:
+    number_of_attempts: 100
+    other_actor_target_velocity: 10
+    pass_distance: 30
+    proportion: 1.0

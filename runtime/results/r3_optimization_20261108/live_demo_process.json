@@ -1,0 +1,24 @@
+{
+  "pid": 571773,
+  "command": [
+    "bash",
+    "scripts/with_legacy_paths.sh",
+    "python",
+    "-u",
+    "experiments/risk_field_decision/run_cell.py",
+    "--l2-field",
+    "--adaptive-bypass",
+    "--case",
+    "R3A_F01",
+    "--condition",
+    "C0",
+    "--port",
+    "41000",
+    "--keep-field-window",
+    "--view-port",
+    "0",
+    "--out",
+    "/home/wangzhaoqing/V2Xverse/runtime/results/r3_optimization_20261108/live_demo"
+  ],
+  "purpose": "same verified algorithm, live demonstration"
+}

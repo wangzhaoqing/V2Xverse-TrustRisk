@@ -1,0 +1,28 @@
+{
+  "revision": "p22",
+  "cell": [
+    "R2A_F01",
+    "C1"
+  ],
+  "unit": "v2xverse-p22.service",
+  "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/v2xverse-p22.service",
+  "limit_bytes": 11811160064,
+  "high_bytes": 10737418240,
+  "desktop_reserve_bytes": 2147483648,
+  "minimum_start_available_bytes": 13958643712,
+  "status": "EXITED",
+  "mem_available_bytes": 12581404672,
+  "updated_unix_s": 1795502081.9967415,
+  "cgroup_current_bytes": 1420328960,
+  "returncode": 4,
+  "trial_returncode": 4,
+  "cgroup_event_deltas": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+  },
+  "cgroup_peak_since_unit_start_bytes": 10204635136
+}

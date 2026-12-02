@@ -1,0 +1,6 @@
+{
+  "helper_sha256": "72a0798f0e7737a1296323049a93fddd86faab27de1ea7612a0e3a11b653760f",
+  "patch_id": "post_bypass_authority_fix_20260814",
+  "pnp_after_sha256": "071886b7670db31a533d0b672445642eb86e1658aeb267ea87f6e6058274edbd",
+  "pnp_before_sha256": "1452a047cff6f01a70821473ec78664354d1d00aa578827b040ed9e8d02bba53"
+}

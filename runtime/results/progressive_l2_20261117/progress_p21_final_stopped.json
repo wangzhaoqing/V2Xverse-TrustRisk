@@ -1,0 +1,41 @@
+{
+  "status": "STOPPED_FOR_DIAGNOSIS",
+  "revision": "p21",
+  "passed": [
+    [
+      "R3A_F01",
+      "C0"
+    ],
+    [
+      "RTV_Q08",
+      "C0"
+    ],
+    [
+      "CUT_Q01",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C1"
+    ],
+    [
+      "GHO_Q09",
+      "C0"
+    ]
+  ],
+  "remaining": [
+    [
+      "GHO_Q08",
+      "C1"
+    ],
+    [
+      "R2A_F01",
+      "C1"
+    ]
+  ],
+  "failed": [
+    "GHO_Q08",
+    "C1"
+  ],
+  "returncode": 4
+}

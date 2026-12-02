@@ -1,0 +1,16 @@
+{
+  "protocol": "COMPLETE_INTERACTION_V2",
+  "source_route": "simulation/leaderboard/data/evaluation_routes/town05_short_r321.xml",
+  "source_route_id": "321",
+  "required_post_event_m": 80.0,
+  "original_post_event_m": 46.63055193424225,
+  "actual_post_event_m": 80.0,
+  "completion": "Actual behavior SUCCESS plus three seconds; native safety/blocked/timeout criteria remain active",
+  "public_route_extension": [],
+  "approach_correction": null,
+  "original_prepared_files": {
+    "prepared/Scenario5_OtherLeadingVehicle/route.xml": "fc450b5184209be8267e28f8da28b394c55116fcd0df2d8b191db3ffb42baa7e",
+    "prepared/Scenario5_OtherLeadingVehicle/scenarios.json": "bcbe90dbf8c97dc7b9e7ed1aecfd50c43c5a97fd5346ba5ceae5d8af053474be",
+    "prepared/Scenario5_OtherLeadingVehicle/scenario.yaml": "17097fe03a1a04cc9aa566a683306d907c20dcefee2fa671c6c9e804a0d2a486"
+  }
+}

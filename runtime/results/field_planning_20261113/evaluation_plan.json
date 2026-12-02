@@ -1,0 +1,56 @@
+{
+  "declared_at": "2026-11-13T04:21:31.343592",
+  "revision": "r18",
+  "development": [
+    "GHO_Q09",
+    "CUT_Q01",
+    "IVI_Q01",
+    "ULT_Q01",
+    "R3A_F01",
+    "RTV_Q08",
+    "RTV_Q01",
+    "GHO_Q12",
+    "CUT_Q06",
+    "IVI_Q09",
+    "ULT_Q08",
+    "R1A_F01",
+    "R2A_F01",
+    "R3A_F02"
+  ],
+  "validation": [
+    "GHO_Q10",
+    "CUT_Q05",
+    "IVI_Q08",
+    "ULT_Q07",
+    "RTV_Q07",
+    "R1A_F02",
+    "R2A_F02",
+    "R3A_F03"
+  ],
+  "conditions": [
+    "C0",
+    "C1"
+  ],
+  "cells": 88,
+  "reason": "r16 validation exposed unsafe nominal handoff and is now development/regression. Fresh validation cases have not been used to tune this field planner.",
+  "baseline_reuse": "Original immutable baseline measurements from field_planning_20261112, copy with per-file SHA256 provenance; no native rerun claim for reused controls.",
+  "improvement_gate": "Same predeclared field_report.py gates, including validation improvement; no safety or task-regression relaxation.",
+  "bev_cases": [
+    "RTV_Q08",
+    "GHO_Q12"
+  ],
+  "bev_turn_cases": [
+    "RTV_Q08"
+  ],
+  "bev_selected_field_cases": [
+    "GHO_Q12"
+  ],
+  "bev_scope": "Candidate C0 native cells; display-only snapshot ACK and actual SDL PNG capture, no additional world tick. Declared before these cells run.",
+  "development_history": [
+    {
+      "revision": "r17",
+      "rejected": "R3A_F01/C0 safe but only 93.67% route by fixed 60s active window; return 0.8 m/s speed lock and tight handoff delayed completion. No validation cases were run.",
+      "pilot": "R3A_F02/C1 safe complete 50.10s"
+    }
+  ]
+}

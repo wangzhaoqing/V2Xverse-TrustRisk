@@ -1,0 +1,155 @@
+{
+  "fatal_error": null,
+  "qualification_attempts": 112,
+  "new_qualification_attempts": 37,
+  "reused_qualification_attempts": 75,
+  "execution_errors": [
+    {
+      "key": "risk_GHO_Q05_r0",
+      "returncode": 2,
+      "error": "Execution/report failure; retained, no automatic retry"
+    }
+  ],
+  "freeze": {
+    "main_ready": false,
+    "recovery_ready": true,
+    "risk_counts": {
+      "GHO": {
+        "LOW": 3,
+        "HIGH": 2,
+        "null": 1,
+        "BOUNDARY": 3
+      },
+      "ULT": {
+        "LOW": 3,
+        "BOUNDARY": 7
+      },
+      "IVI": {
+        "LOW": 3,
+        "BOUNDARY": 7
+      },
+      "CUT": {
+        "LOW": 3,
+        "BOUNDARY": 7
+      },
+      "RTV": {
+        "LOW": 3,
+        "BOUNDARY": 6,
+        "HIGH": 1
+      }
+    },
+    "recovery_semantic_coverage": {
+      "PEDESTRIAN": 6,
+      "CYCLIST": 4,
+      "MOTOR_VEHICLE": 20
+    },
+    "main_instances": 49,
+    "recovery_instances": 30,
+    "consolidated_gaps": [
+      {
+        "group": "MAIN_RISK",
+        "candidate_id": "GHO_Q05",
+        "reason": "THREE_RESPONSE_DELAY_REPEATS_REQUIRED"
+      },
+      {
+        "group": "MAIN_GHO",
+        "candidate_id": "GHO_HOLDOUT_01",
+        "reason": "HELDOUT_PHYSICAL_AND_LIVE_INPUT_REQUIRED"
+      },
+      {
+        "group": "MAIN_ALLOCATION",
+        "family": "GHO",
+        "observed": {
+          "LOW": 3,
+          "HIGH": 2,
+          "null": 1,
+          "BOUNDARY": 3
+        },
+        "required": {
+          "LOW": 3,
+          "BOUNDARY": 4,
+          "HIGH": 3
+        }
+      },
+      {
+        "group": "MAIN_ALLOCATION",
+        "family": "ULT",
+        "observed": {
+          "LOW": 3,
+          "BOUNDARY": 7
+        },
+        "required": {
+          "LOW": 3,
+          "BOUNDARY": 4,
+          "HIGH": 3
+        }
+      },
+      {
+        "group": "MAIN_ALLOCATION",
+        "family": "IVI",
+        "observed": {
+          "LOW": 3,
+          "BOUNDARY": 7
+        },
+        "required": {
+          "LOW": 3,
+          "BOUNDARY": 4,
+          "HIGH": 3
+        }
+      },
+      {
+        "group": "MAIN_ALLOCATION",
+        "family": "CUT",
+        "observed": {
+          "LOW": 3,
+          "BOUNDARY": 7
+        },
+        "required": {
+          "LOW": 3,
+          "BOUNDARY": 4,
+          "HIGH": 3
+        }
+      },
+      {
+        "group": "MAIN_ALLOCATION",
+        "family": "RTV",
+        "observed": {
+          "LOW": 3,
+          "BOUNDARY": 6,
+          "HIGH": 1
+        },
+        "required": {
+          "LOW": 3,
+          "BOUNDARY": 4,
+          "HIGH": 3
+        }
+      }
+    ],
+    "forced_risk_assignment": false,
+    "automatic_reconstruction": false,
+    "formal_main_budget": 400,
+    "formal_recovery_budget": 90
+  },
+  "formal": {
+    "recovery": {
+      "scope": "recovery",
+      "planned": 90,
+      "completed": 90,
+      "error": null,
+      "automatic_retries": 0,
+      "all_method_failures_retained": true,
+      "imported_completed": 39,
+      "new_completed": 51
+    },
+    "main": {
+      "status": "NOT_QUALIFIED",
+      "runs": 0
+    }
+  },
+  "original_terminal_runs_reused": 2,
+  "old_recovery_dynamic_reruns": 0,
+  "methods_retuned": false,
+  "maximum_new_qualification_launches": 54,
+  "automatic_retries": 0,
+  "consolidated_result": true
+}

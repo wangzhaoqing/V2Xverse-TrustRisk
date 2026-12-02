@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "19975587feadcba49de7c291d3f0a4e61f840d882b8c71b0958a04de3252bdd9",
+  "archive_bytes": 81925478,
+  "declared": 10133,
+  "checked": 7503,
+  "declared_raw_omissions": 2630,
+  "unexpected_missing": [],
+  "hash_mismatches": []
+}

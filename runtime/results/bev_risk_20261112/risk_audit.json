@@ -1,0 +1,25 @@
+{
+  "case": "RTV_Q08",
+  "condition": "C0",
+  "status": "Completed",
+  "route_pct": 100.0,
+  "collision": {
+    "collisions_pedestrian": 0,
+    "collisions_vehicle": 0,
+    "collisions_layout": 0
+  },
+  "frames": 652,
+  "heat_frames": 88,
+  "field_decisions": 22,
+  "mismatches": 0,
+  "saved_frame": 60357,
+  "saved_decision": 372,
+  "source_pose_yaw": 20.707670211791992,
+  "independent_projected_center_checks": 44,
+  "min_alpha_on_forecast_centers": 210,
+  "max_decision_position_difference_m": 0.0,
+  "offline_rebuild_ms_p50_p95": [
+    9.13963100174442,
+    12.724982161307707
+  ]
+}

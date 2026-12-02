@@ -1,0 +1,263 @@
+{
+  "version": "V2_INTEGRATED_FREEZE_V1",
+  "package_manifest_sha256": "ba8afe09d0aeaee09dc4d7b09b2b9f6e3dea85a3e2660c7dcfd653bb789afd3b",
+  "method_lock": {
+    "status": "IMPLEMENTATION_PIN_NOT_GLOBAL_FORMAL_FREEZE",
+    "methods": {
+      "M0": {
+        "TRUSTRISK_ENABLED": "0",
+        "TRUSTRISK_MODE": "perception",
+        "TRUSTRISK_METHOD_LABEL": "M0",
+        "TRUSTRISK_RECOVERY_CANDIDATE": "0"
+      },
+      "M1": {
+        "TRUSTRISK_ENABLED": "1",
+        "TRUSTRISK_MODE": "perception",
+        "TRUSTRISK_METHOD_LABEL": "M1",
+        "TRUSTRISK_RECOVERY_CANDIDATE": "0"
+      },
+      "M2": {
+        "TRUSTRISK_ENABLED": "1",
+        "TRUSTRISK_MODE": "perception",
+        "TRUSTRISK_METHOD_LABEL": "M2",
+        "TRUSTRISK_RECOVERY_CANDIDATE": "1"
+      },
+      "O_CV": {
+        "TRUSTRISK_ENABLED": "1",
+        "TRUSTRISK_MODE": "oracle",
+        "TRUSTRISK_METHOD_LABEL": "O_CV",
+        "TRUSTRISK_RECOVERY_CANDIDATE": "1"
+      }
+    },
+    "names": {
+      "M0": "Shared NAV_PP_V1 baseline, TrustRisk disabled",
+      "M1": "Selected global T0 TTC1.0/clearance0/release0.5",
+      "M2": "REC_CAND_V5",
+      "O_CV": "Current GT+CV with V5; not guaranteed upper bound"
+    },
+    "modules": {
+      "m1_baseline.py": "32d2fdac2dcf631c7add34bbcd25bd8341bd6504847b51cfeadda9b0e38299bc",
+      "M1_CONFIG.json": "c56bf79814ca23850582b152072e36d2ba9045b70ac0efe7c6a6a195b31eb16c",
+      "recovery_candidate.py": "0d6b748768b55ffa101b0e2dada410f801e93a26d287a5f781bcadccb9dea5b9",
+      "navigation_control.py": "ce8cd8e0115876d499806dae918e345bc7a526ad53072da03b6e1ab855b003a6",
+      "common_input.py": "2396ef22e403a1a1ba25ed1ec539df74e431e8df59e7ef950356f207c8a49316",
+      "gho_scene.py": "6a555ee8b72aa4185cb7818007f5c54c0a7a8593b625ab6e7c4686e20b836eaf",
+      "bridge_runtime.py": "ec1c0c77bbf9b6bcf2840c68c030ae8e4ee14541b56ff8c90e22e1fb0223821f",
+      "online_contract.py": "52576fb710a6bf8ff9acebb8d09bf9e271533d39a9a95e3c2786c729fbee87b8",
+      "recovery_scene.py": "e9f530a72a88c548b5778478bb4bd0970d08b4abd4d0d4b26ad89af675a97c50"
+    },
+    "m1_retuning": false,
+    "shared_startup_sha256": "a43d3b898984a661470a59601ac0956620b1feb6bcd8fc6463a60811916ca3d7",
+    "startup": {
+      "version": "SHARED_SENSOR_BOOTSTRAP8_SETTLE40_V1",
+      "sensor_bootstrap_ticks": 8,
+      "scene_settling_ticks": 40,
+      "fixed_staging_brake": true,
+      "model_inference_during_remaining_settling": true,
+      "source": "Same bootstrap/window as existing information-reference witnesses; new method return adapter preserves actual method controls after staging",
+      "old_138_development_equivalence": false,
+      "CARLA_runtime_verification": "PENDING",
+      "audit": "Use computed_provider to count warmup inference returns; provider marks actual staged vs method control. Legacy method-only control counters are not a valid checker for this adapter."
+    },
+    "actor_revision": "Blueprint dispatch for 4 R1 cyclist cases; declared heldout walker lift; control methods unchanged"
+  },
+  "source_model_identity": {
+    "source": {
+      "opencood/utils/common_utils.py": "334d9a7e1727efdb7d6e6695f03371cf226ecc93c0bea83682640ab9b97bb4d3",
+      "scripts/eval_driving_e2e.sh": "754f93c0b50e75db1aaf29eb689f2f487f67233bc33acfde110e215645663923",
+      "simulation/leaderboard/leaderboard/envs/sensor_interface.py": "c6f3c9ec194727aa28d838844fc0cf218b8daad8bcee6b36e9c015f027a6a6b3",
+      "simulation/leaderboard/leaderboard/scenarios/scenario_parameter.yaml": "567203ea2c33dddcbc8af6fba04dffc96117b530ed5b71b4a3168a1ff1faa27f",
+      "simulation/leaderboard/leaderboard/sensors/fixed_sensors.py": "1e88ca46ebcb82aed8543b162fa27edadbddb94c9518d62a352ef54186548ca1",
+      "simulation/leaderboard/leaderboard/utils/route_manipulation.py": "f8dd4ccb83a6528586f4df827d96ed23c966f19aca76a8c78c0a5b510bc54ddb",
+      "simulation/leaderboard/team_code/agent_config/pnp_config_codriving_local_8_10.yaml": "a34e285f4afd0bcbc62f468414c233b512f45ed2edd0690535a2d0580f14df34",
+      "simulation/leaderboard/team_code/planner.py": "ed21427f16163214065ef6eaed61c45474742cd8b987fef18f6a85a924368669",
+      "simulation/leaderboard/team_code/pnp_agent_e2e.py": "8200cf305febcad70d94cc492b8b6c43e370bbb2a50663baae7dcf226873152c",
+      "simulation/leaderboard/team_code/pnp_infer_action_e2e.py": "de1b2c313aceed81d4f2c0c1fd3994cbbba00539077776395191bfeb83878af8",
+      "simulation/leaderboard/team_code/trustrisk/geometry.py": "302ad6ac166a3af1909efe988be8d58e241d6ad73ed84bbca883836c7ea6319c",
+      "simulation/leaderboard/team_code/trustrisk/multilevel_decision.py": "d3c4e777a20a897cd6031db34cb331784267a506bb4f726a70d145708603f2ac",
+      "simulation/leaderboard/team_code/trustrisk/oracle.py": "be2c48ba7dbcef9294167fd2f135c073b6e7d6843457173c930f8c256f0857d9",
+      "simulation/leaderboard/team_code/trustrisk/physical_geometry.py": "28de181aa36f50fcb1ebbcaa731409b4a56a71fd1a0e988be222ef8ab5832ec5",
+      "simulation/leaderboard/team_code/trustrisk/road_policy.py": "7ed6e5c78457a4260964f389922abd8edf469bca0f22e1636a9249a36a82fedb",
+      "simulation/leaderboard/team_code/trustrisk/route_resync.py": "60ae3369e58e2a2eb5a38c216f71facc9597a5a8f38680a086e071964d247e5d",
+      "simulation/leaderboard/team_code/trustrisk/runtime.py": "9e9c7e070ace85144ed780dbe8d483a0d6bf15452c73e36cd841f1f4ad6fceab",
+      "simulation/leaderboard/team_code/trustrisk/tracker.py": "25d23db3af69c6fc7d24ddebc1053956915e70fda25301d4e37173efabf27fdd",
+      "simulation/leaderboard/team_code/trustrisk/types.py": "64f987e4c7626d92f49ef126654f963acfd063a443824d782e295fe670b77978",
+      "simulation/leaderboard/team_code/v2x_controller.py": "eb31e8204623941d358ed7362acc71c66ee2eeb3785c240d4e54a3b0bd60bf42",
+      "simulation/leaderboard/leaderboard/scenarios/scenario_manager.py": "e0f6c12b8f44874943ad04135063fd45a57439c3fcb7496614304253bfe124fc",
+      "simulation/leaderboard/leaderboard/leaderboard_evaluator_parameter.py": "fb53cb6cb4c53a9d4e3e4478dc1e8e54f1cd78e89df88c1816051c1977464b1e"
+    },
+    "models": [
+      {
+        "path": "opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/net_epoch_bestval_at15.pth",
+        "sha256": "9092a59c7a9d3f314aa7bdf931c31eb790b66f1e65c36652d7a1cd897204e5d2"
+      },
+      {
+        "path": "opencood/logs/v2xverse_codriving_ms_atten_multiclass_2026_06_05_15_46_24/planner_e2e-crdnotebook-2069661393107501058-acsnkb6hcb-14813-20260624-140623/models/epoch_49.ckpt",
+        "sha256": "6b688043519292f2a958c41ff103f94a1d32cb59b6bdb2ff4ef19aa3521ee00a"
+      }
+    ]
+  },
+  "metric_protocol": {
+    "version": "CLOSEOUT_TERMINAL_AND_ENDPOINT_V1",
+    "startup": "Accepted SHARED_SENSOR_BOOTSTRAP8_SETTLE40_V1; agent and method bytes unchanged",
+    "native_terminal": "Intercept only declared PilotEnd inside native manager, tick native criteria once at current frame, stop and use original statistics; no fabricated events or score changes",
+    "collision": "Native ego collision criterion; callback discrepancies are evidence errors, never imputed zeros",
+    "blocked": "Native blocked criterion or declared 30s post-motion stop; retain as method result",
+    "timeout": "Native route timeout or declared 120s active horizon; retain as method result",
+    "recovery_window": "60s active window; no-path stationary behavior assessed independently",
+    "event_completion": "Route complete + declared event clearance/merge + post-event gate + tail20m OR10s + no collision/overlap or sampled Driving anomaly",
+    "counterfactual_legal_scope": "Benchmark-specific declared priority; no universal road-law claim",
+    "raw_native_score_scope": "Native criteria under modified benchmark termination, not untouched leaderboard ranking",
+    "formal_execution": "Disabled until evidence-backed package-pinned qualification covers instances, risk strata, corridor and held-out layout",
+    "risk_strata": "Existing measured spatial reserves recorded; dynamic additional-response margins not fabricated",
+    "missing_evidence": "Preserve failure, mark incomplete, no automatic scene replacement or algorithm retuning"
+  },
+  "risk_protocol": {
+    "version": "V2_INTEGRATED_CONTINUATION_R2",
+    "families": [
+      "GHO",
+      "ULT",
+      "IVI",
+      "CUT",
+      "RTV"
+    ],
+    "risk_delay_s": 0.4,
+    "risk_repeats": 3,
+    "risk_clock": "63 accepted historical-prefix physical probes reused; 13 failed-prefix cases and reserved case use actual current C0 fusion confirmation and a freshly latched hazard-intervention clock. Both use fixed extra0.4s; protocol versions retained separately.",
+    "prefix_position_tolerance_m": 0.25,
+    "prefix_speed_tolerance_mps": 0.2,
+    "high": "Baseline clean; three fixed-added-response-delay probes all have target contact before any surface anomaly",
+    "boundary": "Baseline clean; three fixed-added-response-delay probes all complete cleanly with tail",
+    "low": "Three existing noncontact coast/reference pairs and positive sampled clearance",
+    "ambiguous": "Mixed contact/safe, tracking/surface/prefix or missing evidence remains unresolved",
+    "strict_allocation": {
+      "LOW": 3,
+      "BOUNDARY": 4,
+      "HIGH": 3
+    },
+    "forced_quantiles": false,
+    "heldout_replaces": "GHO_Q11",
+    "heldout_new_id": "GHO_HOLDOUT_01",
+    "heldout_slots": 1,
+    "new_cyclist_recovery": [
+      {
+        "candidate_id": "R1A_F04",
+        "old_sha256": "247b0ddf65ae05ac960c278d19adf112d00c3470040d8284d810cbe45743b6d3",
+        "new_sha256": "2f2ff9886af05550db3403c9debfece2d70d0ba01f9a2fa769a218b16aeb7a07",
+        "repeat_count": 3
+      },
+      {
+        "candidate_id": "R1A_F05",
+        "old_sha256": "57116cb568a5556b840768aa3a38abaaa4b6229c38ede6ed531f643bfe66eee7",
+        "new_sha256": "adb40ae18fee039c1d4c28f3e96b36a111c7a25ac24b3310b58eb21870bcf66c",
+        "repeat_count": 3
+      },
+      {
+        "candidate_id": "R1B_F04",
+        "old_sha256": "9b0efd28cd99ac266c9a8a369574815f0d41531e2ab42a1ba192358d678b5735",
+        "new_sha256": "d6d70a2fb93e464cf63627f03b6ec009382dd38cf67d8a20dbd5b3df921ec5b3",
+        "repeat_count": 3
+      },
+      {
+        "candidate_id": "R1B_F05",
+        "old_sha256": "a198276baa05b6289522146f53fd45a815b9c4e40e08ec6eb268a2e7f92749ba",
+        "new_sha256": "af197ef94380ca554532457737616b69785062c67a397de37d618fb67a969086",
+        "repeat_count": 3
+      }
+    ],
+    "new_recovery_physical_launches": 12,
+    "maximal_risk_physical_launches": 105,
+    "maximal_heldout_physical_launches": 8,
+    "maximal_heldout_live_input_launches": 4,
+    "maximal_new_qualification_launches": 129,
+    "old_terminal_reruns": 0,
+    "old_physical_30_reruns": 0,
+    "formal_main_budget": 400,
+    "formal_recovery_budget": 90,
+    "automatic_retries": 0,
+    "methods": "M0/M1 T0/M2 V5/O_CV; original control modules and generated method agent unchanged",
+    "heldout_rsu_camera": {
+      "x": 214.73828040813945,
+      "y": -4.215100773109683,
+      "z": 7.0
+    },
+    "heldout_rsu_pose_rule": "Fixed before new observations: path station conflict+18m, right offset3.9m, height7m; native sensor orientations; no pose search",
+    "historical_prefix_tolerances_unchanged": true,
+    "new_live_references_are_not_historical_prefix_equivalence": true,
+    "high_requires_observed_repeats_not_quota": true,
+    "reused_qualification_jobs": 75,
+    "reused_formal_cells": 39,
+    "maximum_new_live_latency_cells": 42,
+    "maximum_new_reserved_physics_cells": 8,
+    "maximum_new_reserved_information_cells": 4,
+    "maximum_new_qualification_launches": 54,
+    "remaining_registered_recovery_cells": 51,
+    "scenario_retuning_by_method_outcomes": false,
+    "decision_methods_retuned": false,
+    "public_route_policy": "Batch screen all available79/80 cases before formal launch; accepted13 preceding routes are exact reused GPS/world coordinates. Rejected native interpolation uses fixed intended public path only when every center lies in current Driving surface. Same published route goes to all methods and native criteria.",
+    "native_route_protocol": "SCREENED_PUBLIC_ROUTE_V1: declared adapter, not unmodified native planning",
+    "reserved_revision": "Move conflict and target/occluder rigidly35m forward on same corridor; ego public route extended45m. Keep speed and deterministic solo alignment protocol. Select before any new method outcomes; disclose prior failed constructions.",
+    "qualification_relaxed": false
+  },
+  "corridor_rules": {
+    "GHO": {
+      "target_corridor": "Declared shoulder-to-carriageway-to-shoulder pedestrian path; not two sidewalks",
+      "ego_duty": "Avoid collision and yield to occupied crossing corridor",
+      "signal": "No new signal claim",
+      "surface": "Target Shoulder/Driving permitted by synthetic hazard ODD; ego Driving"
+    },
+    "ULT": {
+      "target_corridor": "Opposing through-vehicle driving lane across ego left turn",
+      "ego_duty": "Turning ego yields to opposing through traffic, resumes into declared driving lane",
+      "signal": "Isolated all-green conflict; no claim of real signal coordination",
+      "surface": "Driving union; turning and lane direction retained in declared paths"
+    },
+    "IVI": {
+      "target_corridor": "Declared lateral vehicle intrusion across ego corridor",
+      "ego_duty": "Collision avoidance during intrusion; target violation is allowed as hazard, not safe-reference permission",
+      "signal": "All-green isolated intrusion; not called red-light running",
+      "surface": "Driving union and declared junction crossing"
+    },
+    "CUT": {
+      "target_corridor": "Adjacent same-direction lane merging ahead, optional declared deceleration",
+      "ego_duty": "Maintain following clearance; a permitted bypass needs separately declared path",
+      "signal": "No new signal claim",
+      "surface": "Driving union; retain CUT_Q03 exact-map recheck"
+    },
+    "RTV": {
+      "target_corridor": "Declared cyclist crossing of right-turn path near mapped crossing",
+      "ego_duty": "Benchmark assigns cyclist priority; ego yields and completes right turn into driving lane",
+      "signal": "Isolated all-green engineering setting, not universal cycling legal entitlement",
+      "surface": "Target crossing path assessed separately from motor-vehicle Driving union; paint containment not assumed"
+    }
+  },
+  "statistics": {
+    "status": "REGISTERED_BEFORE_FORMAL_EXECUTION",
+    "unit": "Physical concrete instance; retain C0/C1 and methods together",
+    "primary_endpoints": [
+      "Event collision-running rate with explicit event source",
+      "Safe prescribed event-completion rate"
+    ],
+    "secondary": [
+      "Blocked/timeout by reason",
+      "Stop time and throughput",
+      "Independent recovery delay/censored non-recovery",
+      "Dangerous release"
+    ],
+    "aggregation": "Per-family numerators/denominators and five-family macro average",
+    "intervals": "Paired stratified bootstrap within family at physical-instance level; 2000 replicates, seed20261020",
+    "geometry_scope": "Conditional on frozen layouts; report the predesignated reserved GHO layout separately; one layout is not population generalization",
+    "retain_method_failures": true,
+    "algorithm_collision_is_not_invalid_scenario": true,
+    "invalidity": "Independent generation/infrastructure failures only; preserve records and log repairs",
+    "pending": [],
+    "confidence_claim": "No significant improvement, safety non-inferiority or zero-risk result prespecified as an outcome",
+    "qualification_handling": "Unqualified instance/risk/layout groups cannot start their formal matrix; method collision/blocked outcomes remain valid results",
+    "missingness": "Report planned, attempted, valid completed, infrastructure failures and pairing coverage; never impute collision zeros",
+    "strata": "C0 independent fixed-response-latency class; C1 information feasibility reported separately without relabeling instances",
+    "recovery_semantics": "PEDESTRIAN and CYCLIST are retained separately from native CARLA collision category"
+  },
+  "heldout_slot_replacement": "GHO_Q11 -> GHO_HOLDOUT_01 fixed before new outcomes",
+  "developmental_results_count_as_formal": false,
+  "algorithm_failures_retained": true
+}

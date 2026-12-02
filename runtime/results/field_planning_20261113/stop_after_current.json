@@ -1,0 +1,5 @@
+{
+  "revision": "r18",
+  "reason": "Independent GHO_Q10/C0 protocol audit: pool candidates selected by persistent-blocker branch without stationary corridor proof at steps544,656; stop after current baseline, preserve r18 and fix under new revision.",
+  "at": "2026-11-13T08:03:21.786917"
+}

@@ -1,0 +1,84 @@
+{
+  "status": "CLEAN_COMPLETION_WITH_LIVE_INFORMATION_GATE",
+  "errors": [],
+  "gate_opened": {
+    "frame": 135723262,
+    "t": 17.670991897583008,
+    "elapsed": 13.550000201910734,
+    "first": {
+      "frame": 135723258,
+      "step": 308,
+      "t": 17.470991894602776,
+      "elapsed": 13.350000198930502,
+      "matches": [
+        {
+          "index": 0,
+          "label": 0,
+          "score": 0.6473184823989868,
+          "iou": 0.8007927833138259,
+          "center_distance_m": 0.22211922239546358
+        }
+      ],
+      "unambiguous": true,
+      "box_count": 1
+    },
+    "second": {
+      "frame": 135723262,
+      "step": 312,
+      "t": 17.670991897583008,
+      "elapsed": 13.550000201910734,
+      "matches": [
+        {
+          "index": 0,
+          "label": 0,
+          "score": 0.4730544984340668,
+          "iou": 0.7132179699232797,
+          "center_distance_m": 0.35282808657006953
+        }
+      ],
+      "unambiguous": true,
+      "box_count": 1
+    }
+  },
+  "first_reference_action": {
+    "frame": 135723262,
+    "elapsed": 13.550000201910734
+  },
+  "reference_action_frames": 354,
+  "collision_events": [],
+  "overlap_frames": [],
+  "ego_road_anomaly_frames": [],
+  "body_surface": {
+    "ego": {
+      "sample_frames": 156,
+      "outside_driving_frames": [],
+      "lane_type_counts": {
+        "Driving": 1391,
+        "NONE": 7,
+        "Shoulder": 6
+      }
+    },
+    "target": {
+      "sample_frames": 156,
+      "outside_driving_frames": [],
+      "lane_type_counts": {
+        "Driving": 1390,
+        "NONE": 10,
+        "Shoulder": 4
+      }
+    }
+  },
+  "target_path_completed": true,
+  "post_gate_reached": true,
+  "completed_with_declared_tail": true,
+  "post_target_passage_tail_s": 14.600000217556953,
+  "post_target_passage_tail_m": 50.36912936119981,
+  "target_passage_scope": "MONOTONIC_TARGET_STATION_CLEARANCE_NOT_LEGAL_CERTIFICATE",
+  "physical_reference_succeeded": true,
+  "information_authority": "Live real model output with privileged GT identity association; GT geometry control after confirmation",
+  "legal_approval": false,
+  "risk_level": null,
+  "formal_qualified": false,
+  "G0_G1": "NOT_APPROVED",
+  "limitation": "Failure applies to this fixed reference action set, not all physically feasible actions. Success is privileged-reference feasibility, not deployed-method safety."
+}

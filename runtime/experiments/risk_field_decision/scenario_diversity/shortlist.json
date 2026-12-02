@@ -1,0 +1,673 @@
+{
+  "scope": "Offline geometry screen only. Native actor spawn and interaction activation remain to be verified.",
+  "conditions": [
+    "C0"
+  ],
+  "map_sha256": "7edc53b0be840e177598da7a4ed9571146d7b2595ce280d154c90f92e8a48851",
+  "routes_scanned": 105,
+  "interpolation_failures": [],
+  "selected": [
+    {
+      "interaction": "ControlLoss / Scenario1",
+      "scenario": "Scenario1",
+      "scenario_class": "ControlLoss",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_2.json",
+      "candidate_count": 4161,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r103.xml",
+      "route_sha256": "4f3de20d14549675d642795b96f69c0c0c0cb2e20e95a41b5478d9553ce6bd4b",
+      "route_id": "103",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": -103.87196350097656,
+          "y": -4.222204685211182,
+          "yaw": 179.86053466796875,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 19.99999821040153,
+      "post_trigger_distance_m": 38.00434504864523
+    },
+    {
+      "interaction": "CutIn / Scenario1",
+      "scenario": "Scenario1",
+      "scenario_class": "CutIn",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_2.json",
+      "candidate_count": 4161,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r137.xml",
+      "route_sha256": "84e6e9500631066e8b53ecc34640619b15585436856c2a7245f285ee824ecc2d",
+      "route_id": "137",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": -120.85,
+          "y": -102.55,
+          "yaw": 270.0,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 30.946263782373062,
+      "post_trigger_distance_m": 58.66092906564576
+    },
+    {
+      "interaction": "FollowLeadingVehicle / Scenario2",
+      "scenario": "Scenario2",
+      "scenario_class": "FollowLeadingVehicle",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 28,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r319.xml",
+      "route_sha256": "bcf3ff31ea1ae1f3f1283620f30daeea71b1b23e9849e5312a6ea7d705739d8d",
+      "route_id": "319",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": "360.0",
+          "x": "-140.8",
+          "y": "-186.6",
+          "yaw": "359.4",
+          "z": "10.0"
+        }
+      },
+      "lead_distance_m": 700.8924768180441,
+      "post_trigger_distance_m": 150.09079364162233
+    },
+    {
+      "interaction": "FollowLeadingVehicleWithObstacle / Scenario2",
+      "scenario": "Scenario2",
+      "scenario_class": "FollowLeadingVehicleWithObstacle",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 28,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r328.xml",
+      "route_sha256": "ba4565bea90eec239c457b5c52d46f0522696c7b25800d5301870a4812b8b1e6",
+      "route_id": "328",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": "360.0",
+          "x": "189.2",
+          "y": "-53.8",
+          "yaw": "89.3",
+          "z": "0.0"
+        }
+      },
+      "lead_distance_m": 554.1632065378024,
+      "post_trigger_distance_m": 387.56511095780434
+    },
+    {
+      "interaction": "CutIn / Scenario2",
+      "scenario": "Scenario2",
+      "scenario_class": "CutIn",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 28,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r305.xml",
+      "route_sha256": "b804b6cdd525c0f6b419723872cdcdf9615ef21501a5a3d651d69f5a5035b0a3",
+      "route_id": "305",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": "0.0",
+          "x": "203.1",
+          "y": "98.4",
+          "yaw": "270.0",
+          "z": "0.0"
+        }
+      },
+      "lead_distance_m": 581.9709550948927,
+      "post_trigger_distance_m": 490.5702188896813
+    },
+    {
+      "interaction": "ChangeLane / Scenario2",
+      "scenario": "Scenario2",
+      "scenario_class": "ChangeLane",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 28,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r306.xml",
+      "route_sha256": "0328cba60b330b6f12c022ed0dceb313c8660dd4e2493b1791ae807255b4bf43",
+      "route_id": "306",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": "0.0",
+          "x": "203.1",
+          "y": "98.4",
+          "yaw": "270.0",
+          "z": "0.0"
+        }
+      },
+      "lead_distance_m": 583.4039000849391,
+      "post_trigger_distance_m": 490.5702188896814
+    },
+    {
+      "interaction": "StationaryObjectCrossing / Scenario3",
+      "scenario": "Scenario3",
+      "scenario_class": "StationaryObjectCrossing",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_2.json",
+      "candidate_count": 4161,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r20.xml",
+      "route_sha256": "a2dddd67fd345018c267819ee632d666854de093041dd07b85da87b54f3d5e26",
+      "route_id": "20",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": 360.0,
+          "x": -127.18934631347656,
+          "y": 110.9299087524414,
+          "yaw": 89.48860931396484,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 42.54593973490259,
+      "post_trigger_distance_m": 48.90854592243451
+    },
+    {
+      "interaction": "DynamicObjectCrossing / Scenario3",
+      "scenario": "Scenario3",
+      "scenario_class": "DynamicObjectCrossing",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_2.json",
+      "candidate_count": 4161,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r4.xml",
+      "route_sha256": "44ba2215ed5c47066b9838146877194997337e28eb8f7faacc3d7698c53f5ef1",
+      "route_id": "4",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": 59.11034393310547,
+          "y": -207.7460479736328,
+          "yaw": 179.75709533691406,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 12.20000742713373,
+      "post_trigger_distance_m": 41.07999712305006
+    },
+    {
+      "interaction": "ConstructionSetupCrossing / Scenario3",
+      "scenario": "Scenario3",
+      "scenario_class": "ConstructionSetupCrossing",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_2.json",
+      "candidate_count": 4161,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r111.xml",
+      "route_sha256": "3f3249b8cf0cce7a0e7c0007b8c602bfa730bf6385a4086411ccea21b74f3cff",
+      "route_id": "111",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": -193.08731079101562,
+          "y": -58.769039154052734,
+          "yaw": 89.98419952392578,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 13.000004309345819,
+      "post_trigger_distance_m": 37.99999572418186
+    },
+    {
+      "interaction": "VehicleTurningRight / Scenario4",
+      "scenario": "Scenario4",
+      "scenario_class": "VehicleTurningRight",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 2776,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r3.xml",
+      "route_sha256": "561b70d5f202c7cf90420d33f3977222da5b6e1c5eed955042a76857dc94ec2f",
+      "route_id": "3",
+      "subtype": "S4right",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": 64.38,
+          "y": -96.4,
+          "yaw": 179.0,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 34.26807237332069,
+      "post_trigger_distance_m": 64.84250078858962
+    },
+    {
+      "interaction": "VehicleTurningLeft / Scenario4",
+      "scenario": "Scenario4",
+      "scenario_class": "VehicleTurningLeft",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 2776,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r313.xml",
+      "route_sha256": "58e99f691f6af89eb58b5017aa179e711497feb64d5b4f42d75aa9da9a0e9f72",
+      "route_id": "313",
+      "subtype": "S4left",
+      "trigger": {
+        "transform": {
+          "pitch": 360.0,
+          "x": -164.37832641601562,
+          "y": 2.9372618198394775,
+          "yaw": 359.86053466796875,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 40.843579553550235,
+      "post_trigger_distance_m": 64.63698814509547
+    },
+    {
+      "interaction": "VehicleTurningRoute / Scenario4",
+      "scenario": "Scenario4",
+      "scenario_class": "VehicleTurningRoute",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 2776,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r315.xml",
+      "route_sha256": "df6d466396e9a22512647b48f4dfe7e2bdf15787be528e5988da9b9011c27aac",
+      "route_id": "315",
+      "subtype": "S4left",
+      "trigger": {
+        "transform": {
+          "pitch": 360.0,
+          "x": -164.37832641601562,
+          "y": 2.9372618198394775,
+          "yaw": 359.86053466796875,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 40.843579553550235,
+      "post_trigger_distance_m": 64.63698814509547
+    },
+    {
+      "interaction": "OtherLeadingVehicle / Scenario5",
+      "scenario": "Scenario5",
+      "scenario_class": "OtherLeadingVehicle",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 28,
+      "annotation_source_family": "Scenario2",
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r321.xml",
+      "route_sha256": "09f084e929a2f8636f097ea5fb3f26bcb1171743b29a94e672ac6a3e6a530261",
+      "route_id": "321",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": "360.0",
+          "x": "-140.8",
+          "y": "-186.6",
+          "yaw": "359.4",
+          "z": "10.0"
+        }
+      },
+      "lead_distance_m": 277.38116018175805,
+      "post_trigger_distance_m": 803.2086758135142
+    },
+    {
+      "interaction": "CutIn / Scenario5",
+      "scenario": "Scenario5",
+      "scenario_class": "CutIn",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 28,
+      "annotation_source_family": "Scenario2",
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r303.xml",
+      "route_sha256": "202ab2014b47b3498ebf445ec2b30b635988e6df0ad9467479d53947c3dea44a",
+      "route_id": "303",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": "0.0",
+          "x": "203.1",
+          "y": "98.4",
+          "yaw": "270.0",
+          "z": "0.0"
+        }
+      },
+      "lead_distance_m": 593.3423662482603,
+      "post_trigger_distance_m": 516.6464471081395
+    },
+    {
+      "interaction": "ManeuverOppositeDirection / Scenario6",
+      "scenario": "Scenario6",
+      "scenario_class": "ManeuverOppositeDirection",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 4161,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r113.xml",
+      "route_sha256": "c65c5757137226063d1c76f532f4c747750f4904928ff58cfb3a9e6541ba9bd8",
+      "route_id": "113",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": -192.1,
+          "y": 47.1,
+          "yaw": 88.0,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 26.999999119667397,
+      "post_trigger_distance_m": 20.99999698170009
+    },
+    {
+      "interaction": "SignalJunctionCrossingRoute / Scenario7",
+      "scenario": "Scenario7",
+      "scenario_class": "SignalJunctionCrossingRoute",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 3648,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r146.xml",
+      "route_sha256": "53e69bedcf89e13f2af57c59c06bde006e793225a1c9db48da0d2819ddf3b7c3",
+      "route_id": "146",
+      "subtype": "S7opposite",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": 33.86,
+          "y": -157.24,
+          "yaw": 271.0,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 51.13001088547713,
+      "post_trigger_distance_m": 49.740069893898244
+    },
+    {
+      "interaction": "NoSignalJunctionCrossingRoute / Scenario7",
+      "scenario": "Scenario7",
+      "scenario_class": "NoSignalJunctionCrossingRoute",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 3648,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r24.xml",
+      "route_sha256": "f2c350e057c7ae26322adcadcb3f1dc145f5292f18bfaa547bbcd20955662ae8",
+      "route_id": "24",
+      "subtype": "S7left",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": -145.48,
+          "y": 151.3,
+          "yaw": 0.0,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 15.421124615071943,
+      "post_trigger_distance_m": 66.85020843956408
+    },
+    {
+      "interaction": "SignalJunctionCrossingRoute / Scenario8",
+      "scenario": "Scenario8",
+      "scenario_class": "SignalJunctionCrossingRoute",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 1113,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r327.xml",
+      "route_sha256": "85ea30aa028c4d47fe008034ed6edd97960e055434da9bcdd4ffadf2e605b78b",
+      "route_id": "327",
+      "subtype": "S8left",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": -145.48,
+          "y": 151.3,
+          "yaw": 0.0,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 15.421124615071943,
+      "post_trigger_distance_m": 66.85020843956408
+    },
+    {
+      "interaction": "NoSignalJunctionCrossingRoute / Scenario8",
+      "scenario": "Scenario8",
+      "scenario_class": "NoSignalJunctionCrossingRoute",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 1113,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r28.xml",
+      "route_sha256": "eb223efd22c6c63e756c11ab5a11ffcf48f2a04e16b5ebb24a4c0db9b28b3a37",
+      "route_id": "28",
+      "subtype": "S8left",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": 4.4,
+          "y": 201.85,
+          "yaw": 0.0,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 14.605510317021979,
+      "post_trigger_distance_m": 67.3385182675041
+    },
+    {
+      "interaction": "SignalJunctionCrossingRoute / Scenario9",
+      "scenario": "Scenario9",
+      "scenario_class": "SignalJunctionCrossingRoute",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 1663,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r136.xml",
+      "route_sha256": "f0bafeef5167e6df2a2b154a500ecbe404c5fd4451463478cd0759af0899d1b5",
+      "route_id": "136",
+      "subtype": "S9right",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": -103.87196350097656,
+          "y": -4.222204685211182,
+          "yaw": 179.86053466796875,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 19.99999821040153,
+      "post_trigger_distance_m": 79.00434710878287
+    },
+    {
+      "interaction": "NoSignalJunctionCrossingRoute / Scenario9",
+      "scenario": "Scenario9",
+      "scenario_class": "NoSignalJunctionCrossingRoute",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 1663,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r316.xml",
+      "route_sha256": "32a9ec6efb957ebe4c0b7d411809ea27ec3a9a8f7831a6a65ecb32624fe72df7",
+      "route_id": "316",
+      "subtype": "S9right",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": -54.204750061035156,
+          "y": 61.77779006958008,
+          "yaw": 90.37930297851562,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 28.305010177305217,
+      "post_trigger_distance_m": 91.94334286192093
+    },
+    {
+      "interaction": "SignalJunctionCrossingRoute / Scenario10",
+      "scenario": "Scenario10",
+      "scenario_class": "SignalJunctionCrossingRoute",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 4161,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r101.xml",
+      "route_sha256": "4e6a14008a7e4a194a7e89e209085085f4aaff67dd3840c8d080e99c374bc8e7",
+      "route_id": "101",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": 360.0,
+          "x": -54.298892974853516,
+          "y": -56.62109375,
+          "yaw": 449.6625061035156,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 49.90248823505398,
+      "post_trigger_distance_m": 37.817699351946615
+    },
+    {
+      "interaction": "NoSignalJunctionCrossingRoute / Scenario10",
+      "scenario": "Scenario10",
+      "scenario_class": "NoSignalJunctionCrossingRoute",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 4161,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r104.xml",
+      "route_sha256": "dfc6e4879a387fa49870e626852eae4c943edfa79264b86274b3e6b377662b76",
+      "route_id": "104",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": 360.0,
+          "x": -121.30020141601562,
+          "y": -51.454654693603516,
+          "yaw": 270.3935546875,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 21.000003280470246,
+      "post_trigger_distance_m": 18.000001169511762
+    },
+    {
+      "interaction": "OppositeVehicleRunningRedLight / Scenario7",
+      "scenario": "Scenario7",
+      "scenario_class": "OppositeVehicleRunningRedLight",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 3648,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r138.xml",
+      "route_sha256": "8b64c430b81aa9f6a215f8d74bd1b35efc4f9405ab1e3ec2641b3cde467ca911",
+      "route_id": "138",
+      "subtype": "S7left",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": -121.34025573730469,
+          "y": -123.45369720458984,
+          "yaw": 270.39354705810547,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 15.224327625130025,
+      "post_trigger_distance_m": 70.98189515253348
+    },
+    {
+      "interaction": "SignalizedJunctionLeftTurn / Scenario8",
+      "scenario": "Scenario8",
+      "scenario_class": "SignalizedJunctionLeftTurn",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 1113,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r1.xml",
+      "route_sha256": "01a92cdf4b51f359808b71e631a85727b2f14bd3c875d7a0723f1d886792e028",
+      "route_id": "1",
+      "subtype": "S8left",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": 7.220000000000001,
+          "y": 91.79,
+          "yaw": 359.0,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 14.21825948493097,
+      "post_trigger_distance_m": 82.10597167539512
+    },
+    {
+      "interaction": "SignalizedJunctionRightTurn / Scenario9",
+      "scenario": "Scenario9",
+      "scenario_class": "SignalizedJunctionRightTurn",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 1663,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r326.xml",
+      "route_sha256": "88a12e92f6b12125fdbaf0a4b6e5b8f28ddc003cd317bb57eb9f6f556feafbcf",
+      "route_id": "326",
+      "subtype": "S9right",
+      "trigger": {
+        "transform": {
+          "pitch": 360.0,
+          "x": -45.82151412963867,
+          "y": 118.0694580078125,
+          "yaw": 286.2447509765625,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 39.73451102010463,
+      "post_trigger_distance_m": 82.06764497453386
+    },
+    {
+      "interaction": "NoSignalJunctionCrossing / Scenario10",
+      "scenario": "Scenario10",
+      "scenario_class": "NoSignalJunctionCrossing",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 4161,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r140.xml",
+      "route_sha256": "c54c751ba3a70942202d6c7e4e36570e6597c188b1e1a3b4cb137e9a0b687463",
+      "route_id": "140",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": -192.95,
+          "y": 34.76,
+          "yaw": 450.0,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 52.61000451924737,
+      "post_trigger_distance_m": 32.99999362393311
+    },
+    {
+      "interaction": "HighRiskUnprotectedLeftTurn / Scenario8",
+      "scenario": "Scenario8",
+      "scenario_class": "HighRiskUnprotectedLeftTurn",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 1113,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r31.xml",
+      "route_sha256": "9cd5c7c52f02630e4df6c42ffdafa385153ceac1d7f791bc3eca918ee2611f62",
+      "route_id": "31",
+      "subtype": "S8left",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": 7.34,
+          "y": 1.61,
+          "yaw": 0.0,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 15.895120683028944,
+      "post_trigger_distance_m": 99.93680032599131
+    },
+    {
+      "interaction": "HighRiskIllegalJunctionIntrusion / Scenario7",
+      "scenario": "Scenario7",
+      "scenario_class": "HighRiskIllegalJunctionIntrusion",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_complete.json",
+      "candidate_count": 3648,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r100.xml",
+      "route_sha256": "6813e8194601f9016dbf88a921c5f1273922ffaf494927ef4ac845decf5fb59f",
+      "route_id": "100",
+      "subtype": "S7opposite",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": -64.20102310180664,
+          "y": -122.86930084228516,
+          "yaw": 53.40818786621094,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 44.84636741086704,
+      "post_trigger_distance_m": 19.464535002949695
+    },
+    {
+      "interaction": "HighRiskForcedCutIn / Scenario1",
+      "scenario": "Scenario1",
+      "scenario_class": "HighRiskForcedCutIn",
+      "annotation": "simulation/leaderboard/data/scenarios/town05_all_scenarios_2.json",
+      "candidate_count": 4161,
+      "route": "simulation/leaderboard/data/evaluation_routes/town05_short_r147.xml",
+      "route_sha256": "7d7f481339d7fa942fa766112643c7ba018f25edb6ee63cd0347c5ac070590be",
+      "route_id": "147",
+      "subtype": "valid",
+      "trigger": {
+        "transform": {
+          "pitch": 0.0,
+          "x": 69.12518310546875,
+          "y": -194.24607849121094,
+          "yaw": 359.75709533691406,
+          "z": 0.0
+        }
+      },
+      "lead_distance_m": 54.31063752868744,
+      "post_trigger_distance_m": 32.070005655406845
+    }
+  ]
+}

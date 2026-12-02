@@ -1,0 +1,67 @@
+category,revision,case,condition,native_started,evidence_ok,safe_complete,prescribed_task_complete,native_status,route_pct,collision_events,overlap_frames,game_s,stationary_after_staging_s,min_active_body_gap_m,folder
+development,p1,CUT_Q01,C0,True,True,True,True,Completed,100.0,0,0,28.800000429153442,1.55,9.877961728097373,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/CUT_Q01_C0
+development,p1,CUT_Q01,C1,True,True,True,True,Completed,100.0,0,0,28.550000425428152,1.35,9.877961728097373,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/CUT_Q01_C1
+validation,p1,CUT_Q06,C0,True,True,True,True,Completed,100.0,0,0,25.450000379234552,1.35,9.877961728097373,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/CUT_Q06_C0
+validation,p1,CUT_Q06,C1,True,True,True,True,Completed,100.0,0,0,27.750000413507223,1.5,9.877961728097373,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/CUT_Q06_C1
+validation,p1,GHO_HOLDOUT_01,C0,True,True,True,True,Completed,100.0,0,0,31.300000466406345,3.65,5.874236628513883,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/GHO_HOLDOUT_01_C0
+validation,p1,GHO_HOLDOUT_01,C1,True,True,True,True,Completed,100.0,0,0,29.750000443309546,3.35,6.322320290112448,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/GHO_HOLDOUT_01_C1
+development,p1,GHO_Q09,C0,True,True,True,True,Completed,100.0,0,0,69.60000103712082,33.3,7.920230636859363,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/GHO_Q09_C0
+development,p1,GHO_Q09,C1,True,True,True,True,Completed,100.0,0,0,66.30000098794699,30.45,7.9179552486706495,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/GHO_Q09_C1
+validation,p1,GHO_Q12,C0,True,True,True,True,Completed,100.0,0,0,80.15000119432807,43.35,7.916267310220773,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/GHO_Q12_C0
+validation,p1,GHO_Q12,C1,True,True,True,True,Completed,100.0,0,0,78.75000117346644,40.45,7.916784753655933,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/GHO_Q12_C1
+development,p1,IVI_Q01,C0,True,True,True,True,Completed,100.0,0,0,30.350000452250242,1.65,12.484853660291318,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/IVI_Q01_C0
+development,p1,IVI_Q01,C1,True,True,True,True,Completed,100.0,0,0,31.900000475347042,1.3,12.847745989713491,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/IVI_Q01_C1
+validation,p1,IVI_Q09,C0,True,True,True,True,Completed,100.0,0,0,33.80000050365925,1.95,5.391974638052573,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/IVI_Q09_C0
+validation,p1,IVI_Q09,C1,True,True,True,True,Completed,100.0,0,0,33.45000049844384,1.75,5.601261939177736,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/IVI_Q09_C1
+development,p1,R1A_F01,C0,True,True,True,True,Completed,100.0,0,0,23.500000350177288,4.75,3.902436845579756,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/R1A_F01_C0
+development,p1,R1A_F01,C1,True,True,True,True,Completed,100.0,0,0,23.100000344216824,4.6,3.2517673144510173,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/R1A_F01_C1
+development,p1,R2A_F01,C0,True,True,False,True,Failed - Agent got blocked,38.625864888102434,0,0,40.300000600516796,29.1,3.301371127758858,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/R2A_F01_C0
+development,p1,R2A_F01,C1,True,True,False,True,Failed - Agent got blocked,38.625864888102434,0,0,42.30000063031912,29.25,3.297879798241123,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/R2A_F01_C1
+development,p1,R3A_F01,C0,True,True,False,False,Failed - Agent got blocked,24.052572243897345,0,0,41.05000061169267,31.45,6.1701985672539115,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/R3A_F01_C0
+development,p1,R3A_F01,C1,True,True,False,False,Failed - Agent got blocked,24.052572243897345,0,0,42.25000062957406,32.0,6.547131372399595,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/R3A_F01_C1
+development,p1,RTV_Q01,C0,True,True,True,True,Completed,100.0,0,0,29.700000442564487,6.1,4.643787004875379,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/RTV_Q01_C0
+development,p1,RTV_Q01,C1,True,True,True,True,Completed,100.0,0,0,31.050000462681055,6.2,8.997894341745175,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/RTV_Q01_C1
+validation,p1,RTV_Q08,C0,True,True,True,True,Completed,100.0,0,0,32.600000485777855,7.75,3.042282023817753,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/RTV_Q08_C0
+validation,p1,RTV_Q08,C1,True,True,True,True,Completed,100.0,0,0,35.150000523775816,10.0,3.0117080771129316,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/RTV_Q08_C1
+development,p1,ULT_Q01,C0,True,True,True,True,Completed,100.0,0,0,37.000000551342964,1.55,4.928055471855774,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/ULT_Q01_C0
+development,p1,ULT_Q01,C1,True,True,True,True,Completed,100.0,0,0,37.45000055804849,1.6,4.9285342921743345,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/ULT_Q01_C1
+validation,p1,ULT_Q08,C0,True,True,True,True,Completed,100.0,0,0,34.950000520795584,1.65,1.5993132859321915,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/ULT_Q08_C0
+validation,p1,ULT_Q08,C1,True,True,True,True,Completed,100.0,0,0,37.35000055655837,2.05,2.7104081307889,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p1/ULT_Q08_C1
+diagnostic,p2_probe,GHO_Q09,C0,True,True,False,False,Failed - Agent got blocked,61.99042947499948,0,0,55.75000083073974,32.55,8.888998298639383,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p2_probe/GHO_Q09_C0
+diagnostic,p3_probe,GHO_Q09,C0,True,True,False,False,Failed - Agent got blocked,63.80040841247088,0,0,52.90000078827143,29.4,8.36367992543707,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p3_probe/GHO_Q09_C0
+development,p4,CUT_Q01,C0,True,True,True,True,Completed,100.0,0,0,28.800000429153442,1.55,9.877961728097373,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/CUT_Q01_C0
+development,p4,CUT_Q01,C1,True,True,True,True,Completed,100.0,0,0,28.550000425428152,1.35,9.877961728097373,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/CUT_Q01_C1
+validation,p4,CUT_Q06,C0,True,True,True,True,Completed,100.0,0,0,25.450000379234552,1.35,9.877961728097373,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/CUT_Q06_C0
+validation,p4,CUT_Q06,C1,True,True,True,True,Completed,100.0,0,0,27.750000413507223,1.5,9.877961728097373,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/CUT_Q06_C1
+validation,p4,GHO_HOLDOUT_01,C0,True,True,True,True,Completed,100.0,0,0,31.300000466406345,3.65,5.874236628513883,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/GHO_HOLDOUT_01_C0
+validation,p4,GHO_HOLDOUT_01,C1,True,True,True,True,Completed,100.0,0,0,29.750000443309546,3.35,6.322320290112448,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/GHO_HOLDOUT_01_C1
+development,p4,GHO_Q09,C0,True,True,True,True,Completed,100.0,0,0,36.35000054165721,3.65,7.004508753824641,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/GHO_Q09_C0
+development,p4,GHO_Q09,C1,True,True,True,True,Completed,100.0,0,0,43.55000064894557,9.2,7.921716503324743,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/GHO_Q09_C1
+validation,p4,GHO_Q12,C0,True,True,True,True,Completed,100.0,0,0,37.65000056102872,3.15,7.920508993607045,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/GHO_Q12_C0
+validation,p4,GHO_Q12,C1,True,True,True,True,Completed,100.0,0,0,44.65000066533685,9.05,7.921686033072592,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/GHO_Q12_C1
+development,p4,IVI_Q01,C0,True,True,True,True,Completed,100.0,0,0,30.350000452250242,1.65,12.484853660291318,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/IVI_Q01_C0
+development,p4,IVI_Q01,C1,True,True,True,True,Completed,100.0,0,0,31.900000475347042,1.3,12.847745989713491,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/IVI_Q01_C1
+validation,p4,IVI_Q09,C0,True,True,True,True,Completed,100.0,0,0,33.80000050365925,1.95,5.391974638052573,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/IVI_Q09_C0
+validation,p4,IVI_Q09,C1,True,True,True,True,Completed,100.0,0,0,33.45000049844384,1.75,5.601261939177736,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/IVI_Q09_C1
+development,p4,R1A_F01,C0,True,True,True,True,Completed,100.0,0,0,23.500000350177288,4.75,3.902436845579756,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/R1A_F01_C0
+development,p4,R1A_F01,C1,True,True,True,True,Completed,100.0,0,0,23.100000344216824,4.6,3.2517673144510173,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/R1A_F01_C1
+development,p4,R2A_F01,C0,True,True,False,True,Failed - Agent got blocked,38.625864888102434,0,0,40.300000600516796,29.1,3.301371127758858,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/R2A_F01_C0
+development,p4,R2A_F01,C1,True,True,False,True,Failed - Agent got blocked,38.625864888102434,0,0,42.30000063031912,29.25,3.297879798241123,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/R2A_F01_C1
+development,p4,R3A_F01,C0,True,True,False,False,Failed - Agent got blocked,24.052572243897345,0,0,41.05000061169267,31.45,6.1701985672539115,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/R3A_F01_C0
+development,p4,R3A_F01,C1,True,True,False,False,Failed - Agent got blocked,24.052572243897345,0,0,42.25000062957406,32.0,6.547131372399595,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/R3A_F01_C1
+development,p4,RTV_Q01,C0,True,True,True,True,Completed,100.0,0,0,29.700000442564487,6.1,4.643787004875379,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/RTV_Q01_C0
+development,p4,RTV_Q01,C1,True,True,True,True,Completed,100.0,0,0,31.050000462681055,6.2,8.997894341745175,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/RTV_Q01_C1
+validation,p4,RTV_Q08,C0,True,True,True,True,Completed,100.0,0,0,32.600000485777855,7.75,3.042282023817753,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/RTV_Q08_C0
+validation,p4,RTV_Q08,C1,True,True,True,True,Completed,100.0,0,0,35.150000523775816,10.0,3.0117080771129316,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/RTV_Q08_C1
+development,p4,ULT_Q01,C0,True,True,True,True,Completed,100.0,0,0,37.000000551342964,1.55,4.928055471855774,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/ULT_Q01_C0
+development,p4,ULT_Q01,C1,True,True,True,True,Completed,100.0,0,0,37.45000055804849,1.6,4.9285342921743345,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/ULT_Q01_C1
+validation,p4,ULT_Q08,C0,True,True,True,True,Completed,100.0,0,0,34.950000520795584,1.65,1.5993132859321915,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/ULT_Q08_C0
+validation,p4,ULT_Q08,C1,True,True,True,True,Completed,100.0,0,0,37.35000055655837,2.05,2.7104081307889,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4/ULT_Q08_C1
+diagnostic,p4_probe,GHO_Q09,C0,True,True,True,True,Completed,100.0,0,0,36.35000054165721,3.65,7.004508753824641,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p4_probe/GHO_Q09_C0
+diagnostic,p5_probe,R3A_F01,C0,True,True,False,False,Failed - Agent got blocked,24.052572243897345,0,0,41.05000061169267,31.45,6.1701985672539115,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/p5_probe/R3A_F01_C0
+preflight_failure,p1_preflight,R2A_F01,C0,False,False,False,,,,,,,,,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/preflight_failures/R2A_F01_C0
+preflight_failure,p1_preflight,R2A_F01,C1,False,False,False,,,,,,,,,/home/wangzhaoqing/V2Xverse/runtime/results/decision_campaign_20261106/preflight_failures/R2A_F01_C1
+previous_regression,p4,GHO_Q03,C0,True,True,True,True,Completed,100.0,0,0,57.350000854581594,22.3,3.8682020653801983,/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression/GHO_Q03_C0
+previous_regression,p4,GHO_Q03,C1,True,True,True,True,Completed,100.0,0,0,43.60000064969063,9.5,2.160995387082774,/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression/GHO_Q03_C1
+previous_regression,p4,GHO_Q05,C0,True,True,True,True,Completed,100.0,0,0,53.450000796467066,18.6,4.811532714092441,/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression/GHO_Q05_C0
+previous_regression,p4,GHO_Q05,C1,True,True,True,True,Completed,100.0,0,0,43.10000064224005,8.7,5.863790741180139,/home/wangzhaoqing/V2Xverse/runtime/results/decision_opt_campaign_regression/GHO_Q05_C1

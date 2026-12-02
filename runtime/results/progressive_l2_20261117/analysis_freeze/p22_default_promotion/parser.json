@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "expected_default": "progressive",
+  "valid": [
+    {
+      "arguments": [],
+      "policy_dir": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision"
+    },
+    {
+      "arguments": [
+        "--optimize"
+      ],
+      "policy_dir": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision"
+    },
+    {
+      "arguments": [
+        "--l2-field"
+      ],
+      "policy_dir": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/variants/progressive_l2"
+    },
+    {
+      "arguments": [
+        "--l2-field",
+        "--field-planner",
+        "--show-bev"
+      ],
+      "policy_dir": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/variants/progressive_l2"
+    },
+    {
+      "arguments": [
+        "--l2-field",
+        "--legacy-field-planner"
+      ],
+      "policy_dir": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision"
+    },
+    {
+      "arguments": [
+        "--l2-field",
+        "--policy-dir",
+        "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision"
+      ],
+      "policy_dir": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision"
+    },
+    {
+      "arguments": [
+        "--l2-field",
+        "--policy-dir",
+        "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/variants/progressive_l2"
+      ],
+      "policy_dir": "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/variants/progressive_l2"
+    }
+  ],
+  "rejected_arguments": [
+    [
+      "--field-planner"
+    ],
+    [
+      "--legacy-field-planner"
+    ],
+    [
+      "--l2-field",
+      "--legacy-field-planner",
+      "--policy-dir",
+      "/home/wangzhaoqing/V2Xverse/runtime/experiments/risk_field_decision/variants/progressive_l2"
+    ]
+  ]
+}
