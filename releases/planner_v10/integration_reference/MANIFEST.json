@@ -1,0 +1,881 @@
+{
+  "version": "V10_INTEGRATION_REFERENCE_20261207",
+  "algorithm_release_commit": "27e8f21ce739fbbba45f91e19e6e36757561cb2f",
+  "algorithm_tag": "planner-v10-frozen-20261207",
+  "source_campaign": "round_20261206_235750",
+  "source_attempt": "Scenario3_DynamicObjectCrossing/P26/attempt_1",
+  "purpose": "Byte-identical expanded source reference for integration; not a standalone runnable SDK. No fixture data, weights, videos or raw sensor logs. Do not re-run stage_candidate on these already-staged files.",
+  "files": [
+    {
+      "path": "adapter/actual_command_postprocess_source.py",
+      "sha256": "de1b2c313aceed81d4f2c0c1fd3994cbbba00539077776395191bfeb83878af8",
+      "source_relative_to_attempt": "actual_command_postprocess_source.py"
+    },
+    {
+      "path": "adapter/arrival_trigger.py",
+      "sha256": "02fcfc2aa7cec3e6fc426aa3845bd2091cd705775b390bf4cf2160200aa94a5b",
+      "source_relative_to_attempt": "arrival_trigger.py"
+    },
+    {
+      "path": "adapter/bridge_runtime.py",
+      "sha256": "2fb8ed4143af3315fadb06f8c19046af97ba99bfa500365970b89cc4cbc9aae0",
+      "source_relative_to_attempt": "bridge_runtime.py"
+    },
+    {
+      "path": "adapter/common_input.py",
+      "sha256": "2396ef22e403a1a1ba25ed1ec539df74e431e8df59e7ef950356f207c8a49316",
+      "source_relative_to_attempt": "common_input.py"
+    },
+    {
+      "path": "adapter/crosswalk_geometry.py",
+      "sha256": "334c0716d7af2c9025545a17e7e6c21916bed6b51ef71c753add2243740fc50b",
+      "source_relative_to_attempt": "crosswalk_geometry.py"
+    },
+    {
+      "path": "adapter/development_events.py",
+      "sha256": "1e11badeca198aa7e44828317e950a787722772f987361a3e6970a44ccd9796b",
+      "source_relative_to_attempt": "development_events.py"
+    },
+    {
+      "path": "adapter/ego_tracking.py",
+      "sha256": "ee30f3da6491f6f4403e5464c1b85fc2b59dcb19f310b3236e6c73d31e77616a",
+      "source_relative_to_attempt": "ego_tracking.py"
+    },
+    {
+      "path": "adapter/event_protocol.py",
+      "sha256": "c034e1cdfda16bb08cf95fdee839bd8a9b31e176cdf6724988ce1b6acec25e31",
+      "source_relative_to_attempt": "event_protocol.py"
+    },
+    {
+      "path": "adapter/gho_scene.py",
+      "sha256": "52d3f914c0698d0a07bb04bab709a75a70348b1195ecc755f9ef372520bbeae4",
+      "source_relative_to_attempt": "gho_scene.py"
+    },
+    {
+      "path": "adapter/hud_output.py",
+      "sha256": "a0073fa7e66b82546e77797ff70796436da52ee0d869a24390f4698e530b4fc9",
+      "source_relative_to_attempt": "hud_output.py"
+    },
+    {
+      "path": "adapter/initial_encounter.py",
+      "sha256": "cb700e348e9c17e4b70cd3eaacd90249521628883f8f5c6f26bbd8a84532fc62",
+      "source_relative_to_attempt": "initial_encounter.py"
+    },
+    {
+      "path": "adapter/interaction_episode.py",
+      "sha256": "0225f594fafcdacc6b328819add56f74cdb99cf4f529b82f00acb3d6c951e321",
+      "source_relative_to_attempt": "interaction_episode.py"
+    },
+    {
+      "path": "adapter/l2_field/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_relative_to_attempt": "l2_field/__init__.py"
+    },
+    {
+      "path": "adapter/l2_field/acceleration_trend.py",
+      "sha256": "eb06cbc6856b54e847be8b1b7658a1e0361260300e1c9e00f7af09c63ffdc333",
+      "source_relative_to_attempt": "l2_field/acceleration_trend.py"
+    },
+    {
+      "path": "adapter/l2_field/audit.py",
+      "sha256": "7fc1acdd160a6e525ecab8ff360a9b0a629d8eee684ea1cb4f05fa7b88c275a0",
+      "source_relative_to_attempt": "l2_field/audit.py"
+    },
+    {
+      "path": "adapter/l2_field/backup.py",
+      "sha256": "f81740b6370e6da05b15c24330a81280e7066328750e0a95dd7788f8ccbdbe16",
+      "source_relative_to_attempt": "l2_field/backup.py"
+    },
+    {
+      "path": "adapter/l2_field/bypass.py",
+      "sha256": "36b92265ef4e4aede0e35e712a71279bd845ce6c0f3bb21bdacfefacf4143015",
+      "source_relative_to_attempt": "l2_field/bypass.py"
+    },
+    {
+      "path": "adapter/l2_field/carla_replay.py",
+      "sha256": "c88867eee9837e6aa2788d22705fed6123d6ba338e970e39eeb19de161ccfe6e",
+      "source_relative_to_attempt": "l2_field/carla_replay.py"
+    },
+    {
+      "path": "adapter/l2_field/casadi_nmpc.py",
+      "sha256": "d45b0c88f93dd6b6082467c6e64d6aedbeddaf8354b1cad9aa659c4ac56a7efd",
+      "source_relative_to_attempt": "l2_field/casadi_nmpc.py"
+    },
+    {
+      "path": "adapter/l2_field/cem_frenet.py",
+      "sha256": "c517d7ed1aa0d284b1d8a77bd1774b310c8ac8f58ecaac9dac7320a4b8eaf201",
+      "source_relative_to_attempt": "l2_field/cem_frenet.py"
+    },
+    {
+      "path": "adapter/l2_field/command_conditioning.py",
+      "sha256": "5a5e0bab93cafc0add8d39fde02f79dfc0e52e9581a919a0ca01a919f229a9af",
+      "source_relative_to_attempt": "l2_field/command_conditioning.py"
+    },
+    {
+      "path": "adapter/l2_field/complete_curve_search.py",
+      "sha256": "8e247c87117ff6c75ba88954ce2dc13c313c36053ecec4c76544cdff17e82ffa",
+      "source_relative_to_attempt": "l2_field/complete_curve_search.py"
+    },
+    {
+      "path": "adapter/l2_field/connector_association.py",
+      "sha256": "518beedb15d1b6e0f9363dc28909ccc1f2da238090816cefe4893137ad51fd04",
+      "source_relative_to_attempt": "l2_field/connector_association.py"
+    },
+    {
+      "path": "adapter/l2_field/contact.py",
+      "sha256": "b8baf8601133622b2512c5de393d323da361aa76e89d4c61d158298319dd07ef",
+      "source_relative_to_attempt": "l2_field/contact.py"
+    },
+    {
+      "path": "adapter/l2_field/contact_cache.py",
+      "sha256": "c9c48853126be5880ee5e7a17b2bf24e0a5a1a947a501b9b620605944a2111b5",
+      "source_relative_to_attempt": "l2_field/contact_cache.py"
+    },
+    {
+      "path": "adapter/l2_field/control_coherent.py",
+      "sha256": "cb48862a5c11976afab2878305d47d45eceda320de3feee57aebcb3baecf0e95",
+      "source_relative_to_attempt": "l2_field/control_coherent.py"
+    },
+    {
+      "path": "adapter/l2_field/control_preview.py",
+      "sha256": "c6cf7e1f74735a1a355479b6ebad586db6befd871f3c080d8e5ae3857bd35c3b",
+      "source_relative_to_attempt": "l2_field/control_preview.py"
+    },
+    {
+      "path": "adapter/l2_field/corridor.py",
+      "sha256": "2c3c3fe22dcf4753e504d03fb61b2397a6503f0fbda891e8bb4fcd4f3d64b890",
+      "source_relative_to_attempt": "l2_field/corridor.py"
+    },
+    {
+      "path": "adapter/l2_field/corroborated_motion.py",
+      "sha256": "6606b1935cb109f1b233f00ac5f1d6a4217609243d47d58fad700fbba89476d0",
+      "source_relative_to_attempt": "l2_field/corroborated_motion.py"
+    },
+    {
+      "path": "adapter/l2_field/curve_fallback.py",
+      "sha256": "12be7b3fd8b5dee21d263d7374c0f3e56c70b2138d6578a763acb039d10ce68c",
+      "source_relative_to_attempt": "l2_field/curve_fallback.py"
+    },
+    {
+      "path": "adapter/l2_field/curve_sampling.py",
+      "sha256": "94232ffd3adf5338d59db01150ebb34ac0d978c7215bffc035f25dfdaee36d99",
+      "source_relative_to_attempt": "l2_field/curve_sampling.py"
+    },
+    {
+      "path": "adapter/l2_field/desktop.py",
+      "sha256": "91c55dbde886ad386bf957c0f1e824fd1a0568d7c8287ef95addf28dccf6c371",
+      "source_relative_to_attempt": "l2_field/desktop.py"
+    },
+    {
+      "path": "adapter/l2_field/driving_surface.py",
+      "sha256": "a53bbd9aad4c1659acb8be13800c4adf17092537cc8fcaf77b1adb06ef3bc242",
+      "source_relative_to_attempt": "l2_field/driving_surface.py"
+    },
+    {
+      "path": "adapter/l2_field/endpoint_sampling.py",
+      "sha256": "e19d8250f6263d8cda6c5d600b16869b5018f18e70d15b0661ec43add426f6e7",
+      "source_relative_to_attempt": "l2_field/endpoint_sampling.py"
+    },
+    {
+      "path": "adapter/l2_field/exact_surface_grid.py",
+      "sha256": "c24372c19b5fb84184f1c3e8c30929559286706647d86a85544fa3e911e5a594",
+      "source_relative_to_attempt": "l2_field/exact_surface_grid.py"
+    },
+    {
+      "path": "adapter/l2_field/execution_control.py",
+      "sha256": "6fd03c1346fb6316edbd2d06783c0e17e90d09021b8e8950564289fe9ea722b9",
+      "source_relative_to_attempt": "l2_field/execution_control.py"
+    },
+    {
+      "path": "adapter/l2_field/execution_intent.py",
+      "sha256": "da5cdf607bffa73bf40c8f69eb7d8cdb8dae132f818af4de084c9b34163d72cf",
+      "source_relative_to_attempt": "l2_field/execution_intent.py"
+    },
+    {
+      "path": "adapter/l2_field/execution_prefix.py",
+      "sha256": "82b9668dd8470b7765c0b21668c03d05f9cd3892202071e87be357d8ea66b3a1",
+      "source_relative_to_attempt": "l2_field/execution_prefix.py"
+    },
+    {
+      "path": "adapter/l2_field/fast_round.py",
+      "sha256": "17ac0f7ab1a3d573b40d76887b72ddcf3ad1b155d9782e58f1d0e97461b0fe52",
+      "source_relative_to_attempt": "l2_field/fast_round.py"
+    },
+    {
+      "path": "adapter/l2_field/field.py",
+      "sha256": "13326adb6c1dd65c520e5f68c2042d2a6392ee5a90e74fab243d5ee7da3dac78",
+      "source_relative_to_attempt": "l2_field/field.py"
+    },
+    {
+      "path": "adapter/l2_field/following_intent.py",
+      "sha256": "18d75c7a749ed5c078ed31929f33993b542faa73b5f8898ca05944d4636b8e78",
+      "source_relative_to_attempt": "l2_field/following_intent.py"
+    },
+    {
+      "path": "adapter/l2_field/forecast_cache.py",
+      "sha256": "2c152e7749fd54e974d4a4f46776b03ea2338ad937e0622b3ab9ed380151a80b",
+      "source_relative_to_attempt": "l2_field/forecast_cache.py"
+    },
+    {
+      "path": "adapter/l2_field/forecast_layers.py",
+      "sha256": "f300b91a119437999314a307fb68c2e91cd76f8fa1143372f48cbe100c287189",
+      "source_relative_to_attempt": "l2_field/forecast_layers.py"
+    },
+    {
+      "path": "adapter/l2_field/frenet_native.py",
+      "sha256": "6ce8a8f153a2da76f34b23ddba931f87a975fba4980e9f93e755e666bbc76a03",
+      "source_relative_to_attempt": "l2_field/frenet_native.py"
+    },
+    {
+      "path": "adapter/l2_field/frenet_polynomials.py",
+      "sha256": "8480816c3ae5eb40e2dc5271c003cb3f805b4dd5a21c03668c188d673eae8eee",
+      "source_relative_to_attempt": "l2_field/frenet_polynomials.py"
+    },
+    {
+      "path": "adapter/l2_field/global_motion_search.py",
+      "sha256": "8ff885c73c528bd1c60bba42eff2d088e341314355e36c86429d3f118c2f4f08",
+      "source_relative_to_attempt": "l2_field/global_motion_search.py"
+    },
+    {
+      "path": "adapter/l2_field/handoff.py",
+      "sha256": "bf5385a65ac41f9ff72fda71c2a2797b57bc65f0bc9417d3ae24d4e57a2e2576",
+      "source_relative_to_attempt": "l2_field/handoff.py"
+    },
+    {
+      "path": "adapter/l2_field/junction_road.py",
+      "sha256": "087f1724d52d4762d4f401e09d2543cc01467dd140cec48d1a017f370c8f830b",
+      "source_relative_to_attempt": "l2_field/junction_road.py"
+    },
+    {
+      "path": "adapter/l2_field/junction_visibility.py",
+      "sha256": "9488354c3bb008606820eb4529d2cefe4203e96669cd5164e33f158bfe6cb2e5",
+      "source_relative_to_attempt": "l2_field/junction_visibility.py"
+    },
+    {
+      "path": "adapter/l2_field/lattice.py",
+      "sha256": "a181dd40f97acef0742dcad29816dc21afeebe187c59a4703f9e41ae91cabd5c",
+      "source_relative_to_attempt": "l2_field/lattice.py"
+    },
+    {
+      "path": "adapter/l2_field/low_obstacle_field.py",
+      "sha256": "92d89ee55131eaf7593deb1788f98ab5f6176a1da136827a470543067a154431",
+      "source_relative_to_attempt": "l2_field/low_obstacle_field.py"
+    },
+    {
+      "path": "adapter/l2_field/motion_context.py",
+      "sha256": "a9a71962d13b9a8199bfde99f4b6e5a59c93cdd3fbed7f00c055cf05180e8b19",
+      "source_relative_to_attempt": "l2_field/motion_context.py"
+    },
+    {
+      "path": "adapter/l2_field/motion_family.py",
+      "sha256": "bb8607a1c8c01d856f6f1123961a2018dbbdbdc42e0fb86a09d5856e040f9c6c",
+      "source_relative_to_attempt": "l2_field/motion_family.py"
+    },
+    {
+      "path": "adapter/l2_field/mppi_native.py",
+      "sha256": "7eada09f50ebae74e724d66c3d5da8c5b0a98f04de177d32997ec512ede8842e",
+      "source_relative_to_attempt": "l2_field/mppi_native.py"
+    },
+    {
+      "path": "adapter/l2_field/mppi_official.py",
+      "sha256": "226ae35d58e6ee973bcedde272dfc0aa9b7496ddaaa9449dc9a5d92b9ca1cd2e",
+      "source_relative_to_attempt": "l2_field/mppi_official.py"
+    },
+    {
+      "path": "adapter/l2_field/mppi_route_guides.py",
+      "sha256": "9c54f15df51857be24d49f34ceaa43f8eee0225d17d458ad08943bf0da828fd6",
+      "source_relative_to_attempt": "l2_field/mppi_route_guides.py"
+    },
+    {
+      "path": "adapter/l2_field/multimodal_field.py",
+      "sha256": "c67816774bbd50c3f91bf7bebca610835a7b48abc5f1772e3bada25313ab77f1",
+      "source_relative_to_attempt": "l2_field/multimodal_field.py"
+    },
+    {
+      "path": "adapter/l2_field/native_result.py",
+      "sha256": "cf170f9603962a82230d2454b66062bcb95c20de5842d2d8b04f12a4b2796e06",
+      "source_relative_to_attempt": "l2_field/native_result.py"
+    },
+    {
+      "path": "adapter/l2_field/nmpc_native.py",
+      "sha256": "dec029a7f27454ebb458e6689611ef282a6f3e212453208263bfff47794146f6",
+      "source_relative_to_attempt": "l2_field/nmpc_native.py"
+    },
+    {
+      "path": "adapter/l2_field/nominal_contact.py",
+      "sha256": "2627199aef1c2277fc5a6387868950c70a50709878e0da94063af01fddc0bc11",
+      "source_relative_to_attempt": "l2_field/nominal_contact.py"
+    },
+    {
+      "path": "adapter/l2_field/numeric_control.py",
+      "sha256": "41b3573ed46bd4f3c848490bdef780f19d536819bb550d10ccd1ff2dd4ff3daa",
+      "source_relative_to_attempt": "l2_field/numeric_control.py"
+    },
+    {
+      "path": "adapter/l2_field/observed_only.py",
+      "sha256": "800d559d3537519a5948c5e02e938080ae38d2f2a15d1afd924c475bd1f2f6fd",
+      "source_relative_to_attempt": "l2_field/observed_only.py"
+    },
+    {
+      "path": "adapter/l2_field/occlusion_guard.py",
+      "sha256": "261fc7a96f53ea67a53eb697086378f04771c24a2605a5269b0046fcf5737974",
+      "source_relative_to_attempt": "l2_field/occlusion_guard.py"
+    },
+    {
+      "path": "adapter/l2_field/occlusion_release_guard.py",
+      "sha256": "0fd99a98094f3114089fd3f3fd707abe4fd7218abcf91b1f843fa0d3bad01cf2",
+      "source_relative_to_attempt": "l2_field/occlusion_release_guard.py"
+    },
+    {
+      "path": "adapter/l2_field/online.py",
+      "sha256": "56a49a66a54a47ffef76e171c8ae7a6f08bdde1b3e1899c640394867deae88b5",
+      "source_relative_to_attempt": "l2_field/online.py"
+    },
+    {
+      "path": "adapter/l2_field/own_motion.py",
+      "sha256": "0b9733241e413e868144f2eed7e7ecb7f17fbe23e886578373036628b5559b3a",
+      "source_relative_to_attempt": "l2_field/own_motion.py"
+    },
+    {
+      "path": "adapter/l2_field/path_guide.py",
+      "sha256": "f11248fe19427a964291e9717fa6566d32e17bfe9c91a5c84d9c878a0699959e",
+      "source_relative_to_attempt": "l2_field/path_guide.py"
+    },
+    {
+      "path": "adapter/l2_field/planner.py",
+      "sha256": "e5f82f3156b843abf1113936054160d669cf93086fb99ebeb720a7139f42f2df",
+      "source_relative_to_attempt": "l2_field/planner.py"
+    },
+    {
+      "path": "adapter/l2_field/planner_backend.py",
+      "sha256": "a63a62f36d1b5838c5bf501bf75a997b7eb390348ff13903caaaeb22ff47cbf5",
+      "source_relative_to_attempt": "l2_field/planner_backend.py"
+    },
+    {
+      "path": "adapter/l2_field/pool_ranking.py",
+      "sha256": "2a9c1b828073807acc34f011da42b4d2ae40d4bbfeeb0fe92f2fd1aef2338a0e",
+      "source_relative_to_attempt": "l2_field/pool_ranking.py"
+    },
+    {
+      "path": "adapter/l2_field/pose_curves.py",
+      "sha256": "86eff55e54695bce8c66c5ba9f81ef416ec141afcdfe3afc3cd054452f6f6ac6",
+      "source_relative_to_attempt": "l2_field/pose_curves.py"
+    },
+    {
+      "path": "adapter/l2_field/prediction_support.py",
+      "sha256": "ddb4a7f2d48e84a7768adb6c53f75e95f7bb82af5f8564c61c8422e7240a9ea4",
+      "source_relative_to_attempt": "l2_field/prediction_support.py"
+    },
+    {
+      "path": "adapter/l2_field/prefix_contact.py",
+      "sha256": "adbfd7c1b52426d1d74a369466da72a19fe95fb3a800243acf2758b3eccafead",
+      "source_relative_to_attempt": "l2_field/prefix_contact.py"
+    },
+    {
+      "path": "adapter/l2_field/prepared_commands.py",
+      "sha256": "75d6f606948c1cea886a2182fe4be2a3662a2cc5e4f73f49e7efe44d004ec0c7",
+      "source_relative_to_attempt": "l2_field/prepared_commands.py"
+    },
+    {
+      "path": "adapter/l2_field/progress_preference.py",
+      "sha256": "936420595b5d8ad9e17dc85afae159738dcd62fbfbc4ec5e6b2da8fe64a34d35",
+      "source_relative_to_attempt": "l2_field/progress_preference.py"
+    },
+    {
+      "path": "adapter/l2_field/progressive_staging.py",
+      "sha256": "537b8249fd2255497fb182c5572e53b852a795f18000ea336e80730da9655fd8",
+      "source_relative_to_attempt": "l2_field/progressive_staging.py"
+    },
+    {
+      "path": "adapter/l2_field/projection_contact.py",
+      "sha256": "0a36ecb54748565b10f8fac283a380e5952021779ceb6032bcbee074546155aa",
+      "source_relative_to_attempt": "l2_field/projection_contact.py"
+    },
+    {
+      "path": "adapter/l2_field/public_map_reference.py",
+      "sha256": "eac60b653ab1ba35157fd74c51ff1d61e598ee23c3f863f010c840ca1ba3d130",
+      "source_relative_to_attempt": "l2_field/public_map_reference.py"
+    },
+    {
+      "path": "adapter/l2_field/ranking_field_batch.py",
+      "sha256": "db4bc0121359b85fc43dc569eea58a1f080a9b029ae4dae2f429470d701200ac",
+      "source_relative_to_attempt": "l2_field/ranking_field_batch.py"
+    },
+    {
+      "path": "adapter/l2_field/replay.py",
+      "sha256": "048e624bd729b364416f4ae3867601c89191f5a0b67ae780b7aab2de0b0ae9c9",
+      "source_relative_to_attempt": "l2_field/replay.py"
+    },
+    {
+      "path": "adapter/l2_field/research_figure.py",
+      "sha256": "4acacddfc3f29dad7d2134d218f7342262f2553c66ac8aab1e25373a774eccb3",
+      "source_relative_to_attempt": "l2_field/research_figure.py"
+    },
+    {
+      "path": "adapter/l2_field/risk_planner.py",
+      "sha256": "3a1eb7ff0f016c6c6df4125c01ea09de82f0e6c78b75568759ef5e493166d0e0",
+      "source_relative_to_attempt": "l2_field/risk_planner.py"
+    },
+    {
+      "path": "adapter/l2_field/road_grade.py",
+      "sha256": "af7ef029ed947340d0bf7e7c2b0fadfcddcccb444f540822579510e292338749",
+      "source_relative_to_attempt": "l2_field/road_grade.py"
+    },
+    {
+      "path": "adapter/l2_field/road_horizon.py",
+      "sha256": "4f424cd0d4ad1b8694abff83292913eea2eb533f3e21660543b25ec87abe562c",
+      "source_relative_to_attempt": "l2_field/road_horizon.py"
+    },
+    {
+      "path": "adapter/l2_field/road_surface.py",
+      "sha256": "0a9d6e63e96ecb618fcc86adabdf61329ce5fa2f20cbbe2152f75e7755b02b1a",
+      "source_relative_to_attempt": "l2_field/road_surface.py"
+    },
+    {
+      "path": "adapter/l2_field/road_window.py",
+      "sha256": "3b4b4dc6de2fdefe35fccf5be704cafa74af85fc336851a4936bf977161eefc9",
+      "source_relative_to_attempt": "l2_field/road_window.py"
+    },
+    {
+      "path": "adapter/l2_field/route_corridor.py",
+      "sha256": "a383cd86ebf32238ee1238ca8c9502dbbf47c3d0e5f3fc1c9229d27918f01fed",
+      "source_relative_to_attempt": "l2_field/route_corridor.py"
+    },
+    {
+      "path": "adapter/l2_field/route_recovery.py",
+      "sha256": "10b5735a67c6ec289689458899f3b5073347ac830956c7f873e7f6a1d03b789d",
+      "source_relative_to_attempt": "l2_field/route_recovery.py"
+    },
+    {
+      "path": "adapter/l2_field/sampled_contact.py",
+      "sha256": "b510cdc93bf73ae2f0564d00b3517f4c84a5154e2a7b29c71b4d048c0adbe3ba",
+      "source_relative_to_attempt": "l2_field/sampled_contact.py"
+    },
+    {
+      "path": "adapter/l2_field/scalar_sat.py",
+      "sha256": "e1df056f2d434d3f3555ec1d6f832cbd1eae63288c55c8abb66aa20810cb8072",
+      "source_relative_to_attempt": "l2_field/scalar_sat.py"
+    },
+    {
+      "path": "adapter/l2_field/scene_layers.py",
+      "sha256": "6b0ebe2f0104d5fdfd76acd021375ed43434a467de1b0ee31493c239c5bb6eb5",
+      "source_relative_to_attempt": "l2_field/scene_layers.py"
+    },
+    {
+      "path": "adapter/l2_field/signal_geometry.py",
+      "sha256": "287e6ca16b4d1917b2bf2e0a72e911eddae5938e4ec4b69bfca838fd4417f194",
+      "source_relative_to_attempt": "l2_field/signal_geometry.py"
+    },
+    {
+      "path": "adapter/l2_field/spatial_search.py",
+      "sha256": "608ffde6364d85dbceb2a26bc7809e37c751b474b933fd658474eb332f8badb9",
+      "source_relative_to_attempt": "l2_field/spatial_search.py"
+    },
+    {
+      "path": "adapter/l2_field/staging.py",
+      "sha256": "675085ae9b26a276b33e1e7e136ec41f9b561cc451f320ce32da250f5b1f318d",
+      "source_relative_to_attempt": "l2_field/staging.py"
+    },
+    {
+      "path": "adapter/l2_field/static_preview.py",
+      "sha256": "db421aec0639217fa8052f304b29bb24c491c73c455163eb72b589b296f5201a",
+      "source_relative_to_attempt": "l2_field/static_preview.py"
+    },
+    {
+      "path": "adapter/l2_field/stationary_blocker.py",
+      "sha256": "ff6f101e366a2386c7b365362dc1cc1900bc3012cc78f9cc4950a70424ed176a",
+      "source_relative_to_attempt": "l2_field/stationary_blocker.py"
+    },
+    {
+      "path": "adapter/l2_field/terminal_centering.py",
+      "sha256": "99ea213f1e5b93beaeb53f2502a5af3af301b4737db3db548851f36cd54531b6",
+      "source_relative_to_attempt": "l2_field/terminal_centering.py"
+    },
+    {
+      "path": "adapter/l2_field/tracking.py",
+      "sha256": "122d36132609a2499398629e897a0a758cee096bac104c210cae7483ae969e46",
+      "source_relative_to_attempt": "l2_field/tracking.py"
+    },
+    {
+      "path": "adapter/l2_field/viewer.py",
+      "sha256": "c84ad14d3cb1d95b6876532383e44880e010aedadf2d3c4459f5f9e40742c726",
+      "source_relative_to_attempt": "l2_field/viewer.py"
+    },
+    {
+      "path": "adapter/l2_field/visibility_evidence.py",
+      "sha256": "1954a2defa5a1a0316c9a28150206e568754306c7d78c16d2abc364933d60301",
+      "source_relative_to_attempt": "l2_field/visibility_evidence.py"
+    },
+    {
+      "path": "adapter/level_persistence.py",
+      "sha256": "67c22ae8b2433aa9d70d64fba71aecfd2f23879d48769ccffa2c6ce9dd9db9ef",
+      "source_relative_to_attempt": "level_persistence.py"
+    },
+    {
+      "path": "adapter/live_policy.py",
+      "sha256": "b63145824b7d873b7e4c39c0e08ed64a6608a3c5b28b9cd325452f03679dcd51",
+      "source_relative_to_attempt": "live_policy.py"
+    },
+    {
+      "path": "adapter/m1_baseline.py",
+      "sha256": "32d2fdac2dcf631c7add34bbcd25bd8341bd6504847b51cfeadda9b0e38299bc",
+      "source_relative_to_attempt": "m1_baseline.py"
+    },
+    {
+      "path": "adapter/map_support.py",
+      "sha256": "c86afad1773b8c35af5447f0fa7f92ed702d0fe1a42786c58a7341d023d1eebf",
+      "source_relative_to_attempt": "map_support.py"
+    },
+    {
+      "path": "adapter/model_load_audit.py",
+      "sha256": "0a0f97dacbdbba76ce8e0dff08fa97b85143c9f99f860438429b9110ce2e7cf6",
+      "source_relative_to_attempt": "model_load_audit.py"
+    },
+    {
+      "path": "adapter/motion.py",
+      "sha256": "7082e0e8d15fc2bb990284a65e63713adc5d6459d9b5157904c8e13ac79b5fd6",
+      "source_relative_to_attempt": "motion.py"
+    },
+    {
+      "path": "adapter/native_geometry_reuse.py",
+      "sha256": "83afb4e39dbffbfc019a526089baefedf4d79d875d215633ff912b24ecdf7c95",
+      "source_relative_to_attempt": "native_geometry_reuse.py"
+    },
+    {
+      "path": "adapter/native_terminal.py",
+      "sha256": "43353ff153023cc6e61f6a703e8c87145108fda4ef96a3613b5e6103b0281be1",
+      "source_relative_to_attempt": "native_terminal.py"
+    },
+    {
+      "path": "adapter/native_visibility.py",
+      "sha256": "81f5ba2caa2a145cedf0d44348f774c5dac7526fb2c40d6f1c5258ca61608a78",
+      "source_relative_to_attempt": "native_visibility.py"
+    },
+    {
+      "path": "adapter/navigation_control.py",
+      "sha256": "eb06bdc5b6fe1b2d064c7fd1ad8949a9e2cee2f82e857927a64acf8e2f6233ce",
+      "source_relative_to_attempt": "navigation_control.py"
+    },
+    {
+      "path": "adapter/nominal_servo.py",
+      "sha256": "0fe0a96eefc1faa2699689cb831109e23ed9f23824696244c9e754e787bdead1",
+      "source_relative_to_attempt": "nominal_servo.py"
+    },
+    {
+      "path": "adapter/online_contract.py",
+      "sha256": "52576fb710a6bf8ff9acebb8d09bf9e271533d39a9a95e3c2786c729fbee87b8",
+      "source_relative_to_attempt": "online_contract.py"
+    },
+    {
+      "path": "adapter/opendrive_surface.py",
+      "sha256": "af57b59ffd751e88d882bd921cb5ff74b7356c714e1295e21cdcdd920dd8882d",
+      "source_relative_to_attempt": "opendrive_surface.py"
+    },
+    {
+      "path": "adapter/paired_agent.py",
+      "sha256": "f1c874a4f11b61e77146620328780116a87e1111414b3131ef91ba15f28b6cb3",
+      "source_relative_to_attempt": "paired_agent.py"
+    },
+    {
+      "path": "adapter/perception_observer.py",
+      "sha256": "582a44e6c349fa22630a343f0903f78d0bf6841adb2dc2342b4109e65dcc7e2a",
+      "source_relative_to_attempt": "perception_observer.py"
+    },
+    {
+      "path": "adapter/perception_once.py",
+      "sha256": "622b18016ac1791ff0ab057eb6fdb670e205520da04750e5831bfbf1fef67b15",
+      "source_relative_to_attempt": "perception_once.py"
+    },
+    {
+      "path": "adapter/physical_baseline.py",
+      "sha256": "ab536349978a445cc06f8c9f6840887df78766e38331b17122a79816cf494036",
+      "source_relative_to_attempt": "physical_baseline.py"
+    },
+    {
+      "path": "adapter/placement_guard.py",
+      "sha256": "a5f91631cf56c4d30b04bc4a25537b40c83c0af55de04f059239da90ce34c136",
+      "source_relative_to_attempt": "placement_guard.py"
+    },
+    {
+      "path": "adapter/planning.py",
+      "sha256": "9c2a80ae2d35665fc74bdace1a5b6f0be79ac6dc494187de3b34eec4d6742c23",
+      "source_relative_to_attempt": "planning.py"
+    },
+    {
+      "path": "adapter/prediction_dropout.py",
+      "sha256": "af008eeeb928c467308915eccd121da71ea64c2ae9f5a6ca6b51eb59754f2935",
+      "source_relative_to_attempt": "prediction_dropout.py"
+    },
+    {
+      "path": "adapter/public_map_reuse.py",
+      "sha256": "a0e79b382a5a8b9a25fc79ee1dc7c1e30045d74de854f30decf85467b07a7425",
+      "source_relative_to_attempt": "public_map_reuse.py"
+    },
+    {
+      "path": "adapter/public_route_adapter.py",
+      "sha256": "991a19b7e3ed3a4a7868be5cfd07168e4c7166edc1a113169d39e87a24553b6c",
+      "source_relative_to_attempt": "public_route_adapter.py"
+    },
+    {
+      "path": "adapter/recovery_candidate.py",
+      "sha256": "0d6b748768b55ffa101b0e2dada410f801e93a26d287a5f781bcadccb9dea5b9",
+      "source_relative_to_attempt": "recovery_candidate.py"
+    },
+    {
+      "path": "adapter/recovery_cause.py",
+      "sha256": "b9c15ba5c52e60a88ab276167c7f208765e6790119fc226e21794cdeaf5947d7",
+      "source_relative_to_attempt": "recovery_cause.py"
+    },
+    {
+      "path": "adapter/recovery_scene.py",
+      "sha256": "e9f530a72a88c548b5778478bb4bd0970d08b4abd4d0d4b26ad89af675a97c50",
+      "source_relative_to_attempt": "recovery_scene.py"
+    },
+    {
+      "path": "adapter/risk_field.py",
+      "sha256": "bd832bdf13a949ec9f055f23bb3c00d46de4ea3d25ff2d5053e8f5c2c713ffaa",
+      "source_relative_to_attempt": "risk_field.py"
+    },
+    {
+      "path": "adapter/risk_field_agent.py",
+      "sha256": "792d3221f802b725c7c9eb2daa7d2c6ab36decfe7692b07520eac7bf4dded82b",
+      "source_relative_to_attempt": "risk_field_agent.py"
+    },
+    {
+      "path": "adapter/road_occupancy.py",
+      "sha256": "e8a7bf623ac55ca733f3de194eb615a1e7e55a46fb77f4bb8cfba4a56331d99d",
+      "source_relative_to_attempt": "road_occupancy.py"
+    },
+    {
+      "path": "adapter/route_observer.py",
+      "sha256": "4bd5fb9650a33f50a0bd5cee80d1bedbac0c4c81174f03f7dca21789884ca3c3",
+      "source_relative_to_attempt": "route_observer.py"
+    },
+    {
+      "path": "adapter/route_progress.py",
+      "sha256": "f0a8bcb33887f16a2208e2a6afaee7acb9430750623cd820c885a029f8911103",
+      "source_relative_to_attempt": "route_progress.py"
+    },
+    {
+      "path": "adapter/rsu_delay.py",
+      "sha256": "20fccd00099e4be2b5f10d83db17232e25b158ffc56cd0e65beefd86c89ff1fd",
+      "source_relative_to_attempt": "rsu_delay.py"
+    },
+    {
+      "path": "adapter/scene_core.py",
+      "sha256": "7b1bf547329b33045c070c8d597ba68cd1d60db27d9af095354d473a2c2de477",
+      "source_relative_to_attempt": "scene_core.py"
+    },
+    {
+      "path": "adapter/scene_geometry.py",
+      "sha256": "469bec33f23c6d5d0b2a7d744c21f444717f6af994d35f101bb49e165f2291e8",
+      "source_relative_to_attempt": "scene_geometry.py"
+    },
+    {
+      "path": "adapter/sensor_frames.py",
+      "sha256": "7fe4e61fb5b3a41210cbab97fec60b24cdc5bc26b2c32ed45d9307c50e50de04",
+      "source_relative_to_attempt": "sensor_frames.py"
+    },
+    {
+      "path": "adapter/shared_startup.py",
+      "sha256": "a43d3b898984a661470a59601ac0956620b1feb6bcd8fc6463a60811916ca3d7",
+      "source_relative_to_attempt": "shared_startup.py"
+    },
+    {
+      "path": "adapter/single_source.py",
+      "sha256": "21c33dad1ce174a1ad7344363b3c8517e80132cf4755a648dccf6bb954cf4a73",
+      "source_relative_to_attempt": "single_source.py"
+    },
+    {
+      "path": "adapter/speed_control.py",
+      "sha256": "94005bb307cdcac3a6eecf6279d0b7cbf5825cf213b8767b7471bb4e96f0b83b",
+      "source_relative_to_attempt": "speed_control.py"
+    },
+    {
+      "path": "adapter/speed_probe.py",
+      "sha256": "ce64e12fd54d8eac6d684b26024b3853dea18ba06bfaa336bbac39af18652fee",
+      "source_relative_to_attempt": "speed_probe.py"
+    },
+    {
+      "path": "adapter/tensor_diagnostics.py",
+      "sha256": "c65841808066efffbdb4b76eb5ec5db3c0da1d2f2506b3d748572c86ad96b4a4",
+      "source_relative_to_attempt": "tensor_diagnostics.py"
+    },
+    {
+      "path": "adapter/tr_rsu_agent.py",
+      "sha256": "655cfde8a12fafc8cda30007c6b6e8f5f91319f187b118e53786299068def42e",
+      "source_relative_to_attempt": "tr_rsu_agent.py"
+    },
+    {
+      "path": "team_code/month3_prediction_probe.py",
+      "sha256": "c554115c1c8c2f17fb6b301f10e096ff40de83754ca9715ccce8f44c12eedd93",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/month3_prediction_probe.py"
+    },
+    {
+      "path": "team_code/planner.py",
+      "sha256": "ed21427f16163214065ef6eaed61c45474742cd8b987fef18f6a85a924368669",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/planner.py"
+    },
+    {
+      "path": "team_code/pnp_infer_action_e2e.py",
+      "sha256": "de1b2c313aceed81d4f2c0c1fd3994cbbba00539077776395191bfeb83878af8",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/pnp_infer_action_e2e.py"
+    },
+    {
+      "path": "team_code/trustrisk/__init__.py",
+      "sha256": "eb7251fee5f2e3edcecc71aa1d38d12962d40f85dde8a0e67a383eb2b407adda",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/__init__.py"
+    },
+    {
+      "path": "team_code/trustrisk/control_authority.py",
+      "sha256": "72a0798f0e7737a1296323049a93fddd86faab27de1ea7612a0e3a11b653760f",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/control_authority.py"
+    },
+    {
+      "path": "team_code/trustrisk/fast_eval.py",
+      "sha256": "6b3eb28614b03d6c29f414b78f40ef9f4f5e550bc5572c7a8f89fc819089c5e1",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/fast_eval.py"
+    },
+    {
+      "path": "team_code/trustrisk/fusion.py",
+      "sha256": "431227b86f6fd6a31e72bda7a2ce6561622aeb65e0c164f65a61c38ff4e85b11",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/fusion.py"
+    },
+    {
+      "path": "team_code/trustrisk/geometry.py",
+      "sha256": "302ad6ac166a3af1909efe988be8d58e241d6ad73ed84bbca883836c7ea6319c",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/geometry.py"
+    },
+    {
+      "path": "team_code/trustrisk/ground_truth_oracle.py",
+      "sha256": "5b55b71b95a19a8664cab34e83cf2a85c5664e07322da75fd50989c1a1ac1168",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/ground_truth_oracle.py"
+    },
+    {
+      "path": "team_code/trustrisk/multilevel_decision.py",
+      "sha256": "d3c4e777a20a897cd6031db34cb331784267a506bb4f726a70d145708603f2ac",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/multilevel_decision.py"
+    },
+    {
+      "path": "team_code/trustrisk/oracle.py",
+      "sha256": "be2c48ba7dbcef9294167fd2f135c073b6e7d6843457173c930f8c256f0857d9",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/oracle.py"
+    },
+    {
+      "path": "team_code/trustrisk/physical_geometry.py",
+      "sha256": "28de181aa36f50fcb1ebbcaa731409b4a56a71fd1a0e988be222ef8ab5832ec5",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/physical_geometry.py"
+    },
+    {
+      "path": "team_code/trustrisk/prediction_fusion.py",
+      "sha256": "d641176d4376c6bcc5663cf252ee13799a00af5d6628f9646357950cca43c3bb",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/prediction_fusion.py"
+    },
+    {
+      "path": "team_code/trustrisk/replay_trustrisk.py",
+      "sha256": "3366da1dfd1d8ebed6925a45a32ffa64818d7c6b4d13f3be6893b411cd6f226b",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/replay_trustrisk.py"
+    },
+    {
+      "path": "team_code/trustrisk/research_contracts.py",
+      "sha256": "b8ff64758b622028e1a90a5cd31323712cdf735859112f7cc3ff64fb1497f3fc",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/research_contracts.py"
+    },
+    {
+      "path": "team_code/trustrisk/research_runtime.py",
+      "sha256": "1d8fa12689a5858a33f5b667591351bb6fc481b2ab88ac3dc7c312eed022f5e2",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/research_runtime.py"
+    },
+    {
+      "path": "team_code/trustrisk/risk_guard.py",
+      "sha256": "59ac755c2c735ecc34472582e29ddecfd86faf40de0b0fc98847b2003525f344",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/risk_guard.py"
+    },
+    {
+      "path": "team_code/trustrisk/road_policy.py",
+      "sha256": "7ed6e5c78457a4260964f389922abd8edf469bca0f22e1636a9249a36a82fedb",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/road_policy.py"
+    },
+    {
+      "path": "team_code/trustrisk/route_resync.py",
+      "sha256": "60ae3369e58e2a2eb5a38c216f71facc9597a5a8f38680a086e071964d247e5d",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/route_resync.py"
+    },
+    {
+      "path": "team_code/trustrisk/runtime.py",
+      "sha256": "9e9c7e070ace85144ed780dbe8d483a0d6bf15452c73e36cd841f1f4ad6fceab",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/runtime.py"
+    },
+    {
+      "path": "team_code/trustrisk/trace_recorder.py",
+      "sha256": "1de539e7ddbd42dd76008ee88de37b8a2aa5ac8ba5f222d7c5693e34acfd236e",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/trace_recorder.py"
+    },
+    {
+      "path": "team_code/trustrisk/tracker.py",
+      "sha256": "25d23db3af69c6fc7d24ddebc1053956915e70fda25301d4e37173efabf27fdd",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/tracker.py"
+    },
+    {
+      "path": "team_code/trustrisk/types.py",
+      "sha256": "64f987e4c7626d92f49ef126654f963acfd063a443824d782e295fe670b77978",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/trustrisk/types.py"
+    },
+    {
+      "path": "team_code/v2x_controller.py",
+      "sha256": "eb31e8204623941d358ed7362acc71c66ee2eeb3785c240d4e54a3b0bd60bf42",
+      "source_relative_to_attempt": "native_results/scripts/simulation/leaderboard/team_code/v2x_controller.py"
+    }
+  ],
+  "cross_condition_checks": [
+    {
+      "path": "level_persistence.py",
+      "conditions": 21,
+      "distinct_sha256": [
+        "67c22ae8b2433aa9d70d64fba71aecfd2f23879d48769ccffa2c6ce9dd9db9ef"
+      ]
+    },
+    {
+      "path": "interaction_episode.py",
+      "conditions": 21,
+      "distinct_sha256": [
+        "0225f594fafcdacc6b328819add56f74cdb99cf4f529b82f00acb3d6c951e321"
+      ]
+    },
+    {
+      "path": "navigation_control.py",
+      "conditions": 21,
+      "distinct_sha256": [
+        "eb06bdc5b6fe1b2d064c7fd1ad8949a9e2cee2f82e857927a64acf8e2f6233ce"
+      ]
+    },
+    {
+      "path": "l2_field/field.py",
+      "conditions": 21,
+      "distinct_sha256": [
+        "13326adb6c1dd65c520e5f68c2042d2a6392ee5a90e74fab243d5ee7da3dac78"
+      ]
+    },
+    {
+      "path": "l2_field/fast_round.py",
+      "conditions": 21,
+      "distinct_sha256": [
+        "17ac0f7ab1a3d573b40d76887b72ddcf3ad1b155d9782e58f1d0e97461b0fe52"
+      ]
+    },
+    {
+      "path": "l2_field/control_coherent.py",
+      "conditions": 21,
+      "distinct_sha256": [
+        "cb48862a5c11976afab2878305d47d45eceda320de3feee57aebcb3baecf0e95"
+      ]
+    },
+    {
+      "path": "l2_field/online.py",
+      "conditions": 21,
+      "distinct_sha256": [
+        "56a49a66a54a47ffef76e171c8ae7a6f08bdde1b3e1899c640394867deae88b5"
+      ]
+    }
+  ]
+}

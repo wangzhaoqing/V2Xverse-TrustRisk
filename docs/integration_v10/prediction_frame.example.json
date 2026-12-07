@@ -1,0 +1,249 @@
+{
+  "schema_version": "trustrisk_v10_handoff_proposal_v1",
+  "illustrative_only": true,
+  "note": "Synthetic interface example, not a recorded prediction or an already supported runtime API.",
+  "frame_id": 200,
+  "decision_time_s": 10.0,
+  "coordinate_frame": "ego_right_forward_at_decision",
+  "ego": {
+    "world_position_m": [
+      100.0,
+      200.0,
+      0.0
+    ],
+    "world_yaw_rad": 0.0,
+    "forward_speed_mps": 4.0,
+    "right_speed_mps": 0.0,
+    "half_length_m": 2.45,
+    "half_width_m": 1.0,
+    "previous_applied_control": {
+      "steer": 0.0,
+      "throttle": 0.2,
+      "brake": 0.0
+    }
+  },
+  "route": {
+    "coordinate_frame": "carla_world",
+    "points_m": [
+      [
+        100.0,
+        200.0,
+        0.0
+      ],
+      [
+        120.0,
+        200.0,
+        0.0
+      ],
+      [
+        160.0,
+        200.0,
+        0.0
+      ]
+    ],
+    "published_destination_m": [
+      160.0,
+      200.0,
+      0.0
+    ]
+  },
+  "sources": [
+    {
+      "id": "partner_fusion",
+      "status": "delivered",
+      "capture_time_s": 9.9,
+      "prediction_time_s": 9.98,
+      "delivery_time_s": 10.0,
+      "forecast_reference_time_s": 10.0,
+      "already_time_aligned_to_decision": true,
+      "contributors": [
+        "vehicle",
+        "rsuA"
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "track_id": "fusion:vehicle:17",
+      "source": "partner_fusion",
+      "source_track_ids": {
+        "vehicle": "ego:17",
+        "rsu": "rsuA:203"
+      },
+      "association_id": "joint:17",
+      "label": 0,
+      "current_position_m": [
+        0.0,
+        20.0
+      ],
+      "box": {
+        "half_length_m": 2.2,
+        "half_width_m": 0.9,
+        "yaw_local_rad": 0.0,
+        "reference_point": "detected_box_center"
+      },
+      "forecast_reference_time_s": 10.0,
+      "forecast_times_s": [
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.4,
+        1.6,
+        1.8,
+        2.0
+      ],
+      "trajectories_m": [
+        [
+          [
+            0.0,
+            21.2
+          ],
+          [
+            0.0,
+            22.4
+          ],
+          [
+            0.0,
+            23.6
+          ],
+          [
+            0.0,
+            24.8
+          ],
+          [
+            0.0,
+            26.0
+          ],
+          [
+            0.0,
+            27.2
+          ],
+          [
+            0.0,
+            28.4
+          ],
+          [
+            0.0,
+            29.6
+          ],
+          [
+            0.0,
+            30.8
+          ],
+          [
+            0.0,
+            32.0
+          ]
+        ],
+        [
+          [
+            -0.15,
+            21.1
+          ],
+          [
+            -0.3,
+            22.2
+          ],
+          [
+            -0.45,
+            23.3
+          ],
+          [
+            -0.6,
+            24.4
+          ],
+          [
+            -0.75,
+            25.5
+          ],
+          [
+            -0.9,
+            26.6
+          ],
+          [
+            -1.05,
+            27.7
+          ],
+          [
+            -1.2,
+            28.8
+          ],
+          [
+            -1.35,
+            29.9
+          ],
+          [
+            -1.5,
+            31.0
+          ]
+        ]
+      ],
+      "mode_probabilities": [
+        0.7,
+        0.3
+      ],
+      "detection_confidence": 0.92,
+      "sigma_m": [
+        [
+          0.33,
+          0.36,
+          0.39,
+          0.42,
+          0.45,
+          0.48,
+          0.51,
+          0.54,
+          0.57,
+          0.6
+        ],
+        [
+          0.33,
+          0.36,
+          0.39,
+          0.42,
+          0.45,
+          0.48,
+          0.51,
+          0.54,
+          0.57,
+          0.6
+        ]
+      ],
+      "uncertainty_semantics": "isotropic_position_std_m_illustrative_not_calibrated",
+      "measurement_age_s": 0.1,
+      "valid_mask": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ]
+    }
+  ],
+  "observed_occupancy": {
+    "available": false,
+    "status": "example_omits_point_cloud_payload; real integration must provide or explicitly report module missing"
+  }
+}

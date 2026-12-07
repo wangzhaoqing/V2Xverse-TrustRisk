@@ -2,6 +2,8 @@
 
 V10 is the current frozen planner selected by the project owner. This is a research progress snapshot, not a claim of collision-free deployment readiness.
 
+For integration with a partner's cooperative perception and prediction stack, read the [Chinese integration guide](../../docs/integration_v10/README.md) and [Codex task](../../docs/integration_v10/CODEX_TASK.md). The supplementary [expanded source reference](integration_reference/README.md) preserves actual V10 staged files; it is not a standalone SDK. The frozen policy hashes remain unchanged.
+
 ## Method
 
 Risk-active planning uses a forward SE(2) spatial guide (position and heading, approximately 28m) and control-consistent multimodal MPPI. The spatial guide supports bypass and return to the public route; actual steering and longitudinal commands are rolled out together. Reference availability is independent of current lateral/heading alignment. The original published destination bounds the search goal, and terminal speed uses 2D endpoint distance. Road deviation enters a continuous cost; observed-body contact remains checked. L0 retains V8 nominal MPPI without risk-field costs. Dynamic forecast support remains 2 seconds, navigation cost 3 seconds. This is a project adaptation, not an exact published-method reproduction.

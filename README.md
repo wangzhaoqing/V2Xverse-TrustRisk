@@ -2,11 +2,13 @@
 
 [2026-12-07 progress: method, source, results and limitations](releases/planner_v10/README.md). V8/V9 retained as evaluation baselines.
 
+[协同感知预测接入说明（给合作同学与 Codex）](docs/integration_v10/README.md) · [Codex 合并任务](docs/integration_v10/CODEX_TASK.md)
+
 ---
 
 # V2Xverse × TrustRisk
 
-车路协同感知、预测、TrustRisk 分级决策和 L2 时空风险场联合规划的研究工作区。此私有仓库保存 2026-12-02 的开发快照，含代码、冻结策略、场景、评测汇总、项目资料和汇报 PPT。
+车路协同感知、预测、TrustRisk 分级决策和 L2 时空风险场联合规划的研究工作区。仓库已公开；当前冻结方法为 V10，另保留原 2026-12-02 开发快照。接入新感知预测系统请优先阅读上方 V10 接入说明，历史文档不代表当前运行策略。
 
 基于 [CollaborativePerception/V2Xverse](https://github.com/CollaborativePerception/V2Xverse) 扩展。上游项目说明、引用以及随源码提供的第三方许可保留在原目录。这是当前研究扩展快照，不是上游官方发行版。
 
