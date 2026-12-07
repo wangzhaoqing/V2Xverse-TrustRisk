@@ -1,0 +1,71 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": [
+          "Agent got blocked at (x=-134.678, y=0.023, z=0.033)"
+        ]
+      },
+      "meta": {
+        "duration_game": 57.55000085756183,
+        "duration_system": 680.750914812088,
+        "route_length": 114.01201175934327
+      },
+      "route_id": "RouteScenario_315",
+      "scores": {
+        "score_composed": 58.717766911266494,
+        "score_penalty": 1.0,
+        "score_route": 58.717766911266494
+      },
+      "status": "Failed - Agent got blocked"
+    }
+  ],
+  "scenario_instantiation": [
+    []
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": false,
+  "interaction_closure": {
+    "interactions": [],
+    "all_interactions_completed": false,
+    "post_completion_seconds": 0.0,
+    "ready_to_finish": false,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 1340,
+    "time": 59.66143559664488,
+    "evaluation_actor_motion": []
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Failed - Agent got blocked",
+  "route_pct": 58.717766911266494,
+  "full_passage": false,
+  "stopped_seconds": 34.550000000000004,
+  "observed_seconds": 57.550000000000004,
+  "levels": {
+    "None": 1,
+    "0": 347,
+    "2": 803
+  },
+  "scenario_actor_count": 0,
+  "observed_scenario_actor_count": 0,
+  "actor_travel_m": {},
+  "minimum_actor_center_distance_m": null,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario4_VehicleTurningRoute",
+  "kind": "VehicleTurningRoute",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 695.2826409339905
+}

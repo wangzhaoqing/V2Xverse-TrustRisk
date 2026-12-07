@@ -1,0 +1,55 @@
+{
+  "interactions": [
+    {
+      "name": "OppositeVehicleRunningRedLight",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": true,
+      "trigger_seen": true,
+      "active_node": "DriveDistance",
+      "behavior_tree_succeeded": false,
+      "physical_clear_evidence": {
+        "physical_clear": true,
+        "actors": [
+          {
+            "id": 201,
+            "gap_m": 137.76742532649132,
+            "route_station_m": 15.224327625128943,
+            "route_lateral_m": 65.86582765048546,
+            "encountered": true,
+            "moved": true,
+            "clear": true
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": true,
+  "post_completion_seconds": 19.450000289827585,
+  "ready_to_finish": true,
+  "original_behavior_tree_complete": false,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 666,
+  "time": 32.05526376515627,
+  "evaluation_actor_motion": [
+    {
+      "id": 201,
+      "type": "vehicle.volkswagen.t2",
+      "xyz": [
+        -56.17708969116211,
+        -134.10333251953125,
+        0.11616640537977219
+      ],
+      "rpy": [
+        -0.06271353363990784,
+        4.250283241271973,
+        -40.546077728271484
+      ],
+      "velocity": [
+        0.0011585234897211194,
+        0.0011572265066206455,
+        -0.0024247311521321535
+      ]
+    }
+  ]
+}

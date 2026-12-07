@@ -1,0 +1,168 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [
+          "Agent went outside its route lanes for about 1.0 meters (0.9% of the completed route)"
+        ],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 27.450000409036875,
+        "duration_system": 177.36129641532898,
+        "route_length": 113.33358500879453
+      },
+      "route_id": "RouteScenario_20",
+      "scores": {
+        "score_composed": 99.10123306815125,
+        "score_penalty": 0.9910123306815124,
+        "score_route": 100.0
+      },
+      "status": "Completed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "DynamicObjectCrossing",
+        "actors": [
+          {
+            "id": 202,
+            "type": "walker.pedestrian.0002"
+          },
+          {
+            "id": 201,
+            "type": "vehicle.carlamotors.carlacola"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": {
+    "protocol": "DESTINATION_1_5M_AND_98PCT_V1",
+    "native_percentage_before_override": 99.0,
+    "endpoint_distance_m": 0.7795558571815491,
+    "speed_mps": 6.343912471360098e-06,
+    "settled_seconds": 1.0000000149011612,
+    "interaction_complete": false,
+    "note": "Destination arrival only. Collision and interaction completion scored independently."
+  },
+  "arrival_success": true,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "DynamicObjectCrossing",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": true,
+        "trigger_seen": true,
+        "active_node": "WaitForBlackboardVariable: ScenarioRouteNumber0",
+        "behavior_tree_succeeded": true,
+        "physical_clear_evidence": {
+          "physical_clear": false,
+          "actors": [
+            {
+              "id": 202,
+              "gap_m": 46.20103698316109,
+              "route_station_m": 52.242557947916794,
+              "route_lateral_m": 1.6875895391548452,
+              "encountered": true,
+              "moved": true,
+              "clear": true
+            },
+            {
+              "id": 201,
+              "gap_m": 52.72032826929565,
+              "route_station_m": 48.24241793974804,
+              "route_lateral_m": 3.4999938111005173,
+              "encountered": true,
+              "moved": false,
+              "clear": false
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": true,
+    "post_completion_seconds": 1.3500000201165676,
+    "ready_to_finish": false,
+    "original_behavior_tree_complete": true,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 637,
+    "time": 29.53665391728282,
+    "evaluation_actor_motion": [
+      {
+        "id": 202,
+        "type": "walker.pedestrian.0002",
+        "xyz": [
+          -125.40364074707031,
+          126.91472625732422,
+          0.9514999389648438
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          -0.511383056640625
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 201,
+        "type": "vehicle.carlamotors.carlacola",
+        "xyz": [
+          -130.62672424316406,
+          122.96105194091797,
+          0.0
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          89.48860168457031
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "full_passage": true,
+  "stopped_seconds": 2.8000000000000003,
+  "observed_seconds": 27.450000000000003,
+  "levels": {
+    "None": 1,
+    "0": 156,
+    "2": 392
+  },
+  "scenario_actor_count": 2,
+  "observed_scenario_actor_count": 2,
+  "actor_travel_m": {
+    "201": 0.0,
+    "202": 11.437588261553463
+  },
+  "minimum_actor_center_distance_m": 4.910894802908943,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario3_DynamicObjectCrossing",
+  "kind": "DynamicObjectCrossing",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 195.1545910835266
+}

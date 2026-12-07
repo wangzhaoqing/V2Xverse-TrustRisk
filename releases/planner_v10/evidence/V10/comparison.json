@@ -1,0 +1,1072 @@
+{
+  "round": "round_20261206_235750",
+  "updated_at": "2026-12-07T02:16:31+08:00",
+  "fixed_denominator": 21,
+  "totals": {
+    "P26": {
+      "planned": 21,
+      "finished": 21,
+      "native_terminal": 21,
+      "safe": 18,
+      "collision_conditions": 1,
+      "collision_events": 1,
+      "missing_terminal": 0,
+      "arrival_success": 18
+    }
+  },
+  "paired": [],
+  "results": [
+    {
+      "case": "Scenario7_OppositeVehicleRunningRedLight",
+      "kind": "OppositeVehicleRunningRedLight",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 29.55,
+        "stopped_s": 4.7,
+        "stopped_after_first_motion_s": 2.95,
+        "stop_segments_s": [
+          0.45,
+          0.45,
+          0.25,
+          0.35000000000000003,
+          0.35000000000000003,
+          0.35000000000000003,
+          0.35000000000000003,
+          0.4
+        ],
+        "longest_stop_s": 0.45,
+        "mean_speed_mps": 3.973075913612328,
+        "level_seconds": {
+          "0": 4.15,
+          "2": 23.200000000000003,
+          "3": 2.2
+        },
+        "l3_entries": 9,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.6643768634570817,
+        "jerk_abs_p95": 23.915389077434977,
+        "active_field_decisions": 127,
+        "selected_field_decisions": 116,
+        "target_below_1mps_decisions": 3,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 203.82842699473258,
+          "p95": 500.3902379525242,
+          "maximum": 2193.7801169988234
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario3_DynamicObjectCrossing",
+      "kind": "DynamicObjectCrossing",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 27.400000000000002,
+        "stopped_s": 2.8000000000000003,
+        "stopped_after_first_motion_s": 1.05,
+        "stop_segments_s": [
+          1.05
+        ],
+        "longest_stop_s": 1.05,
+        "mean_speed_mps": 3.858900519789201,
+        "level_seconds": {
+          "0": 7.800000000000001,
+          "2": 19.6
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 6,
+        "acceleration_abs_p95": 4.43135001697958,
+        "jerk_abs_p95": 14.88075185144651,
+        "active_field_decisions": 99,
+        "selected_field_decisions": 99,
+        "target_below_1mps_decisions": 1,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 205.92710450000595,
+          "p95": 553.4393957052088,
+          "maximum": 844.9048199981917
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {
+        "outside_route_lanes": [
+          "Agent went outside its route lanes for about 1.0 meters (0.9% of the completed route)"
+        ]
+      },
+      "zero_collision_arrival_without_recorded_traffic_infraction": false,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario1_HighRiskForcedCutIn",
+      "kind": "HighRiskForcedCutIn",
+      "method": "P26",
+      "native_status": "Failed - Agent got blocked",
+      "collision_count": 0,
+      "safe_complete": false,
+      "arrival_success": false,
+      "metrics": {
+        "observed_s": 48.7,
+        "stopped_s": 33.4,
+        "stopped_after_first_motion_s": 31.65,
+        "stop_segments_s": [
+          0.9500000000000001,
+          0.45,
+          0.9,
+          0.35000000000000003,
+          29.0
+        ],
+        "longest_stop_s": 29.0,
+        "mean_speed_mps": 1.4499179185642606,
+        "level_seconds": {
+          "0": 8.15,
+          "2": 39.35,
+          "3": 1.2000000000000002
+        },
+        "l3_entries": 3,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 2.9051865486359207,
+        "jerk_abs_p95": 15.248348138173387,
+        "active_field_decisions": 203,
+        "selected_field_decisions": 197,
+        "target_below_1mps_decisions": 158,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 195.4831644980004,
+          "p95": 395.442345245101,
+          "maximum": 1351.271388004534
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": false,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario3_ConstructionSetupCrossing",
+      "kind": "ConstructionSetupCrossing",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 27.3,
+        "stopped_s": 3.3000000000000003,
+        "stopped_after_first_motion_s": 1.8,
+        "stop_segments_s": [
+          0.25,
+          0.35000000000000003,
+          0.2,
+          1.0
+        ],
+        "longest_stop_s": 1.0,
+        "mean_speed_mps": 3.4048463705074896,
+        "level_seconds": {
+          "2": 26.1,
+          "3": 1.2000000000000002
+        },
+        "l3_entries": 2,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 5.444949133933383,
+        "jerk_abs_p95": 25.023677108266096,
+        "active_field_decisions": 139,
+        "selected_field_decisions": 133,
+        "target_below_1mps_decisions": 8,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 187.49514300725423,
+          "p95": 1201.7813843063727,
+          "maximum": 3051.0210190113867
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario4_VehicleTurningRight",
+      "kind": "VehicleTurningRight",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 23.75,
+        "stopped_s": 1.75,
+        "stopped_after_first_motion_s": 0,
+        "stop_segments_s": [],
+        "longest_stop_s": 0.0,
+        "mean_speed_mps": 4.646374125876698,
+        "level_seconds": {
+          "0": 6.3500000000000005,
+          "2": 17.400000000000002
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.596232282518219,
+        "jerk_abs_p95": 13.32526061269305,
+        "active_field_decisions": 89,
+        "selected_field_decisions": 89,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 173.35957499744836,
+          "p95": 361.7895089992089,
+          "maximum": 763.532135009882
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario6_ManeuverOppositeDirection",
+      "kind": "ManeuverOppositeDirection",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 30.400000000000002,
+        "stopped_s": 2.75,
+        "stopped_after_first_motion_s": 1.0,
+        "stop_segments_s": [
+          1.0
+        ],
+        "longest_stop_s": 1.0,
+        "mean_speed_mps": 3.5131768777517047,
+        "level_seconds": {
+          "0": 2.35,
+          "2": 27.450000000000003,
+          "3": 0.6000000000000001
+        },
+        "l3_entries": 1,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 6,
+        "acceleration_abs_p95": 3.5581716885769907,
+        "jerk_abs_p95": 13.983890932021499,
+        "active_field_decisions": 142,
+        "selected_field_decisions": 139,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 215.2324119961122,
+          "p95": 2800.116141603212,
+          "maximum": 3491.7170999979135
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {
+        "stop_infraction": [
+          "Agent ran a stop with id=110 at (x=-191.549, y=73.474, z=0.055)"
+        ]
+      },
+      "zero_collision_arrival_without_recorded_traffic_infraction": false,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario2_FollowLeadingVehicle",
+      "kind": "FollowLeadingVehicle",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 46.6,
+        "stopped_s": 3.1,
+        "stopped_after_first_motion_s": 1.35,
+        "stop_segments_s": [
+          0.55,
+          0.05,
+          0.2,
+          0.25,
+          0.30000000000000004
+        ],
+        "longest_stop_s": 0.55,
+        "mean_speed_mps": 4.865531728171291,
+        "level_seconds": {
+          "0": 9.35,
+          "2": 37.25
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.6870046756946575,
+        "jerk_abs_p95": 20.787815806723085,
+        "active_field_decisions": 186,
+        "selected_field_decisions": 183,
+        "target_below_1mps_decisions": 17,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 201.67883149406407,
+          "p95": 2571.59675175717,
+          "maximum": 3386.076281996793
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario7_HighRiskIllegalJunctionIntrusion",
+      "kind": "HighRiskIllegalJunctionIntrusion",
+      "method": "P26",
+      "native_status": "Failed - Agent got blocked",
+      "collision_count": 0,
+      "safe_complete": false,
+      "arrival_success": false,
+      "metrics": {
+        "observed_s": 41.5,
+        "stopped_s": 31.75,
+        "stopped_after_first_motion_s": 30.0,
+        "stop_segments_s": [
+          30.0
+        ],
+        "longest_stop_s": 30.0,
+        "mean_speed_mps": 1.3469896278198659,
+        "level_seconds": {
+          "0": 10.75,
+          "2": 30.75
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 2.0335298083219007,
+        "jerk_abs_p95": 6.2482635968356846,
+        "active_field_decisions": 153,
+        "selected_field_decisions": 0,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 17.64802150137257,
+          "p95": 267.9215407988518,
+          "maximum": 774.4768429984106
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": false,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario7_NoSignalJunctionCrossingRoute",
+      "kind": "NoSignalJunctionCrossingRoute",
+      "method": "P26",
+      "native_status": "Failed - Run scenario crashed",
+      "collision_count": 1,
+      "safe_complete": false,
+      "arrival_success": false,
+      "metrics": {
+        "observed_s": 188.60000000000002,
+        "stopped_s": 109.85000000000001,
+        "stopped_after_first_motion_s": 108.1,
+        "stop_segments_s": [
+          42.6,
+          33.9,
+          1.3,
+          0.35000000000000003,
+          0.65,
+          0.6000000000000001,
+          0.4,
+          0.1,
+          0.25,
+          0.45,
+          0.35000000000000003,
+          0.35000000000000003,
+          0.4,
+          26.400000000000002
+        ],
+        "longest_stop_s": 42.6,
+        "mean_speed_mps": 1.9088266994381333,
+        "level_seconds": {
+          "0": 18.55,
+          "2": 108.85000000000001,
+          "3": 61.2
+        },
+        "l3_entries": 10,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 2.5511032963014757,
+        "jerk_abs_p95": 10.45383634632815,
+        "active_field_decisions": 851,
+        "selected_field_decisions": 324,
+        "target_below_1mps_decisions": 42,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 137.5387555017369,
+          "p95": 389.1624707612209,
+          "maximum": 2769.9703389953356
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {
+        "outside_route_lanes": [
+          "Agent went outside its route lanes for about 3.316 meters (0.89% of the completed route)"
+        ],
+        "stop_infraction": [
+          "Agent ran a stop with id=111 at (x=-191.549, y=73.474, z=0.055)"
+        ]
+      },
+      "zero_collision_arrival_without_recorded_traffic_infraction": false,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 1
+      }
+    },
+    {
+      "case": "Scenario3_StationaryObjectCrossing",
+      "kind": "StationaryObjectCrossing",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 63.85,
+        "stopped_s": 30.200000000000003,
+        "stopped_after_first_motion_s": 28.450000000000003,
+        "stop_segments_s": [
+          0.30000000000000004,
+          0.9500000000000001,
+          0.75,
+          1.4000000000000001,
+          0.4,
+          16.45,
+          0.6000000000000001,
+          5.050000000000001,
+          0.55,
+          0.2,
+          0.9500000000000001,
+          0.4,
+          0.1,
+          0.35000000000000003
+        ],
+        "longest_stop_s": 16.45,
+        "mean_speed_mps": 1.6944317132091546,
+        "level_seconds": {
+          "0": 5.15,
+          "2": 57.300000000000004,
+          "3": 1.4000000000000001
+        },
+        "l3_entries": 6,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.99028441374239,
+        "jerk_abs_p95": 20.75590981377574,
+        "active_field_decisions": 294,
+        "selected_field_decisions": 283,
+        "target_below_1mps_decisions": 141,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 179.7720565009513,
+          "p95": 814.239831040322,
+          "maximum": 2586.5729939978337
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {
+        "outside_route_lanes": [
+          "Agent went outside its route lanes for about 1.0 meters (0.9% of the completed route)"
+        ]
+      },
+      "zero_collision_arrival_without_recorded_traffic_infraction": false,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario2_CutIn",
+      "kind": "CutIn",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 100.5,
+        "stopped_s": 1.75,
+        "stopped_after_first_motion_s": 0,
+        "stop_segments_s": [],
+        "longest_stop_s": 0.0,
+        "mean_speed_mps": 6.1625409193023195,
+        "level_seconds": {
+          "0": 81.95,
+          "2": 18.55
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 1.7428837594570705,
+        "jerk_abs_p95": 7.984158880537251,
+        "active_field_decisions": 94,
+        "selected_field_decisions": 93,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 196.82093600567896,
+          "p95": 410.3056812047725,
+          "maximum": 1203.9616569963982
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario2_ChangeLane",
+      "kind": "ChangeLane",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 32.65,
+        "stopped_s": 3.0500000000000003,
+        "stopped_after_first_motion_s": 1.3,
+        "stop_segments_s": [
+          0.30000000000000004,
+          1.0
+        ],
+        "longest_stop_s": 1.0,
+        "mean_speed_mps": 5.319657843659997,
+        "level_seconds": {
+          "0": 10.25,
+          "2": 22.400000000000002
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 7,
+        "acceleration_abs_p95": 3.7355222672259103,
+        "jerk_abs_p95": 16.146761204668667,
+        "active_field_decisions": 112,
+        "selected_field_decisions": 112,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 214.463791999151,
+          "p95": 410.99527875121566,
+          "maximum": 876.2555659923237
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario2_FollowLeadingVehicleWithObstacle",
+      "kind": "FollowLeadingVehicleWithObstacle",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 24.1,
+        "stopped_s": 2.8000000000000003,
+        "stopped_after_first_motion_s": 1.05,
+        "stop_segments_s": [
+          1.05
+        ],
+        "longest_stop_s": 1.05,
+        "mean_speed_mps": 4.73991363622714,
+        "level_seconds": {
+          "0": 10.3,
+          "2": 13.8
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 5,
+        "acceleration_abs_p95": 4.29983858830326,
+        "jerk_abs_p95": 23.536782313879257,
+        "active_field_decisions": 70,
+        "selected_field_decisions": 70,
+        "target_below_1mps_decisions": 3,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 219.9368820001837,
+          "p95": 450.77401730522973,
+          "maximum": 765.8858560025692
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario8_HighRiskUnprotectedLeftTurn",
+      "kind": "HighRiskUnprotectedLeftTurn",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 20.900000000000002,
+        "stopped_s": 2.8000000000000003,
+        "stopped_after_first_motion_s": 2.8,
+        "stop_segments_s": [
+          0.05,
+          1.75,
+          1.0
+        ],
+        "longest_stop_s": 1.75,
+        "mean_speed_mps": 4.263300710668602,
+        "level_seconds": {
+          "0": 2.75,
+          "2": 17.95,
+          "3": 0.2
+        },
+        "l3_entries": 1,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.528871991412556,
+        "jerk_abs_p95": 12.991170181103808,
+        "active_field_decisions": 91,
+        "selected_field_decisions": 90,
+        "target_below_1mps_decisions": 8,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 203.17480000085197,
+          "p95": 569.3586182009308,
+          "maximum": 3016.396220002207
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario10_NoSignalJunctionCrossing",
+      "kind": "NoSignalJunctionCrossing",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 55.35,
+        "stopped_s": 17.05,
+        "stopped_after_first_motion_s": 15.299999999999999,
+        "stop_segments_s": [
+          0.30000000000000004,
+          0.9500000000000001,
+          0.8500000000000001,
+          0.55,
+          0.4,
+          0.4,
+          0.45,
+          0.35000000000000003,
+          0.8500000000000001,
+          0.45,
+          0.5,
+          1.75,
+          6.15,
+          0.25,
+          0.1,
+          1.0
+        ],
+        "longest_stop_s": 6.15,
+        "mean_speed_mps": 2.0851415707281316,
+        "level_seconds": {
+          "0": 0.9500000000000001,
+          "2": 54.400000000000006
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 4.094204751862693,
+        "jerk_abs_p95": 26.695576028092177,
+        "active_field_decisions": 272,
+        "selected_field_decisions": 270,
+        "target_below_1mps_decisions": 102,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 223.964523000177,
+          "p95": 601.71708079724,
+          "maximum": 2713.841582008172
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario5_OtherLeadingVehicle",
+      "kind": "OtherLeadingVehicle",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 23.35,
+        "stopped_s": 3.1,
+        "stopped_after_first_motion_s": 1.35,
+        "stop_segments_s": [
+          0.30000000000000004,
+          1.05
+        ],
+        "longest_stop_s": 1.05,
+        "mean_speed_mps": 4.881181248110098,
+        "level_seconds": {
+          "0": 13.950000000000001,
+          "2": 9.4
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.8102328223201196,
+        "jerk_abs_p95": 16.840242142203415,
+        "active_field_decisions": 47,
+        "selected_field_decisions": 47,
+        "target_below_1mps_decisions": 10,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 222.95318999385927,
+          "p95": 462.05381050531287,
+          "maximum": 1119.4262170029106
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario7_SignalJunctionCrossingRoute",
+      "kind": "SignalJunctionCrossingRoute",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 307.20000000000005,
+        "stopped_s": 58.5,
+        "stopped_after_first_motion_s": 56.75,
+        "stop_segments_s": [
+          10.15,
+          3.85,
+          0.05,
+          28.450000000000003,
+          14.25
+        ],
+        "longest_stop_s": 28.450000000000003,
+        "mean_speed_mps": 5.0892306320396115,
+        "level_seconds": {
+          "0": 130.95000000000002,
+          "2": 161.85000000000002,
+          "3": 14.4
+        },
+        "l3_entries": 6,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 2.3722074969399287,
+        "jerk_abs_p95": 8.151640857055218,
+        "active_field_decisions": 885,
+        "selected_field_decisions": 594,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 140.90833900263533,
+          "p95": 358.21136429585687,
+          "maximum": 2415.8297490066616
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario8_SignalizedJunctionLeftTurn",
+      "kind": "SignalizedJunctionLeftTurn",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 21.55,
+        "stopped_s": 2.8000000000000003,
+        "stopped_after_first_motion_s": 1.05,
+        "stop_segments_s": [
+          1.05
+        ],
+        "longest_stop_s": 1.05,
+        "mean_speed_mps": 4.049720486622179,
+        "level_seconds": {
+          "0": 3.95,
+          "2": 17.6
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.828205782314456,
+        "jerk_abs_p95": 17.939012835386112,
+        "active_field_decisions": 88,
+        "selected_field_decisions": 88,
+        "target_below_1mps_decisions": 9,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 218.52815899910638,
+          "p95": 476.51109615471796,
+          "maximum": 865.8312399929855
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario9_SignalizedJunctionRightTurn",
+      "kind": "SignalizedJunctionRightTurn",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 22.950000000000003,
+        "stopped_s": 2.75,
+        "stopped_after_first_motion_s": 1.0,
+        "stop_segments_s": [
+          1.0
+        ],
+        "longest_stop_s": 1.0,
+        "mean_speed_mps": 4.894813281101848,
+        "level_seconds": {
+          "0": 7.3500000000000005,
+          "2": 14.4,
+          "3": 1.2000000000000002
+        },
+        "l3_entries": 2,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.2002639425634474,
+        "jerk_abs_p95": 12.501427160647825,
+        "active_field_decisions": 78,
+        "selected_field_decisions": 71,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 187.0036680047633,
+          "p95": 401.73977660306224,
+          "maximum": 964.7255730087636
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {},
+      "zero_collision_arrival_without_recorded_traffic_infraction": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario4_VehicleTurningLeft",
+      "kind": "VehicleTurningLeft",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 32.7,
+        "stopped_s": 3.25,
+        "stopped_after_first_motion_s": 3.25,
+        "stop_segments_s": [
+          0.05,
+          1.75,
+          0.35000000000000003,
+          0.1,
+          1.0
+        ],
+        "longest_stop_s": 1.75,
+        "mean_speed_mps": 3.2986092861043828,
+        "level_seconds": {
+          "0": 17.35,
+          "2": 15.350000000000001
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.3210848786679072,
+        "jerk_abs_p95": 17.04310058986065,
+        "active_field_decisions": 76,
+        "selected_field_decisions": 76,
+        "target_below_1mps_decisions": 11,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 195.9350334946066,
+          "p95": 441.2688837473979,
+          "maximum": 2695.2397839922924
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {
+        "outside_route_lanes": [
+          "Agent went outside its route lanes for about 1.704 meters (1.51% of the completed route)"
+        ]
+      },
+      "zero_collision_arrival_without_recorded_traffic_infraction": false,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario4_VehicleTurningRoute",
+      "kind": "VehicleTurningRoute",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 32.800000000000004,
+        "stopped_s": 4.1000000000000005,
+        "stopped_after_first_motion_s": 4.1000000000000005,
+        "stop_segments_s": [
+          0.05,
+          1.75,
+          1.05,
+          0.2,
+          1.05
+        ],
+        "longest_stop_s": 1.75,
+        "mean_speed_mps": 3.2894452239894845,
+        "level_seconds": {
+          "0": 17.35,
+          "2": 15.450000000000001
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 4.0826242894539,
+        "jerk_abs_p95": 29.463538415910808,
+        "active_field_decisions": 77,
+        "selected_field_decisions": 77,
+        "target_below_1mps_decisions": 9,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 186.28763299784623,
+          "p95": 371.64708470227197,
+          "maximum": 3936.8787209969014
+        }
+      },
+      "video_complete": true,
+      "traffic_infractions": {
+        "outside_route_lanes": [
+          "Agent went outside its route lanes for about 1.704 meters (1.51% of the completed route)"
+        ]
+      },
+      "zero_collision_arrival_without_recorded_traffic_infraction": false,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    }
+  ],
+  "interpretation": "Fluidity gains are compared only when both arms actually complete safely; all failures remain in the configured fixed denominator."
+}

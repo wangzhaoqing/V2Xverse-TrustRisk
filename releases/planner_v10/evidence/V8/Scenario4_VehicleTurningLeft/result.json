@@ -1,0 +1,72 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [
+          "Route timeout."
+        ],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 98.05000146105886,
+        "duration_system": 688.0463767051697,
+        "route_length": 114.01201175934327
+      },
+      "route_id": "RouteScenario_313",
+      "scores": {
+        "score_composed": 63.670439968225764,
+        "score_penalty": 1.0,
+        "score_route": 63.670439968225764
+      },
+      "status": "Failed - Agent timed out"
+    }
+  ],
+  "scenario_instantiation": [
+    []
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": false,
+  "interaction_closure": {
+    "interactions": [],
+    "all_interactions_completed": false,
+    "post_completion_seconds": 0.0,
+    "ready_to_finish": false,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 2102,
+    "time": 100.0514202080667,
+    "evaluation_actor_motion": []
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Failed - Agent timed out",
+  "route_pct": 63.670439968225764,
+  "full_passage": false,
+  "stopped_seconds": 67.0,
+  "observed_seconds": 98.05000000000001,
+  "levels": {
+    "None": 1,
+    "0": 347,
+    "2": 1601,
+    "3": 12
+  },
+  "scenario_actor_count": 0,
+  "observed_scenario_actor_count": 0,
+  "actor_travel_m": {},
+  "minimum_actor_center_distance_m": null,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario4_VehicleTurningLeft",
+  "kind": "VehicleTurningLeft",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 702.1797711849213
+}

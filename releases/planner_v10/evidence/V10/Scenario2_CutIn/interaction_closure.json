@@ -1,0 +1,55 @@
+{
+  "interactions": [
+    {
+      "name": "CutIn",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": true,
+      "trigger_seen": true,
+      "active_node": "DriveDistance",
+      "behavior_tree_succeeded": false,
+      "physical_clear_evidence": {
+        "physical_clear": true,
+        "actors": [
+          {
+            "id": 201,
+            "gap_m": 85.53652964549424,
+            "route_station_m": 534.8453785533576,
+            "route_lateral_m": 17.671848914450326,
+            "encountered": true,
+            "moved": true,
+            "clear": true
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": true,
+  "post_completion_seconds": 91.05000135675073,
+  "ready_to_finish": true,
+  "original_behavior_tree_complete": false,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 2208,
+  "time": 102.6456297505647,
+  "evaluation_actor_motion": [
+    {
+      "id": 201,
+      "type": "vehicle.volkswagen.t2",
+      "xyz": [
+        -40.75861358642578,
+        -182.83157348632812,
+        4.550507545471191
+      ],
+      "rpy": [
+        -6.747288703918457,
+        3.68449068069458,
+        114.37984466552734
+      ],
+      "velocity": [
+        -0.05364666506648064,
+        -0.0024459362030029297,
+        0.010348310694098473
+      ]
+    }
+  ]
+}

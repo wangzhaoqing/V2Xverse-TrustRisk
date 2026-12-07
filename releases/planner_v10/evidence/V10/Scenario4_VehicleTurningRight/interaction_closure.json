@@ -1,0 +1,55 @@
+{
+  "interactions": [
+    {
+      "name": "VehicleTurningRight",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": true,
+      "trigger_seen": true,
+      "active_node": "DriveDistance",
+      "behavior_tree_succeeded": false,
+      "physical_clear_evidence": {
+        "physical_clear": true,
+        "actors": [
+          {
+            "id": 201,
+            "gap_m": 45.12099565979941,
+            "route_station_m": 68.34349874355165,
+            "route_lateral_m": 5.120880673090034,
+            "encountered": true,
+            "moved": true,
+            "clear": true
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": true,
+  "post_completion_seconds": 13.300000198185444,
+  "ready_to_finish": true,
+  "original_behavior_tree_complete": false,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 722,
+  "time": 26.381513014435768,
+  "evaluation_actor_motion": [
+    {
+      "id": 201,
+      "type": "walker.pedestrian.0002",
+      "xyz": [
+        32.11639404296875,
+        -104.81340789794922,
+        0.951515257358551
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        -161.0247039794922
+      ],
+      "velocity": [
+        -2.8370115756988525,
+        -0.975390613079071,
+        0.0
+      ]
+    }
+  ]
+}

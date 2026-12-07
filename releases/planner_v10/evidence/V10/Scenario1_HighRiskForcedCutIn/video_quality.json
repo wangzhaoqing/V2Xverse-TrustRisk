@@ -1,0 +1,14 @@
+{
+  "decoded_frames": 974,
+  "expected_frames": 974,
+  "coverage_verified": true,
+  "passed": true,
+  "black_frames": [],
+  "white_frames": [],
+  "repaired_from_native_recorder": true,
+  "ok": true,
+  "round": "round_20261206_235750",
+  "checked_at": "2026-12-07T00:13:41+08:00",
+  "renderer": "native recorder High720P + exact original-frame BEV",
+  "sha256": "c67b316424a4463c367c757d1ffac6586bf7472594801e351bd8ff15a39befe9"
+}

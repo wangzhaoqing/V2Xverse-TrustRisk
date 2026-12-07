@@ -1,0 +1,9 @@
+{
+  "protocol": "DESTINATION_1_5M_AND_98PCT_V1",
+  "native_percentage_before_override": 98.23955450185275,
+  "endpoint_distance_m": 0.9168041944503784,
+  "speed_mps": 2.3851359488432867e-06,
+  "settled_seconds": 1.0000000149011612,
+  "interaction_complete": false,
+  "note": "Destination arrival only. Collision and interaction completion scored independently."
+}

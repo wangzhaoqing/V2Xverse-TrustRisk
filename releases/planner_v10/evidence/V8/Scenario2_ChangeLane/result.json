@@ -1,0 +1,167 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 36.40000054240227,
+        "duration_system": 192.02996253967285,
+        "route_length": 174.79155059121754
+      },
+      "route_id": "RouteScenario_306",
+      "scores": {
+        "score_composed": 100.0,
+        "score_penalty": 1.0,
+        "score_route": 100.0
+      },
+      "status": "Completed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "ChangeLane",
+        "actors": [
+          {
+            "id": 201,
+            "type": "vehicle.volkswagen.t2"
+          },
+          {
+            "id": 202,
+            "type": "vehicle.yamaha.yzf"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": {
+    "protocol": "DESTINATION_1_5M_AND_98PCT_V1",
+    "native_percentage_before_override": 99.0,
+    "endpoint_distance_m": 0.7966538667678833,
+    "speed_mps": 1.0830445915186647e-05,
+    "settled_seconds": 1.0000000149011612,
+    "interaction_complete": false,
+    "note": "Destination arrival only. Collision and interaction completion scored independently."
+  },
+  "arrival_success": true,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "ChangeLane",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": false,
+        "trigger_seen": true,
+        "active_node": "FinalSpeed",
+        "behavior_tree_succeeded": false,
+        "physical_clear_evidence": {
+          "physical_clear": false,
+          "actors": [
+            {
+              "id": 201,
+              "gap_m": 56.16430090386426,
+              "route_station_m": 115.82569082292763,
+              "route_lateral_m": 1.2258159560805737,
+              "encountered": true,
+              "moved": true,
+              "clear": true
+            },
+            {
+              "id": 202,
+              "gap_m": 35.69516994494017,
+              "route_station_m": 136.3115497528444,
+              "route_lateral_m": 0.00015729657313692816,
+              "encountered": true,
+              "moved": false,
+              "clear": false
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": false,
+    "post_completion_seconds": 0.0,
+    "ready_to_finish": false,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 931,
+    "time": 38.221152279525995,
+    "evaluation_actor_motion": [
+      {
+        "id": 201,
+        "type": "vehicle.volkswagen.t2",
+        "xyz": [
+          202.75613403320312,
+          18.766490936279297,
+          -0.0030570600647479296
+        ],
+        "rpy": [
+          0.2731522023677826,
+          0.0733289048075676,
+          -157.9851837158203
+        ],
+        "velocity": [
+          -0.0008633708930574358,
+          -0.006463954225182533,
+          0.0007699057459831238
+        ]
+      },
+      {
+        "id": 202,
+        "type": "vehicle.yamaha.yzf",
+        "xyz": [
+          203.89083862304688,
+          -1.703058123588562,
+          -0.035724811255931854
+        ],
+        "rpy": [
+          -0.10980222374200821,
+          0.017191585153341293,
+          -91.38215637207031
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "full_passage": true,
+  "stopped_seconds": 2.75,
+  "observed_seconds": 36.4,
+  "levels": {
+    "None": 1,
+    "0": 243,
+    "2": 472,
+    "3": 12
+  },
+  "scenario_actor_count": 2,
+  "observed_scenario_actor_count": 2,
+  "actor_travel_m": {
+    "201": 60.86331721763855,
+    "202": 0.0
+  },
+  "minimum_actor_center_distance_m": 3.4306210727425097,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario2_ChangeLane",
+  "kind": "ChangeLane",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 203.90401315689087
+}

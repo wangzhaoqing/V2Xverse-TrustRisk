@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "round": "round_20261205_233616",
+  "checked_at": "2026-12-06T00:03:43+08:00",
+  "renderer": "native High720P, same world frame; no replay actor birth ambiguity",
+  "expected_frames": 438,
+  "encoded_frames": 438,
+  "missing_frames": [],
+  "first_native_frame": 423,
+  "last_native_frame": 860,
+  "black_frames": [],
+  "white_frames": [],
+  "error": null,
+  "sha256": "3f08b87588666dd52b8e82a62fd12e7055018f9e2c03d5069485583a3f14b1fd"
+}

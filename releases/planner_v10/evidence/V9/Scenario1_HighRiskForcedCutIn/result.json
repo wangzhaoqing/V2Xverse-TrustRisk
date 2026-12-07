@@ -1,0 +1,126 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 27.450000409036875,
+        "duration_system": 320.5907299518585,
+        "route_length": 114.5743363941392
+      },
+      "route_id": "RouteScenario_305",
+      "scores": {
+        "score_composed": 100.0,
+        "score_penalty": 1.0,
+        "score_route": 100.0
+      },
+      "status": "Completed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "HighRiskForcedCutIn",
+        "actors": [
+          {
+            "id": 201,
+            "type": "vehicle.audi.a2"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": true,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "HighRiskForcedCutIn",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": true,
+        "trigger_seen": true,
+        "active_node": "WaitForBlackboardVariable: ScenarioRouteNumber0",
+        "behavior_tree_succeeded": true,
+        "physical_clear_evidence": {
+          "physical_clear": true,
+          "actors": [
+            {
+              "id": 201,
+              "gap_m": 37.537882543141684,
+              "route_station_m": 75.22496746123696,
+              "route_lateral_m": 0.029424525894588594,
+              "encountered": true,
+              "moved": true,
+              "clear": true
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": true,
+    "post_completion_seconds": 6.2500000931322575,
+    "ready_to_finish": true,
+    "original_behavior_tree_complete": true,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 707,
+    "time": 29.577012035995722,
+    "evaluation_actor_motion": [
+      {
+        "id": 201,
+        "type": "vehicle.audi.a2",
+        "xyz": [
+          203.5403289794922,
+          59.3790397644043,
+          -0.008030776865780354
+        ],
+        "rpy": [
+          -0.063201904296875,
+          0.027430038899183273,
+          -89.01970672607422
+        ],
+        "velocity": [
+          2.2824748757699354e-09,
+          -1.6749818199102151e-09,
+          3.814061599882734e-08
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": true,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "full_passage": true,
+  "stopped_seconds": 2.1,
+  "observed_seconds": 27.450000000000003,
+  "levels": {
+    "None": 1,
+    "0": 184,
+    "2": 360,
+    "3": 4
+  },
+  "scenario_actor_count": 1,
+  "observed_scenario_actor_count": 1,
+  "actor_travel_m": {
+    "201": 25.43935581550146
+  },
+  "minimum_actor_center_distance_m": 3.456281050544531,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario1_HighRiskForcedCutIn",
+  "kind": "HighRiskForcedCutIn",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 335.4789493083954
+}

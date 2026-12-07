@@ -10,6 +10,8 @@ import textwrap
 import faulthandler
 import subprocess
 import time
+import random as fixture_python_random
+import numpy as fixture_numpy
 
 faulthandler.enable()
 
@@ -23,6 +25,10 @@ from simulation.scenario_runner.srunner.scenarios import ScenarioClassRegistry
 from leaderboard.scenarios.scenario_manager import ScenarioManager
 from srunner.scenariomanager.carla_data_provider import CarlaDataProvider
 
+if os.environ.get('V2X_EVALUATE_NO_RENDER') == '1':
+    from lidar_render_pipeline import install as install_lidar_render_pipeline
+    install_lidar_render_pipeline()
+
 load_scenario = ScenarioManager.load_scenario
 
 
@@ -30,7 +36,18 @@ def recording_clock(manager,*args,**kwargs):
     snapshot=CarlaDataProvider.get_world().get_snapshot()
     (Path(os.environ['DIVERSITY_TRIAL'])/'recording_clock.json').write_text(json.dumps(dict(
         world_frame=snapshot.frame,time=snapshot.timestamp.elapsed_seconds,dt=snapshot.timestamp.delta_seconds)))
-    return load_scenario(manager,*args,**kwargs)
+    result = load_scenario(manager,*args,**kwargs)
+    if os.environ.get('V2X_ROUND_STOP_COLLISION') == '1':
+        count = 0
+        for scenario in manager.scenario:
+            for criterion in scenario.get_criteria():
+                if type(criterion).__name__ == 'CollisionTest':
+                    criterion._terminate_on_failure = True
+                    count += 1
+        (Path(os.environ['DIVERSITY_TRIAL'])/'evaluation_stop_rule.json').write_text(json.dumps(dict(
+            first_collision_ends_native_trial=True,collision_criteria=count,
+            native_scoring_unchanged=True,applied_to_both_methods=True),indent=2)+'\n')
+    return result
 
 
 ScenarioManager.load_scenario=recording_clock
@@ -119,11 +136,36 @@ route_init = RouteScenario.__init__
 
 def observed_route(self,*args,**kwargs):
     global video
+    # The evaluator's wildcard import shadows standard-library random with
+    # numpy.random. Seed both explicitly at actual fixture construction.
+    seed = int(os.environ.get('V2X_TRIAL_SEED','2000'))
+    fixture_python_random.seed(seed)
+    fixture_numpy.random.seed(seed)
+    CarlaDataProvider.set_random_seed(seed)
+    world = CarlaDataProvider.get_world()
+    pedestrian_seed = hasattr(world,'set_pedestrians_seed')
+    if pedestrian_seed:
+        world.set_pedestrians_seed(seed)
+    (Path(os.environ['DIVERSITY_TRIAL'])/'fixture_rng_identity.json').write_text(json.dumps(dict(
+        seed=seed,python_random_seeded=True,numpy_random_seeded=True,provider_rng_seeded=True,
+        pedestrian_navigation_seeded=pedestrian_seed,
+        entry='actual RouteScenario construction; same for both methods'),indent=2)+'\n')
     route_init(self,*args,**kwargs)
     import interaction_observer
     interaction_observer.register(self)
     hero = self.ego_vehicles[0]
     folder = Path(os.environ['DIVERSITY_TRIAL'])
+    if os.environ.get('V2X_EVALUATE_NO_RENDER') == '1':
+        world = CarlaDataProvider.get_world()
+        settings = world.get_settings()
+        settings.no_rendering_mode = True
+        world.apply_settings(settings)
+        (folder/'rendering_mode.json').write_text(json.dumps(dict(
+            mode='LiDAR native evaluation + independent High720P recorder replay',
+            no_rendering_mode=True, model_camera_inputs=False,
+            disabled_display_cameras='ego FAST_EVAL RGB; RSU RGB is None',
+            physics_dt=settings.fixed_delta_seconds),indent=2)+'\n')
+        return
     output = (folder/'video_worker.log').open('a')
     environment = dict(os.environ,SDL_VIDEODRIVER='dummy',SDL_AUDIODRIVER='dummy')
     video = subprocess.Popen([sys.executable,'-u',str(HERE/'live_video.py'),

@@ -1,0 +1,55 @@
+{
+  "interactions": [
+    {
+      "name": "SignalizedJunctionRightTurn",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": true,
+      "trigger_seen": true,
+      "active_node": "InTriggerDistanceToLocation",
+      "behavior_tree_succeeded": false,
+      "physical_clear_evidence": {
+        "physical_clear": true,
+        "actors": [
+          {
+            "id": 201,
+            "gap_m": 10.315609512332308,
+            "route_station_m": 102.4302601311661,
+            "route_lateral_m": 3.9973395487546485e-05,
+            "encountered": true,
+            "moved": true,
+            "clear": false
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": true,
+  "post_completion_seconds": 1.4500000216066837,
+  "ready_to_finish": false,
+  "original_behavior_tree_complete": false,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 680,
+  "time": 24.496737327426672,
+  "evaluation_actor_motion": [
+    {
+      "id": 201,
+      "type": "vehicle.volkswagen.t2",
+      "xyz": [
+        3.623859167098999,
+        95.07080078125,
+        0.0038894652388989925
+      ],
+      "rpy": [
+        0.0011879362864419818,
+        -0.09386728703975677,
+        0.06339733302593231
+      ],
+      "velocity": [
+        6.168890953063965,
+        0.007003146223723888,
+        -2.193085265389527e-06
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": [
+          "Agent got blocked at (x=-190.065, y=52.728, z=0.089)"
+        ]
+      },
+      "meta": {
+        "duration_game": 53.10000079125166,
+        "duration_system": 653.5840520858765,
+        "route_length": 106.41190789400714
+      },
+      "route_id": "RouteScenario_113",
+      "scores": {
+        "score_composed": 32.43521346736431,
+        "score_penalty": 1.0,
+        "score_route": 32.43521346736431
+      },
+      "status": "Failed - Agent got blocked"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "ManeuverOppositeDirection",
+        "actors": [
+          {
+            "id": 202,
+            "type": "static.prop.streetbarrier"
+          },
+          {
+            "id": 203,
+            "type": "vehicle.audi.tt"
+          },
+          {
+            "id": 201,
+            "type": "static.prop.streetbarrier"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": false,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "ManeuverOppositeDirection",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": true,
+        "trigger_seen": true,
+        "active_node": "WaitForBlackboardVariable: ScenarioRouteNumber0",
+        "behavior_tree_succeeded": true,
+        "physical_clear_evidence": {
+          "physical_clear": false,
+          "actors": [
+            {
+              "id": 202,
+              "gap_m": 2.801049520881973,
+              "route_station_m": 36.763621777131554,
+              "route_lateral_m": 1.9146710838232497e-05,
+              "encountered": true,
+              "moved": false,
+              "clear": false
+            },
+            {
+              "id": 203,
+              "clear": false,
+              "reason": "actor_disappeared"
+            },
+            {
+              "id": 201,
+              "gap_m": 5.441719987958304,
+              "route_station_m": 38.763625667265806,
+              "route_lateral_m": 1.749980920344386,
+              "encountered": true,
+              "moved": false,
+              "clear": false
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": true,
+    "post_completion_seconds": 32.80000048875809,
+    "ready_to_finish": true,
+    "original_behavior_tree_complete": true,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 1294,
+    "time": 55.392925813794136,
+    "evaluation_actor_motion": [
+      {
+        "id": 202,
+        "type": "static.prop.streetbarrier",
+        "xyz": [
+          -191.55589294433594,
+          55.09984588623047,
+          0.0552382655441761
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          179.9842071533203
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 201,
+        "type": "static.prop.streetbarrier",
+        "xyz": [
+          -193.3053436279297,
+          57.1003303527832,
+          0.05523887649178505
+        ],
+        "rpy": [
+          0.0003705715062096715,
+          5.464151035994291e-05,
+          179.98423767089844
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Failed - Agent got blocked",
+  "route_pct": 32.43521346736431,
+  "full_passage": false,
+  "stopped_seconds": 36.6,
+  "observed_seconds": 53.1,
+  "levels": {
+    "None": 1,
+    "0": 2,
+    "2": 1031,
+    "3": 28
+  },
+  "scenario_actor_count": 3,
+  "observed_scenario_actor_count": 1,
+  "actor_travel_m": {
+    "203": 40.16510737848489
+  },
+  "minimum_actor_center_distance_m": 4.318717491875573,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario6_ManeuverOppositeDirection",
+  "kind": "ManeuverOppositeDirection",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 670.2686483860016
+}

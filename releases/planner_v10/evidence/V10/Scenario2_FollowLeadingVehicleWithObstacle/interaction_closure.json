@@ -1,0 +1,83 @@
+{
+  "interactions": [
+    {
+      "name": "FollowLeadingVehicleWithObstacle",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": false,
+      "trigger_seen": true,
+      "active_node": "InTriggerDistanceToNextIntersection",
+      "behavior_tree_succeeded": false,
+      "physical_clear_evidence": {
+        "physical_clear": false,
+        "actors": [
+          {
+            "id": 201,
+            "gap_m": 17.00158504146815,
+            "route_station_m": 96.32065004359039,
+            "route_lateral_m": 0.005327092225400302,
+            "encountered": true,
+            "moved": true,
+            "clear": true
+          },
+          {
+            "id": 202,
+            "gap_m": 11.79376680296431,
+            "route_station_m": 102.91850394490947,
+            "route_lateral_m": 4.7912093242783245,
+            "encountered": true,
+            "moved": true,
+            "clear": false
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": false,
+  "post_completion_seconds": 0.0,
+  "ready_to_finish": false,
+  "original_behavior_tree_complete": false,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 656,
+  "time": 26.231087885797024,
+  "evaluation_actor_motion": [
+    {
+      "id": 201,
+      "type": "vehicle.nissan.patrol",
+      "xyz": [
+        190.04940795898438,
+        6.090771198272705,
+        0.00911029800772667
+      ],
+      "rpy": [
+        -0.012939440086483955,
+        0.4318864941596985,
+        88.96289825439453
+      ],
+      "velocity": [
+        0.01009482704102993,
+        1.2835546731948853,
+        -5.740162305301055e-05
+      ]
+    },
+    {
+      "id": 202,
+      "type": "vehicle.diamondback.century",
+      "xyz": [
+        185.25802612304688,
+        12.646097183227539,
+        -0.017668476328253746
+      ],
+      "rpy": [
+        0.0,
+        -0.23141363263130188,
+        -179.4377899169922
+      ],
+      "velocity": [
+        -0.14278782904148102,
+        -0.0014011410530656576,
+        -1.7163276879728073e-06
+      ]
+    }
+  ]
+}

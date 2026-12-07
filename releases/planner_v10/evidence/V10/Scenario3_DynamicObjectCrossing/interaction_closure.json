@@ -1,0 +1,83 @@
+{
+  "interactions": [
+    {
+      "name": "DynamicObjectCrossing",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": true,
+      "trigger_seen": true,
+      "active_node": "WaitForBlackboardVariable: ScenarioRouteNumber0",
+      "behavior_tree_succeeded": true,
+      "physical_clear_evidence": {
+        "physical_clear": false,
+        "actors": [
+          {
+            "id": 202,
+            "gap_m": 46.20103698316109,
+            "route_station_m": 52.242557947916794,
+            "route_lateral_m": 1.6875895391548452,
+            "encountered": true,
+            "moved": true,
+            "clear": true
+          },
+          {
+            "id": 201,
+            "gap_m": 52.72032826929565,
+            "route_station_m": 48.24241793974804,
+            "route_lateral_m": 3.4999938111005173,
+            "encountered": true,
+            "moved": false,
+            "clear": false
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": true,
+  "post_completion_seconds": 1.3500000201165676,
+  "ready_to_finish": false,
+  "original_behavior_tree_complete": true,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 637,
+  "time": 29.53665391728282,
+  "evaluation_actor_motion": [
+    {
+      "id": 202,
+      "type": "walker.pedestrian.0002",
+      "xyz": [
+        -125.40364074707031,
+        126.91472625732422,
+        0.9514999389648438
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        -0.511383056640625
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 201,
+      "type": "vehicle.carlamotors.carlacola",
+      "xyz": [
+        -130.62672424316406,
+        122.96105194091797,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        89.48860168457031
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

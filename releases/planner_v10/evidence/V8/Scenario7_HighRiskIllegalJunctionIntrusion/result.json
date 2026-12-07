@@ -1,0 +1,127 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": [
+          "Agent got blocked at (x=-55.737, y=-105.783, z=0.089)"
+        ]
+      },
+      "meta": {
+        "duration_game": 41.55000061914325,
+        "duration_system": 184.25209403038025,
+        "route_length": 115.31544253744737
+      },
+      "route_id": "RouteScenario_100",
+      "scores": {
+        "score_composed": 48.36735034618875,
+        "score_penalty": 1.0,
+        "score_route": 48.36735034618875
+      },
+      "status": "Failed - Agent got blocked"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "HighRiskIllegalJunctionIntrusion",
+        "actors": [
+          {
+            "id": 201,
+            "type": "vehicle.audi.tt"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": false,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "HighRiskIllegalJunctionIntrusion",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": false,
+        "trigger_seen": true,
+        "active_node": "HighRiskEgoPostConflictDistance",
+        "behavior_tree_succeeded": false,
+        "physical_clear_evidence": {
+          "physical_clear": false,
+          "actors": [
+            {
+              "id": 201,
+              "gap_m": 25.879422612081534,
+              "route_station_m": 81.41326284782117,
+              "route_lateral_m": 5.795844186470783,
+              "encountered": false,
+              "moved": true,
+              "clear": false
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": false,
+    "post_completion_seconds": 0.0,
+    "ready_to_finish": false,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 974,
+    "time": 43.7308598048985,
+    "evaluation_actor_motion": [
+      {
+        "id": 201,
+        "type": "vehicle.audi.tt",
+        "xyz": [
+          -60.73503112792969,
+          -80.39079284667969,
+          0.06744762510061264
+        ],
+        "rpy": [
+          -0.03408815711736679,
+          3.233985185623169,
+          84.46820831298828
+        ],
+        "velocity": [
+          0.016894828528165817,
+          0.0031863306649029255,
+          -0.00018552302208263427
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Failed - Agent got blocked",
+  "route_pct": 48.36735034618875,
+  "full_passage": false,
+  "stopped_seconds": 31.75,
+  "observed_seconds": 41.550000000000004,
+  "levels": {
+    "None": 1,
+    "0": 215,
+    "2": 615
+  },
+  "scenario_actor_count": 1,
+  "observed_scenario_actor_count": 1,
+  "actor_travel_m": {
+    "201": 24.586612231486573
+  },
+  "minimum_actor_center_distance_m": 25.389554448639533,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario7_HighRiskIllegalJunctionIntrusion",
+  "kind": "HighRiskIllegalJunctionIntrusion",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 197.48159313201904
+}

@@ -1,3 +1,9 @@
+# Current frozen planner: V10
+
+[2026-12-07 progress: method, source, results and limitations](releases/planner_v10/README.md). V8/V9 retained as evaluation baselines.
+
+---
+
 # V2Xverse × TrustRisk
 
 车路协同感知、预测、TrustRisk 分级决策和 L2 时空风险场联合规划的研究工作区。此私有仓库保存 2026-12-02 的开发快照，含代码、冻结策略、场景、评测汇总、项目资料和汇报 PPT。

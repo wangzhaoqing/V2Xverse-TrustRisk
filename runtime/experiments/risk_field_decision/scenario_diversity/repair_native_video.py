@@ -4,6 +4,8 @@ Only the dedicated replay world is ticked. Pose agreement is required on
 every native frame; no fabricated or repeated camera frames are inserted.
 """
 import json
+import hashlib
+import importlib
 import math
 import os
 from pathlib import Path
@@ -26,13 +28,27 @@ BEV=(720,720)
 OUTPUT=(2000,720)
 
 
+def bind_trial_field(folder):
+    """Render using this trial's exact field implementation, never a stale default."""
+    expected=(Path(folder)/'l2_field/field.py').resolve()
+    if not expected.is_file():
+        raise RuntimeError('Missing native trial field renderer')
+    sys.path.insert(0,str(Path(folder).resolve()))
+    module=importlib.import_module('l2_field.field')
+    if Path(module.__file__).resolve()!=expected:
+        raise RuntimeError('A different trial field implementation is already loaded')
+    return dict(source=str(expected),sha256=hashlib.sha256(expected.read_bytes()).hexdigest(),
+                scope='same native field query for stored decision tracks')
+
+
 def render(folder):
+    field_renderer=bind_trial_field(folder)
     rows={}
     for line in (folder/'decision_hud.jsonl').open():
         row=json.loads(line)
         if row.get('scene') is not None:rows[row['frame']]=row
     first,last=min(rows),max(rows)
-    first_driving=min(frame for frame,row in rows.items() if row.get('level') is not None)
+    first_driving=min(frame for frame,row in rows.items() if row.get('level') is not None or (row.get('trustrisk_enabled') is False and row.get('plan')))
     extra_world_frames = set(range(first,last+1)).difference(rows)
     if extra_world_frames:
         # A scenario-side world tick can fall between consecutive agent steps.
@@ -87,7 +103,7 @@ def render(folder):
             ego=world.get_actor(ego_id)
             if sensor is None and ego is not None:
                 bp=world.get_blueprint_library().find('sensor.camera.rgb')
-                for key,value in dict(image_size_x='1280',image_size_y='720',fov='88',enable_postprocess_effects='true',
+                for key,value in dict(image_size_x='1280',image_size_y='720',fov='105',enable_postprocess_effects='true',
                         motion_blur_intensity='0',lens_flare_intensity='0').items():
                     if not bp.has_attribute(key):continue
                     bp.set_attribute(key,value)
@@ -189,7 +205,8 @@ def render(folder):
             interaction_complete=native_result.get('safe_complete_interaction',False),
             native_pose_updates=native_pose_updates,ego_pose_source='native recorder, terminal EOF extrapolation replaced with recorded native snapshot',
             max_ego_position_error_m=max_error,clock_source='recorded_before_sensor_setup' if clock.exists() else 'single_native_sensor_setup_tick_validated_by_all_poses',
-            black_frames=black,white_frames=white,camera_postprocess=True),indent=2)+'\n')
+            black_frames=black,white_frames=white,camera_postprocess=True,
+            field_renderer=field_renderer),indent=2)+'\n')
         (folder/'video_quality.json').write_text(json.dumps(dict(decoded_frames=count,expected_frames=last-first_driving+1,
             coverage_verified=count==last-first_driving+1,
             passed=True,black_frames=[],white_frames=[],repaired_from_native_recorder=True),indent=2)+'\n')

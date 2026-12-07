@@ -34,14 +34,16 @@ class NativeVideo:
         self.actor_cleanup_frame = None
         self.last_frame = None
         self.method = os.environ.get('DIVERSITY_METHOD','M2')
-        self.path = self.folder/(self.method+'_低画质预览.mp4')
+        self.high = os.environ.get('V2X_VIDEO_NATIVE_HQ') == '1'
+        self.width, self.height = (1280,720) if self.high else (960,540)
+        self.path = self.folder/(self.method+('_CARLA和BEV.mp4' if self.high else '_低画质预览.mp4'))
         self.writer = None
         self.hud = DecisionHud(self.folder/'decision_hud.jsonl')
         blueprint = world.get_blueprint_library().find('sensor.camera.rgb')
-        blueprint.set_attribute('image_size_x','960')
-        blueprint.set_attribute('image_size_y','540')
-        blueprint.set_attribute('fov','88')
-        blueprint.set_attribute('enable_postprocess_effects','false')
+        blueprint.set_attribute('image_size_x',str(self.width))
+        blueprint.set_attribute('image_size_y',str(self.height))
+        blueprint.set_attribute('fov','105')
+        blueprint.set_attribute('enable_postprocess_effects','true' if self.high else 'false')
         blueprint.set_attribute('sensor_tick','0.05')
         pose = carla.Transform(carla.Location(x=-8.5,y=-.7,z=5.9),carla.Rotation(pitch=-23))
         self.sensor = world.spawn_actor(blueprint,pose,attach_to=hero)
@@ -74,7 +76,7 @@ class NativeVideo:
             encoder = (os.environ.get('V2X_VIDEO_FFMPEG') or shutil.which('ffmpeg') or
                 str(Path(sys.executable).parents[2]/'contfact/lib/python3.10/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux64-v4.2.2'))
             self.writer = subprocess.Popen([encoder,'-v','error','-nostdin','-y',
-                '-f','rawvideo','-pixel_format','bgr24','-video_size','1500x540',
+                '-f','rawvideo','-pixel_format','bgr24','-video_size',str(self.width+self.height)+'x'+str(self.height),
                 '-framerate','20','-i','pipe:0','-an','-c:v','libx264',
                 '-preset','veryfast','-crf','18','-threads','2','-pix_fmt','yuv420p',
                 '-movflags','+faststart',str(self.path)],stdin=subprocess.PIPE)
@@ -107,8 +109,8 @@ class NativeVideo:
                     status.setdefault('riskfield_active',False)
                     monitor.draw(state,status.get('plan',[]),[],risk=status.get('risk'),status=status)
                     bev = pygame.surfarray.array3d(monitor.display).transpose(1,0,2)
-                    bev = cv2.resize(bev,(540,540))
-                    rgb = np.frombuffer(image.raw_data,np.uint8).reshape(540,960,4)[:,:,:3]
+                    bev = cv2.resize(bev,(self.height,self.height))
+                    rgb = np.frombuffer(image.raw_data,np.uint8).reshape(self.height,self.width,4)[:,:,:3]
                     if float((rgb.max(axis=2)<12).mean())>.95:
                         self.black_frames.append(image.frame)
                     if float((rgb.min(axis=2)>245).mean())>.95:
@@ -143,9 +145,9 @@ class NativeVideo:
         (self.folder/'video_receipt.json').write_text(json.dumps(dict(frames=self.count,error=self.error,
             last_paired_frame=self.last_frame,actor_cleanup_frame=self.actor_cleanup_frame,
             method=self.method,renderer='same-frame CARLA RGB + finalized decision BEV',
-            video_file=self.path.name,presentation_quality='LIVE_PREVIEW',
+            video_file=self.path.name,presentation_quality='HIGH_720P_NATIVE' if self.high else 'LIVE_PREVIEW',
             black_frames=self.black_frames,white_frames=self.white_frames,
-            camera_postprocess=False,native_port=int(os.environ.get('PORT','31200'))),indent=2)+'\n')
+            camera_postprocess=self.high,native_port=int(os.environ.get('PORT','31200'))),indent=2)+'\n')
 
 
 if __name__=='__main__':

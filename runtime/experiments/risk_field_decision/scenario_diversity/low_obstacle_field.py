@@ -105,7 +105,8 @@ def add_observations(field, agent, packets, actor, streams):
     body_to_field = world_to_field @ body_to_world
     vertices = actor.bounding_box.get_local_vertices()
     exclude = np.max([[abs(v.x), abs(v.y)] for v in vertices], axis=0) + .12
-    audit = dict(ego_returns=len(ego_xyz), rsu_returns=len(rsu_xyz) if rsu_xyz is not None else 0)
+    audit = dict(ego_returns=len(ego_xyz), rsu_returns=len(rsu_xyz) if rsu_xyz is not None else 0,
+                 field_origin=np.asarray(streams.origin).tolist(), field_basis=[[-s,c],[c,s]])
     boxes = clusters(np.concatenate(points), exclude, body_to_field, audit)
     audit['clusters'] = len(boxes)
     knots = int(math.ceil(2./field.dt))+1
@@ -141,3 +142,11 @@ def stage(folder):
 ''' + anchor)
     for name in ('contact.py', 'corridor.py'):
         insert(name, "not in ('fused','ego','rsu')", "not in ('fused','ego','rsu','low_lidar')")
+    # The HUD's legacy fallback uses the actor's tilted axes. Publish the actual
+    # horizontal field frame with the synchronized track packet in candidate runs.
+    insert('../hud_output.py', "    plan = getattr(agent,'_hud_world_plan',[])",
+           """    if field is not None:
+        anchor = agent._l2_field_session.pending.get('low_lidar')
+        if anchor and field['step'] == agent._l2_field_session.pending['step']:
+            field.update(origin=anchor['field_origin'], basis=anchor['field_basis'])
+    plan = getattr(agent,'_hud_world_plan',[])""")

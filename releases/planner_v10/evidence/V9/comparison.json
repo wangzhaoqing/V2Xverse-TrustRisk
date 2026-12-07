@@ -1,0 +1,1010 @@
+{
+  "round": "round_20261205_233616",
+  "updated_at": "2026-12-06T01:08:55+08:00",
+  "fixed_denominator": 21,
+  "totals": {
+    "P26": {
+      "planned": 21,
+      "finished": 21,
+      "native_terminal": 21,
+      "safe": 16,
+      "collision_conditions": 0,
+      "collision_events": 0,
+      "missing_terminal": 0,
+      "arrival_success": 16
+    }
+  },
+  "paired": [],
+  "results": [
+    {
+      "case": "Scenario7_OppositeVehicleRunningRedLight",
+      "kind": "OppositeVehicleRunningRedLight",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 32.35,
+        "stopped_s": 4.75,
+        "stopped_after_first_motion_s": 3.0,
+        "stop_segments_s": [
+          0.5,
+          0.45,
+          0.4,
+          0.65,
+          1.0
+        ],
+        "longest_stop_s": 1.0,
+        "mean_speed_mps": 3.756658848894003,
+        "level_seconds": {
+          "0": 4.15,
+          "2": 28.200000000000003
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 4.230633394839207,
+        "jerk_abs_p95": 21.786648326428082,
+        "active_field_decisions": 141,
+        "selected_field_decisions": 138,
+        "target_below_1mps_decisions": 18,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 256.541388000187,
+          "p95": 350.7447425992723,
+          "maximum": 721.3014929984638
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario3_DynamicObjectCrossing",
+      "kind": "DynamicObjectCrossing",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 31.55,
+        "stopped_s": 2.15,
+        "stopped_after_first_motion_s": 0.4,
+        "stop_segments_s": [
+          0.4
+        ],
+        "longest_stop_s": 0.4,
+        "mean_speed_mps": 3.567583621110724,
+        "level_seconds": {
+          "0": 5.75,
+          "2": 24.6,
+          "3": 1.2000000000000002
+        },
+        "l3_entries": 2,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.944410457662599,
+        "jerk_abs_p95": 17.225200945158388,
+        "active_field_decisions": 129,
+        "selected_field_decisions": 123,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 313.03432149979926,
+          "p95": 411.1910703473767,
+          "maximum": 911.6528049999033
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario1_HighRiskForcedCutIn",
+      "kind": "HighRiskForcedCutIn",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 27.400000000000002,
+        "stopped_s": 2.1,
+        "stopped_after_first_motion_s": 0.35000000000000003,
+        "stop_segments_s": [
+          0.35000000000000003
+        ],
+        "longest_stop_s": 0.35000000000000003,
+        "mean_speed_mps": 4.199385061946244,
+        "level_seconds": {
+          "0": 9.200000000000001,
+          "2": 18.0,
+          "3": 0.2
+        },
+        "l3_entries": 1,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 5.00600068515196,
+        "jerk_abs_p95": 29.77412642496318,
+        "active_field_decisions": 92,
+        "selected_field_decisions": 91,
+        "target_below_1mps_decisions": 9,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 291.6794060020038,
+          "p95": 369.7780526994389,
+          "maximum": 1032.829743999173
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario3_ConstructionSetupCrossing",
+      "kind": "ConstructionSetupCrossing",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 22.3,
+        "stopped_s": 2.75,
+        "stopped_after_first_motion_s": 1.25,
+        "stop_segments_s": [
+          0.25,
+          1.0
+        ],
+        "longest_stop_s": 1.0,
+        "mean_speed_mps": 4.12482953793029,
+        "level_seconds": {
+          "2": 22.3
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.3024926832553616,
+        "jerk_abs_p95": 14.130580013920191,
+        "active_field_decisions": 114,
+        "selected_field_decisions": 114,
+        "target_below_1mps_decisions": 7,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 263.2313765006984,
+          "p95": 322.9841115022282,
+          "maximum": 875.631531002
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario4_VehicleTurningRight",
+      "kind": "VehicleTurningRight",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 21.900000000000002,
+        "stopped_s": 1.75,
+        "stopped_after_first_motion_s": 0,
+        "stop_segments_s": [],
+        "longest_stop_s": 0.0,
+        "mean_speed_mps": 5.077649960748424,
+        "level_seconds": {
+          "0": 9.9,
+          "2": 12.0
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.223304894999758,
+        "jerk_abs_p95": 12.280353005631257,
+        "active_field_decisions": 61,
+        "selected_field_decisions": 61,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 265.16705799804186,
+          "p95": 396.7088772484202,
+          "maximum": 766.0406489994784
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario6_ManeuverOppositeDirection",
+      "kind": "ManeuverOppositeDirection",
+      "method": "P26",
+      "native_status": "Failed - Agent got blocked",
+      "collision_count": 0,
+      "safe_complete": false,
+      "arrival_success": false,
+      "metrics": {
+        "observed_s": 53.050000000000004,
+        "stopped_s": 36.6,
+        "stopped_after_first_motion_s": 34.85,
+        "stop_segments_s": [
+          0.25,
+          0.65,
+          0.8500000000000001,
+          0.9,
+          1.0,
+          0.5,
+          0.75,
+          29.950000000000003
+        ],
+        "longest_stop_s": 29.950000000000003,
+        "mean_speed_mps": 0.6781174629605454,
+        "level_seconds": {
+          "0": 0.1,
+          "2": 51.550000000000004,
+          "3": 1.4000000000000001
+        },
+        "l3_entries": 3,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.353424694776136,
+        "jerk_abs_p95": 17.15191149608069,
+        "active_field_decisions": 266,
+        "selected_field_decisions": 248,
+        "target_below_1mps_decisions": 166,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 302.5017995005328,
+          "p95": 420.2761945009115,
+          "maximum": 777.4496389974956
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario2_FollowLeadingVehicle",
+      "kind": "FollowLeadingVehicle",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 44.550000000000004,
+        "stopped_s": 2.6,
+        "stopped_after_first_motion_s": 0.8500000000000001,
+        "stop_segments_s": [
+          0.55,
+          0.30000000000000004
+        ],
+        "longest_stop_s": 0.55,
+        "mean_speed_mps": 5.1095539485503965,
+        "level_seconds": {
+          "0": 11.15,
+          "2": 33.4
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.587386886214883,
+        "jerk_abs_p95": 13.560078142485441,
+        "active_field_decisions": 167,
+        "selected_field_decisions": 163,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 287.53453500030446,
+          "p95": 400.9333275993413,
+          "maximum": 931.0735699982615
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario7_HighRiskIllegalJunctionIntrusion",
+      "kind": "HighRiskIllegalJunctionIntrusion",
+      "method": "P26",
+      "native_status": "Failed - Agent got blocked",
+      "collision_count": 0,
+      "safe_complete": false,
+      "arrival_success": false,
+      "metrics": {
+        "observed_s": 41.5,
+        "stopped_s": 31.75,
+        "stopped_after_first_motion_s": 30.0,
+        "stop_segments_s": [
+          30.0
+        ],
+        "longest_stop_s": 30.0,
+        "mean_speed_mps": 1.3469896278198659,
+        "level_seconds": {
+          "0": 10.75,
+          "2": 30.75
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 2.0335298083219007,
+        "jerk_abs_p95": 6.2482635968356846,
+        "active_field_decisions": 153,
+        "selected_field_decisions": 0,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 16.145132502060733,
+          "p95": 288.7220102984429,
+          "maximum": 841.5866330033168
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario7_NoSignalJunctionCrossingRoute",
+      "kind": "NoSignalJunctionCrossingRoute",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 188.20000000000002,
+        "stopped_s": 115.9,
+        "stopped_after_first_motion_s": 114.15,
+        "stop_segments_s": [
+          42.150000000000006,
+          35.0,
+          37.0
+        ],
+        "longest_stop_s": 42.150000000000006,
+        "mean_speed_mps": 2.166741724764706,
+        "level_seconds": {
+          "0": 14.350000000000001,
+          "2": 173.05,
+          "3": 0.8
+        },
+        "l3_entries": 2,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 2.4093849989942493,
+        "jerk_abs_p95": 7.677597808572144,
+        "active_field_decisions": 871,
+        "selected_field_decisions": 294,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 14.166964501782786,
+          "p95": 349.75265424945974,
+          "maximum": 909.5451159992081
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario3_StationaryObjectCrossing",
+      "kind": "StationaryObjectCrossing",
+      "method": "P26",
+      "native_status": "Failed - Agent got blocked",
+      "collision_count": 0,
+      "safe_complete": false,
+      "arrival_success": false,
+      "metrics": {
+        "observed_s": 61.25,
+        "stopped_s": 39.300000000000004,
+        "stopped_after_first_motion_s": 37.55,
+        "stop_segments_s": [
+          0.05,
+          0.25,
+          0.4,
+          1.3,
+          4.95,
+          1.1,
+          2.5,
+          27.0
+        ],
+        "longest_stop_s": 27.0,
+        "mean_speed_mps": 1.0243571910785039,
+        "level_seconds": {
+          "0": 5.15,
+          "2": 55.900000000000006,
+          "3": 0.2
+        },
+        "l3_entries": 1,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 2.4657515888176196,
+        "jerk_abs_p95": 12.547026169174718,
+        "active_field_decisions": 281,
+        "selected_field_decisions": 270,
+        "target_below_1mps_decisions": 189,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 243.45036399972741,
+          "p95": 343.2141950004734,
+          "maximum": 811.912574001326
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario2_CutIn",
+      "kind": "CutIn",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 99.15,
+        "stopped_s": 1.75,
+        "stopped_after_first_motion_s": 0,
+        "stop_segments_s": [],
+        "longest_stop_s": 0.0,
+        "mean_speed_mps": 6.252734886145968,
+        "level_seconds": {
+          "0": 67.95,
+          "2": 31.200000000000003
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 1.9032442774983036,
+        "jerk_abs_p95": 7.8260747274388995,
+        "active_field_decisions": 158,
+        "selected_field_decisions": 158,
+        "target_below_1mps_decisions": 0,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 249.97470100242936,
+          "p95": 356.3743118007551,
+          "maximum": 998.3817350002937
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario2_ChangeLane",
+      "kind": "ChangeLane",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 38.300000000000004,
+        "stopped_s": 3.6,
+        "stopped_after_first_motion_s": 1.85,
+        "stop_segments_s": [
+          0.6000000000000001,
+          0.2,
+          1.05
+        ],
+        "longest_stop_s": 1.05,
+        "mean_speed_mps": 4.543114127763237,
+        "level_seconds": {
+          "0": 11.5,
+          "2": 26.0,
+          "3": 0.8
+        },
+        "l3_entries": 1,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 2,
+        "acceleration_abs_p95": 4.356199996239198,
+        "jerk_abs_p95": 21.974180246464055,
+        "active_field_decisions": 134,
+        "selected_field_decisions": 130,
+        "target_below_1mps_decisions": 5,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 287.09856550085533,
+          "p95": 389.2583451512109,
+          "maximum": 1015.3556240002217
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario2_FollowLeadingVehicleWithObstacle",
+      "kind": "FollowLeadingVehicleWithObstacle",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 23.700000000000003,
+        "stopped_s": 2.85,
+        "stopped_after_first_motion_s": 1.1,
+        "stop_segments_s": [
+          0.1,
+          1.0
+        ],
+        "longest_stop_s": 1.0,
+        "mean_speed_mps": 4.813377760808806,
+        "level_seconds": {
+          "0": 9.15,
+          "2": 14.55
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 4.6570906265885075,
+        "jerk_abs_p95": 24.1134723754573,
+        "active_field_decisions": 72,
+        "selected_field_decisions": 72,
+        "target_below_1mps_decisions": 6,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 244.63272700086236,
+          "p95": 331.45040300223627,
+          "maximum": 1044.835921999038
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario8_HighRiskUnprotectedLeftTurn",
+      "kind": "HighRiskUnprotectedLeftTurn",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 19.55,
+        "stopped_s": 2.8000000000000003,
+        "stopped_after_first_motion_s": 2.8,
+        "stop_segments_s": [
+          0.05,
+          1.75,
+          1.0
+        ],
+        "longest_stop_s": 1.75,
+        "mean_speed_mps": 4.651249160570632,
+        "level_seconds": {
+          "0": 2.95,
+          "2": 16.6
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 4.855348513476796,
+        "jerk_abs_p95": 19.222612746919804,
+        "active_field_decisions": 83,
+        "selected_field_decisions": 83,
+        "target_below_1mps_decisions": 5,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 261.275647999355,
+          "p95": 334.56211864886427,
+          "maximum": 871.9837429998734
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario10_NoSignalJunctionCrossing",
+      "kind": "NoSignalJunctionCrossing",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 52.35,
+        "stopped_s": 13.8,
+        "stopped_after_first_motion_s": 12.05,
+        "stop_segments_s": [
+          0.45,
+          0.25,
+          0.35000000000000003,
+          0.35000000000000003,
+          0.35000000000000003,
+          0.45,
+          0.25,
+          1.1500000000000001,
+          0.75,
+          0.55,
+          0.55,
+          0.45,
+          0.6000000000000001,
+          3.5,
+          0.8,
+          0.25,
+          1.0
+        ],
+        "longest_stop_s": 3.5,
+        "mean_speed_mps": 2.2497251528733875,
+        "level_seconds": {
+          "0": 1.1500000000000001,
+          "2": 50.6,
+          "3": 0.6000000000000001
+        },
+        "l3_entries": 3,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 1,
+        "acceleration_abs_p95": 4.143150008972012,
+        "jerk_abs_p95": 26.215161458950842,
+        "active_field_decisions": 257,
+        "selected_field_decisions": 246,
+        "target_below_1mps_decisions": 61,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 307.68783149869705,
+          "p95": 402.83247889838094,
+          "maximum": 1052.1534340005019
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario5_OtherLeadingVehicle",
+      "kind": "OtherLeadingVehicle",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 21.85,
+        "stopped_s": 2.75,
+        "stopped_after_first_motion_s": 1.0,
+        "stop_segments_s": [
+          1.0
+        ],
+        "longest_stop_s": 1.0,
+        "mean_speed_mps": 5.200341679324558,
+        "level_seconds": {
+          "0": 13.950000000000001,
+          "2": 7.9
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.7614359070353065,
+        "jerk_abs_p95": 10.526533807193037,
+        "active_field_decisions": 40,
+        "selected_field_decisions": 40,
+        "target_below_1mps_decisions": 6,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 267.2859125013929,
+          "p95": 356.7648854495928,
+          "maximum": 1024.143382001057
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario7_SignalJunctionCrossingRoute",
+      "kind": "SignalJunctionCrossingRoute",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 306.2,
+        "stopped_s": 62.45,
+        "stopped_after_first_motion_s": 60.7,
+        "stop_segments_s": [
+          10.15,
+          4.4,
+          34.050000000000004,
+          0.15000000000000002,
+          0.1,
+          0.1,
+          1.35,
+          5.75,
+          0.45,
+          0.8,
+          1.9000000000000001,
+          1.05,
+          0.30000000000000004,
+          0.15000000000000002
+        ],
+        "longest_stop_s": 34.050000000000004,
+        "mean_speed_mps": 5.118860078918534,
+        "level_seconds": {
+          "0": 116.80000000000001,
+          "2": 188.20000000000002,
+          "3": 1.2000000000000002
+        },
+        "l3_entries": 5,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 2.084199201150556,
+        "jerk_abs_p95": 8.2262501261429,
+        "active_field_decisions": 952,
+        "selected_field_decisions": 701,
+        "target_below_1mps_decisions": 57,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 182.80511099874275,
+          "p95": 294.02059365147574,
+          "maximum": 1306.7629360011779
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario8_SignalizedJunctionLeftTurn",
+      "kind": "SignalizedJunctionLeftTurn",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 21.900000000000002,
+        "stopped_s": 3.0,
+        "stopped_after_first_motion_s": 1.25,
+        "stop_segments_s": [
+          0.25,
+          1.0
+        ],
+        "longest_stop_s": 1.0,
+        "mean_speed_mps": 4.1035095546445755,
+        "level_seconds": {
+          "0": 7.550000000000001,
+          "2": 14.350000000000001
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.7111756546301233,
+        "jerk_abs_p95": 17.863655289943587,
+        "active_field_decisions": 74,
+        "selected_field_decisions": 74,
+        "target_below_1mps_decisions": 7,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 247.2112354989804,
+          "p95": 349.0288062977924,
+          "maximum": 1000.8592589983891
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario9_SignalizedJunctionRightTurn",
+      "kind": "SignalizedJunctionRightTurn",
+      "method": "P26",
+      "native_status": "Completed",
+      "collision_count": 0,
+      "safe_complete": true,
+      "arrival_success": true,
+      "metrics": {
+        "observed_s": 21.700000000000003,
+        "stopped_s": 3.0500000000000003,
+        "stopped_after_first_motion_s": 1.3,
+        "stop_segments_s": [
+          0.25,
+          1.05
+        ],
+        "longest_stop_s": 1.05,
+        "mean_speed_mps": 5.197368488554299,
+        "level_seconds": {
+          "0": 7.3500000000000005,
+          "2": 14.15,
+          "3": 0.2
+        },
+        "l3_entries": 1,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 3.176859339038127,
+        "jerk_abs_p95": 14.540516572955674,
+        "active_field_decisions": 72,
+        "selected_field_decisions": 66,
+        "target_below_1mps_decisions": 1,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 234.52665799777606,
+          "p95": 321.83407350203197,
+          "maximum": 723.9628479983367
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario4_VehicleTurningLeft",
+      "kind": "VehicleTurningLeft",
+      "method": "P26",
+      "native_status": "Failed - Agent got blocked",
+      "collision_count": 0,
+      "safe_complete": false,
+      "arrival_success": false,
+      "metrics": {
+        "observed_s": 86.05000000000001,
+        "stopped_s": 56.400000000000006,
+        "stopped_after_first_motion_s": 56.400000000000006,
+        "stop_segments_s": [
+          0.05,
+          1.75,
+          0.4,
+          0.55,
+          0.15000000000000002,
+          0.45,
+          0.4,
+          0.35000000000000003,
+          0.35000000000000003,
+          0.30000000000000004,
+          1.9500000000000002,
+          0.45,
+          0.35000000000000003,
+          19.150000000000002,
+          28.150000000000002,
+          1.6
+        ],
+        "longest_stop_s": 28.150000000000002,
+        "mean_speed_mps": 0.8364233418486414,
+        "level_seconds": {
+          "0": 17.35,
+          "2": 67.60000000000001,
+          "3": 1.1
+        },
+        "l3_entries": 3,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 2.503125082132098,
+        "jerk_abs_p95": 18.019203905485234,
+        "active_field_decisions": 343,
+        "selected_field_decisions": 278,
+        "target_below_1mps_decisions": 230,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 283.75948000029894,
+          "p95": 402.8407756006345,
+          "maximum": 921.0460920003243
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    },
+    {
+      "case": "Scenario4_VehicleTurningRoute",
+      "kind": "VehicleTurningRoute",
+      "method": "P26",
+      "native_status": "Failed - Agent got blocked",
+      "collision_count": 0,
+      "safe_complete": false,
+      "arrival_success": false,
+      "metrics": {
+        "observed_s": 57.5,
+        "stopped_s": 34.550000000000004,
+        "stopped_after_first_motion_s": 34.550000000000004,
+        "stop_segments_s": [
+          0.05,
+          1.75,
+          0.75,
+          0.45,
+          0.35000000000000003,
+          0.4,
+          0.45,
+          0.4,
+          29.950000000000003
+        ],
+        "longest_stop_s": 29.950000000000003,
+        "mean_speed_mps": 1.1608373748654182,
+        "level_seconds": {
+          "0": 17.35,
+          "2": 40.150000000000006
+        },
+        "l3_entries": 0,
+        "l2_exit_before_observed_resolution": 0,
+        "l0_full_brake_decisions": 0,
+        "acceleration_abs_p95": 2.481564562444086,
+        "jerk_abs_p95": 17.968900958756738,
+        "active_field_decisions": 200,
+        "selected_field_decisions": 187,
+        "target_below_1mps_decisions": 163,
+        "planning_errors": {},
+        "planning_ms": {
+          "median": 261.16970450129884,
+          "p95": 336.66476024918666,
+          "maximum": 962.1539629988547
+        }
+      },
+      "video_complete": true,
+      "collision_responsibility": {
+        "ego_caused": 0,
+        "external_caused": 0,
+        "undetermined": 0
+      }
+    }
+  ],
+  "interpretation": "Fluidity gains are compared only when both arms actually complete safely; all failures remain in the configured fixed denominator."
+}

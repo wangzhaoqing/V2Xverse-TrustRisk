@@ -1,0 +1,95 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [
+          "Agent collided against object with type=vehicle.diamondback.century and id=457 at (x=-145.263, y=90.217, z=0.033), at time=188.600002810359"
+        ],
+        "outside_route_lanes": [
+          "Agent went outside its route lanes for about 3.316 meters (0.89% of the completed route)"
+        ],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [
+          "Agent ran a stop with id=111 at (x=-191.549, y=73.474, z=0.055)"
+        ],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 188.65000281110406,
+        "duration_system": 894.5896542072296,
+        "route_length": 102.60418886854079
+      },
+      "route_id": "RouteScenario_24",
+      "scores": {
+        "score_composed": 42.73811036814744,
+        "score_penalty": 0.4757420347624695,
+        "score_route": 89.83463147099437
+      },
+      "status": "Failed - Run scenario crashed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "NoSignalJunctionCrossingRoute",
+        "actors": []
+      }
+    ]
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": false,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "NoSignalJunctionCrossingRoute",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": true,
+        "trigger_seen": true,
+        "active_node": "WaitForBlackboardVariable: ScenarioRouteNumber0",
+        "behavior_tree_succeeded": true,
+        "physical_clear_evidence": {
+          "physical_clear": false,
+          "actors": []
+        }
+      }
+    ],
+    "all_interactions_completed": true,
+    "post_completion_seconds": 170.20000253617764,
+    "ready_to_finish": true,
+    "original_behavior_tree_complete": true,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 3951,
+    "time": 190.85666924715042,
+    "evaluation_actor_motion": []
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": false,
+  "collision_count": 1,
+  "native_status": "Failed - Run scenario crashed",
+  "route_pct": 89.83463147099437,
+  "full_passage": false,
+  "stopped_seconds": 109.9,
+  "observed_seconds": 188.65,
+  "levels": {
+    "None": 1,
+    "0": 371,
+    "2": 2177,
+    "3": 1224
+  },
+  "scenario_actor_count": 0,
+  "observed_scenario_actor_count": 0,
+  "actor_travel_m": {},
+  "minimum_actor_center_distance_m": null,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario7_NoSignalJunctionCrossingRoute",
+  "kind": "NoSignalJunctionCrossingRoute",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 910.1651537418365
+}

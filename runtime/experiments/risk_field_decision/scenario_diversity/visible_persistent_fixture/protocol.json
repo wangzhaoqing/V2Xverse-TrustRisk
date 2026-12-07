@@ -1,0 +1,6 @@
+{
+  "revision": "VISIBLE_PERSISTENT_PHYSICAL_CLOSURE_V4",
+  "algorithm_contribution": false,
+  "scope": "Shared M2/P26 visible actor placement before trigger; no behavior-tree actor deletion; tree result plus separately logged physical encounter clearance, original route/collision criteria retained.",
+  "not_comparable_to_previous_fixture_as_pure_algorithm_effect": true
+}

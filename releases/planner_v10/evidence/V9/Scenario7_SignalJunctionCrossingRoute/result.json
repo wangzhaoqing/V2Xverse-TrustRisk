@@ -1,0 +1,89 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 306.2500045634806,
+        "duration_system": 1801.9163799285889,
+        "route_length": 122.3082272594568
+      },
+      "route_id": "RouteScenario_146",
+      "scores": {
+        "score_composed": 100.0,
+        "score_penalty": 1.0,
+        "score_route": 100.0
+      },
+      "status": "Completed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "SignalJunctionCrossingRoute",
+        "actors": []
+      }
+    ]
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": true,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "SignalJunctionCrossingRoute",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": true,
+        "trigger_seen": true,
+        "active_node": "WaitForBlackboardVariable: ScenarioRouteNumber0",
+        "behavior_tree_succeeded": true,
+        "physical_clear_evidence": {
+          "physical_clear": false,
+          "actors": []
+        }
+      }
+    ],
+    "all_interactions_completed": true,
+    "post_completion_seconds": 270.6500040329993,
+    "ready_to_finish": true,
+    "original_behavior_tree_complete": true,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 6370,
+    "time": 308.2945343479514,
+    "evaluation_actor_motion": []
+  },
+  "safe_complete_interaction": true,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "full_passage": true,
+  "stopped_seconds": 62.5,
+  "observed_seconds": 306.25,
+  "levels": {
+    "None": 1,
+    "0": 2336,
+    "2": 3764,
+    "3": 24
+  },
+  "scenario_actor_count": 0,
+  "observed_scenario_actor_count": 0,
+  "actor_travel_m": {},
+  "minimum_actor_center_distance_m": null,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario7_SignalJunctionCrossingRoute",
+  "kind": "SignalJunctionCrossingRoute",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 1825.5799045562744
+}

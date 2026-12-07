@@ -1,0 +1,7 @@
+{
+  "skip_unused_perception": true,
+  "scope": "Runtime computation reuse only; used model and its postprocessing preserved",
+  "activation": "Two nonempty bit-equal duplicate outputs; otherwise original two passes continue",
+  "applies": "subsequent cells, current native processes continue",
+  "compact_candidate_trace": true
+}

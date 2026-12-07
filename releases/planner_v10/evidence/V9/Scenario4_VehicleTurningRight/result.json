@@ -1,0 +1,125 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 21.950000327080488,
+        "duration_system": 243.1200566291809,
+        "route_length": 113.88158891746468
+      },
+      "route_id": "RouteScenario_3",
+      "scores": {
+        "score_composed": 100.0,
+        "score_penalty": 1.0,
+        "score_route": 100.0
+      },
+      "status": "Completed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "VehicleTurningRight",
+        "actors": [
+          {
+            "id": 201,
+            "type": "walker.pedestrian.0002"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": true,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "VehicleTurningRight",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": true,
+        "trigger_seen": true,
+        "active_node": "DriveDistance",
+        "behavior_tree_succeeded": false,
+        "physical_clear_evidence": {
+          "physical_clear": true,
+          "actors": [
+            {
+              "id": 201,
+              "gap_m": 46.96357678603163,
+              "route_station_m": 66.36529019581292,
+              "route_lateral_m": 1.1756876952285653,
+              "encountered": true,
+              "moved": true,
+              "clear": true
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": true,
+    "post_completion_seconds": 11.150000166147947,
+    "ready_to_finish": true,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 859,
+    "time": 23.79776294529438,
+    "evaluation_actor_motion": [
+      {
+        "id": 201,
+        "type": "walker.pedestrian.0002",
+        "xyz": [
+          38.35782241821289,
+          -102.66754913330078,
+          0.951515257358551
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          -161.0247039794922
+        ],
+        "velocity": [
+          -2.8370115756988525,
+          -0.975390613079071,
+          0.0
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": true,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "full_passage": true,
+  "stopped_seconds": 1.75,
+  "observed_seconds": 21.950000000000003,
+  "levels": {
+    "None": 1,
+    "0": 198,
+    "2": 240
+  },
+  "scenario_actor_count": 1,
+  "observed_scenario_actor_count": 1,
+  "actor_travel_m": {
+    "201": 33.517762033020965
+  },
+  "minimum_actor_center_distance_m": 2.0352497817531208,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario4_VehicleTurningRight",
+  "kind": "VehicleTurningRight",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 273.12584495544434
+}

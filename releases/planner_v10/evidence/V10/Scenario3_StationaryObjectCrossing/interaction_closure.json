@@ -1,0 +1,55 @@
+{
+  "interactions": [
+    {
+      "name": "StationaryObjectCrossing",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": true,
+      "trigger_seen": true,
+      "active_node": "WaitForBlackboardVariable: ScenarioRouteNumber0",
+      "behavior_tree_succeeded": true,
+      "physical_clear_evidence": {
+        "physical_clear": true,
+        "actors": [
+          {
+            "id": 201,
+            "gap_m": 43.7026626587872,
+            "route_station_m": 62.31561939666225,
+            "route_lateral_m": 0.39384420612185794,
+            "encountered": true,
+            "moved": false,
+            "clear": true
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": true,
+  "post_completion_seconds": 10.450000155717134,
+  "ready_to_finish": true,
+  "original_behavior_tree_complete": true,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 1449,
+  "time": 65.97985862195492,
+  "evaluation_actor_motion": [
+    {
+      "id": 201,
+      "type": "static.prop.container",
+      "xyz": [
+        -127.39508819580078,
+        137.00596618652344,
+        0.0011811828007921576
+      ],
+      "rpy": [
+        -0.13580322265625,
+        0.031869661062955856,
+        11.829978942871094
+      ],
+      "velocity": [
+        -0.0004101204685866833,
+        -0.0026865550316870213,
+        -0.003133601974695921
+      ]
+    }
+  ]
+}

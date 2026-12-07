@@ -1,0 +1,125 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 103.55000154301524,
+        "duration_system": 549.5492599010468,
+        "route_length": 625.9297200844775
+      },
+      "route_id": "RouteScenario_305",
+      "scores": {
+        "score_composed": 100.0,
+        "score_penalty": 1.0,
+        "score_route": 100.0
+      },
+      "status": "Completed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "CutIn",
+        "actors": [
+          {
+            "id": 201,
+            "type": "vehicle.volkswagen.t2"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": true,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "CutIn",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": true,
+        "trigger_seen": true,
+        "active_node": "DriveDistance",
+        "behavior_tree_succeeded": false,
+        "physical_clear_evidence": {
+          "physical_clear": true,
+          "actors": [
+            {
+              "id": 201,
+              "gap_m": 85.25639169075946,
+              "route_station_m": 534.9907579501677,
+              "route_lateral_m": 17.659483913265294,
+              "encountered": true,
+              "moved": true,
+              "clear": true
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": true,
+    "post_completion_seconds": 94.05000140145421,
+    "ready_to_finish": true,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 2220,
+    "time": 105.45327269285917,
+    "evaluation_actor_motion": [
+      {
+        "id": 201,
+        "type": "vehicle.volkswagen.t2",
+        "xyz": [
+          -40.90397644042969,
+          -182.84413146972656,
+          4.568402290344238
+        ],
+        "rpy": [
+          -6.91754674911499,
+          3.2633345127105713,
+          110.67591094970703
+        ],
+        "velocity": [
+          -0.037394240498542786,
+          0.0010955333709716797,
+          0.007055219262838364
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": true,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "full_passage": true,
+  "stopped_seconds": 1.85,
+  "observed_seconds": 103.55000000000001,
+  "levels": {
+    "None": 1,
+    "0": 1567,
+    "2": 503
+  },
+  "scenario_actor_count": 1,
+  "observed_scenario_actor_count": 1,
+  "actor_travel_m": {
+    "201": 529.0935901188909
+  },
+  "minimum_actor_center_distance_m": 3.382746975933379,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario2_CutIn",
+  "kind": "CutIn",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 563.4984211921692
+}

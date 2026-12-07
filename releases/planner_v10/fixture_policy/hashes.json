@@ -1,0 +1,10 @@
+{
+  "persistent_obstacles.py": "3cb3a6dbb1200a7d5acf5b5dbe9863bccac95fb02435a0bbcd08b4807040cfde",
+  "route_activation.py": "1ebef88e4906d3be62de480ba1fe5faf80b4f9db734a4db2c8eabf292aa511b7",
+  "interaction_completion.py": "0b98d4639e6380432f5189e5714a2ea7049403fe4ccced6af886399dfae2cac4",
+  "arrival_tolerance.py": "28b4bab0f4a5472a69bce80a96a5bef2659d4f65bcb98bd3f072d2cd6ab5d62e",
+  "native_fixture_entry.py": "bca972449fe200c7c8cfde684a178f399bbca593934e11943258cfbd25d51e95",
+  "signal_geometry.py": "e9f4f85fa898052857a30b2716c2b97af4498ac89c71ac6b2db8e6a3019a7622",
+  "visible_lifecycle.py": "d83bfd8f422a06f2d54e7705912c399ebce43b2fcb4cdeec0213f267b260cf6b",
+  "legal_signal_wait.py": "8d2641b62ba26cc526ea10b9a01fe26e783c97a506cc2745c35df4fca763aeb3"
+}

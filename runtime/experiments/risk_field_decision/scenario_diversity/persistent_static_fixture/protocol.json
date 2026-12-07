@@ -1,0 +1,5 @@
+{
+  "revision": "PERSISTENT_STATIC_GEOMETRIC_PASSAGE_V3",
+  "algorithm_contribution": false,
+  "scope": "Both methods: permanent static props until trial cleanup; static interaction completes only after ego rear passes the last physical prop on the public route. Original native collision and route criteria unchanged."
+}

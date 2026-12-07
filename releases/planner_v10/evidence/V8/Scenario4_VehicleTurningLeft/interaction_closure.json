@@ -1,0 +1,11 @@
+{
+  "interactions": [],
+  "all_interactions_completed": false,
+  "post_completion_seconds": 0.0,
+  "ready_to_finish": false,
+  "original_behavior_tree_complete": false,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 2102,
+  "time": 100.0514202080667,
+  "evaluation_actor_motion": []
+}

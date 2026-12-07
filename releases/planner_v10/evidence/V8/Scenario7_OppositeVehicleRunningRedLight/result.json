@@ -1,0 +1,128 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [
+          "Agent collided against object with type=vehicle.dodge_charger.police and id=258 at (x=-122.152, y=-117.978, z=0.033), at time=5.600000083446503"
+        ],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 5.650000084191561,
+        "duration_system": 29.833594799041748,
+        "route_length": 124.74006610789888
+      },
+      "route_id": "RouteScenario_138",
+      "scores": {
+        "score_composed": 5.362203038307817,
+        "score_penalty": 0.6,
+        "score_route": 8.937005063846362
+      },
+      "status": "Failed - Run scenario crashed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "OppositeVehicleRunningRedLight",
+        "actors": [
+          {
+            "id": 201,
+            "type": "vehicle.volkswagen.t2"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": false,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "OppositeVehicleRunningRedLight",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": false,
+        "trigger_seen": false,
+        "active_node": "WaitForBlackboardVariable: ScenarioRouteNumber0",
+        "behavior_tree_succeeded": false,
+        "physical_clear_evidence": {
+          "physical_clear": false,
+          "actors": [
+            {
+              "id": 201,
+              "gap_m": 42.48546005325829,
+              "route_station_m": 67.26328345141715,
+              "route_lateral_m": 6.998982830684448,
+              "encountered": false,
+              "moved": false,
+              "clear": false
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": false,
+    "post_completion_seconds": 0.0,
+    "ready_to_finish": false,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 306,
+    "time": 7.408578207716346,
+    "evaluation_actor_motion": [
+      {
+        "id": 201,
+        "type": "vehicle.volkswagen.t2",
+        "xyz": [
+          -160.82342529296875,
+          -135.57138061523438,
+          0.0593433752655983
+        ],
+        "rpy": [
+          -0.000762939453125,
+          -0.00036883019492961466,
+          -1.51080322265625
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": false,
+  "collision_count": 1,
+  "native_status": "Failed - Run scenario crashed",
+  "route_pct": 8.937005063846362,
+  "full_passage": false,
+  "stopped_seconds": 2.6,
+  "observed_seconds": 5.65,
+  "levels": {
+    "None": 1,
+    "0": 83,
+    "2": 8,
+    "3": 21
+  },
+  "scenario_actor_count": 1,
+  "observed_scenario_actor_count": 1,
+  "actor_travel_m": {
+    "201": 0.00025406313384815804
+  },
+  "minimum_actor_center_distance_m": 42.48546005325829,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario7_OppositeVehicleRunningRedLight",
+  "kind": "OppositeVehicleRunningRedLight",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 41.35704851150513
+}

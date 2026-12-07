@@ -1,0 +1,7 @@
+{
+  "revision": "PROJECTED_TRIGGER_LEGAL_SIGNAL_WAIT_V2",
+  "scope": "Both methods share identical evaluation; actual geometrically relevant red/yellow waiting pauses only the30s unexplained-immobility timer",
+  "original_failures_retained": true,
+  "original_collision_route_redlight_scoring_retained": true,
+  "algorithm_contribution": false
+}

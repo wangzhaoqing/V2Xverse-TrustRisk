@@ -1,0 +1,88 @@
+{
+  "interactions": [
+    {
+      "name": "ManeuverOppositeDirection",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": true,
+      "trigger_seen": true,
+      "active_node": "WaitForBlackboardVariable: ScenarioRouteNumber0",
+      "behavior_tree_succeeded": true,
+      "physical_clear_evidence": {
+        "physical_clear": false,
+        "actors": [
+          {
+            "id": 202,
+            "gap_m": 2.801049520881973,
+            "route_station_m": 36.763621777131554,
+            "route_lateral_m": 1.9146710838232497e-05,
+            "encountered": true,
+            "moved": false,
+            "clear": false
+          },
+          {
+            "id": 203,
+            "clear": false,
+            "reason": "actor_disappeared"
+          },
+          {
+            "id": 201,
+            "gap_m": 5.441719987958304,
+            "route_station_m": 38.763625667265806,
+            "route_lateral_m": 1.749980920344386,
+            "encountered": true,
+            "moved": false,
+            "clear": false
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": true,
+  "post_completion_seconds": 32.80000048875809,
+  "ready_to_finish": true,
+  "original_behavior_tree_complete": true,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 1294,
+  "time": 55.392925813794136,
+  "evaluation_actor_motion": [
+    {
+      "id": 202,
+      "type": "static.prop.streetbarrier",
+      "xyz": [
+        -191.55589294433594,
+        55.09984588623047,
+        0.0552382655441761
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        179.9842071533203
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 201,
+      "type": "static.prop.streetbarrier",
+      "xyz": [
+        -193.3053436279297,
+        57.1003303527832,
+        0.05523887649178505
+      ],
+      "rpy": [
+        0.0003705715062096715,
+        5.464151035994291e-05,
+        179.98423767089844
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

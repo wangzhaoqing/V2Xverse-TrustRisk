@@ -1,0 +1,62 @@
+{
+  "candidate": "round_20261206_235750",
+  "results": {
+    "V8": {
+      "planned": 21,
+      "native_terminal": 21,
+      "zero_collision_arrivals": 14,
+      "collision_conditions": 2,
+      "blocked": 4,
+      "timed_out": 1,
+      "interrupted": 0,
+      "in_progress": 0,
+      "not_started": 0,
+      "common_arrivals_n": 11,
+      "matched_mean_stopped_s": 9.972727272727273,
+      "matched_planning_case_median_ms": 218.71310400024413
+    },
+    "V9": {
+      "planned": 21,
+      "native_terminal": 21,
+      "zero_collision_arrivals": 16,
+      "collision_conditions": 0,
+      "blocked": 5,
+      "timed_out": 0,
+      "interrupted": 0,
+      "in_progress": 0,
+      "not_started": 0,
+      "common_arrivals_n": 11,
+      "matched_mean_stopped_s": 9.045454545454545,
+      "matched_planning_case_median_ms": 265.16705799804186
+    },
+    "新轮": {
+      "planned": 21,
+      "native_terminal": 21,
+      "zero_collision_arrivals": 18,
+      "collision_conditions": 1,
+      "blocked": 2,
+      "timed_out": 0,
+      "interrupted": 0,
+      "in_progress": 0,
+      "not_started": 0,
+      "common_arrivals_n": 11,
+      "matched_mean_stopped_s": 9.045454545454545,
+      "matched_planning_case_median_ms": 205.92710450000595
+    }
+  },
+  "common_arrivals": [
+    "Scenario10_NoSignalJunctionCrossing",
+    "Scenario2_ChangeLane",
+    "Scenario2_CutIn",
+    "Scenario2_FollowLeadingVehicle",
+    "Scenario2_FollowLeadingVehicleWithObstacle",
+    "Scenario3_DynamicObjectCrossing",
+    "Scenario4_VehicleTurningRight",
+    "Scenario5_OtherLeadingVehicle",
+    "Scenario7_SignalJunctionCrossingRoute",
+    "Scenario8_HighRiskUnprotectedLeftTurn",
+    "Scenario8_SignalizedJunctionLeftTurn"
+  ],
+  "partial": false,
+  "speed_scope": "Online trajectory/load-dependent summary, not same-input algorithm benchmark"
+}

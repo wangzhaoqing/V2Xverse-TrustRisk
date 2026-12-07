@@ -1,0 +1,55 @@
+{
+  "interactions": [
+    {
+      "name": "HighRiskIllegalJunctionIntrusion",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": false,
+      "trigger_seen": true,
+      "active_node": "HighRiskEgoPostConflictDistance",
+      "behavior_tree_succeeded": false,
+      "physical_clear_evidence": {
+        "physical_clear": false,
+        "actors": [
+          {
+            "id": 201,
+            "gap_m": 25.887425122428045,
+            "route_station_m": 81.42823180891084,
+            "route_lateral_m": 5.762194586237186,
+            "encountered": false,
+            "moved": true,
+            "clear": false
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": false,
+  "post_completion_seconds": 0.0,
+  "ready_to_finish": false,
+  "original_behavior_tree_complete": false,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 1014,
+  "time": 43.58650761656463,
+  "evaluation_actor_motion": [
+    {
+      "id": 201,
+      "type": "vehicle.audi.tt",
+      "xyz": [
+        -60.7012939453125,
+        -80.37602233886719,
+        0.06363102048635483
+      ],
+      "rpy": [
+        0.40245556831359863,
+        2.5370395183563232,
+        87.87931060791016
+      ],
+      "velocity": [
+        0.043080516159534454,
+        0.010633124969899654,
+        0.0012258612550795078
+      ]
+    }
+  ]
+}

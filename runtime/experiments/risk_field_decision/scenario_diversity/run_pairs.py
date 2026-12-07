@@ -1,5 +1,6 @@
 """Resume the fixed all-type native paired campaign with per-trial evidence."""
 import argparse
+import fcntl
 import hashlib
 import importlib.util
 import json
@@ -17,7 +18,9 @@ METHODS=('M2','P26')
 
 
 def save(path,value):
-    draft=path.with_suffix('.tmp')
+    if path == OUT/'state.json' and os.environ.get('V2X_ROUND_LANE'):
+        path = OUT/('lane_'+os.environ['V2X_ROUND_LANE']+'_state.json')
+    draft=path.with_name(path.name+'.'+str(os.getpid())+'.tmp')
     draft.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n')
     draft.replace(path)
     if path==OUT/'state.json':
@@ -71,7 +74,12 @@ def measure(folder):
         collisions=sum(len(items) for key,items in native.get('infractions',{}).items() if key.startswith('collisions_'))
     closure_path=folder/'interaction_closure.json'
     closure=json.loads(closure_path.read_text()) if closure_path.exists() else None
+    arrival_file=folder/'arrival_tolerance.json'
+    arrival=json.loads(arrival_file.read_text()) if arrival_file.exists() else None
     return dict(native_records=records,scenario_instantiation=actors,
+        arrival_tolerance=arrival,
+        arrival_success=bool(native and native['status']=='Completed' and collisions==0 and
+            (arrival or (closure and closure['ready_to_finish']))),
         interaction_closure=closure,
         safe_complete_interaction=bool(native and native['status']=='Completed' and collisions==0 and closure and closure['ready_to_finish']),
         zero_collision=None if collisions is None else collisions==0,
@@ -88,13 +96,15 @@ def report(plan):
     results=[]
     for row in plan:
         for method in METHODS:
-            path=OUT/row['case']/method/'attempt_1/result.json'
+            from round_runner import selected_folder
+            path=selected_folder(OUT,row['case'],method)/'result.json'
             if path.exists():results.append(json.loads(path.read_text()))
     totals={}
     for method in METHODS:
         items=[r for r in results if r['method']==method]
         totals[method]=dict(measured=len(items),planned=len(plan),safe_full_passage=sum(r.get('full_passage',False) for r in items),
-            safe_complete_interaction=sum(r.get('safe_complete_interaction',False) for r in items),
+            safe_complete_interaction=sum(bool(r.get('arrival_success') or r.get('safe_complete_interaction')) and r.get('collision_count')==0 for r in items),
+            strict_interaction_closed=sum(r.get('safe_complete_interaction',False) for r in items),
             zero_collision=sum(r.get('zero_collision') is True for r in items),
             no_native_terminal=sum(r.get('native_status')=='NO_NATIVE_TERMINAL' for r in items),
             stopped_seconds=sum(r.get('stopped_seconds',0.) for r in items))
@@ -106,6 +116,9 @@ def report(plan):
 def reset_project_server(port):
     """Recycle this campaign's own server after each native trial, never others."""
     units={31200:'v2xverse-diversity-carla-20261128',41000:'v2xverse-paired-carla-20261126'}
+    dedicated = os.environ.get('V2X_ROUND_SERVER_UNIT', '')
+    if dedicated.startswith('v2xverse-round-carla-'):
+        units[int(os.environ['V2X_ROUND_PORT'])] = dedicated
     if port not in units:raise RuntimeError('Server reset is restricted to dedicated project units')
     unit=units[port]
     subprocess.check_call(['systemctl','--user','restart','--no-block',unit])
@@ -137,11 +150,18 @@ def main():
     parser.add_argument('--level-persistence',action='store_true')
     parser.add_argument('--level-policy',type=Path)
     parser.add_argument('--research-policy', type=Path)
+    parser.add_argument('--fixture-policy', type=Path)
+    parser.add_argument('--common-policy', type=Path)
     parser.add_argument('--cache-contact-geometry', action='store_true')
-    parser.add_argument('--methods',nargs='+',choices=('M2','P26'),default=['M2','P26'])
+    parser.add_argument('--methods',nargs='+',choices=('M2','P26','MPPI_NO_FIELD','V2X_ORIGINAL'),default=None)
+    parser.add_argument('--attempt',default='attempt_1')
     args=parser.parse_args()
-    METHODS=tuple(dict.fromkeys(args.methods))
+    if not __import__('re').fullmatch(r'attempt_[1-9][0-9]*',args.attempt):parser.error('Invalid attempt name')
     OUT=args.campaign_dir.resolve()
+    meta=json.loads((OUT/'round.json').read_text()) if (OUT/'round.json').exists() else {}
+    METHODS=tuple(dict.fromkeys(args.methods or meta.get('methods', ['M2','P26'])))
+    if not METHODS or any(m not in ('M2','P26','MPPI_NO_FIELD','V2X_ORIGINAL') for m in METHODS):
+        parser.error('Invalid campaign methods')
     OUT.mkdir(exist_ok=True)
     planpath=OUT/'plan.json'
     if not planpath.exists():save(planpath,jobs())
@@ -152,25 +172,28 @@ def main():
         for method in METHODS:
             if args.cell and [job['case'], method] != args.cell:
                 continue
-            folder=OUT/job['case']/method/'attempt_1'
-            if (folder/'result.json').exists():continue
+            locks = OUT/'.cell_locks'
+            locks.mkdir(exist_ok=True)
+            cell_lock = (locks/(job['case']+'_'+method+'.lock')).open('w')
+            fcntl.flock(cell_lock, fcntl.LOCK_EX)
+            folder=OUT/job['case']/method/args.attempt
+            if (folder/'result.json').exists():
+                cell_lock.close()
+                continue
             if folder.exists() and any(folder.iterdir()):
-                archive=folder.with_name('attempt_1_interrupted_'+str(int(time.time())))
+                archive=folder.with_name(args.attempt+'_interrupted_'+str(int(time.time())))
                 folder.rename(archive)
                 save(archive/'resume_archive.json',dict(reason='Unfinished infrastructure attempt preserved before fresh staging',
                     original_path=str(folder),archive_path=str(archive)))
-            while True:
-                available=next(int(line.split()[1]) for line in Path('/proc/meminfo').read_text().splitlines() if line.startswith('MemAvailable:'))
-                required=10 if method=='P26' else 8
-                if available>=required*1024*1024:break
-                save(OUT/'state.json',dict(stage='WAITING_FOR_MEMORY',case=job['case'],method=method,available_kib=available))
-                time.sleep(15)
+            # User authorization 2026-12-03: no project RAM quota or fixed
+            # admission threshold. Retain the measured host state as evidence.
+            available=next(int(line.split()[1]) for line in Path('/proc/meminfo').read_text().splitlines() if line.startswith('MemAvailable:'))
             folder.mkdir(parents=True,exist_ok=True)
             cfg=Path(job['cfg']); start=time.time()
-            save(OUT/'state.json',dict(stage='STAGING',case=job['case'],method=method,port=args.port,folder=str(folder),planned_trials=len(plan)*len(METHODS),measured_trials=report(plan)))
+            save(OUT/'state.json',dict(stage='STAGING',case=job['case'],method=method,port=args.port,folder=str(folder),planned_trials=len(plan)*len(METHODS),measured_trials=report(plan),available_memory_kib=available,project_memory_quota=None))
             try:
                 save(folder/'server_lifecycle.json',reset_project_server(args.port))
-                agent=stage(folder,cfg,method)
+                agent=stage(folder,cfg,'P26' if method=='MPPI_NO_FIELD' else 'M2' if method=='V2X_ORIGINAL' else method)
                 contact_cached = args.cache_contact_geometry and method == 'P26'
                 if contact_cached:
                     # Install exclusively in this staged copy, before planner imports.
@@ -196,6 +219,43 @@ def main():
                     save(folder/'candidate_identity.json',dict(candidate=OUT.name,policy_hashes=hashes,
                         staged_sha256={str(p.relative_to(folder)):hashlib.sha256(p.read_bytes()).hexdigest()
                                       for p in folder.rglob('*.py')}))
+                if args.common_policy:
+                    policy = args.common_policy.resolve()
+                    spec = importlib.util.spec_from_file_location('round_stage', str(policy/'stage_candidate.py'))
+                    candidate = importlib.util.module_from_spec(spec)
+                    spec.loader.exec_module(candidate)
+                    if method in ('MPPI_NO_FIELD','V2X_ORIGINAL'):
+                        supplemental=OUT/'supplement_policy'
+                        frozen_hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in supplemental.glob('*.py')}
+                        if frozen_hashes != json.loads((supplemental/'hashes.json').read_text()):raise ValueError('Supplement source changed after freeze')
+                        spec_extra=importlib.util.spec_from_file_location('frozen_supplement_stage',str(supplemental/'stage_supplement.py'))
+                        extra=importlib.util.module_from_spec(spec_extra);spec_extra.loader.exec_module(extra)
+                        extra.stage(folder,method,policy,supplemental)
+                    else:
+                        candidate.stage(folder, method)
+                    compute_options=OUT/'compute_options.json'
+                    if method in ('P26','MPPI_NO_FIELD') and compute_options.is_file() and json.loads(compute_options.read_text()).get('compact_candidate_trace'):
+                        from compact_trace import stage as compact_trial_trace
+                        compact_trial_trace(folder)
+                    if method!='V2X_ORIGINAL' and compute_options.is_file() and json.loads(compute_options.read_text()).get('skip_unused_perception'):
+                        shutil.copyfile(str(HERE/'perception_once.py'),str(folder/'perception_once.py'))
+                        agent_source=agent.read_text()
+                        anchor='from team_code.pnp_infer_action_e2e import PnP_infer'
+                        if agent_source.count(anchor)!=1:raise ValueError('Missing inference import')
+                        agent_source=agent_source.replace(anchor,anchor+'\nfrom perception_once import install_type as _install_single_perception\n_install_single_perception(PnP_infer)')
+                        agent.write_text(agent_source)
+                        identity=json.loads((folder/'pair_identity.json').read_text())
+                        identity['adapter_hashes']['paired_agent.py']=hashlib.sha256(agent.read_bytes()).hexdigest()
+                        identity['unused_perception_optimization']='Two nonempty equal live outputs then skip discarded first pass'
+                        save(folder/'pair_identity.json',identity)
+                    save(folder/'candidate_identity.json', dict(candidate=OUT.name, method=method,
+                        common_policy_sha256={str(p.relative_to(policy)):hashlib.sha256(p.read_bytes()).hexdigest()
+                                              for p in policy.rglob('*.py')}))
+                native_entry=HERE/'native_entry.py'
+                fixture_revision=None
+                if args.fixture_policy:
+                    from shared_fixture import stage_fixture
+                    native_entry,fixture_revision=stage_fixture(args.fixture_policy,OUT,folder)
                 script=(ROOT/'scripts/eval_driving_e2e.sh').read_text()
                 replacements={'export ROUTES=':str(cfg.parent/'route.xml'),
                     'export SCENARIOS=':str(cfg.parent/'scenarios.json'),
@@ -204,7 +264,7 @@ def main():
                 for prefix,value in replacements.items():
                     assert sum(line.startswith(prefix) for line in script.splitlines())==1
                     script='\n'.join(prefix+value if line.startswith(prefix) else line for line in script.splitlines())+'\n'
-                script=script.replace('python '+'$'+'{LEADERBOARD_ROOT}/leaderboard/leaderboard_evaluator_parameter.py',sys.executable+' -u '+str(HERE/'native_entry.py'))
+                script=script.replace('python '+'$'+'{LEADERBOARD_ROOT}/leaderboard/leaderboard_evaluator_parameter.py',sys.executable+' -u '+str(native_entry))
                 (folder/'evaluate.sh').write_text(script)
                 (folder/'carla_recording').mkdir(exist_ok=True)
                 env={k:v for k,v in os.environ.items() if not k.startswith(('TRUSTRISK_','JUNE_','MONTH3_'))}
@@ -221,26 +281,52 @@ def main():
                     TRUSTRISK_FIELD_PLANNER='1' if method=='P26' else '0',
                     TRUSTRISK_ADAPTIVE_BYPASS='1' if method=='P26' else '0',
                     DIVERSITY_METHOD=method,DIVERSITY_TRIAL=str(folder),RECORD_PATH=str(folder/'carla_recording'))
+                if method=='V2X_ORIGINAL':env['TRUSTRISK_ENABLED']='0'
+                if method=='MPPI_NO_FIELD':
+                    env['TRUSTRISK_ADAPTIVE_BYPASS']='1'
+                    env['V2X_L2_MPPI_NO_FIELD']='1'
+                env['V2X_TRIAL_SEED']='2000'
+                env['PYTHONHASHSEED']='2000'
+                env.pop('DIVERSITY_FIXTURE_REVISION',None)
+                if fixture_revision:env['DIVERSITY_FIXTURE_REVISION']=fixture_revision['revision']
                 env['DIVERSITY_COMPLETE_INTERACTION']='1' if args.complete_interaction else '0'
                 env['DIVERSITY_LEAD_STOP_GATE'] = '1' if job.get('lead_stop_gate') else '0'
                 env['DIVERSITY_CUTIN_LANE_CONTROL'] = '1' if job.get('cutin_lane_control') else '0'
                 env['DIVERSITY_SMOOTH_L0']='1' if args.smooth_l0 else '0'
                 env['DIVERSITY_LEVEL_PERSISTENCE']='1' if args.level_persistence else '0'
-                save(folder/'runtime_options.json',dict(complete_interaction=args.complete_interaction,
+                pipeline = OUT/'render_pipeline.json'
+                if pipeline.is_file() and json.loads(pipeline.read_text()).get('native_no_rendering'):
+                    env['V2X_EVALUATE_NO_RENDER']='1'
+                    env['V2X_VIDEO_NATIVE_HQ']='0'
+                if args.common_policy:
+                    env['V2X_ROUND_STOP_COLLISION']='1'
+                save(folder/'runtime_options.json',dict(complete_interaction=args.complete_interaction,fixture_activation=fixture_revision,
+                    native_no_rendering=env.get('V2X_EVALUATE_NO_RENDER')=='1',
+                    first_collision_ends_trial=env.get('V2X_ROUND_STOP_COLLISION')=='1',
                     lead_stop_gate=bool(job.get('lead_stop_gate')),
                     lead_stop_adapter_sha256=hashlib.sha256((HERE/'follow_fixture.py').read_bytes()).hexdigest(),
                     contact_geometry_cache=contact_cached,
                     staged_contact_sha256=hashlib.sha256((folder/'l2_field/contact.py').read_bytes()).hexdigest(),
                     contact_cache_sha256=hashlib.sha256((HERE/'contact_cache.py').read_bytes()).hexdigest() if contact_cached else None,
                     cutin_lane_control=bool(job.get('cutin_lane_control')),cutin_adapter_sha256=hashlib.sha256((HERE/'cutin_fixture.py').read_bytes()).hexdigest(),
-                    smooth_l0=args.smooth_l0,level_persistence=args.level_persistence,
+                    smooth_l0=args.smooth_l0 and method!='V2X_ORIGINAL',level_persistence=args.level_persistence and method!='V2X_ORIGINAL',
                     level_policy_sha256=hashlib.sha256((folder/'level_persistence.py').read_bytes()).hexdigest(),
                     cuda_runtime='process-local 11.8.89 lazy loading; Torch/model unchanged',scenario_adapter_sha256={name:hashlib.sha256((HERE/name).read_bytes()).hexdigest()
                         for name in ('native_entry.py','route_trigger_fix.py','occluder_layout.py','interaction_observer.py','nominal_servo.py','level_persistence.py')}))
                 save(OUT/'state.json',dict(stage='RUNNING',case=job['case'],method=method,port=args.port,folder=str(folder),planned_trials=len(plan)*len(METHODS),measured_trials=report(plan),started_at=start))
                 with (folder/'evaluator.log').open('w') as log:
-                    code=subprocess.call(['bash',str(ROOT/'scripts/with_legacy_paths.sh'),'bash',str(folder/'evaluate.sh'),
-                        job['route_id'],str(args.port),'all_types_'+method+'_'+job['case'],'0','codriving_local_8_10',''],cwd=str(ROOT),env=env,stdout=log,stderr=subprocess.STDOUT)
+                    command=['bash',str(ROOT/'scripts/with_legacy_paths.sh'),'bash',str(folder/'evaluate.sh'),
+                        job['route_id'],str(args.port),'all_types_'+method+'_'+job['case'],'0','codriving_local_8_10','']
+                    placement=OUT/'runtime_cpu_placement.json'
+                    if placement.is_file():
+                        cpu_config=json.loads(placement.read_text())
+                        cpus=sorted(set(int(v) for v in cpu_config['evaluation_cpus']))
+                        if not cpus or not set(cpus).issubset(os.sched_getaffinity(0)):
+                            raise ValueError('Requested evaluation CPU placement is unavailable')
+                        command=['taskset','-c',','.join(str(v) for v in cpus)]+command
+                        save(folder/'cpu_placement.json',dict(evaluation_cpus=cpus,
+                            basis=cpu_config.get('basis'),scope='Execution placement only; no algorithm/model change'))
+                    code=subprocess.call(command,cwd=str(ROOT),env=env,stdout=log,stderr=subprocess.STDOUT)
                 result=dict(measure(folder),case=job['case'],kind=job['kind'],method=method,returncode=code,wall_seconds=time.time()-start)
             except Exception as error:
                 result=dict(case=job['case'],kind=job['kind'],method=method,stage_error=repr(error),
@@ -248,6 +334,7 @@ def main():
             save(folder/'result.json',result)
             print(job['case'],method,result['native_status'],flush=True)
             report(plan)
+            cell_lock.close()
     count = report(plan)
     save(OUT/'state.json',dict(stage='FIRST_PASS_COMPLETE' if count == len(plan)*len(METHODS) else 'BETWEEN_TRIALS',planned_trials=len(plan)*len(METHODS),measured_trials=count))
 

@@ -1,0 +1,126 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": [
+          "Agent got blocked at (x=-131.354, y=136.41, z=0.035)"
+        ]
+      },
+      "meta": {
+        "duration_game": 61.30000091344118,
+        "duration_system": 697.7794172763824,
+        "route_length": 113.33358500879453
+      },
+      "route_id": "RouteScenario_20",
+      "scores": {
+        "score_composed": 54.012671544658936,
+        "score_penalty": 1.0,
+        "score_route": 54.012671544658936
+      },
+      "status": "Failed - Agent got blocked"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "StationaryObjectCrossing",
+        "actors": [
+          {
+            "id": 201,
+            "type": "static.prop.container"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": false,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "StationaryObjectCrossing",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": false,
+        "trigger_seen": true,
+        "active_node": "PersistentStaticRearClear",
+        "behavior_tree_succeeded": false,
+        "physical_clear_evidence": {
+          "physical_clear": false,
+          "actors": [
+            {
+              "id": 201,
+              "gap_m": 4.09702806071377,
+              "route_station_m": 62.417998179535594,
+              "route_lateral_m": 0.31653082224333695,
+              "encountered": true,
+              "moved": false,
+              "clear": false
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": false,
+    "post_completion_seconds": 0.0,
+    "ready_to_finish": false,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 1402,
+    "time": 63.37015048414469,
+    "evaluation_actor_motion": [
+      {
+        "id": 201,
+        "type": "static.prop.container",
+        "xyz": [
+          -127.31686401367188,
+          137.10765075683594,
+          0.0011826324043795466
+        ],
+        "rpy": [
+          -0.1505126804113388,
+          0.02303822711110115,
+          9.398117065429688
+        ],
+        "velocity": [
+          -0.0009142969502136111,
+          -0.009276941418647766,
+          -0.0038486861158162355
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Failed - Agent got blocked",
+  "route_pct": 54.012671544658936,
+  "full_passage": false,
+  "stopped_seconds": 39.300000000000004,
+  "observed_seconds": 61.300000000000004,
+  "levels": {
+    "None": 1,
+    "0": 103,
+    "2": 1118,
+    "3": 4
+  },
+  "scenario_actor_count": 1,
+  "observed_scenario_actor_count": 0,
+  "actor_travel_m": {},
+  "minimum_actor_center_distance_m": null,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario3_StationaryObjectCrossing",
+  "kind": "StationaryObjectCrossing",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 712.7877199649811
+}

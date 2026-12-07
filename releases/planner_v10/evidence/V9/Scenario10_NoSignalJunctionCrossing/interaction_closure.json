@@ -1,0 +1,55 @@
+{
+  "interactions": [
+    {
+      "name": "NoSignalJunctionCrossing",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": false,
+      "trigger_seen": true,
+      "active_node": "TriggerRegion",
+      "behavior_tree_succeeded": false,
+      "physical_clear_evidence": {
+        "physical_clear": false,
+        "actors": [
+          {
+            "id": 201,
+            "gap_m": 45.28268216192191,
+            "route_station_m": 85.98177788676124,
+            "route_lateral_m": 35.57396630710401,
+            "encountered": false,
+            "moved": false,
+            "clear": false
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": false,
+  "post_completion_seconds": 0.0,
+  "ready_to_finish": false,
+  "original_behavior_tree_complete": false,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 1223,
+  "time": 54.66704446449876,
+  "evaluation_actor_motion": [
+    {
+      "id": 201,
+      "type": "vehicle.volkswagen.t2",
+      "xyz": [
+        -155.973876953125,
+        84.38822937011719,
+        0.003619994968175888
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        -179.93441772460938
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

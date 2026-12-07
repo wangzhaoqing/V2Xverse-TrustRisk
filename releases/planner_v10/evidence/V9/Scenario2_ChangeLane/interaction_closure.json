@@ -1,0 +1,83 @@
+{
+  "interactions": [
+    {
+      "name": "ChangeLane",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": false,
+      "trigger_seen": true,
+      "active_node": "FinalSpeed",
+      "behavior_tree_succeeded": false,
+      "physical_clear_evidence": {
+        "physical_clear": false,
+        "actors": [
+          {
+            "id": 201,
+            "gap_m": 56.14143450492403,
+            "route_station_m": 115.8852581700611,
+            "route_lateral_m": 1.2227986518689131,
+            "encountered": true,
+            "moved": true,
+            "clear": true
+          },
+          {
+            "id": 202,
+            "gap_m": 35.730629014668686,
+            "route_station_m": 136.3115497528444,
+            "route_lateral_m": 0.00015729657313692816,
+            "encountered": true,
+            "moved": false,
+            "clear": false
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": false,
+  "post_completion_seconds": 0.0,
+  "ready_to_finish": false,
+  "original_behavior_tree_complete": false,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 970,
+  "time": 40.60588264837861,
+  "evaluation_actor_motion": [
+    {
+      "id": 201,
+      "type": "vehicle.volkswagen.t2",
+      "xyz": [
+        202.7598419189453,
+        18.70696258544922,
+        -0.0030542754102498293
+      ],
+      "rpy": [
+        0.21303321421146393,
+        0.09217339754104614,
+        -159.4802703857422
+      ],
+      "velocity": [
+        -0.0005998992710374296,
+        -0.02268528938293457,
+        0.00016874253924470395
+      ]
+    },
+    {
+      "id": 202,
+      "type": "vehicle.yamaha.yzf",
+      "xyz": [
+        203.89083862304688,
+        -1.703058123588562,
+        -0.035724811255931854
+      ],
+      "rpy": [
+        -0.10980222374200821,
+        0.017191585153341293,
+        -91.38215637207031
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

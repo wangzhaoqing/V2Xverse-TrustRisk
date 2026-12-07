@@ -1,0 +1,79 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [
+          "Agent went outside its route lanes for about 1.704 meters (1.51% of the completed route)"
+        ],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 32.75000048801303,
+        "duration_system": 206.89207220077515,
+        "route_length": 114.01201175934327
+      },
+      "route_id": "RouteScenario_313",
+      "scores": {
+        "score_composed": 98.48634199257346,
+        "score_penalty": 0.9848634199257346,
+        "score_route": 100.0
+      },
+      "status": "Completed"
+    }
+  ],
+  "scenario_instantiation": [
+    []
+  ],
+  "arrival_tolerance": {
+    "protocol": "DESTINATION_1_5M_AND_98PCT_V1",
+    "native_percentage_before_override": 99.0,
+    "endpoint_distance_m": 0.7313298583030701,
+    "speed_mps": 7.46338946518599e-06,
+    "settled_seconds": 1.0000000149011612,
+    "interaction_complete": false,
+    "note": "Destination arrival only. Collision and interaction completion scored independently."
+  },
+  "arrival_success": true,
+  "interaction_closure": {
+    "interactions": [],
+    "all_interactions_completed": false,
+    "post_completion_seconds": 0.0,
+    "ready_to_finish": false,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 738,
+    "time": 35.08393979072571,
+    "evaluation_actor_motion": []
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "full_passage": true,
+  "stopped_seconds": 3.25,
+  "observed_seconds": 32.75,
+  "levels": {
+    "None": 1,
+    "0": 347,
+    "2": 307
+  },
+  "scenario_actor_count": 0,
+  "observed_scenario_actor_count": 0,
+  "actor_travel_m": {},
+  "minimum_actor_center_distance_m": null,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario4_VehicleTurningLeft",
+  "kind": "VehicleTurningLeft",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 224.41142201423645
+}

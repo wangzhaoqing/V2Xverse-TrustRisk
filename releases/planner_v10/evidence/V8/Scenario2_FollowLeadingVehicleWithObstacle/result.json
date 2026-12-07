@@ -1,0 +1,166 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 24.550000365823507,
+        "duration_system": 140.8449387550354,
+        "route_length": 115.84857403900884
+      },
+      "route_id": "RouteScenario_328",
+      "scores": {
+        "score_composed": 100.0,
+        "score_penalty": 1.0,
+        "score_route": 100.0
+      },
+      "status": "Completed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "FollowLeadingVehicleWithObstacle",
+        "actors": [
+          {
+            "id": 201,
+            "type": "vehicle.nissan.patrol"
+          },
+          {
+            "id": 202,
+            "type": "vehicle.diamondback.century"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": {
+    "protocol": "DESTINATION_1_5M_AND_98PCT_V1",
+    "native_percentage_before_override": 99.0,
+    "endpoint_distance_m": 0.8326497673988342,
+    "speed_mps": 3.72942485876238e-06,
+    "settled_seconds": 1.0000000149011612,
+    "interaction_complete": false,
+    "note": "Destination arrival only. Collision and interaction completion scored independently."
+  },
+  "arrival_success": true,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "FollowLeadingVehicleWithObstacle",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": false,
+        "trigger_seen": true,
+        "active_node": "InTriggerDistanceToNextIntersection",
+        "behavior_tree_succeeded": false,
+        "physical_clear_evidence": {
+          "physical_clear": false,
+          "actors": [
+            {
+              "id": 201,
+              "gap_m": 16.03561362125176,
+              "route_station_m": 97.14909674614783,
+              "route_lateral_m": 0.00012821485814640867,
+              "encountered": true,
+              "moved": true,
+              "clear": true
+            },
+            {
+              "id": 202,
+              "gap_m": 11.544491661728227,
+              "route_station_m": 102.91846323184322,
+              "route_lateral_m": 4.83224218028758,
+              "encountered": true,
+              "moved": true,
+              "clear": false
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": false,
+    "post_completion_seconds": 0.0,
+    "ready_to_finish": false,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 652,
+    "time": 26.708095408976078,
+    "evaluation_actor_motion": [
+      {
+        "id": 201,
+        "type": "vehicle.nissan.patrol",
+        "xyz": [
+          190.0522003173828,
+          6.919229507446289,
+          0.008415794000029564
+        ],
+        "rpy": [
+          -0.026458755135536194,
+          0.6015415787696838,
+          89.36324310302734
+        ],
+        "velocity": [
+          0.00015803013229742646,
+          2.6594955921173096,
+          7.273414666997269e-05
+        ]
+      },
+      {
+        "id": 202,
+        "type": "vehicle.diamondback.century",
+        "xyz": [
+          185.2169952392578,
+          12.645692825317383,
+          -0.017693690955638885
+        ],
+        "rpy": [
+          5.324675385054434e-07,
+          -0.25963595509529114,
+          -179.4377899169922
+        ],
+        "velocity": [
+          -0.07365342229604721,
+          -0.0007227647001855075,
+          -2.4982102786452742e-06
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "full_passage": true,
+  "stopped_seconds": 3.1500000000000004,
+  "observed_seconds": 24.55,
+  "levels": {
+    "None": 1,
+    "0": 194,
+    "2": 296
+  },
+  "scenario_actor_count": 2,
+  "observed_scenario_actor_count": 2,
+  "actor_travel_m": {
+    "201": 35.97863151231598,
+    "202": 4.8373797677322425
+  },
+  "minimum_actor_center_distance_m": 3.2172711569507624,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario2_FollowLeadingVehicleWithObstacle",
+  "kind": "FollowLeadingVehicleWithObstacle",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 153.74317574501038
+}

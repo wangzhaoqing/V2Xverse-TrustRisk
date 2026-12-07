@@ -1,0 +1,25 @@
+{
+  "interactions": [
+    {
+      "name": "SignalJunctionCrossingRoute",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": true,
+      "trigger_seen": true,
+      "active_node": "WaitForBlackboardVariable: ScenarioRouteNumber0",
+      "behavior_tree_succeeded": true,
+      "physical_clear_evidence": {
+        "physical_clear": false,
+        "actors": []
+      }
+    }
+  ],
+  "all_interactions_completed": true,
+  "post_completion_seconds": 270.6500040329993,
+  "ready_to_finish": true,
+  "original_behavior_tree_complete": true,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 6370,
+  "time": 308.2945343479514,
+  "evaluation_actor_motion": []
+}

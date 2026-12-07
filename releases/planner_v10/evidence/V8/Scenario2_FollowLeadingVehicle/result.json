@@ -1,0 +1,125 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 44.60000066459179,
+        "duration_system": 252.58822059631348,
+        "route_length": 229.42496407656714
+      },
+      "route_id": "RouteScenario_319",
+      "scores": {
+        "score_composed": 100.0,
+        "score_penalty": 1.0,
+        "score_route": 100.0
+      },
+      "status": "Completed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "FollowLeadingVehicle",
+        "actors": [
+          {
+            "id": 201,
+            "type": "vehicle.nissan.patrol"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": true,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "FollowLeadingVehicle",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": true,
+        "trigger_seen": true,
+        "active_node": "StandStill",
+        "behavior_tree_succeeded": false,
+        "physical_clear_evidence": {
+          "physical_clear": true,
+          "actors": [
+            {
+              "id": 201,
+              "gap_m": 39.805871035770856,
+              "route_station_m": 185.3437773232454,
+              "route_lateral_m": 0.00849305799002907,
+              "encountered": true,
+              "moved": true,
+              "clear": true
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": true,
+    "post_completion_seconds": 4.550000067800283,
+    "ready_to_finish": true,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 1063,
+    "time": 46.692510701715946,
+    "evaluation_actor_motion": [
+      {
+        "id": 201,
+        "type": "vehicle.nissan.patrol",
+        "xyz": [
+          8.76590633392334,
+          -186.4815216064453,
+          0.025541990995407104
+        ],
+        "rpy": [
+          -0.0006103514460846782,
+          -0.12252675741910934,
+          -0.133544921875
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": true,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "full_passage": true,
+  "stopped_seconds": 2.3000000000000003,
+  "observed_seconds": 44.6,
+  "levels": {
+    "None": 1,
+    "0": 239,
+    "2": 652
+  },
+  "scenario_actor_count": 1,
+  "observed_scenario_actor_count": 1,
+  "actor_travel_m": {
+    "201": 123.81377264560798
+  },
+  "minimum_actor_center_distance_m": 3.746345342639262,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario2_FollowLeadingVehicle",
+  "kind": "FollowLeadingVehicle",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 266.5651648044586
+}

@@ -1,0 +1,83 @@
+{
+  "interactions": [
+    {
+      "name": "OtherLeadingVehicle",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": false,
+      "trigger_seen": true,
+      "active_node": "FollowWaypoints",
+      "behavior_tree_succeeded": false,
+      "physical_clear_evidence": {
+        "physical_clear": false,
+        "actors": [
+          {
+            "id": 201,
+            "gap_m": 93.56681875349457,
+            "route_station_m": 113.81465209132294,
+            "route_lateral_m": 93.17451148841415,
+            "encountered": true,
+            "moved": true,
+            "clear": true
+          },
+          {
+            "id": 202,
+            "gap_m": 165.81497196196509,
+            "route_station_m": 113.81465209132294,
+            "route_lateral_m": 165.56161990824918,
+            "encountered": false,
+            "moved": true,
+            "clear": false
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": false,
+  "post_completion_seconds": 0.0,
+  "ready_to_finish": false,
+  "original_behavior_tree_complete": false,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 646,
+  "time": 25.70174838230014,
+  "evaluation_actor_motion": [
+    {
+      "id": 201,
+      "type": "vehicle.nissan.patrol",
+      "xyz": [
+        28.77086067199707,
+        -169.12533569335938,
+        0.010748079977929592
+      ],
+      "rpy": [
+        1.454315185546875,
+        0.08567105978727341,
+        98.07023620605469
+      ],
+      "velocity": [
+        -0.9249927401542664,
+        8.951780319213867,
+        0.0012919370783492923
+      ]
+    },
+    {
+      "id": 202,
+      "type": "vehicle.audi.tt",
+      "xyz": [
+        102.7545166015625,
+        -190.34869384765625,
+        -0.011499976739287376
+      ],
+      "rpy": [
+        -0.0690612718462944,
+        0.019636793062090874,
+        0.9266548156738281
+      ],
+      "velocity": [
+        23.568742752075195,
+        0.37374061346054077,
+        -1.2777105666827993e-06
+      ]
+    }
+  ]
+}

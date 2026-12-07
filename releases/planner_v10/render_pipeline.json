@@ -1,0 +1,13 @@
+{
+  "native_no_rendering": true,
+  "native_model_inputs": "same LiDAR/RSU only; FAST_EVAL ego RGB alreadyNone; disable unused RSU RGB",
+  "video": "High720P recorder replay plus exact native BEV/HUD",
+  "runtime_only": true,
+  "algorithm_sha256_unchanged": true,
+  "source_evidence": [
+    "simulation/leaderboard/team_code/pnp_agent_e2e.py:325",
+    "experiments/risk_field_decision/scenario_diversity/lidar_render_pipeline.py",
+    "experiments/risk_field_decision/scenario_diversity/native_entry.py:158"
+  ],
+  "limits": "Runtime speed needs measurement; no bit-exact whole native trajectory claim"
+}

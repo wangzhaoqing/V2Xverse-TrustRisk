@@ -41,6 +41,21 @@ def state(now):
 
 def observe(frame,now):
     value=dict(state(now),frame=frame,time=now)
+    # Evaluation-only motion evidence, deliberately outside decision inputs.
+    # CARLA recorder v1 omits position packets for some physics-enabled props.
+    actors=[]
+    seen=set()
+    for group in ROUTE.list_scenarios if ROUTE is not None else []:
+        for scenario in group:
+            for actor in scenario.other_actors:
+                if actor.id in seen or not actor.is_alive:continue
+                seen.add(actor.id)
+                pose,velocity=actor.get_transform(),actor.get_velocity()
+                actors.append(dict(id=actor.id,type=actor.type_id,
+                    xyz=[pose.location.x,pose.location.y,pose.location.z],
+                    rpy=[pose.rotation.roll,pose.rotation.pitch,pose.rotation.yaw],
+                    velocity=[velocity.x,velocity.y,velocity.z]))
+    value['evaluation_actor_motion']=actors
     folder=Path(os.environ['DIVERSITY_TRIAL'])
     with (folder/'interaction_progress.jsonl').open('a') as stream:stream.write(json.dumps(value)+'\n')
     (folder/'interaction_closure.json').write_text(json.dumps(value,indent=2)+'\n')

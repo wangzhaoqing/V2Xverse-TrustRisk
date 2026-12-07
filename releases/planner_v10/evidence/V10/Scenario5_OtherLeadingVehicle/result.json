@@ -1,0 +1,166 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 23.400000348687172,
+        "duration_system": 141.65101718902588,
+        "route_length": 114.94215838108757
+      },
+      "route_id": "RouteScenario_321",
+      "scores": {
+        "score_composed": 100.0,
+        "score_penalty": 1.0,
+        "score_route": 100.0
+      },
+      "status": "Completed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "OtherLeadingVehicle",
+        "actors": [
+          {
+            "id": 201,
+            "type": "vehicle.nissan.patrol"
+          },
+          {
+            "id": 202,
+            "type": "vehicle.audi.tt"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": {
+    "protocol": "DESTINATION_1_5M_AND_98PCT_V1",
+    "native_percentage_before_override": 99.0,
+    "endpoint_distance_m": 0.7350707054138184,
+    "speed_mps": 0.00038957228955079494,
+    "settled_seconds": 1.0000000149011612,
+    "interaction_complete": false,
+    "note": "Destination arrival only. Collision and interaction completion scored independently."
+  },
+  "arrival_success": true,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "OtherLeadingVehicle",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": false,
+        "trigger_seen": true,
+        "active_node": "FollowWaypoints",
+        "behavior_tree_succeeded": false,
+        "physical_clear_evidence": {
+          "physical_clear": false,
+          "actors": [
+            {
+              "id": 201,
+              "gap_m": 93.56681875349457,
+              "route_station_m": 113.81465209132294,
+              "route_lateral_m": 93.17451148841415,
+              "encountered": true,
+              "moved": true,
+              "clear": true
+            },
+            {
+              "id": 202,
+              "gap_m": 165.81497196196509,
+              "route_station_m": 113.81465209132294,
+              "route_lateral_m": 165.56161990824918,
+              "encountered": false,
+              "moved": true,
+              "clear": false
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": false,
+    "post_completion_seconds": 0.0,
+    "ready_to_finish": false,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 646,
+    "time": 25.70174838230014,
+    "evaluation_actor_motion": [
+      {
+        "id": 201,
+        "type": "vehicle.nissan.patrol",
+        "xyz": [
+          28.77086067199707,
+          -169.12533569335938,
+          0.010748079977929592
+        ],
+        "rpy": [
+          1.454315185546875,
+          0.08567105978727341,
+          98.07023620605469
+        ],
+        "velocity": [
+          -0.9249927401542664,
+          8.951780319213867,
+          0.0012919370783492923
+        ]
+      },
+      {
+        "id": 202,
+        "type": "vehicle.audi.tt",
+        "xyz": [
+          102.7545166015625,
+          -190.34869384765625,
+          -0.011499976739287376
+        ],
+        "rpy": [
+          -0.0690612718462944,
+          0.019636793062090874,
+          0.9266548156738281
+        ],
+        "velocity": [
+          23.568742752075195,
+          0.37374061346054077,
+          -1.2777105666827993e-06
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "full_passage": true,
+  "stopped_seconds": 3.1,
+  "observed_seconds": 23.400000000000002,
+  "levels": {
+    "None": 1,
+    "0": 279,
+    "2": 188
+  },
+  "scenario_actor_count": 2,
+  "observed_scenario_actor_count": 2,
+  "actor_travel_m": {
+    "201": 115.21698480301379,
+    "202": 108.22128953322064
+  },
+  "minimum_actor_center_distance_m": 19.912332745168744,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario5_OtherLeadingVehicle",
+  "kind": "OtherLeadingVehicle",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 155.31106424331665
+}

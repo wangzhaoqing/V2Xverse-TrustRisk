@@ -1,0 +1,55 @@
+{
+  "interactions": [
+    {
+      "name": "HighRiskForcedCutIn",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": false,
+      "trigger_seen": true,
+      "active_node": "HighRiskEgoAfterCutIn",
+      "behavior_tree_succeeded": false,
+      "physical_clear_evidence": {
+        "physical_clear": false,
+        "actors": [
+          {
+            "id": 201,
+            "gap_m": 5.089377548212848,
+            "route_station_m": 75.22496746123696,
+            "route_lateral_m": 0.029424525894588594,
+            "encountered": true,
+            "moved": true,
+            "clear": false
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": false,
+  "post_completion_seconds": 0.0,
+  "ready_to_finish": false,
+  "original_behavior_tree_complete": false,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 1025,
+  "time": 51.413090508431196,
+  "evaluation_actor_motion": [
+    {
+      "id": 201,
+      "type": "vehicle.audi.a2",
+      "xyz": [
+        203.5403289794922,
+        59.3790397644043,
+        -0.008030776865780354
+      ],
+      "rpy": [
+        -0.063201904296875,
+        0.027430038899183273,
+        -89.01970672607422
+      ],
+      "velocity": [
+        6.373041117058165e-08,
+        -4.5902297074462695e-08,
+        1.5256246399530937e-07
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from audit_clearance_candidate import VERSION, audit, switches
-from research_comparison import IDENTITY, arm, comparison, differences
+from research_comparison import IDENTITY, arm, comparison, differences, totals
 
 
 def save(path, value):
@@ -13,6 +13,17 @@ def save(path, value):
 
 
 class ComparisonTest(unittest.TestCase):
+    def test_repeated_collision_events_do_not_inflate_condition_count(self):
+        rows=[dict(safe=False,collision_count=2,stopped_s=10.,interaction_completed=True),
+              dict(safe=False,collision_count=0,stopped_s=30.,interaction_completed=False)]
+        result=totals(rows,21)
+        self.assertEqual(result['collision_events'],2)
+        self.assertEqual(result['collision_conditions'],1)
+        self.assertEqual(result['collisions'],2) # Backward-compatible historical event count.
+        self.assertEqual(result['pending'],19)
+        self.assertEqual(result['safe'],0)
+        self.assertEqual(result['zero_but_interaction_incomplete'],1)
+
     def test_reentry_is_measured_in_simulated_time(self):
         a=[(.05,2),(.25,0),(2.99,2),(3.19,0),(6.40,2)]
         self.assertEqual(switches(a),dict(direct_l2_l0=2,reentry_l2_or_l3_within_3s=1))

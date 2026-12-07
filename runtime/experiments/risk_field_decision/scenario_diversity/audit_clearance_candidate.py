@@ -28,6 +28,9 @@ def switches(sequence):
 
 
 def audit(trial):
+    if (trial/'kinodynamic_manifest.json').is_file():
+        from audit_native_joint_control import audit as audit_native
+        return audit_native(trial)
     hud = {r['step']:(r['scene'][1],r['level'],r.get('temporal_state'), r.get('riskfield_active'))
            for r in records(trial/'decision_hud.jsonl') if r.get('scene')}
     samples = [dict(step=r['step'], level=r['decision']['level'])
@@ -44,6 +47,8 @@ def audit(trial):
     enabled = options['level_persistence']
     out = dict(case=trial.parents[1].name, enabled=enabled, decisions=len(levels),
                hud_control_mismatches=mismatch, observed=switches(observed))
+    out['l3_entries'] = sum(level == 3 and (i == 0 or levels[i-1] != 3)
+                            for i, level in enumerate(levels))
     trace = trial/'level_transitions.jsonl'
     out['v2_compliance'] = 'not_enabled' if not enabled else 'trace_missing'
     if not enabled:
@@ -54,19 +59,28 @@ def audit(trial):
         out['open_loop_assuming_all_l0_clear'] = switches(replay)
     elif trace.exists():
         raw = list(records(trace))
-        by_step = {r['step']:r for r in raw if 'step' in r and r.get('version')==VERSION}
         versions = sorted({r.get('version','unknown') for r in raw})
         out['trace_versions'] = versions
-        if versions != [VERSION]:
+        if versions == ['L2_INTERACTION_EPISODE_V4']:
+            from audit_interaction_levels import audit as audit_interaction
+            return audit_interaction(trial,raw,samples,hud,options,out)
+        policies = {
+            VERSION: Path(__file__).with_name('level_clearance_v2.py'),
+            'L2_CONTINUOUS_SEARCH_V3': Path(__file__).resolve().parent.parent /
+                                    'candidates/continuous_l2/level_persistence.py'}
+        if len(versions)!=1 or versions[0] not in policies:
             out['v2_compliance'] = 'different_policy'
             return out
-        expected_hash=hashlib.sha256(Path(__file__).with_name('level_clearance_v2.py').read_bytes()).hexdigest()
+        version = versions[0]
+        by_step = {r['step']:r for r in raw if 'step' in r and r.get('version')==version}
+        expected_hash=hashlib.sha256(policies[version].read_bytes()).hexdigest()
         staged_hash=hashlib.sha256((trial/'level_persistence.py').read_bytes()).hexdigest()
         out['v2_policy_hash_verified'] = (staged_hash==expected_hash==options.get('level_policy_sha256'))
         clear_from = previous = None
         armed = False
         violations = held_count = held_with_visible_field = 0
-        checked = 0
+        checked = requests = requested_built = request_failures = 0
+        previous_request = False
         for item in samples:
             step = item['step']
             if step not in by_step:
@@ -76,7 +90,16 @@ def audit(trial):
             time=row['now']
             if previous is not None and not 0<=time-previous<=MAX_OBSERVATION_GAP:
                 clear_from=None
+                previous_request=False
             previous=time
+            if version == 'L2_CONTINUOUS_SEARCH_V3':
+                if previous_request and row['level']==2 and row['dual_observation_current']:
+                    requested_built += bool(hud[step][3])
+                    request_failures += int(not hud[step][3])
+                previous_request = bool(row.get('continuous_field_search_armed'))
+                requests += int(previous_request)
+                request_failures += int(previous_request != (row['level']==2 and row['raw_level']<2))
+                request_failures += int(armed and row['normal_safe'] and not row['field_handoff_checked'])
             raw_level=row['raw_level']
             if raw_level>=2:
                 armed=True
@@ -99,11 +122,13 @@ def audit(trial):
             violations+=int(wrong_release or hud[step][2]!=row or hud[step][1]!=row['level']
                             or (row['raw_level']==3 and row['level']!=3))
         verified=(len(raw)==len(samples)==checked and len(by_step)==len(raw)
-                  and out['v2_policy_hash_verified'] and not mismatch and not violations and held_count==held_with_visible_field)
+                  and out['v2_policy_hash_verified'] and not mismatch and not violations and not request_failures and held_count==held_with_visible_field)
         out.update(v2_compliance='verified' if verified else 'failed',
                    candidate_decisions_checked=checked, field_handoff_held_decisions=held_count,
                    field_handoff_visible_on_same_frame=held_with_visible_field, missing_trace=len(samples)-checked,
-                   native_release_hud_or_emergency_violations=violations)
+                   native_release_hud_or_emergency_violations=violations,
+                   continuous_search_requests=requests,continuous_search_built_next=requested_built,
+                   continuous_search_failures=request_failures)
     return out
 
 

@@ -15,9 +15,10 @@ def install(scenario_class):
 
     def create_behavior(scenario):
         tree = create(scenario)
-        catch_type = create.__globals__['AccelerateToCatchUp']
         for node in tree.iterate():
-            if isinstance(node, catch_type):
+            # Scenario wrappers have their own globals. Inspect the actual
+            # native node instead of assuming the callable is undecorated.
+            if type(node).__name__ == 'AccelerateToCatchUp':
                 control = PIDLateralController(node._actor, dt=.05)
                 native_update = node.update
 

@@ -1,0 +1,55 @@
+{
+  "interactions": [
+    {
+      "name": "StationaryObjectCrossing",
+      "key": "ScenarioRouteNumber0",
+      "status": "RUNNING",
+      "ever_succeeded": false,
+      "trigger_seen": true,
+      "active_node": "PersistentStaticRearClear",
+      "behavior_tree_succeeded": false,
+      "physical_clear_evidence": {
+        "physical_clear": false,
+        "actors": [
+          {
+            "id": 201,
+            "gap_m": 4.09702806071377,
+            "route_station_m": 62.417998179535594,
+            "route_lateral_m": 0.31653082224333695,
+            "encountered": true,
+            "moved": false,
+            "clear": false
+          }
+        ]
+      }
+    }
+  ],
+  "all_interactions_completed": false,
+  "post_completion_seconds": 0.0,
+  "ready_to_finish": false,
+  "original_behavior_tree_complete": false,
+  "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+  "frame": 1402,
+  "time": 63.37015048414469,
+  "evaluation_actor_motion": [
+    {
+      "id": 201,
+      "type": "static.prop.container",
+      "xyz": [
+        -127.31686401367188,
+        137.10765075683594,
+        0.0011826324043795466
+      ],
+      "rpy": [
+        -0.1505126804113388,
+        0.02303822711110115,
+        9.398117065429688
+      ],
+      "velocity": [
+        -0.0009142969502136111,
+        -0.009276941418647766,
+        -0.0038486861158162355
+      ]
+    }
+  ]
+}

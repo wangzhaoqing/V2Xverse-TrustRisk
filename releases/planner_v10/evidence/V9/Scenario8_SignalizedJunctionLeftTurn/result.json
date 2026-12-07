@@ -1,0 +1,133 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 22.000000327825546,
+        "duration_system": 243.0161612033844,
+        "route_length": 93.05814386583836
+      },
+      "route_id": "RouteScenario_1",
+      "scores": {
+        "score_composed": 100.0,
+        "score_penalty": 1.0,
+        "score_route": 100.0
+      },
+      "status": "Completed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "SignalizedJunctionLeftTurn",
+        "actors": [
+          {
+            "id": 201,
+            "type": "vehicle.volkswagen.t2"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": {
+    "protocol": "DESTINATION_1_5M_AND_98PCT_V1",
+    "native_percentage_before_override": 98.92850176506704,
+    "endpoint_distance_m": 0.7497856020927429,
+    "speed_mps": 4.5800212592176836e-06,
+    "settled_seconds": 1.0000000149011612,
+    "interaction_complete": true,
+    "note": "Destination arrival only. Collision and interaction completion scored independently."
+  },
+  "arrival_success": true,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "SignalizedJunctionLeftTurn",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": true,
+        "trigger_seen": true,
+        "active_node": "FollowWaypoints",
+        "behavior_tree_succeeded": false,
+        "physical_clear_evidence": {
+          "physical_clear": true,
+          "actors": [
+            {
+              "id": 201,
+              "gap_m": 58.54757134361691,
+              "route_station_m": 21.786203386454925,
+              "route_lateral_m": 3.503360692883377,
+              "encountered": true,
+              "moved": true,
+              "clear": true
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": true,
+    "post_completion_seconds": 11.650000173598528,
+    "ready_to_finish": true,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 656,
+    "time": 24.273188702762127,
+    "evaluation_actor_motion": [
+      {
+        "id": 201,
+        "type": "vehicle.volkswagen.t2",
+        "xyz": [
+          13.271551132202148,
+          88.07850646972656,
+          0.002846679650247097
+        ],
+        "rpy": [
+          -0.007110595237463713,
+          0.04383615031838417,
+          179.9857177734375
+        ],
+        "velocity": [
+          -6.373876094818115,
+          -0.0019913821015506983,
+          -8.238373084168416e-06
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": true,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "full_passage": true,
+  "stopped_seconds": 3.0,
+  "observed_seconds": 21.950000000000003,
+  "levels": {
+    "None": 1,
+    "0": 151,
+    "2": 287
+  },
+  "scenario_actor_count": 1,
+  "observed_scenario_actor_count": 1,
+  "actor_travel_m": {
+    "201": 50.06447225689112
+  },
+  "minimum_actor_center_distance_m": 12.02364063041304,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario8_SignalizedJunctionLeftTurn",
+  "kind": "SignalizedJunctionLeftTurn",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 259.14540219306946
+}

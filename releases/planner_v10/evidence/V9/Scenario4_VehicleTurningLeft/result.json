@@ -1,0 +1,72 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": [
+          "Agent got blocked at (x=-128.939, y=1.475, z=0.033)"
+        ]
+      },
+      "meta": {
+        "duration_game": 86.10000128298998,
+        "duration_system": 1053.0931313037872,
+        "route_length": 114.01201175934327
+      },
+      "route_id": "RouteScenario_313",
+      "scores": {
+        "score_composed": 62.679906993954994,
+        "score_penalty": 1.0,
+        "score_route": 62.679906993954994
+      },
+      "status": "Failed - Agent got blocked"
+    }
+  ],
+  "scenario_instantiation": [
+    []
+  ],
+  "arrival_tolerance": null,
+  "arrival_success": false,
+  "interaction_closure": {
+    "interactions": [],
+    "all_interactions_completed": false,
+    "post_completion_seconds": 0.0,
+    "ready_to_finish": false,
+    "original_behavior_tree_complete": false,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 1915,
+    "time": 87.96688078530133,
+    "evaluation_actor_motion": []
+  },
+  "safe_complete_interaction": false,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Failed - Agent got blocked",
+  "route_pct": 62.679906993954994,
+  "full_passage": false,
+  "stopped_seconds": 56.400000000000006,
+  "observed_seconds": 86.10000000000001,
+  "levels": {
+    "None": 1,
+    "0": 347,
+    "2": 1352,
+    "3": 22
+  },
+  "scenario_actor_count": 0,
+  "observed_scenario_actor_count": 0,
+  "actor_travel_m": {},
+  "minimum_actor_center_distance_m": null,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario4_VehicleTurningLeft",
+  "kind": "VehicleTurningLeft",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 1068.2285315990448
+}

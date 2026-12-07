@@ -1,0 +1,451 @@
+{
+  "native_records": [
+    {
+      "index": 0,
+      "infractions": {
+        "collisions_layout": [],
+        "collisions_pedestrian": [],
+        "collisions_vehicle": [],
+        "outside_route_lanes": [],
+        "red_light": [],
+        "route_dev": [],
+        "route_timeout": [],
+        "stop_infraction": [],
+        "vehicle_blocked": []
+      },
+      "meta": {
+        "duration_game": 27.35000040754676,
+        "duration_system": 186.80445790290833,
+        "route_length": 93.00000544460622
+      },
+      "route_id": "RouteScenario_111",
+      "scores": {
+        "score_composed": 100.0,
+        "score_penalty": 1.0,
+        "score_route": 100.0
+      },
+      "status": "Completed"
+    }
+  ],
+  "scenario_instantiation": [
+    [
+      {
+        "name": "ConstructionSetupCrossing",
+        "actors": [
+          {
+            "id": 201,
+            "type": "static.prop.trafficwarning"
+          },
+          {
+            "id": 202,
+            "type": "static.prop.dirtdebris02"
+          },
+          {
+            "id": 203,
+            "type": "static.prop.constructioncone"
+          },
+          {
+            "id": 204,
+            "type": "static.prop.constructioncone"
+          },
+          {
+            "id": 205,
+            "type": "static.prop.constructioncone"
+          },
+          {
+            "id": 206,
+            "type": "static.prop.constructioncone"
+          },
+          {
+            "id": 207,
+            "type": "static.prop.constructioncone"
+          },
+          {
+            "id": 208,
+            "type": "static.prop.constructioncone"
+          },
+          {
+            "id": 209,
+            "type": "static.prop.constructioncone"
+          },
+          {
+            "id": 210,
+            "type": "static.prop.constructioncone"
+          },
+          {
+            "id": 211,
+            "type": "static.prop.constructioncone"
+          }
+        ]
+      }
+    ]
+  ],
+  "arrival_tolerance": {
+    "protocol": "DESTINATION_1_5M_AND_98PCT_V1",
+    "native_percentage_before_override": 98.90982072925068,
+    "endpoint_distance_m": 0.7483271956443787,
+    "speed_mps": 5.839718672516868e-06,
+    "settled_seconds": 1.0000000149011612,
+    "interaction_complete": true,
+    "note": "Destination arrival only. Collision and interaction completion scored independently."
+  },
+  "arrival_success": true,
+  "interaction_closure": {
+    "interactions": [
+      {
+        "name": "ConstructionSetupCrossing",
+        "key": "ScenarioRouteNumber0",
+        "status": "RUNNING",
+        "ever_succeeded": true,
+        "trigger_seen": true,
+        "active_node": "WaitForBlackboardVariable: ScenarioRouteNumber0",
+        "behavior_tree_succeeded": true,
+        "physical_clear_evidence": {
+          "physical_clear": true,
+          "actors": [
+            {
+              "id": 201,
+              "gap_m": 41.96406010787732,
+              "route_station_m": 49.5194588265959,
+              "route_lateral_m": 0.0002845724704530207,
+              "encountered": true,
+              "moved": false,
+              "clear": true
+            },
+            {
+              "id": 202,
+              "gap_m": 34.980479520545224,
+              "route_station_m": 56.50432229700966,
+              "route_lateral_m": 1.4071833580679447e-05,
+              "encountered": true,
+              "moved": false,
+              "clear": true
+            },
+            {
+              "id": 203,
+              "gap_m": 35.06096452743798,
+              "route_station_m": 56.50432134287699,
+              "route_lateral_m": 1.7500141381030176,
+              "encountered": true,
+              "moved": false,
+              "clear": true
+            },
+            {
+              "id": 204,
+              "gap_m": 33.06629968869345,
+              "route_station_m": 58.50432141458156,
+              "route_lateral_m": 1.749998879444359,
+              "encountered": true,
+              "moved": false,
+              "clear": true
+            },
+            {
+              "id": 205,
+              "gap_m": 31.072321022080853,
+              "route_station_m": 60.50433160808969,
+              "route_lateral_m": 1.7499910013094613,
+              "encountered": true,
+              "moved": false,
+              "clear": true
+            },
+            {
+              "id": 206,
+              "gap_m": 29.078576450207297,
+              "route_station_m": 62.504925262253295,
+              "route_lateral_m": 1.750066157631655,
+              "encountered": true,
+              "moved": false,
+              "clear": true
+            },
+            {
+              "id": 207,
+              "gap_m": 27.087007582746097,
+              "route_station_m": 64.5043588761226,
+              "route_lateral_m": 1.7501426066392902,
+              "encountered": true,
+              "moved": false,
+              "clear": true
+            },
+            {
+              "id": 208,
+              "gap_m": 25.096092566846416,
+              "route_station_m": 66.5043847007653,
+              "route_lateral_m": 1.750142599567059,
+              "encountered": true,
+              "moved": false,
+              "clear": true
+            },
+            {
+              "id": 209,
+              "gap_m": 25.016800251818882,
+              "route_station_m": 66.50442523192223,
+              "route_lateral_m": 0.75014255071628,
+              "encountered": true,
+              "moved": false,
+              "clear": true
+            },
+            {
+              "id": 210,
+              "gap_m": 24.977364318259944,
+              "route_station_m": 66.50442570875936,
+              "route_lateral_m": 0.24985748713325084,
+              "encountered": true,
+              "moved": false,
+              "clear": true
+            },
+            {
+              "id": 211,
+              "gap_m": 24.977932068913898,
+              "route_station_m": 66.50442761610792,
+              "route_lateral_m": 1.2498575253756834,
+              "encountered": true,
+              "moved": false,
+              "clear": true
+            }
+          ]
+        }
+      }
+    ],
+    "all_interactions_completed": true,
+    "post_completion_seconds": 6.050000090152025,
+    "ready_to_finish": true,
+    "original_behavior_tree_complete": true,
+    "completion_protocol": "TREE_SUCCESS_OR_ENCOUNTERED_MOVED_AND_PHYSICALLY_CLEARED_V1",
+    "frame": 804,
+    "time": 30.315476275980473,
+    "evaluation_actor_motion": [
+      {
+        "id": 201,
+        "type": "static.prop.trafficwarning",
+        "xyz": [
+          -191.57708740234375,
+          -22.754316329956055,
+          0.0564240999519825
+        ],
+        "rpy": [
+          0.0071101682260632515,
+          0.0024110565427690744,
+          0.004385258536785841
+        ],
+        "velocity": [
+          -0.0001833643182180822,
+          -0.00253606797195971,
+          -0.0034203147515654564
+        ]
+      },
+      {
+        "id": 202,
+        "type": "static.prop.dirtdebris02",
+        "xyz": [
+          -191.575439453125,
+          -15.769453048706055,
+          0.06504528969526291
+        ],
+        "rpy": [
+          -0.0002746581449173391,
+          0.0019056226592510939,
+          179.9842071533203
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 203,
+        "type": "static.prop.constructioncone",
+        "xyz": [
+          -189.825439453125,
+          -15.76993465423584,
+          0.05545045807957649
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          89.98419189453125
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 204,
+        "type": "static.prop.constructioncone",
+        "xyz": [
+          -189.8249053955078,
+          -13.76993465423584,
+          0.05545045807957649
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          89.98419189453125
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 205,
+        "type": "static.prop.constructioncone",
+        "xyz": [
+          -189.82435607910156,
+          -11.769933700561523,
+          0.05545045807957649
+        ],
+        "rpy": [
+          3.4655877243494615e-05,
+          -3.415094397496432e-05,
+          89.98410034179688
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 206,
+        "type": "static.prop.constructioncone",
+        "xyz": [
+          -189.82373046875,
+          -9.769330978393555,
+          0.04734338819980621
+        ],
+        "rpy": [
+          -0.019287100061774254,
+          -0.2665686011314392,
+          89.98857879638672
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 207,
+        "type": "static.prop.constructioncone",
+        "xyz": [
+          -189.82310485839844,
+          -7.7698974609375,
+          0.0357949435710907
+        ],
+        "rpy": [
+          -0.03927607834339142,
+          -0.8354209065437317,
+          89.98171997070312
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 208,
+        "type": "static.prop.constructioncone",
+        "xyz": [
+          -189.8225555419922,
+          -5.769871711730957,
+          0.03219480440020561
+        ],
+        "rpy": [
+          -0.0363159216940403,
+          -0.034362681210041046,
+          89.98316192626953
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 209,
+        "type": "static.prop.constructioncone",
+        "xyz": [
+          -190.8225555419922,
+          -5.769556522369385,
+          0.03282415494322777
+        ],
+        "rpy": [
+          -0.035003662109375,
+          0.035981435328722,
+          179.98463439941406
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 210,
+        "type": "static.prop.constructioncone",
+        "xyz": [
+          -191.8225555419922,
+          -5.769281387329102,
+          0.03345365449786186
+        ],
+        "rpy": [
+          -0.0349731408059597,
+          0.03596777468919754,
+          179.98463439941406
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 211,
+        "type": "static.prop.constructioncone",
+        "xyz": [
+          -192.8225555419922,
+          -5.769004821777344,
+          0.03408311679959297
+        ],
+        "rpy": [
+          -0.035003662109375,
+          0.03594045341014862,
+          179.98460388183594
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "safe_complete_interaction": true,
+  "zero_collision": true,
+  "collision_count": 0,
+  "native_status": "Completed",
+  "route_pct": 100.0,
+  "full_passage": true,
+  "stopped_seconds": 3.35,
+  "observed_seconds": 27.35,
+  "levels": {
+    "None": 1,
+    "2": 522,
+    "3": 24
+  },
+  "scenario_actor_count": 11,
+  "observed_scenario_actor_count": 0,
+  "actor_travel_m": {},
+  "minimum_actor_center_distance_m": null,
+  "interaction_note": "Actor generation, travel and center distance are activation evidence; not a collision clearance certificate",
+  "case": "Scenario3_ConstructionSetupCrossing",
+  "kind": "ConstructionSetupCrossing",
+  "method": "P26",
+  "returncode": 0,
+  "wall_seconds": 205.55616331100464
+}
